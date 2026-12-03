@@ -1,0 +1,9 @@
+# Render ciktilari (buyuk dosyalar GitHub'a gitmez)
+output/
+renders/
+*.mp4
+*.wav
+*.mkv
+__pycache__/
+*.pyc
+.claude/settings.local.json
