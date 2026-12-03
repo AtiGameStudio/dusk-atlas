@@ -44,6 +44,16 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - **Büyüme kolu:** 30–60 sn hareketli Shorts. Fizik simülasyonu, hücresel büyüme, mekanik/kinetik kum. Abone getirir; Shorts izlenmesi 4000 saate sayılmaz. Her Short uzun videoya yönlendirir.
 - **Stil politikası (kullanıcı 2026-12-03):** "Tek stile bağlı kalma; izometrik, PS1 stili, atmosferik… sanatsal stilize güzel şeyler yapalım." Birden çok stil denenecek, her video tek stil. Hangi stilin tuttuğunu 30 günlük test verisi söyler.
   - Aday stiller: (a) atmosferli illüstrasyon (numpy motoru, VAR); (b) PS1 / düşük poligon retro 3D (düşük çözünürlük, titreyen köşeler, dither); (c) izometrik maket (insta secim/motor6 esinli); (d) yağlı boya / ressamsı; (e) piksel sanat gece sahneleri.
+  - **Kullanıcının çok beğendiği referanslar (2026-12-03):**
+    - x.com/eddietree (Eddie Lee): izometrik piksel 3D maketler. Örnekler: gece sokakta sigara içen adam, yağmur, su birikintisi yansımaları, sıcak dükkân ışığı; kiraz çiçekli balkon, akşam lambası, uçuşan yapraklar.
+    - x.com/threejs/status/2127926372995907764: izometrik yağmurlu gece sokak, neon tabela, araba, otobüs durağı, ıslak zemin yansıması.
+    - Ortak dil: düşük çözünürlükte render edilip büyütülmüş piksel görünüm; izometrik/ortografik kamera; gece + yağmur + neon/sıcak ışık; küçük sakin bir karakter; lo-fi huzur. Uyku/odak "lofi rain" nişine birebir uyar.
+  - **KARAR (sıradaki büyük iş):** stil (c) = "piksel izometrik gece maketi".
+    - Three.js sahne 480×270 (ya da 640×360) render edilir, ffmpeg ile `-vf scale=1920:1080:flags=neighbor` büyütülür.
+    - Düşük çözünürlük sayesinde GitHub'da GPU'suz (SwiftShader) bile hızlı olmalı.
+    - Hazır parçalar: `iso/lib/` (three.module.min.js + addons, MIT, insta secim/motor6'dan kopya); `iso/cekirdek_ornek.js` (motor6 çekirdeği: ortografik kamera + son işlem örneği).
+    - Kayıt yöntemi insta secim `araclar/kaydet.js` ile aynı: puppeteer-core + `window.render(t)` + canvas `toDataURL` → ffmpeg pipe. GitHub runner'da Chrome hazır kurulu (`/usr/bin/google-chrome`); `npm i puppeteer-core` runner'da yapılır.
+    - İlk sahne: yağmurlu gece sokak köşesi (dükkân ışığı, neon, ıslak zemin yansıması, yağmur, bankta oturan küçük figür), 1 dk demo. Ses: yağmur + uzak şehir uğultusu + ara sıra damla (numpy sentez, `AudioSynth` gibi).
   - 3D stiller Three.js + headless Chrome ile; GitHub'da GPU yok, SwiftShader (yazılımsal WebGL) hızı test edilecek. PS1 doğası gereği düşük çözünürlük → bulutta ucuz.
 - **Eski not, görsel stil (a):** gerçekçi değil, "atmosferli sıcak illüstrasyon": katmanlı dağlar, bulut, sis, ışık yanan kulübe, parlama, gren.
   - Sebep: bu nişte tıklamayı belirleyen bir numaralı şey küçük resmin güzelliği.
@@ -122,7 +132,8 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 ## Şu an neredeyiz
 - v2 demo İndirilenler'de; kullanıcı izleyecek.
 - İlk 1 saatlik video (`videolar/001_quiet_lake.json`) uzun hatta render'a verildi → "hazir" release.
-- Sıradaki: stil denemeleri (aşağıda).
+- Sıradaki: piksel izometrik motor (`iso/`) + 1 dk yağmurlu sokak demosu. Token tasarrufu için yeni sohbette başla.
+- GitHub API: girişsiz sorgu sınırı saatte 60. Durum takibinde en az 2–3 dakikada bir sorgula, 30 sn'lik döngü kurma.
 
 ## İndirme
 - `Videolari-Indir.bat` → `araclar/indir.ps1`: GitHub release'lerindeki (`hazir`, `demo`) videoları Windows **İndirilenler** klasörüne `DuskAtlas_<etiket>_<dosya>` adıyla indirir. Zaten inmişleri atlar; önizleme karelerini indirmez.
