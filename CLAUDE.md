@@ -42,7 +42,10 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Ekran hiç donmaz: bulut, su, yıldız, ateş böceği sürekli hareketli.
   - Ses yavaşça sağ-sol gezinir.
 - **Büyüme kolu:** 30–60 sn hareketli Shorts. Fizik simülasyonu, hücresel büyüme, mekanik/kinetik kum. Abone getirir; Shorts izlenmesi 4000 saate sayılmaz. Her Short uzun videoya yönlendirir.
-- **Görsel stil:** gerçekçi değil, "atmosferli sıcak illüstrasyon": katmanlı dağlar, bulut, sis, ışık yanan kulübe, parlama, gren.
+- **Stil politikası (kullanıcı 2026-12-03):** "Tek stile bağlı kalma; izometrik, PS1 stili, atmosferik… sanatsal stilize güzel şeyler yapalım." Birden çok stil denenecek, her video tek stil. Hangi stilin tuttuğunu 30 günlük test verisi söyler.
+  - Aday stiller: (a) atmosferli illüstrasyon (numpy motoru, VAR); (b) PS1 / düşük poligon retro 3D (düşük çözünürlük, titreyen köşeler, dither); (c) izometrik maket (insta secim/motor6 esinli); (d) yağlı boya / ressamsı; (e) piksel sanat gece sahneleri.
+  - 3D stiller Three.js + headless Chrome ile; GitHub'da GPU yok, SwiftShader (yazılımsal WebGL) hızı test edilecek. PS1 doğası gereği düşük çözünürlük → bulutta ucuz.
+- **Eski not, görsel stil (a):** gerçekçi değil, "atmosferli sıcak illüstrasyon": katmanlı dağlar, bulut, sis, ışık yanan kulübe, parlama, gren.
   - Sebep: bu nişte tıklamayı belirleyen bir numaralı şey küçük resmin güzelliği.
   - İlk demo düz ve "çizgi film gibi" bulundu; v2'de yükseltildi.
 - **Algoritma notu:** tıklama oranı (küçük resim + başlık) ve izlenme süresi belirleyici. İzleyici ekrana bakmaz, açıp bırakır; durağanlık uzun izlenme için avantaj.
@@ -83,7 +86,13 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Çıktı "demo" release'ine yüklenir: https://github.com/AtiGameStudio/dusk-atlas/releases/tag/demo
   - Takip: `curl https://api.github.com/repos/AtiGameStudio/dusk-atlas/actions/runs?per_page=1` (gh CLI kurulu değil).
 - Performans (2026-12-03): v2 kare başına ~0,45 sn (iş PC'si, tek çekirdek). Bloom büyütmesi PIL ile yapılıyor (scipy zoom yavaştı). Render Linux'ta tüm çekirdekleri kullanıyor (multiprocessing fork). v2'nin ilk render'ı tek çekirdekle ~25 dk sürdü.
-- Uzun video planı: 1 saat = 108k kare. Tek işte ~2–3 saat sürer. Parçalara bölünüp paralel render edilecek (matrix job), ffmpeg concat `-c copy` ile birleştirilecek. HENÜZ YAZILMADI.
+- **Uzun video hattı (YAZILDI):** `videolar/NNN_ad.json` eklenip push edilince `.github/workflows/uzun.yml` çalışır.
+  - plan: parça sayısı = süre × fps / 5400, en fazla 20.
+  - video: parçalar paralel render edilir (`--part K --parts N`).
+  - extras: tek parça ses (`--audio`, akışlı sentez, sabit bellek), küçük resim (`--thumb`, preset'teki `thumb`), başlık/açıklama (`--meta`, preset'teki `yt`: EN + TR).
+  - merge: ffmpeg concat `-c copy` + AAC → **"hazir" release**'e mp4 + jpg + txt yüklenir.
+  - 1 saatlik videolarda `crf` 21 ve `maxrate` 4M (dosya 2 GB release sınırının altında kalsın).
+- Videolar ve küçük resim/başlıkları preset'te. Başlık/açıklamayı Claude yazar (sağlık iddiası yok).
 - İş PC'sinde ffmpeg yok; Python, numpy, scipy ve Pillow var.
 - **Alternatif motor adayı:** `../insta secim/motor6/`.
   - Three.js izometrik maket. `cekirdek.js` içinde ortografik kamera, GTAO + bloom + tilt-shift + dither + gren son işlemi var. Kayıt `insta secim/araclar/kaydet.js` (headless Chrome).
@@ -102,7 +111,9 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
 ## Şu an neredeyiz
-- v2 demo render edildi ya da ediliyor. Kullanıcı izleyip yorum yapacak. Sonraki adım: yol haritası 4.
+- v2 demo İndirilenler'de; kullanıcı izleyecek.
+- İlk 1 saatlik video (`videolar/001_quiet_lake.json`) uzun hatta render'a verildi → "hazir" release.
+- Sıradaki: stil denemeleri (aşağıda).
 
 ## İndirme
 - `Videolari-Indir.bat` → `araclar/indir.ps1`: GitHub release'lerindeki (`hazir`, `demo`) videoları Windows **İndirilenler** klasörüne `DuskAtlas_<etiket>_<dosya>` adıyla indirir. Zaten inmişleri atlar; önizleme karelerini indirmez.

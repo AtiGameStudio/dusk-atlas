@@ -318,74 +318,117 @@ class LakeScene:
 
 
 # ---------------------------------------------------------------- audio
-def synth_audio(p, dur, sr=48000, seed=1):
-    from scipy.signal import butter, sosfilt
-    rng = np.random.default_rng(seed)
-    n = int(dur * sr)
-    tt = np.arange(n) / sr
-    prog = tt / dur                                          # scene progression 0..1
+class AudioSynth:
+    """Streaming ambience synth: any length, constant memory, seamless across chunks.
 
-    def lp(x, f):
-        return sosfilt(butter(2, f, "low", fs=sr, output="sos"), x)
+    Layers: brown-noise bed, wind drifting left<->right, water lapping (near, left),
+    crickets fading in with the night (two groups, far left/right), warm drone pad
+    sliding from a dusk chord to a night chord. Progression follows the scene curve.
+    """
 
-    def bp(x, lo, hi):
-        return sosfilt(butter(2, [lo, hi], "band", fs=sr, output="sos"), x)
+    def __init__(self, p, dur, sr=48000, seed=1):
+        from scipy.signal import butter
+        self.p, self.dur, self.sr = p, dur, sr
+        self.rng = np.random.default_rng(seed + 1000)
+        self.sos_bed = butter(2, 400, "low", fs=sr, output="sos")
+        self.sos_wind = butter(2, [250, 1200], "band", fs=sr, output="sos")
+        self.sos_lap = butter(2, 700, "low", fs=sr, output="sos")
+        self.sos_pad = butter(2, 900, "low", fs=sr, output="sos")
+        self.sos_crk = butter(2, 6000, "low", fs=sr, output="sos")
+        self.reset_state()
+        # calibrate layer gains on 4 s of material, then start fresh
+        cal = self._layers(0.0, sr * 4, raw=True)
+        self.gain = {k: 1.0 / (np.std(v) + 1e-9) for k, v in cal.items()}
+        self.reset_state()
 
-    def slow(k=0.05, ph=0.0):
-        return 0.5 + 0.5 * np.sin(2 * np.pi * k * tt + ph)
+    def reset_state(self):
+        z = lambda sos: np.zeros((sos.shape[0], 2))
+        self.zi = {"bedL": z(self.sos_bed), "bedR": z(self.sos_bed), "wind": z(self.sos_wind),
+                   "lap": z(self.sos_lap), "pad": z(self.sos_pad), "crkL": z(self.sos_crk), "crkR": z(self.sos_crk)}
+        self.leak = {"L": 0.0, "R": 0.0}
+        self.pad_phase = np.zeros(4)
 
-    L = np.zeros(n)
-    R = np.zeros(n)
+    def _filt(self, key, sos, x):
+        from scipy.signal import sosfilt
+        y, self.zi[key] = sosfilt(sos, x, zi=self.zi[key])
+        return y
 
-    # 1) brown-ish noise bed (water/air)
-    for ch in (L, R):
-        w = rng.normal(0, 1, n)
-        b = lp(np.cumsum(w) * 0.02 - lp(np.cumsum(w) * 0.02, 0.5), 400)
-        ch += b / (np.abs(b).max() + 1e-9) * 0.22
+    def _brown(self, ch, n):
+        from scipy.signal import lfilter
+        y, zf = lfilter([1.0], [1.0, -0.997], self.rng.normal(0, 1, n), zi=[self.leak[ch] * 0.997])
+        self.leak[ch] = y[-1]
+        return y
 
-    # 2) wind: band noise, slow gusts, drifting left<->right (spatial)
-    wind = bp(rng.normal(0, 1, n), 250, 1200)
-    wind /= np.abs(wind).max() + 1e-9
-    gust = 0.35 + 0.65 * slow(0.031) * slow(0.073, 1.3)
-    pan = 0.5 + 0.4 * np.sin(2 * np.pi * 0.011 * tt)
-    wamp = 0.12 * (1 - 0.5 * prog)                           # wind calms toward night
-    L += wind * gust * wamp * np.sqrt(1 - pan)
-    R += wind * gust * wamp * np.sqrt(pan)
+    def _layers(self, t0, n, raw=False):
+        sr, dur, p = self.sr, self.dur, self.p
+        tt = t0 + np.arange(n) / sr
+        u = np.clip(tt / dur, 0, 1)
+        prog = 1 - (1 - u) ** p.get("ease", 1.0)
+        out = {}
+        out["bedL"] = self._filt("bedL", self.sos_bed, self._brown("L", n))
+        out["bedR"] = self._filt("bedR", self.sos_bed, self._brown("R", n))
+        out["wind"] = self._filt("wind", self.sos_wind, self.rng.normal(0, 1, n))
+        out["lap"] = self._filt("lap", self.sos_lap, self.rng.normal(0, 1, n))
+        # pad: continuous phase across chunks
+        pad = np.zeros(n)
+        for j, (fd, fn, g) in enumerate(((110, 98, 0.5), (164.8, 146.8, 0.35), (220, 196, 0.25), (329.6, 293.7, 0.12))):
+            f = fd * (1 - prog) + fn * prog
+            ph = self.pad_phase[j] + 2 * np.pi * np.cumsum(f) / sr
+            self.pad_phase[j] = ph[-1] % (2 * np.pi)
+            pad += g * np.sin(ph) * (0.7 + 0.3 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.04 * tt + fd)))
+        out["pad"] = self._filt("pad", self.sos_pad, pad)
+        # crickets: deterministic in absolute time
+        for side, f0, rate, ph in (("crkL", 4300, 2.6, 0.0), ("crkR", 4700, 3.1, 1.7)):
+            c = np.sin(2 * np.pi * f0 * tt) * (np.sin(2 * np.pi * 28 * tt) > 0.2) \
+                * np.clip(np.sin(2 * np.pi * rate * tt + ph), 0, 1) ** 6 \
+                * (0.6 + 0.4 * (0.5 + 0.5 * np.sin(2 * np.pi * 0.07 * tt + ph)))
+            out[side] = self._filt(side, self.sos_crk, c)
+        if raw:
+            return out
+        return out, tt, prog
 
-    # 3) water lapping on the shore (left, near)
-    lap = lp(rng.normal(0, 1, n), 700)
-    lap /= np.abs(lap).max() + 1e-9
-    env = np.clip(np.sin(2 * np.pi * 0.19 * tt + np.sin(2 * np.pi * 0.05 * tt) * 2), 0, 1) ** 4
-    L += lap * env * 0.10
-    R += lap * env * 0.05
+    def chunk(self, t0, n):
+        (L_, tt, prog) = self._layers(t0, n)
+        g = self.gain
+        slow = lambda k, ph=0.0: 0.5 + 0.5 * np.sin(2 * np.pi * k * tt + ph)
+        L = np.zeros(n)
+        R = np.zeros(n)
+        L += L_["bedL"] * g["bedL"] * 0.30
+        R += L_["bedR"] * g["bedR"] * 0.30
+        wind = L_["wind"] * g["wind"] * 0.16 * (0.35 + 0.65 * slow(0.031) * slow(0.073, 1.3)) * (1 - 0.5 * prog)
+        pan = 0.5 + 0.4 * np.sin(2 * np.pi * 0.011 * tt)
+        L += wind * np.sqrt(1 - pan)
+        R += wind * np.sqrt(pan)
+        env = np.clip(np.sin(2 * np.pi * 0.19 * tt + np.sin(2 * np.pi * 0.05 * tt) * 2), 0, 1) ** 4
+        lap = L_["lap"] * g["lap"] * 0.13 * env
+        L += lap
+        R += lap * 0.5
+        if self.p.get("crickets", True):
+            cf = np.clip((prog - 0.35) / 0.3, 0, 1) ** 2 * 0.05
+            L += (L_["crkL"] * g["crkL"] + 0.25 * L_["crkR"] * g["crkR"]) * cf
+            R += (L_["crkR"] * g["crkR"] + 0.25 * L_["crkL"] * g["crkL"]) * cf
+        pad = L_["pad"] * g["pad"] * 0.10 * self.p.get("pad", 1.0)
+        L += pad
+        R += pad
+        fade = np.clip(np.minimum(tt / 4, (self.dur - tt) / 4), 0, 1)
+        st = np.tanh(np.stack([L, R], 1) * fade[:, None] * 0.9) * 0.7
+        return (st * 32767).astype(np.int16)
 
-    # 4) crickets fade in with the night, two groups far left / far right
-    if p.get("crickets", True):
-        cf = np.clip((prog - 0.35) / 0.3, 0, 1) ** 2 * 0.035
-        for gain_l, gain_r, f0, rate, ph in ((1.0, 0.25, 4300, 2.6, 0), (0.25, 1.0, 4700, 3.1, 1.7)):
-            chirp = np.sin(2 * np.pi * f0 * tt)
-            trill = (np.sin(2 * np.pi * 28 * tt) > 0.2).astype(float)
-            burst = np.clip(np.sin(2 * np.pi * rate * tt + ph), 0, 1) ** 6
-            c = chirp * trill * burst * cf * (0.6 + 0.4 * slow(0.07, ph))
-            c = lp(c, 6000)
-            L += c * gain_l
-            R += c * gain_r
 
-    # 5) warm drone pad, chord shifts from warm (dusk) to deep (night)
-    pad = np.zeros(n)
-    for f_dusk, f_night, g in ((110, 98, 0.5), (164.8, 146.8, 0.35), (220, 196, 0.25), (329.6, 293.7, 0.12)):
-        f = f_dusk * (1 - prog) + f_night * prog
-        phase = 2 * np.pi * np.cumsum(f) / sr
-        pad += g * np.sin(phase) * (0.7 + 0.3 * slow(0.04, f))
-    pad = lp(pad, 900) * 0.06 * p.get("pad", 1.0)
-    L += pad
-    R += pad
-
-    # fade in/out, normalize
-    fade = np.minimum(1, np.minimum(tt / 4, (dur - tt) / 4))
-    st = np.stack([L * fade, R * fade], 1)
-    st /= np.abs(st).max() + 1e-9
-    return (st * 0.45 * 32767).astype(np.int16), sr
+def write_audio(p, dur, path, seed):
+    import wave
+    syn = AudioSynth(p, dur, seed=seed)
+    sr, step = syn.sr, syn.sr * 30
+    total = int(dur * sr)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(sr)
+        pos = 0
+        while pos < total:
+            n = min(step, total - pos)
+            w.writeframes(syn.chunk(pos / sr, n).tobytes())
+            pos += n
 
 
 # ---------------------------------------------------------------- main
@@ -399,10 +442,86 @@ def _render_one(i):
     return scene.frame(tcur, i / fps, i).tobytes()
 
 
+def encode_frames(scene, p, fps, total, frames, out, W, H, audio=None):
+    """Pipe frames (iterable of indices) into ffmpeg; video only unless audio given."""
+    global _JOB
+    _JOB = (scene, p, fps, total)
+    cmd = ["ffmpeg", "-y", "-loglevel", "error",
+           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-"]
+    if audio:
+        cmd += ["-i", str(audio), "-c:a", "aac", "-b:a", "192k", "-shortest"]
+    else:
+        cmd += ["-an"]
+    cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", str(p.get("crf", 20)), "-pix_fmt", "yuv420p"]
+    if p.get("maxrate"):
+        cmd += ["-maxrate", p["maxrate"], "-bufsize", p.get("bufsize", "8M")]
+    cmd += ["-movflags", "+faststart", str(out)]
+    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    frames = list(frames)
+    import multiprocessing as mp
+    procs = os.cpu_count() or 1
+    if procs > 1 and hasattr(os, "fork"):
+        with mp.get_context("fork").Pool(procs) as pool:
+            for k, buf in enumerate(pool.imap(_render_one, frames, chunksize=4)):
+                ff.stdin.write(buf)
+                if k % (fps * 30) == 0:
+                    print(f"frame {k}/{len(frames)}", flush=True)
+    else:
+        for k, i in enumerate(frames):
+            ff.stdin.write(_render_one(i))
+            if k % (fps * 30) == 0:
+                print(f"frame {k}/{len(frames)}", flush=True)
+    ff.stdin.close()
+    if ff.wait() != 0:
+        sys.exit("ffmpeg failed")
+
+
+def make_thumb(scene, p, out):
+    """YouTube thumbnail 1280x720: scene frame + optional big text."""
+    from PIL import Image, ImageDraw, ImageFont
+    th = p.get("thumb", {})
+    t = th.get("t", 0.35)
+    img = Image.fromarray(scene.frame(t, t * float(p.get("duration", 60)), 0)).resize((1280, 720), Image.LANCZOS)
+    text = th.get("text")
+    if text:
+        d = ImageDraw.Draw(img)
+        font = None
+        for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf", "C:/Windows/Fonts/georgia.ttf"):
+            if Path(f).exists():
+                font = ImageFont.truetype(f, th.get("size", 86))
+                break
+        font = font or ImageFont.load_default()
+        lines = text.split("\n")
+        y = th.get("y", 70)
+        for ln in lines:
+            w = d.textlength(ln, font=font)
+            x = (1280 - w) / 2
+            d.text((x + 3, y + 3), ln, font=font, fill=(0, 0, 0))
+            d.text((x, y), ln, font=font, fill=(244, 232, 214))
+            y += int(font.size * 1.15)
+    img.convert("RGB").save(out, quality=92)
+
+
+def write_meta(p, out):
+    yt = p.get("yt", {})
+    tags = ", ".join(yt.get("tags", []))
+    txt = (f"=== TITLE (EN) ===\n{yt.get('title', '')}\n\n"
+           f"=== DESCRIPTION (EN) ===\n{yt.get('description', '')}\n\n"
+           f"=== TAGS ===\n{tags}\n\n"
+           f"=== BAŞLIK (TR çeviri) ===\n{yt.get('title_tr', '')}\n\n"
+           f"=== AÇIKLAMA (TR çeviri) ===\n{yt.get('description_tr', '')}\n")
+    Path(out).write_text(txt, encoding="utf-8")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("preset")
-    ap.add_argument("--out", default=None)
+    ap.add_argument("--out", default=None, help="full video (short demos): frames + audio in one go")
+    ap.add_argument("--part", type=int, default=None, help="render only part K of --parts N (video only)")
+    ap.add_argument("--parts", type=int, default=1)
+    ap.add_argument("--audio", default=None, help="write full-length WAV only")
+    ap.add_argument("--thumb", default=None, help="write thumbnail JPG only")
+    ap.add_argument("--meta", default=None, help="write YouTube title/description TXT only")
     ap.add_argument("--preview", default=None, help="folder for PNG snapshots (no ffmpeg)")
     ap.add_argument("--scale", type=float, default=1.0)
     a = ap.parse_args()
@@ -411,8 +530,21 @@ def main():
     W = int(p.get("width", 1920) * a.scale) // 2 * 2
     H = int(p.get("height", 1080) * a.scale) // 2 * 2
     fps, dur = p.get("fps", 30), float(p.get("duration", 60))
-    scene = LakeScene(p, W, H, p.get("seed", 7))
+    seed = p.get("seed", 7)
+    total = int(dur * fps)
 
+    if a.meta:
+        write_meta(p, a.meta)
+        return
+    if a.audio:
+        write_audio(p, dur, a.audio, seed)
+        print("audio ok")
+        return
+
+    scene = LakeScene(p, W, H, seed)
+    if a.thumb:
+        make_thumb(scene, p, a.thumb)
+        return
     if a.preview:
         from PIL import Image
         out = Path(a.preview)
@@ -421,38 +553,21 @@ def main():
             Image.fromarray(scene.frame(t, t * dur, 0)).save(out / f"t{int(t * 100):03d}.png")
         print("preview ok", out)
         return
+    if a.part is not None:
+        k, n = a.part, a.parts
+        lo, hi = total * k // n, total * (k + 1) // n
+        out = Path(a.out or f"output/part_{k:02d}.mp4")
+        out.parent.mkdir(parents=True, exist_ok=True)
+        encode_frames(scene, p, fps, total, range(lo, hi), out, W, H)
+        print(f"part {k} ok: frames {lo}-{hi}")
+        return
 
-    from scipy.io import wavfile
     out = Path(a.out or f"output/{Path(a.preset).stem}.mp4")
     out.parent.mkdir(parents=True, exist_ok=True)
     wav = out.with_suffix(".wav")
-    audio, sr = synth_audio(p, dur, seed=p.get("seed", 7))
-    wavfile.write(wav, sr, audio)
+    write_audio(p, dur, wav, seed)
     print("audio ok", flush=True)
-
-    cmd = ["ffmpeg", "-y", "-loglevel", "error",
-           "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-",
-           "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)]
-    ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
-    total = int(dur * fps)
-    global _JOB
-    _JOB = (scene, p, fps, total)
-    import multiprocessing as mp
-    procs = max(1, (os.cpu_count() or 1))
-    if procs > 1 and hasattr(os, "fork"):
-        with mp.get_context("fork").Pool(procs) as pool:
-            for i, buf in enumerate(pool.imap(_render_one, range(total), chunksize=4)):
-                ff.stdin.write(buf)
-                if i % (fps * 10) == 0:
-                    print(f"frame {i}/{total}", flush=True)
-    else:
-        for i in range(total):
-            ff.stdin.write(_render_one(i))
-            if i % (fps * 10) == 0:
-                print(f"frame {i}/{total}", flush=True)
-    ff.stdin.close()
-    sys.exit(ff.wait())
+    encode_frames(scene, p, fps, total, range(total), out, W, H, audio=wav)
 
 
 if __name__ == "__main__":

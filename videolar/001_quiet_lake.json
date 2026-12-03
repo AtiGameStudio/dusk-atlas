@@ -1,0 +1,83 @@
+{
+  "title": "Quiet Lake at Dusk",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 3600,
+  "seed": 11,
+  "water_line": 0.66,
+  "sun_x": 0.3,
+  "glow": "#ff9a5a",
+  "sky_top": [
+    [
+      0.0,
+      "#2b3a6e"
+    ],
+    [
+      0.35,
+      "#151b3e"
+    ],
+    [
+      0.7,
+      "#080b1e"
+    ],
+    [
+      1.0,
+      "#04060f"
+    ]
+  ],
+  "sky_horizon": [
+    [
+      0.0,
+      "#f2a070"
+    ],
+    [
+      0.35,
+      "#8c5a72"
+    ],
+    [
+      0.7,
+      "#2b2542"
+    ],
+    [
+      1.0,
+      "#15152a"
+    ]
+  ],
+  "stars": 1600,
+  "fireflies": 22,
+  "crickets": true,
+  "pad": 1.0,
+  "clouds": 0.85,
+  "mist": 0.45,
+  "cabin_x": 0.22,
+  "ease": 1.6,
+  "thumb": {
+    "t": 0.32,
+    "text": "Quiet Lake\nat Night",
+    "size": 84,
+    "y": 60
+  },
+  "yt": {
+    "title": "Quiet Lake at Dusk | Calm Night Ambience with Crickets & Gentle Water | 1 Hour for Sleep & Relaxation",
+    "description": "Watch a quiet mountain lake slowly turn from a warm sunset into a deep, starry night.\n\nThe light fades, a cabin window glows on the far shore, the moon rises through drifting clouds and fireflies appear by the water. Soft wind moves gently from left to right, small waves touch the shore and crickets join as the night deepens.\n\nPut it on for sleep, reading, studying or simply to unwind. Best with headphones.\n\nAll visuals and sounds are original, created from scratch at Dusk Atlas.\n\n#sleepsounds #nightambience #relaxing",
+    "tags": [
+      "night ambience",
+      "lake sounds",
+      "crickets sounds",
+      "sleep sounds",
+      "relaxing sounds",
+      "nature sounds for sleep",
+      "calm night",
+      "ambient",
+      "sleep music",
+      "1 hour",
+      "dusk atlas"
+    ],
+    "title_tr": "Alacakaranlıkta Sessiz Göl | Cırcır Böcekleri ve Su Sesiyle Sakin Gece Ambiyansı | Uyku ve Rahatlama için 1 Saat",
+    "description_tr": "Sessiz bir dağ gölünün sıcak bir gün batımından yıldızlı, derin bir geceye yavaşça dönüşmesini izleyin.\n\nIşık kararır, karşı kıyıda bir kulübe penceresi yanar, ay süzülen bulutların arasından yükselir ve suyun kenarında ateş böcekleri belirir. Hafif rüzgar soldan sağa usulca gezinir, küçük dalgalar kıyıya dokunur ve gece derinleştikçe cırcır böcekleri katılır.\n\nUyku, okuma, ders çalışma ya da sadece dinlenmek için açın. Kulaklıkla en iyisi.\n\nTüm görüntüler ve sesler özgündür, Dusk Atlas tarafından sıfırdan üretilmiştir."
+  },
+  "crf": 21,
+  "maxrate": "4M",
+  "bufsize": "8M"
+}

@@ -1,0 +1,129 @@
+name: Uzun video
+
+# videolar/*.json eklenince ya da degisince: 20'ye kadar paralel parca render,
+# tek parca ses, kucuk resim, baslik/aciklama -> birlestir -> "hazir" release.
+on:
+  workflow_dispatch:
+    inputs:
+      preset:
+        description: "videolar/xxx.json"
+        required: true
+  push:
+    branches: [main]
+    paths:
+      - "videolar/**.json"
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      preset: ${{ steps.p.outputs.preset }}
+      name: ${{ steps.p.outputs.name }}
+      parts: ${{ steps.p.outputs.parts }}
+      n: ${{ steps.p.outputs.n }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - id: p
+        run: |
+          PRESET="${{ github.event.inputs.preset }}"
+          if [ -z "$PRESET" ]; then
+            PRESET=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'videolar/*.json' | head -1)
+          fi
+          if [ -z "$PRESET" ]; then echo "preset yok"; exit 0; fi
+          N=$(python3 -c "import json,math;d=json.load(open('$PRESET'));print(max(1,min(20,math.ceil(d.get('duration',60)*d.get('fps',30)/5400))))")
+          PARTS=$(python3 -c "print(list(range($N)))")
+          echo "preset=$PRESET" >> $GITHUB_OUTPUT
+          echo "name=$(basename $PRESET .json)" >> $GITHUB_OUTPUT
+          echo "n=$N" >> $GITHUB_OUTPUT
+          echo "parts=$PARTS" >> $GITHUB_OUTPUT
+          echo "$PRESET -> $N parca"
+
+  video:
+    needs: plan
+    if: needs.plan.outputs.preset != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        part: ${{ fromJson(needs.plan.outputs.parts) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy scipy pillow
+      - run: |
+          K=$(printf "%02d" ${{ matrix.part }})
+          python engine/render.py "${{ needs.plan.outputs.preset }}" --part ${{ matrix.part }} --parts ${{ needs.plan.outputs.n }} --out "parts/part_$K.mp4"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: part-${{ matrix.part }}
+          path: parts/
+          retention-days: 1
+
+  extras:
+    needs: plan
+    if: needs.plan.outputs.preset != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get install -y -qq fonts-dejavu-core || true
+          pip install -q numpy scipy pillow
+      - run: |
+          P="${{ needs.plan.outputs.preset }}"; N="${{ needs.plan.outputs.name }}"
+          mkdir -p extras
+          python engine/render.py "$P" --audio extras/audio.wav
+          python engine/render.py "$P" --thumb "extras/$N.jpg"
+          python engine/render.py "$P" --meta "extras/$N.txt"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extras
+          path: extras/
+          retention-days: 1
+
+  merge:
+    needs: [plan, video, extras]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: part-*
+          path: parts
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: extras
+          path: extras
+      - name: Birlestir
+        run: |
+          N="${{ needs.plan.outputs.name }}"
+          ls parts | sort | sed "s|^|file '$PWD/parts/|; s|$|'|" > list.txt
+          cat list.txt
+          ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -i extras/audio.wav \
+            -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$N.mp4"
+          ls -la "$N.mp4"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "$N.mp4"
+      - name: Yayinla ("hazir")
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          N="${{ needs.plan.outputs.name }}"
+          gh release view hazir >/dev/null 2>&1 || gh release create hazir --title "Hazir videolar" --notes "YouTube'a yuklenmeye hazir videolar: mp4 + kucuk resim + baslik/aciklama."
+          gh release upload hazir "$N.mp4" "extras/$N.jpg" "extras/$N.txt" --clobber
