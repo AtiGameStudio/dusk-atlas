@@ -53,10 +53,31 @@
   "cabin_x": 0.22,
   "ease": 1.6,
   "thumb": {
-    "t": 0.32,
-    "text": "Quiet Lake\nat Night",
-    "size": 84,
-    "y": 60
+    "t": 0.42,
+    "y": 64,
+    "lines": [
+      {
+        "text": "SLEEP SOUNDS",
+        "size": 118,
+        "bold": true,
+        "spacing": 4
+      },
+      {
+        "text": "Night Lake  ·  Crickets  ·  Gentle Water",
+        "size": 46
+      }
+    ],
+    "badge": "1 HOUR",
+    "tint": [
+      0.82,
+      0.98,
+      1.32
+    ],
+    "moon": [
+      0.09,
+      0.26
+    ],
+    "clouds": 0.35
   },
   "yt": {
     "title": "Quiet Lake at Dusk | Calm Night Ambience with Crickets & Gentle Water | 1 Hour for Sleep & Relaxation",

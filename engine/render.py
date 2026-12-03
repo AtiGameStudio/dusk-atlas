@@ -232,6 +232,9 @@ class LakeScene:
             self._add(img[:wl], self.sun * (1 - su * 0.6), int(W * sx), int(wl - H * 0.1 + H * 0.16 * su))
         mt = smooth((t - 0.22) / 0.78)
         mx, my = int(W * (0.84 - 0.16 * mt)), int(wl - wl * 0.6 * math.sin(mt * math.pi / 2) + H * 0.03)
+        if getattr(self, "moon_override", None):
+            mt = 1.0
+            mx, my = int(W * self.moon_override[0]), int(H * self.moon_override[1])
         if mt > 0:
             self._add(img[:wl], self.moon * min(1.0, mt * 3), mx, my)
 
@@ -476,29 +479,79 @@ def encode_frames(scene, p, fps, total, frames, out, W, H, audio=None):
         sys.exit("ffmpeg failed")
 
 
+def _font(bold, size):
+    from PIL import ImageFont
+    cands = (["/usr/share/fonts/truetype/montserrat/Montserrat-ExtraBold.ttf",
+              "/usr/share/fonts/opentype/montserrat/Montserrat-ExtraBold.otf",
+              "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "C:/Windows/Fonts/segoeuib.ttf",
+              "C:/Windows/Fonts/arialbd.ttf"] if bold else
+             ["/usr/share/fonts/truetype/montserrat/Montserrat-Medium.ttf",
+              "/usr/share/fonts/opentype/montserrat/Montserrat-Medium.otf",
+              "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "C:/Windows/Fonts/segoeui.ttf",
+              "C:/Windows/Fonts/arial.ttf"])
+    for f in cands:
+        if Path(f).exists():
+            return ImageFont.truetype(f, size)
+    return ImageFont.load_default()
+
+
 def make_thumb(scene, p, out):
-    """YouTube thumbnail 1280x720: scene frame + optional big text."""
-    from PIL import Image, ImageDraw, ImageFont
+    """YouTube thumbnail 1280x720.
+
+    Pattern from top sleep/ambience videos (2026-12 research): vivid, high-contrast night
+    scene (cool blue + one warm light), big clean uppercase purpose line, small line with
+    the sounds, small duration badge. No clutter.
+    """
+    from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
     th = p.get("thumb", {})
-    t = th.get("t", 0.35)
+    t = th.get("t", 0.55)
+    if th.get("moon"):
+        scene.moon_override = th["moon"]
+    if th.get("clouds") is not None:
+        scene.cloud = scene.cloud * th["clouds"]
     img = Image.fromarray(scene.frame(t, t * float(p.get("duration", 60)), 0)).resize((1280, 720), Image.LANCZOS)
-    text = th.get("text")
-    if text:
+    # thumbnail grade: brighter, bluer, punchier than the video itself
+    a = np.asarray(img, dtype=F)
+    a = a * np.array(th.get("tint", [0.92, 1.0, 1.22]), F)
+    img = Image.fromarray(np.clip(a, 0, 255).astype(np.uint8))
+    img = ImageEnhance.Brightness(img).enhance(th.get("brightness", 1.55))
+    img = ImageEnhance.Contrast(img).enhance(1.18)
+    img = ImageEnhance.Color(img).enhance(1.4)
+    img = img.convert("RGBA")
+
+    lines = th.get("lines", [])
+    if lines:
+        # soft dark band behind the text for readability
+        band = Image.new("L", img.size, 0)
+        d0 = ImageDraw.Draw(band)
+        top = th.get("y", 70)
+        h = sum(int(l.get("size", 60) * 1.25) for l in lines) + 40
+        d0.rectangle([0, top - 30, 1280, top + h], fill=int(255 * th.get("band", 0.45)))
+        band = band.filter(ImageFilter.GaussianBlur(40))
+        img = Image.composite(Image.new("RGBA", img.size, (5, 8, 20, 255)), img, band)
         d = ImageDraw.Draw(img)
-        font = None
-        for f in ("/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf", "C:/Windows/Fonts/georgia.ttf"):
-            if Path(f).exists():
-                font = ImageFont.truetype(f, th.get("size", 86))
-                break
-        font = font or ImageFont.load_default()
-        lines = text.split("\n")
-        y = th.get("y", 70)
-        for ln in lines:
-            w = d.textlength(ln, font=font)
+        y = top
+        for l in lines:
+            f = _font(l.get("bold", False), l.get("size", 60))
+            txt = l["text"]
+            sp = l.get("spacing", 0)
+            widths = [d.textlength(c, font=f) for c in txt]
+            w = sum(widths) + sp * (len(txt) - 1)
             x = (1280 - w) / 2
-            d.text((x + 3, y + 3), ln, font=font, fill=(0, 0, 0))
-            d.text((x, y), ln, font=font, fill=(244, 232, 214))
-            y += int(font.size * 1.15)
+            col = tuple(l.get("color", [255, 248, 236]))
+            for c, cw in zip(txt, widths):
+                d.text((x + 3, y + 4), c, font=f, fill=(0, 0, 0, 160))
+                d.text((x, y), c, font=f, fill=col)
+                x += cw + sp
+            y += int(l.get("size", 60) * 1.25)
+    badge = th.get("badge")
+    if badge:
+        d = ImageDraw.Draw(img)
+        f = _font(True, 40)
+        w = d.textlength(badge, font=f)
+        x1, y1 = 1280 - 36, 720 - 36
+        d.rounded_rectangle([x1 - w - 36, y1 - 64, x1, y1], radius=12, fill=(10, 12, 24, 220))
+        d.text((x1 - w - 18, y1 - 58), badge, font=f, fill=(255, 214, 150))
     img.convert("RGB").save(out, quality=92)
 
 

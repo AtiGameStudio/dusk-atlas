@@ -92,6 +92,15 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - extras: tek parça ses (`--audio`, akışlı sentez, sabit bellek), küçük resim (`--thumb`, preset'teki `thumb`), başlık/açıklama (`--meta`, preset'teki `yt`: EN + TR).
   - merge: ffmpeg concat `-c copy` + AAC → **"hazir" release**'e mp4 + jpg + txt yüklenir.
   - 1 saatlik videolarda `crf` 21 ve `maxrate` 4M (dosya 2 GB release sınırının altında kalsın).
+- `uzun.yml` sadece YENİ eklenen `videolar/*.json` dosyasında render eder. Değiştirmek yeniden render ETMEZ; yeniden render için yeni dosya adı ver.
+- `kucuk-resim.yml`: preset/motor değişince ve her uzun video bitince, videosu hazır olan tüm presetlerin küçük resim + metnini yeniden üretip "hazir"a yükler.
+- **Küçük resim kuralı** (YouTube araştırması 2026-12-03, en çok izlenen uyku/ambiyans videoları):
+  - Canlı, kontrastlı gece sahnesi: soğuk mavi + tek sıcak ışık.
+  - Büyük, temiz, büyük harf amaç satırı (SLEEP SOUNDS / DEEP FOCUS / RAIN SOUNDS).
+  - Altında küçük ses listesi ve sağ altta süre rozeti ("1 HOUR").
+  - Ay/odak noktası yazının altında kalmasın (preset `thumb.moon`, `thumb.clouds`).
+  - Küçük resim videodan daha parlak ve mavi renklendirilir.
+  - Kullanıcı ilk sürümü (küçük serif yazı, mor, amaç yok) beğenmedi; "AI slop" görünüm istemiyor.
 - Videolar ve küçük resim/başlıkları preset'te. Başlık/açıklamayı Claude yazar (sağlık iddiası yok).
 - İş PC'sinde ffmpeg yok; Python, numpy, scipy ve Pillow var.
 - **Alternatif motor adayı:** `../insta secim/motor6/`.

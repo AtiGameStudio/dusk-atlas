@@ -1,0 +1,51 @@
+name: Kucuk resim + baslik
+
+# Tum videolar/*.json icin kucuk resim (jpg) + baslik/aciklama (txt) uretir, "hazir"a yukler.
+# Calisir: preset/motor degisince ve her "Uzun video" bitince (eski kucuk resmin ustune yazar).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "videolar/**.json"
+      - "engine/render.py"
+  workflow_run:
+    workflows: ["Uzun video"]
+    types: [completed]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kucuk-resim
+  cancel-in-progress: true
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-dejavu-core fonts-montserrat || sudo apt-get install -y -qq fonts-dejavu-core
+          pip install -q numpy scipy pillow
+      - name: Uret ve yukle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release view hazir >/dev/null 2>&1 || { echo "hazir release yok, video bitince tekrar calisir"; exit 0; }
+          mkdir -p out
+          for P in videolar/*.json; do
+            N=$(basename "$P" .json)
+            # sadece videosu hazir olanlar
+            gh release view hazir --json assets -q '.assets[].name' | grep -qx "$N.mp4" || continue
+            python engine/render.py "$P" --thumb "out/$N.jpg"
+            python engine/render.py "$P" --meta "out/$N.txt"
+            gh release upload hazir "out/$N.jpg" "out/$N.txt" --clobber
+            echo "$N guncellendi"
+          done
