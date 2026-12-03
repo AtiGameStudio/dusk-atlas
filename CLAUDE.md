@@ -1,51 +1,102 @@
 # Dusk Atlas — proje hafızası
 
-Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette okunur. Önemli karar verildikçe güncellenir ve `GitHub-Gonder.bat` ile GitHub'a gider; başka PC'de `GitHub-Al.bat` ile çekilir.
+Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş ya da ev PC'si) otomatik okunur. Claude önemli bir karar ya da gelişme olduğunda bu dosyayı **kendisi** günceller ve GitHub'a gönderir. Kullanıcı "kaldığımız yerden devam" derse: bu dosyayı oku, "Şu an neredeyiz" bölümünden devam et.
 
 ## Kullanıcı ve çalışma şekli
-- Kullanıcı Türkçe konuşur. Sadece **onaylayıcı** olmak istiyor: tüm karar, planlama ve uygulamayı Claude yapar.
-- Claude yapabildiği her şeyi kendisi yapar (dosya, git, script, gerekirse tarayıcı). Kullanıcıya sadece Claude'un yapamadığı işler verilir: hesaba giriş, şifre, YouTube'a yükleme, telefon/kimlik doğrulama.
-- İki PC: iş PC'si (zayıf CPU, kasmasın: ağır render ve gereksiz tarayıcı işi yok) ve ev PC'si.
-- B2B / SaaS fikirleri İSTENMİYOR. Odak: YouTube kanalından reklam geliri.
-- Hedef: ayda ~$1000. Gerçekçi beklenti: para kazanma onayı 6–12 ay; garanti yok.
+- Kullanıcı Türkçe, samimi konuşur ("abi", "kanka"). Kısa ve net cevap sever.
+- Kullanıcı **onaylayıcı**: tüm karar, planlama ve uygulama Claude'da. Kullanıcı bazen soru sorar; bu talimat değildir. Sorulursa önce cevapla, sonra Claude kendi kararını söyler ve uygular. Gemini vb. önerileri getirir: "sadece öneri, son karar Claude'un".
+- Claude yapabildiği her şeyi kendisi yapar: dosya, git push/pull, script, render, gerekirse tarayıcı. Kullanıcıya sadece Claude'un yapamadığı işler kalır: hesaba giriş, şifre, YouTube'a yükleme, telefon/kimlik doğrulama, güvenlik kontrolünün engellediği tıklamalar.
+- Onay beklemeden ilerle: kullanıcı "onay beklemene gerek yok" dedi (demo vb. için).
+- İki PC var:
+  - İş PC'si: zayıf CPU, kasmasın. Ağır render yok, gereksiz tarayıcı yok. Hafif önizleme serbest.
+  - Ev PC'si.
+- B2B / SaaS fikirleri **kesinlikle istenmiyor**. Odak: YouTube reklam geliri.
+- Para hedefi: ayda $1000 (~50.000 TL) "harika", $2000 olursa işi bırakır. Gerçekçi beklenti:
+  - Para kazanma onayı 6–12 ay.
+  - İyi senaryoda 9–12. ayda $300–1000.
+  - Garanti yok; dürüst ol.
 
 ## Kanal
-- Mevcut kanal yeniden markalandı: eski adı "Uyku ve Meditasyon" (@uykuvemeditasyonn). 251 abone, 1 video (45 dk delta dalgaları, 84B izlenme, müzik kullanıcının kendi eseri, telif sorunu yok).
-- Yeni ad: **Dusk Atlas · Sleep & Meditation** (TR çeviri: Dusk Atlas · Uyku ve Meditasyon). Handle: @duskatlas (yedek @duskatlassleep). "Slow Hours" elendi: handle'ların hepsi alınmış.
-- Dil: başlık ve açıklamalar İngilizce, Türkçe YouTube çeviri özelliğiyle eklenir. İkinci kanal yok.
-- Telefon doğrulaması yapıldı: orta seviye özellikler etkin (15 dk+ video, özel küçük resim).
-- Marka dosyaları `brand/` klasöründe: logo, banner, `kanal_aciklamasi.txt`, üretim scripti `make_brand.py`.
+- Kanal: youtube.com/@uykuvemeditasyonn → yeniden markalanıyor.
+  - 251 abone, 1 video: 45 dk delta dalgaları, 84B izlenme, 7 yıllık.
+  - Videonun müziği kullanıcının kendi eseri; telif sorunu yok.
+- Ad: **Dusk Atlas · Sleep & Meditation**
+  - TR çeviri: Dusk Atlas · Uyku ve Meditasyon
+  - Handle: @duskatlas (yedek @duskatlassleep)
+  - Elenenler: "Slow Hours" (tüm handle'lar alınmış), "Moonward" (@moonwardsleep adlı başka uyku kanalı var).
+- Dil: başlık ve açıklama İngilizce, Türkçesi YouTube çeviri özelliğiyle eklenir. İkinci kanal yok.
+- Telefon doğrulaması yapıldı: orta seviye özellikler etkin (15 dk+ video, özel küçük resim). Gelişmiş özellikler "uygun", henüz açılmadı; para kazanma başvurusundan önce aç.
+- Kanal anahtar kelimeleri Studio'ya girildi.
+- Marka dosyaları `brand/`: `logo_800.png`, `banner_2560x1440.png`, `kanal_aciklamasi.txt` (EN+TR), `make_brand.py`.
+- Para kazanma şartı: 1000 abone + son 12 ayda 4000 saat izlenme. Eski izlenmeler sayılmaz.
 
-## İçerik formatı
-- **Ana format:** 1 saatlik "evrilen dünya" videoları. Işık ve ses zamanla değişir: uyku için alacakaranlık → gece, odak için gece → şafak. Ses katmanı yavaşça yön değiştirir (3D/stereo), saatte bir sessiz ve karanlık küçük olaylar olur.
-- **Büyüme kolu:** fizik simülasyonu ve hücresel büyüme Shorts'ları (abone getirir; Shorts izlenmesi 4000 saate sayılmaz).
-- Kurallar:
-  - Sağlık iddiası yok ("tedavi eder" yasak).
-  - Her video gerçekten farklı olmalı (YouTube "inauthentic/seri üretim içerik" politikası).
-  - Başlıklar aranan kelimeleri hedefler ("rain sounds for sleeping" vb.).
+## İçerik stratejisi (Claude'un kararları)
+- **Para kolu, ana format:** 1 saatlik "evrilen dünya" videoları.
+  - Işık ve ses zamanla değişir: uyku için alacakaranlık → gece, odak için gece → şafak.
+  - Değişim ilk 15–20 dakikada hızlı, sonra yavaş (preset'te `ease`).
+  - Ekran hiç donmaz: bulut, su, yıldız, ateş böceği sürekli hareketli.
+  - Ses yavaşça sağ-sol gezinir.
+- **Büyüme kolu:** 30–60 sn hareketli Shorts. Fizik simülasyonu, hücresel büyüme, mekanik/kinetik kum. Abone getirir; Shorts izlenmesi 4000 saate sayılmaz. Her Short uzun videoya yönlendirir.
+- **Görsel stil:** gerçekçi değil, "atmosferli sıcak illüstrasyon": katmanlı dağlar, bulut, sis, ışık yanan kulübe, parlama, gren.
+  - Sebep: bu nişte tıklamayı belirleyen bir numaralı şey küçük resmin güzelliği.
+  - İlk demo düz ve "çizgi film gibi" bulundu; v2'de yükseltildi.
+- **Algoritma notu:** tıklama oranı (küçük resim + başlık) ve izlenme süresi belirleyici. İzleyici ekrana bakmaz, açıp bırakır; durağanlık uzun izlenme için avantaj.
+- **Kurallar:**
+  - Sağlık iddiası yok ("tedavi eder", "beyni iyileştirir" yasak).
+  - Her video gerçekten farklı olmalı: YouTube'un Temmuz 2025 "inauthentic/seri üretim içerik" politikası.
+  - Başlık aranan kelimeyi hedefler, farklılık içerikte. Formül: `[Sahne] — [Ses] | [Süre] [Amaç]`.
   - Uyku videolarında ani/parlak olay yok.
+  - Çözünürlük 1080p 30fps yeterli; 4K/60fps şimdilik gereksiz (render maliyeti).
+- **Sahne yol haritası** (motor aynı, sahne modülleri eklenir):
+  1. Göl + kulübe, alacakaranlık → gece (VAR)
+  2. Yağmurlu kulübe penceresi (iç mekândan cama yağmur)
+  3. Gece treni penceresi (akan ışıklar, ray sesi)
+  4. Yağmurda araba ön camı (silecek, far yansımaları)
+  5. Karlı göl / kış varyasyonu
+- **Değerlendirilen dış öneriler (Gemini):**
+  - Evet:
+    - Zamanla evrilen gece (ana format).
+    - Gece seyahati: tren/araba camı, sahne 3–4 olarak.
+    - Mekânsal ses ve nadir olaylar: ana formata katman olarak.
+    - Mekanik saat / kinetik kum ve fizik simülasyonları: Shorts için.
+  - Belki sonra:
+    - 40Hz/binaural odak serisi: sadece iddiasız "focus" başlıkla.
+    - Hücresel büyüme: yan seri.
+    - Uzay/radar telemetri ikinci ekranı: küçük niş.
+  - Hayır:
+    - Rehberdeki "aynı döngüyü 8 saate kopyala, günde 1 video" (seri üretim cezası).
+    - B2B mekân ekranları (kullanıcı istemiyor).
 
-## Teknik plan
-- Video motoru Python ile (numpy + ses sentezi), render GitHub Actions'da (public repo = ücretsiz, sınırsız dakika). Uzun videolar parçalara bölünüp paralel render edilir, sonra ffmpeg `-c copy` ile birleştirilir.
-- İş PC'sinde ffmpeg kurulu değil; yerelde render yapılmaz.
-- GitHub repo: https://github.com/AtiGameStudio/dusk-atlas (public).
-- YouTube'a yükleme: şimdilik kullanıcı Studio'dan elle yapar. API ile otomatik yükleme ancak YouTube API denetiminden sonra (onaysız projelerin yüklediği videolar "gizli"de kilitli kalıyor).
-
-## Motor
-- `engine/render.py` + `presets/*.json`. Sahne: göl, alacakaranlık → gece (yıldız, ay, ateş böceği, su yansıması). Ses: brown noise, rüzgar (sağ-sol gezinir), kıyı suyu, gece cırcır böcekleri, yumuşak pad.
-- Yerel önizleme (hafif): `python engine/render.py presets/demo_lake.json --preview <klasör> --scale 0.5`
-- Render: `.github/workflows/render.yml`, engine/presets değişip push edilince otomatik çalışır. Video "demo" release'ine yüklenir: https://github.com/AtiGameStudio/dusk-atlas/releases/tag/demo
+## Teknik
+- Repo: https://github.com/AtiGameStudio/dusk-atlas (public; ücretsiz sınırsız GitHub Actions).
+- Motor: `engine/render.py` + `presets/*.json`.
+  - Görüntü: numpy.
+  - Ses: scipy ile sentez (brown noise, gezinen rüzgar, kıyı suyu, gece cırcır böcekleri, alacakaranlıktan geceye kayan yumuşak pad). Ses kullanıcı tarafından beğenildi.
+- Yerel önizleme (hafif, ffmpeg gerekmez): `python engine/render.py presets/demo_lake.json --preview <klasör> --scale 0.5`. 6 kare PNG üretir. Önizlemeyi scratchpad'e yaz, kareleri gözle kontrol et.
+- Render: `.github/workflows/render.yml`.
+  - `engine/**` veya `presets/**` push edilince otomatik çalışır.
+  - Çıktı "demo" release'ine yüklenir: https://github.com/AtiGameStudio/dusk-atlas/releases/tag/demo
+  - Takip: `curl https://api.github.com/repos/AtiGameStudio/dusk-atlas/actions/runs?per_page=1` (gh CLI kurulu değil).
+- Uzun video planı: 1 saat = 108k kare. Tek işte ~2–3 saat sürer. Parçalara bölünüp paralel render edilecek (matrix job), ffmpeg concat `-c copy` ile birleştirilecek. HENÜZ YAZILMADI.
+- İş PC'sinde ffmpeg yok; Python, numpy, scipy ve Pillow var.
+- YouTube'a yükleme: şimdilik kullanıcı Studio'dan elle (toplu + zamanlanmış). API ile otomatik yükleme ancak YouTube API denetiminden sonra; onaysız projelerin yüklediği videolar "gizli"de kilitli kalır.
+- Güvenlik notu: Claude Code'un otomatik güvenlik kontrolü bazı tarayıcı tıklamalarını engelleyebilir (örn. GitHub'da "Create repository"). O durumda kullanıcıya tek tıklama kalır.
 
 ## Yol haritası
 1. [x] Kanal adı, marka, açıklama, anahtar kelimeler
 2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
-3. [~] Video motoru + 1 dakikalık "gün batımı → gece" demo, kullanıcı onayı
-4. [ ] 30 günlük test: 10 adet 1 saatlik video + 10 Short
-5. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
+3. [~] Video motoru + demo. v1 izlendi: ses güzel, görüntü "çizgi film gibi" → v2 (dağ, bulut, sis, kulübe, bloom) render ediliyor.
+4. [ ] Uzun video altyapısı (paralel parça render) + küçük resim (thumbnail) üretici + başlık/açıklama üretici
+5. [ ] İlk 1 saatlik video → kullanıcı yükler
+6. [ ] 30 günlük test: 10 adet 1 saatlik video (farklı sahneler) + 10 Short
+7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
+
+## Şu an neredeyiz
+- v2 demo render edildi ya da ediliyor. Kullanıcı izleyip yorum yapacak. Sonraki adım: yol haritası 4.
 
 ## Senkron (GoJump ile aynı yapı)
 - `GitHub-Gonder.bat`: iş bitince; değişiklikleri kaydeder ve GitHub'a yollar.
-- `GitHub-Al.bat`: işe başlarken; GitHub'daki son hali indirir (gönderilmemiş yerel değişiklik varsa önce kaydeder).
+- `GitHub-Al.bat`: işe başlarken; son hali indirir. Gönderilmemiş yerel değişiklik varsa önce onları kaydeder.
 - Asıl iş `araclar/github.ps1` içinde. Video/ses dosyaları gönderilmez (güvenlik kontrolü var).
 - Yeni PC: GitHub → Code → Download ZIP → aç → `GitHub-Al.bat`. Klasörü GitHub'a kendisi bağlar.
-- Claude da aynı işlemleri kendisi yapar (git push/pull); bat dosyaları kullanıcı için.
+- Claude da aynı işlemleri kendisi yapar; bat dosyaları kullanıcı için.
