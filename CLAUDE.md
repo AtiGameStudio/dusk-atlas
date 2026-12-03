@@ -33,7 +33,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette okunu
 
 ## Yol haritası
 1. [x] Kanal adı, marka, açıklama, anahtar kelimeler
-2. [ ] Repo + senkron (`gonder.bat` / `al.bat`)
+2. [x] Repo + senkron (`gonder.bat` / `al.bat`)
 3. [ ] Video motoru + 1 dakikalık "gün batımı → gece" demo, kullanıcı onayı
 4. [ ] 30 günlük test: 10 adet 1 saatlik video + 10 Short
 5. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
