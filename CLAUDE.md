@@ -123,17 +123,38 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 ## Yol haritası
 1. [x] Kanal adı, marka, açıklama, anahtar kelimeler
 2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
-3. [~] Video motoru + demo. v1 izlendi: ses güzel, görüntü "çizgi film gibi" → v2 (dağ, bulut, sis, kulübe, bloom) render ediliyor.
-4. [ ] Uzun video altyapısı (paralel parça render) + küçük resim (thumbnail) üretici + başlık/açıklama üretici
-5. [ ] İlk 1 saatlik video → kullanıcı yükler
+3. [x] Video motoru + demo (v2: dağ, bulut, sis, kulübe, bloom).
+4. [x] Uzun video altyapısı (paralel parça render) + küçük resim (thumbnail) üretici + başlık/açıklama üretici
+5. [~] İlk 1 saatlik video (001_quiet_lake) render ediliyor → kullanıcı yükler
 6. [ ] 30 günlük test: 10 adet 1 saatlik video (farklı sahneler) + 10 Short
 7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
-## Şu an neredeyiz
+## Şu an neredeyiz (2026-12-03, iş PC'si, ~17:30)
 - v2 demo İndirilenler'de; kullanıcı izleyecek.
-- İlk 1 saatlik video (`videolar/001_quiet_lake.json`) uzun hatta render'a verildi → "hazir" release.
-- Sıradaki: piksel izometrik motor (`iso/`) + 1 dk yağmurlu sokak demosu. Token tasarrufu için yeni sohbette başla.
-- GitHub API: girişsiz sorgu sınırı saatte 60. Durum takibinde en az 2–3 dakikada bir sorgula, 30 sn'lik döngü kurma.
+- **ÖNCELİK: ilk video yayınlanacak, ikinci videoya/iso motoruna ONDAN SONRA geçilecek.** Kullanıcı (2026-12-03): "önce ilk videoyu bi yayınlayalım, 2. videoya ondan sonra geçeriz." İzinsiz yeni işe başlama.
+- İlk 1 saatlik video (`videolar/001_quiet_lake.json`) "Uzun video" Run 1'de render ediliyor: https://github.com/AtiGameStudio/dusk-atlas/actions/runs/47124055728 (17:12'de başladı; 17:30'da plan+1 iş bitti, 20 parçalık video işleri sırada bekliyordu). Bitince "hazir" release'ine mp4 + jpg + txt düşer.
+  - Uzun video Run 2 (47124759270, commit 4aca9b4) da kuyrukta; plan adımı yeni preset bulmayacağı için render etmemesi beklenir.
+  - Kuyruk uzun sürerse sebep: ücretsiz hesapta eşzamanlı 20 iş sınırı + aynı anda çalışan küçük resim işi.
+- Bitince yapılacaklar (sırayla):
+  1. "hazir" release'inde mp4 + küçük resim + txt var mı, kontrol et.
+  2. `Videolari-Indir.bat` ile İndirilenler'e indir (~1,5 GB; ev PC'sinde yapmak daha iyi).
+  3. Küçük resmi ve videonun birkaç karesini eleştirel kontrol et.
+  4. Kullanıcı Studio'dan yükler: başlık/açıklama txt'den (EN), TR çeviri YouTube çeviri özelliğiyle, özel küçük resim, uygun oynatma listesi.
+  5. Yayından sonra sıradaki: piksel izometrik yağmurlu sokak demosu (aşağıda "Video fikirleri").
+- **Durum takibi:** girişsiz GitHub API saatte 60 sorgu; sınır dolarsa (403 rate limit) API yerine web sayfasını oku: `curl -s https://github.com/AtiGameStudio/dusk-atlas/actions/runs/<id>` içinden `aria-label="queued|in progress|completed successfully|failed"` say. Actions listesi: `https://github.com/AtiGameStudio/dusk-atlas/actions`. En az 3 dakikada bir sorgula.
+- Kullanıcı "yeni sohbet aç" önerisinden hoşlanmadı: sohbet zaten yeniyse önerme; sadece gerçekten çok uzamışsa söyle.
+
+## Video fikirleri (sıra = öncelik)
+1. **001 Quiet Lake**: göl + kulübe, alacakaranlık → gece, uyku. RENDER EDİLİYOR (numpy motoru, stil a).
+2. **Yağmurlu gece sokak köşesi, piksel izometrik** (stil c, yeni Three.js motoru `iso/`): dükkân ışığı, neon tabela, ıslak zemin yansıması, yağmur, bankta oturan küçük figür, ara sıra geçen araba/otobüs farı. Ses: yağmur + uzak şehir uğultusu + ara sıra damla. Amaç: "lofi rain" uyku/odak. Önce 1 dk demo, beğenilirse 1 saat.
+3. Yağmurlu kulübe penceresi (içeriden cama yağmur, sıcak lamba).
+4. Gece treni penceresi (akan şehir ışıkları, ray sesi). İzometrik versiyonu da olabilir: küçük istasyon maketi.
+5. Yağmurda araba ön camı (silecek, far yansımaları).
+6. Karlı göl / kış varyasyonu (001'in kış hali, farklı ses: kar, ateş çıtırtısı).
+7. İzometrik mini dünyalar serisi: kiraz çiçekli balkon + akşam lambası; deniz feneri; dağ kulübesi; gece kütüphanesi. Her biri ayrı video, stil c.
+8. Diğer stil denemeleri: PS1/düşük poligon (b), yağlı boya (d), piksel sanat (e). Her videoda tek stil.
+- **Shorts** (büyüme kolu, 30–60 sn): uzun videoların 30 sn'lik kesitleri + fizik simülasyonu / kinetik kum / hücresel büyüme. Her Short uzun videoya yönlendirir.
+- 30 günlük test hedefi: 10 uzun video + 10 Short; sonra tıklama oranı ve izlenme süresine göre stil seçimi.
 
 ## İndirme
 - `Videolari-Indir.bat` → `araclar/indir.ps1`: GitHub release'lerindeki (`hazir`, `demo`) videoları Windows **İndirilenler** klasörüne `DuskAtlas_<etiket>_<dosya>` adıyla indirir. Zaten inmişleri atlar; önizleme karelerini indirmez.
