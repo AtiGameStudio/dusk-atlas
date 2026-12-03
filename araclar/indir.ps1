@@ -15,7 +15,7 @@ foreach ($etiket in $etiketler) {
   try { $rel = Invoke-RestMethod -Uri ($api + $etiket) -Headers @{ 'User-Agent' = 'dusk-atlas' } }
   catch { continue }   # bu etiket henuz yok
   foreach ($a in $rel.assets) {
-    if ($a.name -match '^td{3}.png$') { continue }   # onizleme kareleri inmez
+    if ($a.name -match '^t\d{3}\.png$') { continue }   # onizleme kareleri inmez
     $dosya = Join-Path $hedef ("DuskAtlas_" + $etiket + "_" + $a.name)
     if ((Test-Path $dosya) -and ((Get-Item $dosya).Length -eq $a.size)) { continue }
     $mb = [math]::Round($a.size / 1MB, 1)
