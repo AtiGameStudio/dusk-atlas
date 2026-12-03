@@ -82,6 +82,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - `engine/**` veya `presets/**` push edilince otomatik çalışır.
   - Çıktı "demo" release'ine yüklenir: https://github.com/AtiGameStudio/dusk-atlas/releases/tag/demo
   - Takip: `curl https://api.github.com/repos/AtiGameStudio/dusk-atlas/actions/runs?per_page=1` (gh CLI kurulu değil).
+- Performans (2026-12-03): v2 kare başına ~0,45 sn (iş PC'si, tek çekirdek). Bloom büyütmesi PIL ile yapılıyor (scipy zoom yavaştı). Render Linux'ta tüm çekirdekleri kullanıyor (multiprocessing fork). v2'nin ilk render'ı tek çekirdekle ~25 dk sürdü.
 - Uzun video planı: 1 saat = 108k kare. Tek işte ~2–3 saat sürer. Parçalara bölünüp paralel render edilecek (matrix job), ffmpeg concat `-c copy` ile birleştirilecek. HENÜZ YAZILMADI.
 - İş PC'sinde ffmpeg yok; Python, numpy, scipy ve Pillow var.
 - **Alternatif motor adayı:** `../insta secim/motor6/`.

@@ -8,7 +8,7 @@ Everything is driven by the preset JSON. t in [0,1] is the scene's progression
 (dusk at 0, deep night at 1); a 1-hour video and a 1-minute demo use the same scene,
 only the duration differs.
 """
-import argparse, json, math, subprocess, sys
+import argparse, json, math, os, subprocess, sys
 from pathlib import Path
 import numpy as np
 
@@ -202,7 +202,7 @@ class LakeScene:
 
     # -------------------------------------------------------------
     def frame(self, t, sec, idx):
-        from scipy.ndimage import gaussian_filter, zoom
+        from scipy.ndimage import gaussian_filter
         p, W, H, wl = self.p, self.W, self.H, self.wl
         top, hor = keyed(t, p["sky_top"]), keyed(t, p["sky_horizon"])
         night = smooth((t - 0.3) / 0.4)
@@ -297,10 +297,11 @@ class LakeScene:
             self._add(img, self.ffsprite * (fa * pulse), int(x), int(y))
 
         # bloom: blur of bright parts at 1/8 res
+        from PIL import Image
         small = img[::8, ::8]
-        br = np.clip(small - 150, 0, None)
-        br = gaussian_filter(br, (3, 3, 0))
-        img += zoom(br, (H / br.shape[0], W / br.shape[1], 1), order=1)[:H, :W] * 0.9
+        br = gaussian_filter(np.clip(small - 150, 0, None), (3, 3, 0))
+        br = np.clip(br * 0.9, 0, 255).astype(np.uint8)
+        img += np.asarray(Image.fromarray(br).resize((W, H), Image.BILINEAR), dtype=F)
 
         img *= self.vig
         img += self.grain[idx % 6]
@@ -388,6 +389,16 @@ def synth_audio(p, dur, sr=48000, seed=1):
 
 
 # ---------------------------------------------------------------- main
+_JOB = None
+
+
+def _render_one(i):
+    scene, p, fps, total = _JOB
+    u = i / max(total - 1, 1)
+    tcur = 1 - (1 - u) ** p.get("ease", 1.0)
+    return scene.frame(tcur, i / fps, i).tobytes()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("preset")
@@ -425,12 +436,21 @@ def main():
            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", str(out)]
     ff = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     total = int(dur * fps)
-    for i in range(total):
-        u = i / max(total - 1, 1)
-        tcur = 1 - (1 - u) ** p.get("ease", 1.0)
-        ff.stdin.write(scene.frame(tcur, i / fps, i).tobytes())
-        if i % (fps * 10) == 0:
-            print(f"frame {i}/{total}", flush=True)
+    global _JOB
+    _JOB = (scene, p, fps, total)
+    import multiprocessing as mp
+    procs = max(1, (os.cpu_count() or 1))
+    if procs > 1 and hasattr(os, "fork"):
+        with mp.get_context("fork").Pool(procs) as pool:
+            for i, buf in enumerate(pool.imap(_render_one, range(total), chunksize=4)):
+                ff.stdin.write(buf)
+                if i % (fps * 10) == 0:
+                    print(f"frame {i}/{total}", flush=True)
+    else:
+        for i in range(total):
+            ff.stdin.write(_render_one(i))
+            if i % (fps * 10) == 0:
+                print(f"frame {i}/{total}", flush=True)
     ff.stdin.close()
     sys.exit(ff.wait())
 
