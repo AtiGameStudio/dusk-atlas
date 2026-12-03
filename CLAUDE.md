@@ -125,14 +125,15 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
 3. [x] Video motoru + demo (v2: dağ, bulut, sis, kulübe, bloom).
 4. [x] Uzun video altyapısı (paralel parça render) + küçük resim (thumbnail) üretici + başlık/açıklama üretici
-5. [~] İlk 1 saatlik video (001_quiet_lake) render ediliyor → kullanıcı yükler
+5. [~] İlk 1 saatlik video (001_quiet_lake) hazır → kullanıcı yükleyecek
 6. [ ] 30 günlük test: 10 adet 1 saatlik video (farklı sahneler) + 10 Short
 7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
 ## Şu an neredeyiz (2026-12-03, iş PC'si, ~17:30)
 - v2 demo İndirilenler'de; kullanıcı izleyecek.
 - **ÖNCELİK: ilk video yayınlanacak, ikinci videoya/iso motoruna ONDAN SONRA geçilecek.** Kullanıcı (2026-12-03): "önce ilk videoyu bi yayınlayalım, 2. videoya ondan sonra geçeriz." İzinsiz yeni işe başlama.
-- İlk 1 saatlik video (`videolar/001_quiet_lake.json`) "Uzun video" Run 1'de render ediliyor: https://github.com/AtiGameStudio/dusk-atlas/actions/runs/47124055728 (17:12'de başladı; 17:30'da plan+1 iş bitti, 20 parçalık video işleri sırada bekliyordu). Bitince "hazir" release'ine mp4 + jpg + txt düşer.
+- **001 RENDER BİTTİ (2026-12-03 ~18:00):** "hazir" release'inde 001_quiet_lake.mp4 (863 MB) + .jpg + .txt. Küçük resim kontrol edildi, yayınlanabilir (zayıf yan: kulübe ışığı çok küçük, ay soluk; sonraki videolarda sıcak ışık daha büyük/parlak). İş PC'sinde İndirilenler'e indirme başlatıldı; yarım kalırsa ev PC'sinde Videolari-Indir.bat. SIRADAKİ: kullanıcı Studio'dan yükler.
+- (eski) Render işi: https://github.com/AtiGameStudio/dusk-atlas/actions/runs/47124055728 (17:12'de başladı; 17:30'da plan+1 iş bitti, 20 parçalık video işleri sırada bekliyordu). Bitince "hazir" release'ine mp4 + jpg + txt düşer.
   - Uzun video Run 2 (47124759270, commit 4aca9b4) da kuyrukta; plan adımı yeni preset bulmayacağı için render etmemesi beklenir.
   - Kuyruk uzun sürerse sebep: ücretsiz hesapta eşzamanlı 20 iş sınırı + aynı anda çalışan küçük resim işi.
 - Bitince yapılacaklar (sırayla):
