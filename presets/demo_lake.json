@@ -1,0 +1,17 @@
+{
+  "title": "Quiet Lake: Dusk to Deep Night",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "duration": 60,
+  "seed": 7,
+  "water_line": 0.68,
+  "sun_x": 0.3,
+  "glow": "#ff9a5a",
+  "sky_top":     [[0.0, "#2b3a6e"], [0.35, "#151b3e"], [0.7, "#080b1e"], [1.0, "#04060f"]],
+  "sky_horizon": [[0.0, "#f2a070"], [0.35, "#8c5a72"], [0.7, "#2b2542"], [1.0, "#15152a"]],
+  "stars": 1400,
+  "fireflies": 22,
+  "crickets": true,
+  "pad": 1.0
+}

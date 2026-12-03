@@ -1,0 +1,48 @@
+name: Render demo
+
+on:
+  workflow_dispatch:
+    inputs:
+      preset:
+        description: "Preset file"
+        default: "presets/demo_lake.json"
+  push:
+    branches: [main]
+    paths:
+      - "engine/**"
+      - "presets/**"
+      - ".github/workflows/render.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy scipy pillow
+
+      - name: Render
+        run: |
+          PRESET="${{ github.event.inputs.preset || 'presets/demo_lake.json' }}"
+          NAME=$(basename "$PRESET" .json)
+          python engine/render.py "$PRESET" --out "output/$NAME.mp4"
+          python engine/render.py "$PRESET" --preview output/stills --scale 0.5
+          echo "NAME=$NAME" >> $GITHUB_ENV
+
+      - name: Publish to release "demo"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view demo >/dev/null 2>&1 || gh release create demo --title "Demo renders" --notes "Latest demo renders (overwritten on each run)."
+          gh release upload demo "output/$NAME.mp4" output/stills/*.png --clobber

@@ -31,10 +31,15 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette okunu
 - GitHub repo: https://github.com/AtiGameStudio/dusk-atlas (public).
 - YouTube'a yükleme: şimdilik kullanıcı Studio'dan elle yapar. API ile otomatik yükleme ancak YouTube API denetiminden sonra (onaysız projelerin yüklediği videolar "gizli"de kilitli kalıyor).
 
+## Motor
+- `engine/render.py` + `presets/*.json`. Sahne: göl, alacakaranlık → gece (yıldız, ay, ateş böceği, su yansıması). Ses: brown noise, rüzgar (sağ-sol gezinir), kıyı suyu, gece cırcır böcekleri, yumuşak pad.
+- Yerel önizleme (hafif): `python engine/render.py presets/demo_lake.json --preview <klasör> --scale 0.5`
+- Render: `.github/workflows/render.yml`, engine/presets değişip push edilince otomatik çalışır. Video "demo" release'ine yüklenir: https://github.com/AtiGameStudio/dusk-atlas/releases/tag/demo
+
 ## Yol haritası
 1. [x] Kanal adı, marka, açıklama, anahtar kelimeler
 2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
-3. [ ] Video motoru + 1 dakikalık "gün batımı → gece" demo, kullanıcı onayı
+3. [~] Video motoru + 1 dakikalık "gün batımı → gece" demo, kullanıcı onayı
 4. [ ] 30 günlük test: 10 adet 1 saatlik video + 10 Short
 5. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
