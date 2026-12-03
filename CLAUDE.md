@@ -10,6 +10,14 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - İki PC var:
   - İş PC'si: zayıf CPU, kasmasın. Ağır render yok, gereksiz tarayıcı yok. Hafif önizleme serbest.
   - Ev PC'si.
+- Kullanıcı terminal komutu çalıştırmak istemez. Sadece GitHub-Al / GitHub-Gonder .bat dosyalarını kullanır. "Ne durumdayız" derse bekleyen adımları Claude kendisi yapar.
+- Görsel zevk ("insta secim" projesindeki hafızadan, 2026-11):
+  - ASLA: anime / iri göz; gerçekçi 3B insan ("AI slop" bulundu); kaynayan, titreyen çizgi (mide bulandırır).
+  - Beğendiği: 2.5B / HD-2D dünya (çok beğendi), yağlı boya (impasto), Art Deco, eddietree (X) tarzı izometrik maket (Three.js, GTAO + bloom + tilt-shift + gren).
+  - Amatör görüntüye tahammülü yok. Göstermeden önce kareleri kendin eleştirel kontrol et; vasatsa gösterme, düzelt.
+- Ağır işler (render, ffmpeg, headless Chrome) yerelde çalışacaksa düşük öncelikte çalıştır (`start /low`). İş PC'sinde aynı anda SolidWorks açık olabilir.
+- Ev PC'si genelde sadece ~21:00'de birkaç saat açık; mümkün olan her şey bulutta otomatik çalışmalı.
+- Token tasarrufu: büyük iş başına yeni sohbet; dosyayı baştan yazmak yerine küçük düzenleme yap; az ve küçük görsel kontrol.
 - B2B / SaaS fikirleri **kesinlikle istenmiyor**. Odak: YouTube reklam geliri.
 - Para hedefi: ayda $1000 (~50.000 TL) "harika", $2000 olursa işi bırakır. Gerçekçi beklenti:
   - Para kazanma onayı 6–12 ay.
@@ -79,6 +87,10 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Takip: `curl https://api.github.com/repos/AtiGameStudio/dusk-atlas/actions/runs?per_page=1` (gh CLI kurulu değil).
 - Uzun video planı: 1 saat = 108k kare. Tek işte ~2–3 saat sürer. Parçalara bölünüp paralel render edilecek (matrix job), ffmpeg concat `-c copy` ile birleştirilecek. HENÜZ YAZILMADI.
 - İş PC'sinde ffmpeg yok; Python, numpy, scipy ve Pillow var.
+- **Alternatif motor adayı:** `../insta secim/motor6/`.
+  - Three.js izometrik maket. `cekirdek.js` içinde ortografik kamera, GTAO + bloom + tilt-shift + dither + gren son işlemi var. Kayıt `insta secim/araclar/kaydet.js` (headless Chrome).
+  - GPU ile çok hızlı: ~12 sn video 30 sn'de render olur. Ama GitHub Actions'ta GPU yok; orada yazılımsal WebGL çok yavaş olur.
+  - Fikir: "izometrik gece mini dünyaları" (kulübe, göl, tren istasyonu). Kullanıcının zevkine çok uygun, küçük resimde dikkat çekici. Denenecekse render ev PC'sinde ya da GPU'lu bulutta yapılır; önce 1 dakikalık demo ile karşılaştır.
 - YouTube'a yükleme: şimdilik kullanıcı Studio'dan elle (toplu + zamanlanmış). API ile otomatik yükleme ancak YouTube API denetiminden sonra; onaysız projelerin yüklediği videolar "gizli"de kilitli kalır.
 - Güvenlik notu: Claude Code'un otomatik güvenlik kontrolü bazı tarayıcı tıklamalarını engelleyebilir (örn. GitHub'da "Create repository"). O durumda kullanıcıya tek tıklama kalır.
 
