@@ -1,6 +1,6 @@
 # Dusk Atlas — proje hafızası
 
-Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette okunur. Önemli karar verildikçe güncellenir ve `gonder.bat` ile GitHub'a gider; başka PC'de `al.bat` ile çekilir.
+Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette okunur. Önemli karar verildikçe güncellenir ve `GitHub-Gonder.bat` ile GitHub'a gider; başka PC'de `GitHub-Al.bat` ile çekilir.
 
 ## Kullanıcı ve çalışma şekli
 - Kullanıcı Türkçe konuşur. Sadece **onaylayıcı** olmak istiyor: tüm karar, planlama ve uygulamayı Claude yapar.
@@ -33,11 +33,14 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette okunu
 
 ## Yol haritası
 1. [x] Kanal adı, marka, açıklama, anahtar kelimeler
-2. [x] Repo + senkron (`gonder.bat` / `al.bat`)
+2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
 3. [ ] Video motoru + 1 dakikalık "gün batımı → gece" demo, kullanıcı onayı
 4. [ ] 30 günlük test: 10 adet 1 saatlik video + 10 Short
 5. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
-## Senkron
-- `gonder.bat`: tüm değişiklikleri GitHub'a yollar.
-- `al.bat`: GitHub'daki son hali çeker. Yeni bir PC'de boş klasöre konup çalıştırılırsa projeyi oraya indirir.
+## Senkron (GoJump ile aynı yapı)
+- `GitHub-Gonder.bat`: iş bitince; değişiklikleri kaydeder ve GitHub'a yollar.
+- `GitHub-Al.bat`: işe başlarken; GitHub'daki son hali indirir (gönderilmemiş yerel değişiklik varsa önce kaydeder).
+- Asıl iş `araclar/github.ps1` içinde. Video/ses dosyaları gönderilmez (güvenlik kontrolü var).
+- Yeni PC: GitHub → Code → Download ZIP → aç → `GitHub-Al.bat`. Klasörü GitHub'a kendisi bağlar.
+- Claude da aynı işlemleri kendisi yapar (git push/pull); bat dosyaları kullanıcı için.
