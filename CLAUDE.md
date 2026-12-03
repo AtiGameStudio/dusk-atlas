@@ -103,6 +103,11 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 ## Şu an neredeyiz
 - v2 demo render edildi ya da ediliyor. Kullanıcı izleyip yorum yapacak. Sonraki adım: yol haritası 4.
 
+## İndirme
+- `Videolari-Indir.bat` → `araclar/indir.ps1`: GitHub release'lerindeki (`hazir`, `demo`) videoları Windows **İndirilenler** klasörüne `DuskAtlas_<etiket>_<dosya>` adıyla indirir. Zaten inmişleri atlar; önizleme karelerini indirmez.
+- Kullanıcı: "masaüstüne falan sakın klasör açma". Yeni klasör oluşturma, İndirilenler'e indir.
+- Render bitince Claude bu PC'de indirmeyi kendisi yapar (aynı script).
+
 ## Senkron (GoJump ile aynı yapı)
 - `GitHub-Gonder.bat`: iş bitince; değişiklikleri kaydeder ve GitHub'a yollar.
 - `GitHub-Al.bat`: işe başlarken; son hali indirir. Gönderilmemiş yerel değişiklik varsa önce onları kaydeder.
