@@ -11,10 +11,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - İş PC'si: zayıf CPU, kasmasın. Ağır render yok, gereksiz tarayıcı yok. Hafif önizleme serbest.
   - Ev PC'si.
 - Kullanıcı terminal komutu çalıştırmak istemez. Sadece GitHub-Al / GitHub-Gonder .bat dosyalarını kullanır. "Ne durumdayız" derse bekleyen adımları Claude kendisi yapar.
-- Görsel zevk ("insta secim" projesindeki hafızadan, 2026-11):
-  - ASLA: anime / iri göz; gerçekçi 3B insan ("AI slop" bulundu); kaynayan, titreyen çizgi (mide bulandırır).
-  - Beğendiği: 2.5B / HD-2D dünya (çok beğendi), yağlı boya (impasto), Art Deco, eddietree (X) tarzı izometrik maket (Three.js, GTAO + bloom + tilt-shift + gren).
-  - Amatör görüntüye tahammülü yok. Göstermeden önce kareleri kendin eleştirel kontrol et; vasatsa gösterme, düzelt.
+- Görsel stil: kısıt YOK. Kullanıcı (2026-12-03): "insta secim'deki beğenilerim o iş içindi, sen istediğin her şeyi kullanabilirsin." Stil kararını Claude bu nişte en çok işe yarayana göre verir. Tek genel kural: amatör görüntü gösterme; göstermeden önce kareleri kendin eleştirel kontrol et.
 - Ağır işler (render, ffmpeg, headless Chrome) yerelde çalışacaksa düşük öncelikte çalıştır (`start /low`). İş PC'sinde aynı anda SolidWorks açık olabilir.
 - Ev PC'si genelde sadece ~21:00'de birkaç saat açık; mümkün olan her şey bulutta otomatik çalışmalı.
 - Token tasarrufu: büyük iş başına yeni sohbet; dosyayı baştan yazmak yerine küçük düzenleme yap; az ve küçük görsel kontrol.
