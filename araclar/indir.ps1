@@ -2,7 +2,7 @@
 # GitHub'daki hazir videolari (release dosyalari) Windows "Indirilenler" klasorune indirir.
 # Yeni klasor ACMAZ; dosya adlari "DuskAtlas_" ile baslar.
 # Zaten inmis ve boyutu ayni olan dosyalari atlar. Giris gerekmez (repo public).
-param([string[]]$etiketler = @('hazir', 'demo'))
+param([string[]]$etiketler = @('hazir', 'demo', 'shorts'))
 $ErrorActionPreference = 'Continue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $kok = Split-Path $PSScriptRoot -Parent
