@@ -149,6 +149,10 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Kullanıcı istiyor: sadece ambiyans kanalı olmasın; melodi, meditasyon müziği, beyin dalgası katmanları.
   - Sıradaki: kullanıcı v2'yi izler → geri bildirim → 1 saatlik hâl (ışıklar zamanla söner, yağmur değişir, olaylar dağıtılır) ya da düzeltme.
 - v2 demo İndirilenler'de; kullanıcı izleyecek.
+- **002 HAZIR (2026-12-04 10:22):** İndirilenler'de `DuskAtlas_hazir_002_rainy_street.mp4` (1 sa, 1,9 GB, 4 Mbps) + jpg (YENİ kapak, release'deki eski kapak değil) + txt. Kontrol: 9/30/57. dk kareleri iyi; ses ortalama -25 dB (biraz kısık) → ses.py kazanç 0.55→0.85 yapıldı (sonraki videolar).
+  - Yayın: 001 hemen; **002 → 6 Aralık Pazar 21:00 TR programla**; 003 Noel → hedef 9–10 Aralık.
+  - Iso uzun hat: `iso/uret.py taban.json videolar/NNN.json --ek taslak/NNN.json` → push → `iso_uzun.yml` (20 parça ~45 dk toplam). Kapak: `--kapak` modu (thumb.kamera, yaya/araba gizli), `iso/kapak.py` piksel yazı + parıltı. Kullanıcı ilk kapağı (büyük beyaz yazı + bant + soldurma) "kötü, atmosferi yansıtmıyor" dedi.
+  - SIRADAKİ: 003 karlı Noel izometrik sahnesi (yeni sahne modülü iso/sahneler/noel.js; kar, Noel ışıkları, ağaç, sıcak pencereler; müzik: noel akorları / çan).
 - **ÖNCELİK: ilk video yayınlanacak, ikinci videoya/iso motoruna ONDAN SONRA geçilecek.** Kullanıcı (2026-12-03): "önce ilk videoyu bi yayınlayalım, 2. videoya ondan sonra geçeriz." İzinsiz yeni işe başlama.
 - **001 RENDER BİTTİ (2026-12-03 ~18:00):** "hazir" release'inde 001_quiet_lake.mp4 (863 MB) + .jpg + .txt. Küçük resim kontrol edildi, yayınlanabilir (zayıf yan: kulübe ışığı çok küçük, ay soluk; sonraki videolarda sıcak ışık daha büyük/parlak). İş PC'sinde İndirilenler'e indirme başlatıldı; yarım kalırsa ev PC'sinde Videolari-Indir.bat. SIRADAKİ: kullanıcı Studio'dan yükler.
 - (eski) Render işi: https://github.com/AtiGameStudio/dusk-atlas/actions/runs/47124055728 (17:12'de başladı; 17:30'da plan+1 iş bitti, 20 parçalık video işleri sırada bekliyordu). Bitince "hazir" release'ine mp4 + jpg + txt düşer.

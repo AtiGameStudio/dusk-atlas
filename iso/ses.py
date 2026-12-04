@@ -174,7 +174,7 @@ while b < SURE:
     b0, b1 = max(0.0, b - ON), min(SURE, b + BLOK)
     x = blok(b0, b1, bi)
     if kazanc is None:
-        kazanc = 0.55 / (np.abs(x).max() + 1e-9)
+        kazanc = 0.85 / (np.abs(x).max() + 1e-9)
     x *= kazanc
     nO = int(round((b - b0) * SR))
     if onceki is not None and nO > 0:
