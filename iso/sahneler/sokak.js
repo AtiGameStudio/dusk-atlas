@@ -20,6 +20,8 @@ function doku(w, h, fn, rep) {
   if (rep) { t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(...rep); }
   return t;
 }
+// [[t, değer], ...] doğrusal ara değer
+const egri = (k, t, v0) => { if (!k) return v0; if (t <= k[0][0]) return k[0][1]; for (let i = 1; i < k.length; i++) if (t <= k[i][0]) { const u = (t - k[i - 1][0]) / (k[i][0] - k[i - 1][0]); return k[i - 1][1] + (k[i][1] - k[i - 1][1]) * u * u * (3 - 2 * u); } return k[k.length - 1][1]; };
 const tekrar = (t, rx, ry) => { const c = t.clone(); c.needsUpdate = true; c.wrapS = c.wrapT = THREE.RepeatWrapping; c.repeat.set(rx, ry); return c; };
 function mat(c, o = {}) {
   return new THREE.MeshStandardMaterial({ color: c, roughness: o.r ?? .85, metalness: o.m ?? 0, map: o.map || null, emissive: o.e ?? 0, emissiveIntensity: o.ei ?? 1,
@@ -158,7 +160,7 @@ export async function kur(cfg) {
 
   // ---------- komşu binalar ve arka şehir ----------
   // cephe dokusu: duvar + pencere ızgarası; yanan pencereler emissiveMap ile parlar
-  const binalar = [[-6, 0, -6, -1.5]];
+  const binalar = [[-6, 0, -6, -1.5]], binaMat = [];
   function bina(x0, x1, z0, z1, h, duvar, seed, o = {}) {
     binalar.push([x0, x1, z0, z1]);
     const r_ = rnd(seed), kat = 2.8, pw = 1.6;
@@ -184,6 +186,7 @@ export async function kur(cfg) {
     m.position.set((x0 + x1) / 2, SW + h / 2, (z0 + z1) / 2); m.castShadow = m.receiveShadow = true; D.add(m);
     kutu(D, x1 - x0 + .1, .35, z1 - z0 + .1, mat(0x3a3d44), (x0 + x1) / 2, SW + h, (z0 + z1) / 2);
     if (r_() < .6) kutu(D, .9, .6, .7, mat(0x7c8088), x0 + (x1 - x0) * r_(), SW + h + .35, z0 + (z1 - z0) * (.3 + .4 * r_()));
+    binaMat.push([m.material[0], m.material[4], hash(seed * 1.37)]);
     return m;
   }
   bina(-13, -6.15, -7.5, -1.5, 8.6, '#41605e', 101, { dukkan: true, isik: .35 });
@@ -224,9 +227,10 @@ export async function kur(cfg) {
 
   // pencere: yüz 'z' (u=x) ya da 'x' (u=z)
   const yer = (yuz, u, y, d) => yuz === 'z' ? [u, y, -1.5 + d] : [d, y, u];
+  const ustCamlar = [];
   function pencere(yuz, u, y, w, h, isik) {
     const ry = yuz === 'z' ? 0 : PI / 2, [x, yy, z] = yer(yuz, u, y + h / 2, .02);
-    duz(B, w, h, isik ? parlak(T.isikliPencere, 1.5) : mat(0xffffff, { map: T.karanlikPencere, r: .15, m: .3 }), x, yy, z, 0, ry);
+    const pm = duz(B, w, h, isik ? parlak(T.isikliPencere, 1.5) : mat(0xffffff, { map: T.karanlikPencere, r: .15, m: .3 }), x, yy, z, 0, ry); if (isik && yuz === 'z') ustCamlar.push(pm.material);
     const [sx, sy, sz] = yer(yuz, u, y - .08, .06);
     kutu(B, yuz === 'z' ? w + .2 : .16, .08, yuz === 'z' ? .16 : w + .2, kenar, sx, sy, sz);
     const [lx, ly, lz] = yer(yuz, u, y + h, .03);
@@ -379,13 +383,13 @@ export async function kur(cfg) {
   const icinde = (x, z) => binalar.some(([a, b, c, d]) => x > a && x < b && z > c && z < d);
   const ust_ = (x, z) => tentede(x, z) ? SW + 2.78 : kaldirimda(x, z) ? SW : 0;
   const yagmurMat = new THREE.ShaderMaterial({
-    uniforms: { t: { value: 0 }, lamba: { value: new THREE.Vector3(2.35, 3.9, .9) } },
-    vertexShader: `attribute vec3 aP; attribute float aE; uniform float t; uniform vec3 lamba; varying float vI; varying float vA;
+    uniforms: { t: { value: 0 }, yog: { value: 1 }, lamba: { value: new THREE.Vector3(2.35, 3.9, .9) } },
+    vertexShader: `attribute vec3 aP; attribute float aE; uniform float t, yog; uniform vec3 lamba; varying float vI; varying float vA; varying float vG;
       void main(){ float tepe=16., H=tepe-aP.z; float y=aP.z+mod(H*aP.y*7.13-t*9., H)+aE*.32;
         vec3 P=vec3(aP.x+(y-aP.z)*.12, y, position.z);
-        vI=exp(-dot(P-lamba,P-lamba)/5.); vA=aE;
+        vI=exp(-dot(P-lamba,P-lamba)/5.); vA=aE; vG=step(fract(aP.y*13.7), yog*.85);
         gl_Position=projectionMatrix*modelViewMatrix*vec4(P,1.); }`,
-    fragmentShader: `varying float vI; varying float vA; void main(){ vec3 c=mix(vec3(.5,.6,.85),vec3(1.,.78,.45)*1.6,vI); gl_FragColor=vec4(c,(.13+.4*vI)*(.3+.7*vA)); }`,
+    fragmentShader: `varying float vI; varying float vA; varying float vG; void main(){ if(vG<.5) discard; vec3 c=mix(vec3(.5,.6,.85),vec3(1.,.78,.45)*1.6,vI); gl_FragColor=vec4(c,(.13+.4*vI)*(.3+.7*vA)); }`,
     transparent: true, depthWrite: false,
   });
   function yagmur(n, alan, seed, ic) {
@@ -403,14 +407,14 @@ export async function kur(cfg) {
 
   // halkalar (zemine düşen damlalar)
   const halkaMat = new THREE.ShaderMaterial({
-    uniforms: { t: { value: 0 } },
+    uniforms: { t: { value: 0 }, yog: { value: 1 } },
     vertexShader: `attribute float aF; uniform float t; varying vec2 vUv; varying float vC;
       float h(float x){ return fract(sin(x*78.23)*43758.5453); }
       void main(){ vUv=uv; float k=t*1.25+aF; vC=fract(k); float n=floor(k);
         vec3 p=position+vec3((h(n+aF*31.)-.5)*.9,0.,(h(n*1.7+aF*57.)-.5)*.9);
         gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(p,1.); }`,
-    fragmentShader: `varying vec2 vUv; varying float vC; void main(){ float d=length(vUv-.5); float r=.08+vC*.4;
-      float a=(1.-smoothstep(0.,.05,abs(d-r)))*(1.-vC)*.13; gl_FragColor=vec4(vec3(.6,.7,.9)*a,1.); }`,
+    fragmentShader: `uniform float yog; varying vec2 vUv; varying float vC; void main(){ float d=length(vUv-.5); float r=.08+vC*.4;
+      float a=(1.-smoothstep(0.,.05,abs(d-r)))*(1.-vC)*.13*yog; gl_FragColor=vec4(vec3(.6,.7,.9)*a,1.); }`,
     transparent: true, depthWrite: false, blending: THREE.AdditiveBlending,
   });
   {
@@ -437,6 +441,11 @@ export async function kur(cfg) {
   const DUSUS = Math.sqrt((2.78 - .0) / 4.9);
   function ciz(t) {
     yagmurMat.uniforms.t.value = t; halkaMat.uniforms.t.value = t; son.uniforms.zaman.value = t;
+    // zamanla değişim: yağmur yoğunluğu, komşu pencerelerin sönmesi, üst kat ışığı
+    const yog = egri(cfg.yagmur, t, 1); yagmurMat.uniforms.yog.value = yog; halkaMat.uniforms.yog.value = yog;
+    const P = cfg.pencere || [0, 1e9];
+    for (const [a, b, h] of binaMat) { const k = P[0] + h * (P[1] - P[0]), v = .75 * (1 - .8 * sm(k, k + 8, t)); a.emissiveIntensity = v; b.emissiveIntensity = v; }
+    if (cfg.ustSon) { const v = 1 - sm(cfg.ustSon, cfg.ustSon + 6, t); ust.intensity = 1.5 * v; for (const m of ustCamlar) m.color.setScalar(1.5 * (.25 + .75 * v)); }
     for (const m of yansimalar) m.material.uniforms.t.value = t;
     // neon: yumuşak nabız
     const nb = 1 + .05 * Math.sin(t * 1.7) + .03 * Math.sin(t * 4.3); neonM.color.setScalar(1.6 * nb); neonI.intensity = 3 * nb;
@@ -466,7 +475,7 @@ export async function kur(cfg) {
     let bak = .25 * Math.sin(t * .11) + .12 * Math.sin(t * .37 + 1);
     if (yakin) { const hedef = Math.max(-.9, Math.min(.9, (ax - F.position.x) * -.12)); bak += (hedef - bak) * sm(5.5, 3, Math.abs(ax - F.position.x)); }
     bas.rotation.y = bak; bas.rotation.x = .08 * Math.sin(t * .21);
-    const y_ = cfg.yudum, kalk = sm(y_, y_ + 1.4, t) * (1 - sm(y_ + 3.2, y_ + 4.6, t));
+    let kalk = 0; for (const y_ of [].concat(cfg.yudum)) kalk = Math.max(kalk, sm(y_, y_ + 1.4, t) * (1 - sm(y_ + 3.2, y_ + 4.6, t)));
     kol.rotation.x = -.9 * kalk; bas.rotation.x -= .25 * kalk;
     buharlar.forEach((s, i) => { const c = (t * .35 + i / 4) % 1; s.position.set(Math.sin(c * 6 + i) * .03, -.24 + c * .35, .28); s.scale.setScalar(.06 + c * .1); s.material.opacity = .25 * (1 - c) * (1 - kalk); });
     // tente damlası

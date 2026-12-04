@@ -1,6 +1,6 @@
 // Kayıt / önizleme. iso/ klasörünü yerel sunucuda açar, window.render(t) ile kare kare çizer.
 //  Kareler:  node iso/kaydet.js sokak --kare 3,20,40 --cikti <klasör>      (640x360 PNG)
-//  Video:    node iso/kaydet.js sokak --cikti output/sokak.mp4 [--ses output/sokak.wav] [--bas 0 --son 60]
+//  Video:    node iso/kaydet.js sokak --cikti output/sokak.mp4 [--ses output/sokak.wav] [--bas 0 --son 60] [--v videolar/002.json]
 // Chrome: CHROME ortam değişkeni ya da bilinen yollar. Bulutta (GPU yok) SwiftShader ile çalışır.
 const http = require('http'), fs = require('fs'), path = require('path'), { spawn } = require('child_process');
 const arg = (k, v) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : v; };
@@ -14,7 +14,7 @@ const sv = http.createServer((q, r) => { const f = path.join(kok, decodeURICompo
   const pg = await br.newPage();
   pg.on('pageerror', e => console.log('SAYFA HATASI:', e.message)); pg.on('console', m => m.type() === 'error' && console.log('KONSOL:', m.text()));
   await pg.setViewport({ width: 700, height: 400 });
-  await pg.goto(`http://localhost:${sv.address().port}/index.html?kayit=1&s=${ad}`, { waitUntil: 'domcontentloaded' });
+  await pg.goto(`http://localhost:${sv.address().port}/index.html?kayit=1&s=${ad}${arg('v') ? '&v=' + arg('v') : ''}`, { waitUntil: 'domcontentloaded' });
   await pg.waitForFunction('window.HAZIR', { timeout: 120000 });
   const kare = t => pg.evaluate(tt => { window.render(tt); return document.getElementById('c').toDataURL('image/png').split(',')[1]; }, t);
   if (arg('kare')) {
@@ -26,7 +26,7 @@ const sv = http.createServer((q, r) => { const f = path.join(kok, decodeURICompo
     const girdi = ['-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-'];
     if (ses) girdi.push('-ss', String(bas), '-t', String(son - bas), '-i', ses);
     const ff = spawn(process.env.FFMPEG || 'ffmpeg', [...girdi, '-map', '0:v', ...(ses ? ['-map', '1:a', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000'] : []),
-      '-vf', 'scale=1920:1080:flags=neighbor', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', arg('crf', '18'), '-pix_fmt', 'yuv420p', '-r', String(FPS),
+      '-vf', 'scale=1920:1080:flags=neighbor', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', arg('crf', '18'), ...(arg('maxrate') ? ['-maxrate', arg('maxrate'), '-bufsize', String(parseFloat(arg('maxrate')) * 2) + 'M'] : []), '-pix_fmt', 'yuv420p', '-r', String(FPS),
       '-movflags', '+faststart', '-shortest', cikti], { stdio: ['pipe', 'ignore', 'pipe'] });
     let hata = ''; ff.stderr.on('data', d => hata = (hata + d).slice(-2000));
     const n = Math.round((son - bas) * FPS), t0 = Date.now();

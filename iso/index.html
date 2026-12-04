@@ -7,11 +7,11 @@ body{margin:0;background:#05070b;display:flex;align-items:center;justify-content
 canvas{width:min(100vw,177.8vh);image-rendering:pixelated}
 </style></head><body>
 <script type="module">
-// ?s=sokak  → sahneler/sokak.js + sahneler/sokak.json ; ?t=12 → o saniye (durağan)
+// ?s=sokak → sahneler/sokak.js + .json ; ?v=videolar/002.json → video ayarı (cfg.sahne modülü) ; ?t=12 → o saniye
 // Kayıt: window.render(t) her kareyi çizer; canvas#c 640x360 (ffmpeg neighbor ile 3x büyütülür)
 const q = new URLSearchParams(location.search), ad = q.get('s') || 'sokak';
-const cfg = await (await fetch(`sahneler/${ad}.json`)).json();
-const M = await import(`./sahneler/${ad}.js`);
+const cfg = await (await fetch(q.get('v') || `sahneler/${ad}.json`)).json();
+const M = await import(`./sahneler/${cfg.sahne || ad}.js`);
 const S = await M.kur(cfg);
 S.canvas.id = 'c'; document.body.appendChild(S.canvas);
 window.SURE = cfg.sure; window.render = t => S.ciz(t);

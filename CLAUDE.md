@@ -125,6 +125,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - 4 seri: A izometrik gece dünyaları (ana), B meditasyon/beyin dalgası (neon halka, mandala), C prosedürel hipnotik döngü (dişli, kinetik kum, renk), D doğa illüstrasyonu (001 gibi). Her uzun videodan Shorts.
 - Haftada 2 uzun + 3–4 Short. Takvim: H1 001 + 002 iso sokak 1 sa (hafta sonu); H2 003 meditasyon halkaları + 004 karlı Noel iso sokağı (Aralık arama talebi); H3 005 mekanik dişliler + 006 iso tren istasyonu; H4 007 meditasyon #2 + 008 karlı göl; ~2027-01-05 değerlendirme.
 - Akış: demo → kullanıcı onayı → bulutta 1 sa → Claude kontrol + indirme → kullanıcı Studio'dan yükler/zamanlar.
+- Kullanıcı (2026-12-04): Noel videosu 002'den hemen sonra (öne alındı). Meditasyon serisi illa neon halka değil: yaratıcı, yapılmamış, izlemesi keyifli olsun. Kullanıcı sadece yükler; **ne zaman paylaşacağını Claude söyler** (yayın tarihi/saatini her video için açıkça ver).
 - Kullanıcı v2 sokak demosunu "çok iyi" buldu; tek istek: arka plan müziği daha duyulur olsun.
 
 ## Yol haritası
