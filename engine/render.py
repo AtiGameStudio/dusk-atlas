@@ -558,6 +558,9 @@ def make_thumb(scene, p, out):
 def write_meta(p, out):
     yt = p.get("yt", {})
     tags = ", ".join(yt.get("tags", []))
+    for k in ("title", "title_tr"):  # YouTube limit: 100 chars incl. spaces
+        if len(yt.get(k, "")) > 100:
+            raise SystemExit(f"yt.{k} is {len(yt[k])} chars, max 100: {yt[k]}")
     txt = (f"=== TITLE (EN) ===\n{yt.get('title', '')}\n\n"
            f"=== DESCRIPTION (EN) ===\n{yt.get('description', '')}\n\n"
            f"=== TAGS ===\n{tags}\n\n"

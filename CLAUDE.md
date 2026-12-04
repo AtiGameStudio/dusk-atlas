@@ -62,6 +62,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - **Kurallar:**
   - Sağlık iddiası yok ("tedavi eder", "beyni iyileştirir" yasak).
   - Her video gerçekten farklı olmalı: YouTube'un Temmuz 2025 "inauthentic/seri üretim içerik" politikası.
+  - Başlık (EN ve TR) boşluk dahil **en fazla 100 karakter** (YouTube sınırı; kullanıcı 001'de elle kısaltmak zorunda kaldı). `write_meta` aşınca hata verir.
   - Başlık aranan kelimeyi hedefler, farklılık içerikte. Formül: `[Sahne] — [Ses] | [Süre] [Amaç]`.
   - Uyku videolarında ani/parlak olay yok.
   - Çözünürlük 1080p 30fps yeterli; 4K/60fps şimdilik gereksiz (render maliyeti).
