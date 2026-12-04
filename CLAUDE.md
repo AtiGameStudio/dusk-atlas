@@ -152,6 +152,8 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Araç: `iso/shorts/<ad>.json` YENİ eklenince `iso_short.yml` → "shorts" release (`short_<ad>.mp4` + `.txt` başlık/açıklama). Iso sahnesi `"dikey": true` → 360×640, kaydet.js 3x neighbor → 1080×1920. `"motor": "numpy"` ise `engine/render.py` (width 1080, height 1920, duration 30 → dusk→night timelapse).
   - s001_sokak (36 sn, döngü, figür+tente), s002_gol (30 sn, gün batımı → yıldızlı gece timelapse). İkisi de 4 Ara'da yayınlanacak.
   - Yükleme: Studio'da Short'a "ilgili video" olarak uzun videoyu bağla (s002 → 001; s001 → 002 6 Ara'da yayına girince).
+  - s001/s002 kullanıcı isteğiyle ETİKETSİZ (test). Sonrakilerde `short.tags` (+ isteğe bağlı `title_tr`, `description_tr`) yaz; `iso/short_txt.py` txt'ye koyar.
+  - "İlgili video" özelliği için kullanıcı kimlik doğrulamasına gönderdi (2026-12-04, ~24 sa).
   - Fikir havuzu: her uzun videodan 1–2 dikey kesit + timelapse; sonra kinetik kum / dişli döngüleri.
 - **Sonra:** 004 meditasyon serisinin ilki (kullanıcı: illa neon halka değil, yaratıcı/yapılmamış/izlemesi keyifli). Sonra 005 mekanik dişliler/hipnotik döngü, 006 iso tren istasyonu, 007 meditasyon #2, 008 karlı göl. Shorts: her uzun videodan 30 sn dikey kesit (henüz araç yok; 640×360'tan 202×360 orta kesit → 1080×1920 neighbor).
 - **Her video için kullanıcıya yayın tarihi/saati açıkça söyle** (kullanıcı sadece yükler). Haftada 2 uzun video, ~2–3 gün arayla, 21:00 TR.
