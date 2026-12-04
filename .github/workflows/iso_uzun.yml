@@ -85,7 +85,7 @@ jobs:
           V="${{ needs.plan.outputs.video }}"; NM="${{ needs.plan.outputs.name }}"; V2=${V#iso/}
           mkdir -p extras
           TT=$(python3 -c "import json;print(json.load(open('$V'))['thumb']['t'])")
-          node iso/kaydet.js sokak --v "$V2" --kare $TT --cikti kare
+          node iso/kaydet.js sokak --v "$V2" --kapak --kare $TT --cikti kare
           python iso/kapak.py "$V" kare/*.png "extras/$NM.jpg" "extras/$NM.txt"
           python iso/ses.py "$V" extras/audio.wav
       - uses: actions/upload-artifact@v4
