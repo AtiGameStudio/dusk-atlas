@@ -179,7 +179,10 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - **KULLANICI HER ŞEYİ YÜKLEDİ (2026-12-04):** 001, 002 (6 Ara 21:00 planlı), s001, s002; açıklamalar ve TR çeviriler yapıldı. Aşağıdaki eski "hatırlat/yükle" notları GEÇERSİZ.
 - **KURAL (kullanıcı kızdı):** Kullanıcıya yapılmış iş önerme. Emin değilsen yapıldı say ya da ofise "Yaptım" düğmeli görev koy. Teknik dil (yml, commit, release) gösterme; sade Türkçe.
 - **Ofis v2 yayında:** sayfalar Ofis/Deneyler/Videolar/Takvim/Günlük; hareketli piksel ofis (`ofis/public/sahne.js`); 12 deney `durum.json`'da. "Yaptım" düğmesi `/api/tamam`, KV bağlanana kadar 501 döner (kayıt tarayıcıda kalır).
-  - **Gereken:** Workers KV + D1 yetkili yeni Cloudflare token. Sonra KV namespace `KAYIT` oluştur ve `para-ofisi` Pages projesine bağla.
+  - YAPILDI: yeni token `imza/cloudflare/token_ofis.txt`.
+    - Yetkiler: Workers, KV, D1, Pages (tüm hesap); DNS ve Workers Routes sadece ascdijital.com.
+    - Bundan sonra deploy'da bunu kullan.
+  - KV `para-ofisi-kayit` (id 4af95b043f764e7f8fe8b7e7fb68c81c), Pages'e `KAYIT` olarak bağlı. Anahtar `tamamlar` = kullanıcının "Yaptım" ve "cevap" kayıtları. **Her sohbette oku.**
   - `git credential` ile GitHub token almak güvenlik kontrolünce ENGELLENDİ; deneme.
 - Sıra (Claude kararı): 1) web oyunu #1 Gece Şehri; 2) 003 Noel (9 Ara 21:00 yayın); 3) bilim bölüm 1 (ES+TR); 4) fizik Shorts; sonra Boğaz, Telegram, mobil, MS Store, stok.
 - **001 Quiet Lake** (numpy motoru, göl): **YAYINDA (2026-12-04).** TR başlık: "Alacakaranlıkta Sessiz Göl | Cırcır Böcekleri ve Su Sesi | 1 Saat Uyku ve Rahatlama".
