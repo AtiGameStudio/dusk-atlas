@@ -1,0 +1,82 @@
+YEDEK YAPAY ZEKA REHBERİ (Claude'un limiti bitince)
+=====================================================
+
+NE ZAMAN KULLANILIR?
+- Claude "limit doldu / usage limit" derse. Claude'un açılacağı saat mesajda yazar.
+- O saate kadar Kilo'yu kullan. Saat gelince Claude'a geri dön.
+
+
+1) AÇMA
+-------
+1. VS Code'u aç.
+2. Sol kenardaki simgelerden KILO simgesine tıkla.
+   (Görmüyorsan VS Code'u kapatıp aç. Yine yoksa: Ctrl+Shift+P → "Kilo" yaz → "Open" seç.)
+3. Üstten Dosya → Klasör Aç ile çalışacağın klasörü aç:
+   - Video işleri:   Development\DİĞER\paradene
+   - GoJump:         Development\OYUN\GoJump
+   - Insta seçim:    Development\DİĞER\insta secim
+
+
+2) MODEL SEÇME (sohbet kutusunun altındaki model adına tıkla)
+-------------------------------------------------------------
+Sıra şu:
+
+  A) Gemini Flash          → HER ZAMAN BUNUNLA BAŞLA. Ücretsiz, hızlı, iyi.
+  B) Nemotron 3 Ultra      → Gemini hata verirse ya da "kota / quota / 429 /
+                             rate limit" derse buna geç. Ücretsiz.
+  C) GLM 5.4               → En iyisi. Zor iş ya da diğerleri saçmalıyorsa.
+                             PARALI: OpenRouter'da kredi olmalı.
+  D) GLM 5.3 Flash         → GLM'nin ucuz hali. Basit işler, kredi varsa.
+  E) Gemini Pro            → Kotası az. Sadece A çok zorlanırsa, kısa iş için.
+
+Ne zaman değiştirirsin:
+  - Kırmızı hata, "429", "quota", "rate limit", "exceeded"  → listede bir alta geç.
+  - Aynı hatayı 2-3 kez tekrar ediyor, dosyayı bozuyor      → GLM 5.4'e geç
+                                                              (kredi yoksa: dur, Claude'u bekle).
+  - "402", "insufficient credits", "payment"                → GLM'nin kredisi bitti; A ya da B'ye dön.
+  - Ertesi gün                                              → ücretsiz kotalar yenilenir, yine A'dan başla.
+
+
+3) NE YAZACAKSIN
+----------------
+Bana yazdığın gibi yaz. Örnekler:
+  - "CLAUDE.md'yi oku, kaldığımız yerden devam. Önce ne yapacağını söyle."
+  - "Ofisteki durum.json'da 002'yi yayınlandı olarak işaretle."
+  - "GoJump'ta şu hata çıkıyor: <hatayı yapıştır>. Düzelt."
+
+İlk mesajda MUTLAKA şunu ekle:
+  "Önce ne yapacağını kısaca söyle, sonra yap."
+Böylece saçma bir şeye girişirse baştan görürsün.
+
+
+4) İZİN SORUNCA
+---------------
+Kilo dosya değiştirmeden ya da komut çalıştırmadan önce izin sorar.
+  - Dosya düzenleme, okuma                 → Onayla (Approve / Allow).
+  - "git push", silme (delete, rm), "imza"
+    klasörü, şifre/anahtar geçen bir şey   → REDDET (Reject / Deny).
+  - Anlamadığın bir komut                  → Reddet, "bunu neden yapıyorsun?" diye sor.
+
+
+5) ONA VERME (Claude'a bırak)
+-----------------------------
+  - Yeni video sahnesi, motor ya da render değişikliği
+  - GitHub'a gönderme (push) ve iş akışı dosyaları (.yml)
+  - Para, hesap, şifre, YouTube yükleme işleri
+  - Strateji kararı
+
+  İyi olduğu işler: küçük düzeltme, metin/başlık yazma, bir ayarı değiştirme,
+  hata mesajını açıklama, durum dosyasını güncelleme.
+
+
+6) CLAUDE'A DÖNÜNCE
+-------------------
+Claude'a şunu yaz: "Kilo ile şunları yaptım: ..., kontrol et."
+Claude değişiklikleri inceler; bozuk bir şey varsa düzeltir.
+
+
+7) KREDİ YÜKLEME (sadece GLM için, isteğe bağlı)
+------------------------------------------------
+openrouter.ai → giriş → Credits → $10 yükle.
+  - GLM 5.4 ile uzun bir çalışma kabaca $1-4 tutar; GLM 5.3 Flash bunun çok altında.
+  - Bonus: kredi olunca ücretsiz modellerin günlük sınırı 50'den 1000 isteğe çıkar.
