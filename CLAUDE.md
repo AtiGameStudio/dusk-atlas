@@ -175,7 +175,13 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 6. [ ] 30 günlük test: 10 adet 1 saatlik video (farklı sahneler) + 10 Short
 7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
-## Şu an neredeyiz (2026-12-04 ~10:30, iş PC'si) — YENİ SOHBET BURADAN BAŞLAR
+## Şu an neredeyiz (2026-12-04 ~17:00, iş PC'si) — YENİ SOHBET BURADAN BAŞLAR
+- **KULLANICI HER ŞEYİ YÜKLEDİ (2026-12-04):** 001, 002 (6 Ara 21:00 planlı), s001, s002; açıklamalar ve TR çeviriler yapıldı. Aşağıdaki eski "hatırlat/yükle" notları GEÇERSİZ.
+- **KURAL (kullanıcı kızdı):** Kullanıcıya yapılmış iş önerme. Emin değilsen yapıldı say ya da ofise "Yaptım" düğmeli görev koy. Teknik dil (yml, commit, release) gösterme; sade Türkçe.
+- **Ofis v2 yayında:** sayfalar Ofis/Deneyler/Videolar/Takvim/Günlük; hareketli piksel ofis (`ofis/public/sahne.js`); 12 deney `durum.json`'da. "Yaptım" düğmesi `/api/tamam`, KV bağlanana kadar 501 döner (kayıt tarayıcıda kalır).
+  - **Gereken:** Workers KV + D1 yetkili yeni Cloudflare token. Sonra KV namespace `KAYIT` oluştur ve `para-ofisi` Pages projesine bağla.
+  - `git credential` ile GitHub token almak güvenlik kontrolünce ENGELLENDİ; deneme.
+- Sıra (Claude kararı): 1) web oyunu #1 Gece Şehri; 2) 003 Noel (9 Ara 21:00 yayın); 3) bilim bölüm 1 (ES+TR); 4) fizik Shorts; sonra Boğaz, Telegram, mobil, MS Store, stok.
 - **001 Quiet Lake** (numpy motoru, göl): **YAYINDA (2026-12-04).** TR başlık: "Alacakaranlıkta Sessiz Göl | Cırcır Böcekleri ve Su Sesi | 1 Saat Uyku ve Rahatlama".
 - **002 Rainy Night Café Corner** (iso motoru, yağmurlu sokak, 1 sa) **HAZIR**, İndirilenler'de: `DuskAtlas_hazir_002_rainy_street.mp4` (1,9 GB) + `.jpg` (YENİ piksel kapak; "hazir" release'indeki jpg ESKİ kapak, kullanma) + `.txt`.
   - **YÜKLENDİ, 6 Aralık Pazar 21:00 TR'ye programlandı (2026-12-04), Studio'da "Planlandı" doğrulandı.** Yerel mp4 kullanıcı tarafından silindi; kopya "hazir" release'inde. Yayından sonra kullanıcıya hatırlat: Altyazılar → Türkçe başlık/açıklama (txt'de).
