@@ -133,14 +133,14 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
 3. [x] Video motoru + demo (v2: dağ, bulut, sis, kulübe, bloom).
 4. [x] Uzun video altyapısı (paralel parça render) + küçük resim (thumbnail) üretici + başlık/açıklama üretici
-5. [x] 001 (göl) ve 002 (iso yağmurlu kafe) hazır; kullanıcı yüklüyor (002: 6 Ara 21:00)
+5. [x] 001 yayında (4 Ara); 002 programlı (6 Ara 21:00)
 6. [ ] 30 günlük test: 10 adet 1 saatlik video (farklı sahneler) + 10 Short
 7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
 ## Şu an neredeyiz (2026-12-04 ~10:30, iş PC'si) — YENİ SOHBET BURADAN BAŞLAR
-- **001 Quiet Lake** (numpy motoru, göl): kullanıcı Studio'ya yükledi/yüklüyor → hemen yayınlanacak. TR başlık: "Alacakaranlıkta Sessiz Göl | Cırcır Böcekleri ve Su Sesi | 1 Saat Uyku ve Rahatlama".
+- **001 Quiet Lake** (numpy motoru, göl): **YAYINDA (2026-12-04).** TR başlık: "Alacakaranlıkta Sessiz Göl | Cırcır Böcekleri ve Su Sesi | 1 Saat Uyku ve Rahatlama".
 - **002 Rainy Night Café Corner** (iso motoru, yağmurlu sokak, 1 sa) **HAZIR**, İndirilenler'de: `DuskAtlas_hazir_002_rainy_street.mp4` (1,9 GB) + `.jpg` (YENİ piksel kapak; "hazir" release'indeki jpg ESKİ kapak, kullanma) + `.txt`.
-  - Kullanıcı yükleyecek → **6 Aralık Pazar 21:00 TR** programlı yayın. Yayından sonra Altyazılar → Türkçe başlık/açıklama.
+  - **YÜKLENDİ, 6 Aralık Pazar 21:00 TR'ye programlandı (2026-12-04).** Yayından sonra kullanıcıya hatırlat: Altyazılar → Türkçe başlık/açıklama (txt'de).
   - Kontrol edildi: kareler iyi, süre tam 1 sa. Ses ortalama -25 dB (biraz kısık); ses.py kazancı 0.85'e çıkarıldı (sonrakiler için).
 - **SIRADAKİ İŞ: 003 karlı Noel gecesi (iso motoru)**, hedef yayın 9–10 Aralık (Noel arama dönemi). Kullanıcı Noel'i öne aldı.
   - Yeni sahne modülü `iso/sahneler/noel.js` (+ `noel.json`): `sokak.js`'i kopyalayıp dönüştür. Kar yağışı (yağmur çizgisi yerine yavaş, sallanan piksel tanecikler; zeminde kar örtüsü, çatılarda kar), Noel ışıkları (tente/pencere kenarında yanıp sönen renkli ampuller; yumuşak, ani parlama yok), süslü ağaç (meydanda ya da vitrinde), çelenk, sıcak pencereler, şemsiyesiz/atkılı yayalar, belki kardan adam, bacadan duman.
