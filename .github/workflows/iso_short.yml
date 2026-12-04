@@ -1,0 +1,65 @@
+name: Iso short
+
+# iso/shorts/<ad>.json YENİ eklenince (ya da elle) dikey 1080x1920 Short render eder → "shorts" release.
+on:
+  workflow_dispatch:
+    inputs:
+      dosya:
+        description: "iso/shorts/<ad>.json yolu"
+        required: true
+  push:
+    branches: [main]
+    paths:
+      - "iso/shorts/*.json"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Files
+        run: |
+          if [ -n "${{ github.event.inputs.dosya }}" ]; then echo "${{ github.event.inputs.dosya }}" > liste.txt
+          else git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/shorts/*.json' > liste.txt; fi
+          cat liste.txt
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy scipy pillow
+          cd iso && npm i --no-save --silent puppeteer-core
+
+      - name: Render
+        run: |
+          mkdir -p output
+          while read -r F; do
+            [ -z "$F" ] && continue
+            AD=$(basename "$F" .json)
+            if grep -q '"motor": "numpy"' "$F"; then
+              python engine/render.py "$F" --out "output/short_$AD.mp4"
+            else
+              python iso/ses.py "$F" "output/$AD.wav"
+              node iso/kaydet.js "$AD" --v "${F#iso/}" --cikti "output/short_$AD.mp4" --ses "output/$AD.wav" --crf 18
+            fi
+            python -c "import json,sys;c=json.load(open(sys.argv[1],encoding='utf-8'))['short'];open(sys.argv[2],'w',encoding='utf-8').write(c['title']+'\n\n'+c['description']+'\n')" "$F" "output/short_$AD.txt"
+          done < liste.txt
+          ls -la output
+
+      - name: Publish to release "shorts"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          ls output/short_*.mp4 >/dev/null 2>&1 || exit 0
+          gh release view shorts >/dev/null 2>&1 || gh release create shorts --title "Shorts" --notes "Vertical shorts, ready to upload."
+          gh release upload shorts output/short_*.mp4 output/short_*.txt --clobber

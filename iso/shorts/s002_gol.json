@@ -1,0 +1,61 @@
+{
+ "motor": "numpy",
+ "title": "Quiet Lake short",
+ "width": 1080,
+ "height": 1920,
+ "fps": 30,
+ "duration": 30,
+ "seed": 11,
+ "water_line": 0.66,
+ "sun_x": 0.3,
+ "glow": "#ff9a5a",
+ "sky_top": [
+  [
+   0.0,
+   "#2b3a6e"
+  ],
+  [
+   0.35,
+   "#151b3e"
+  ],
+  [
+   0.7,
+   "#080b1e"
+  ],
+  [
+   1.0,
+   "#04060f"
+  ]
+ ],
+ "sky_horizon": [
+  [
+   0.0,
+   "#f2a070"
+  ],
+  [
+   0.35,
+   "#8c5a72"
+  ],
+  [
+   0.7,
+   "#2b2542"
+  ],
+  [
+   1.0,
+   "#15152a"
+  ]
+ ],
+ "stars": 1600,
+ "fireflies": 22,
+ "crickets": true,
+ "pad": 1.0,
+ "clouds": 0.85,
+ "mist": 0.45,
+ "cabin_x": 0.22,
+ "ease": 1.0,
+ "crf": 18,
+ "short": {
+  "title": "sunset to starry night at a quiet lake 🌙 #sleepsounds #ambience #relaxing",
+  "description": "Full 1 hour version on the channel: Quiet Lake at Dusk.\n#sleep #nightambience #crickets #lake #calm"
+ }
+}

@@ -1,0 +1,27 @@
+{
+  "ad": "s001_sokak",
+  "sahne": "sokak",
+  "dikey": true,
+  "sure": 36,
+  "fps": 30,
+  "araba": [[7, 1, 0], [25, -1, 1]],
+  "yaya": [[15, -0.2, -1, 1.1, 2]],
+  "damla": [1.8, 4.6, 8.3, 11.9, 16.2, 19.7, 23.4, 27.8, 31.5, 34.2],
+  "yudum": 12,
+  "kamera": [
+    [0, 40, 28, -2.3, 1.9, -1.0, 3.6],
+    [18, 46, 30, -1.4, 2.4, -0.8, 4.4],
+    [36, 40, 28, -2.3, 1.9, -1.0, 3.6]
+  ],
+  "muzik": {
+    "bpm": 64, "tohum": 3,
+    "akorlar": [[53, 57, 60, 64], [52, 55, 59, 62], [50, 53, 57, 60, 64], [48, 52, 55, 59]],
+    "olcek": [69, 72, 74, 76, 79, 81],
+    "yogunluk": 0.4, "pad": 0.25, "bas": 0.22, "seviye": 2.6
+  },
+  "binaural": [160, 6, 0.02],
+  "short": {
+    "title": "rainy night café corner, but it's 2am 🌧️☕ #lofi #rainsounds #sleep",
+    "description": "Full 1 hour version on the channel: Rainy Night Café Corner.\n#rain #lofi #pixelart #cozy #sleepsounds"
+  }
+}

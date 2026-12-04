@@ -7,7 +7,7 @@ import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js'
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 
-const W = 640, H = 360, SW = 0.15, PI = Math.PI;
+let W = 640, H = 360; const SW = 0.15, PI = Math.PI;
 const KAM = { az: 40, el: 30, hedef: [-0.3, 2.2, -0.3], zoom: 7.7 };
 
 // ---------- yardımcılar ----------
@@ -71,9 +71,9 @@ const T = {
 
 // ---------- son işlem: kenar karartma + renk + dither (piksel palet hissi) ----------
 const PIKSEL = {
-  uniforms: { tDiffuse: { value: null }, zaman: { value: 0 } },
+  uniforms: { tDiffuse: { value: null }, zaman: { value: 0 }, boyut: { value: null } },
   vertexShader: 'varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }',
-  fragmentShader: `uniform sampler2D tDiffuse; uniform float zaman; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float zaman; uniform vec2 boyut; varying vec2 vUv;
   float bayer(vec2 p){ p=mod(floor(p),4.); float i=p.x+p.y*4.;
     return (i<1.?0.:i<2.?8.:i<3.?2.:i<4.?10.:i<5.?12.:i<6.?4.:i<7.?14.:i<8.?6.:i<9.?3.:i<10.?11.:i<11.?1.:i<12.?9.:i<13.?15.:i<14.?7.:i<15.?13.:5.)/16.; }
   void main(){
@@ -81,7 +81,7 @@ const PIKSEL = {
     vec2 q=(vUv-.5)*vec2(1.,.75); c*=1.-dot(q,q)*1.1;
     c=max(c, vec3(.018,.022,.04));
     float l=dot(c,vec3(.299,.587,.114)); c=mix(vec3(l),c,1.15);
-    vec2 px=floor(vUv*vec2(${W}.,${H}.));
+    vec2 px=floor(vUv*boyut);
     c=floor(c*22.+bayer(px))/22.;
     gl_FragColor=vec4(c,1.);
   }`
@@ -103,6 +103,7 @@ function yansimaMat(renk, kazanc) {
 }
 
 export async function kur(cfg) {
+  if (cfg.dikey) { W = 360; H = 640; } // Shorts: 360x640 → 3x = 1080x1920
   const r = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true });
   r.setPixelRatio(1); r.setSize(W, H, false); r.localClippingEnabled = true;
   r.shadowMap.enabled = true; r.shadowMap.type = THREE.PCFShadowMap;
@@ -127,7 +128,7 @@ export async function kur(cfg) {
   komp.addPass(new RenderPass(sahne, kam));
   komp.addPass(new UnrealBloomPass(new THREE.Vector2(W, H), .75, .45, .62));
   komp.addPass(new OutputPass());
-  const son = new ShaderPass(PIKSEL); komp.addPass(son);
+  const son = new ShaderPass(PIKSEL); son.uniforms.boyut.value = new THREE.Vector2(W, H); komp.addPass(son);
 
   // ---------- ışık ----------
   sahne.add(new THREE.HemisphereLight(0x6078b8, 0x22242f, 2.8));

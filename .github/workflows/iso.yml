@@ -12,6 +12,7 @@ on:
       - "iso/**"
       - "!iso/videolar/**"
       - "!iso/taslak/**"
+      - "!iso/shorts/**"
       - ".github/workflows/iso.yml"
 
 permissions:

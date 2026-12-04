@@ -26,7 +26,7 @@ const sv = http.createServer((q, r) => { const f = path.join(kok, decodeURICompo
     const girdi = ['-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-'];
     if (ses) girdi.push('-ss', String(bas), '-t', String(son - bas), '-i', ses);
     const ff = spawn(process.env.FFMPEG || 'ffmpeg', [...girdi, '-map', '0:v', ...(ses ? ['-map', '1:a', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000'] : []),
-      '-vf', 'scale=1920:1080:flags=neighbor', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', arg('crf', '18'), ...(arg('maxrate') ? ['-maxrate', arg('maxrate'), '-bufsize', String(parseFloat(arg('maxrate')) * 2) + 'M'] : []), '-pix_fmt', 'yuv420p', '-r', String(FPS),
+      '-vf', 'scale=iw*3:ih*3:flags=neighbor', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', arg('crf', '18'), ...(arg('maxrate') ? ['-maxrate', arg('maxrate'), '-bufsize', String(parseFloat(arg('maxrate')) * 2) + 'M'] : []), '-pix_fmt', 'yuv420p', '-r', String(FPS),
       '-movflags', '+faststart', '-shortest', cikti], { stdio: ['pipe', 'ignore', 'pipe'] });
     let hata = ''; ff.stderr.on('data', d => hata = (hata + d).slice(-2000));
     const n = Math.round((son - bas) * FPS), t0 = Date.now();
