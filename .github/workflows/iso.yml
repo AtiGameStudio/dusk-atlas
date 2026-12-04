@@ -1,0 +1,49 @@
+name: Iso demo
+
+on:
+  workflow_dispatch:
+    inputs:
+      sahne:
+        description: "Sahne adi (iso/sahneler/<ad>.json)"
+        default: "sokak"
+  push:
+    branches: [main]
+    paths:
+      - "iso/**"
+      - ".github/workflows/iso.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy scipy
+          cd iso && npm i --no-save --silent puppeteer-core
+
+      - name: Render
+        run: |
+          AD="${{ github.event.inputs.sahne || 'sokak' }}"
+          python iso/ses.py "iso/sahneler/$AD.json" "output/$AD.wav"
+          node iso/kaydet.js "$AD" --kare 3,14,30,42 --cikti output/kareler
+          node iso/kaydet.js "$AD" --cikti "output/iso_$AD.mp4" --ses "output/$AD.wav"
+          for f in output/kareler/*.png; do ffmpeg -loglevel error -y -i "$f" -vf scale=1920:1080:flags=neighbor "output/iso_$(basename $f)"; done
+          echo "AD=$AD" >> $GITHUB_ENV
+
+      - name: Publish to release "demo"
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view demo >/dev/null 2>&1 || gh release create demo --title "Demo renders" --notes "Latest demo renders (overwritten on each run)."
+          gh release upload demo "output/iso_$AD.mp4" output/iso_*.png --clobber

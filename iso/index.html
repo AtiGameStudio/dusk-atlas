@@ -1,0 +1,21 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<title>Dusk Atlas iso</title>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js","three/addons/":"./lib/addons/"}}</script>
+<style>
+body{margin:0;background:#05070b;display:flex;align-items:center;justify-content:center;height:100vh}
+canvas{width:min(100vw,177.8vh);image-rendering:pixelated}
+</style></head><body>
+<script type="module">
+// ?s=sokak  → sahneler/sokak.js + sahneler/sokak.json ; ?t=12 → o saniye (durağan)
+// Kayıt: window.render(t) her kareyi çizer; canvas#c 640x360 (ffmpeg neighbor ile 3x büyütülür)
+const q = new URLSearchParams(location.search), ad = q.get('s') || 'sokak';
+const cfg = await (await fetch(`sahneler/${ad}.json`)).json();
+const M = await import(`./sahneler/${ad}.js`);
+const S = await M.kur(cfg);
+S.canvas.id = 'c'; document.body.appendChild(S.canvas);
+window.SURE = cfg.sure; window.render = t => S.ciz(t);
+if (q.has('t')) S.ciz(+q.get('t'));
+else if (!q.has('kayit')) { const t0 = performance.now(); (function d() { S.ciz(((performance.now() - t0) / 1000) % cfg.sure); requestAnimationFrame(d); })(); }
+window.HAZIR = true;
+</script></body></html>
