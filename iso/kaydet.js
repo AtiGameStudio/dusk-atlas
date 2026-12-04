@@ -14,7 +14,7 @@ const sv = http.createServer((q, r) => { const f = path.join(kok, decodeURICompo
   const pg = await br.newPage();
   pg.on('pageerror', e => console.log('SAYFA HATASI:', e.message)); pg.on('console', m => m.type() === 'error' && console.log('KONSOL:', m.text()));
   await pg.setViewport({ width: 700, height: 400 });
-  await pg.goto(`http://localhost:${sv.address().port}/index.html?kayit=1&s=${ad}${arg('v') ? '&v=' + arg('v') : ''}`, { waitUntil: 'domcontentloaded' });
+  await pg.goto(`http://localhost:${sv.address().port}/index.html?kayit=1&s=${ad}${arg('v') ? '&v=' + arg('v') : ''}${process.argv.includes('--kapak') ? '&kapak=1' : ''}`, { waitUntil: 'domcontentloaded' });
   await pg.waitForFunction('window.HAZIR', { timeout: 120000 });
   const kare = t => pg.evaluate(tt => { window.render(tt); return document.getElementById('c').toDataURL('image/png').split(',')[1]; }, t);
   if (arg('kare')) {

@@ -442,7 +442,7 @@ export async function kur(cfg) {
   function ciz(t) {
     yagmurMat.uniforms.t.value = t; halkaMat.uniforms.t.value = t; son.uniforms.zaman.value = t;
     // zamanla değişim: yağmur yoğunluğu, komşu pencerelerin sönmesi, üst kat ışığı
-    const yog = egri(cfg.yagmur, t, 1); yagmurMat.uniforms.yog.value = yog; halkaMat.uniforms.yog.value = yog;
+    const yog = cfg.kapak ? (cfg.thumb.yagmur ?? .8) : egri(cfg.yagmur, t, 1); yagmurMat.uniforms.yog.value = yog; halkaMat.uniforms.yog.value = yog;
     const P = cfg.pencere || [0, 1e9];
     for (const [a, b, h] of binaMat) { const k = P[0] + h * (P[1] - P[0]), v = .75 * (1 - .8 * sm(k, k + 8, t)); a.emissiveIntensity = v; b.emissiveIntensity = v; }
     if (cfg.ustSon) { const v = 1 - sm(cfg.ustSon, cfg.ustSon + 6, t); ust.intensity = 1.5 * v; for (const m of ustCamlar) m.color.setScalar(1.5 * (.25 + .75 * v)); }
@@ -450,6 +450,7 @@ export async function kur(cfg) {
     // neon: yumuşak nabız
     const nb = 1 + .05 * Math.sin(t * 1.7) + .03 * Math.sin(t * 4.3); neonM.color.setScalar(1.6 * nb); neonI.intensity = 3 * nb;
     kameraT(t);
+    if (cfg.kapak && cfg.thumb && cfg.thumb.kamera) { const v = cfg.thumb.kamera; kamera(v[0], v[1], v[2], v[3], v[4], v[5]); }
     for (const m of yansimalar) if (m.parent === D) m.rotation.y = PI + kamYon;
     // arabalar: [başlangıç, şerit(1: sağdan sola, -1: soldan sağa), renk sırası]
     let ax = 99;
@@ -457,17 +458,19 @@ export async function kur(cfg) {
     for (const [s0, ser, ri] of cfg.araba) { const u = t - s0; if (u < 0 || u > 18) continue; const A = arabalar[ri % arabalar.length], x = ser > 0 ? 26 - u * 3 : -26 + u * 3;
       A.visible = true; A.position.set(x, 0, ser > 0 ? 2.0 : 5.0); A.rotation.y = ser > 0 ? 0 : PI; if (ser > 0) ax = x;
       for (const c of A.children) if (c.isMesh && c.material.uniforms) c.rotation.y = PI + kamYon - A.rotation.y; }
+    if (cfg.kapak) { arabalar.forEach(A => A.visible = false); ax = 99; }
     const yakin = ax < 90 ? 1 : 0;
     // yayalar: [başlangıç, z, yön, hız, sıra]
     yayalar.forEach(y => y.g.visible = false);
     for (const [s0, z, yon, hz, ri] of cfg.yaya) { const u = t - s0, x = -24 * yon + u * hz * yon; if (u < 0 || Math.abs(x) > 25) continue;
       const Y = yayalar[ri % yayalar.length]; Y.g.visible = true; Y.g.position.set(x, SW + Math.abs(Math.sin(u * hz * 3.2)) * .03, z); Y.g.rotation.y = yon > 0 ? PI / 2 : -PI / 2;
       const ad = Math.sin(u * hz * 3.2) * .45; Y.bacak[0].rotation.x = ad; Y.bacak[1].rotation.x = -ad; }
+    if (cfg.kapak) yayalar.forEach(y => y.g.visible = false);
     // kedi: kuyruk sallar, ara sıra başını çevirir
     kuyruk.rotation.y = .5 * Math.sin(t * 1.3) + .2 * Math.sin(t * 3.1); kuyruk.rotation.x = .5;
     kbas.rotation.y = .6 * sm(.6, .9, Math.sin(t * .23)) - .3; kbas.rotation.x = .1 * Math.sin(t * .5);
     // TV ışığı ve pencerede geçen gölge
-    const tv = .55 + .3 * hash(Math.floor(t * 3)) + .15 * Math.sin(t * 9); tvM.color.setRGB(.15 * tv, .24 * tv, .55 * tv);
+    const tv = .55 + .3 * hash(Math.floor(t * 3)) + .15 * Math.sin(t * 9); tvM.color.setRGB(.05 * tv, .09 * tv, .26 * tv);
     golgeKisi.position.x = -3 + .32 * Math.sin(t * .35); golgeKisi.visible = Math.sin(t * .11 + 1) > .2;
     // figür: nefes, bakış, kupadan yudum
     const nefes = Math.sin(t * 2 * PI / 4.6);

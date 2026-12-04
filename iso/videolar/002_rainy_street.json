@@ -1871,22 +1871,32 @@
   "lines": [
    {
     "text": "RAIN & PIANO",
-    "size": 104,
+    "size": 34,
     "bold": true,
-    "spacing": 3
+    "spacing": 1
    },
    {
-    "text": "cozy night café  ·  soft rain  ·  lofi",
-    "size": 34,
+    "text": "rainy night café  ·  soft lofi",
+    "size": 13,
     "color": [
-     220,
-     226,
-     240
+     176,
+     196,
+     232
     ]
    }
   ],
-  "y": 46,
-  "badge": "1 HOUR"
+  "y": 16,
+  "badge": "1 HOUR",
+  "kamera": [
+   40,
+   27,
+   -1.6,
+   1.9,
+   -1.2,
+   3.6
+  ],
+  "yagmur": 0.8,
+  "x": 22
  },
  "yt": {
   "title": "Rainy Night Café Corner | Soft Piano & Rain Sounds | 1 Hour Cozy Ambience",

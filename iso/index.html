@@ -11,6 +11,7 @@ canvas{width:min(100vw,177.8vh);image-rendering:pixelated}
 // Kayıt: window.render(t) her kareyi çizer; canvas#c 640x360 (ffmpeg neighbor ile 3x büyütülür)
 const q = new URLSearchParams(location.search), ad = q.get('s') || 'sokak';
 const cfg = await (await fetch(q.get('v') || `sahneler/${ad}.json`)).json();
+if (q.has('kapak')) cfg.kapak = true;
 const M = await import(`./sahneler/${cfg.sahne || ad}.js`);
 const S = await M.kur(cfg);
 S.canvas.id = 'c'; document.body.appendChild(S.canvas);
