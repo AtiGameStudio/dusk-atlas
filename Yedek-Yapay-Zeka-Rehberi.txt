@@ -11,6 +11,8 @@ NE ZAMAN KULLANILIR?
 1. VS Code'u aç.
 2. Sol kenardaki simgelerden KILO simgesine tıkla.
    (Görmüyorsan VS Code'u kapatıp aç. Yine yoksa: Ctrl+Shift+P → "Kilo" yaz → "Open" seç.)
+   PENCERE GİBİ AÇMAK İÇİN: Ctrl+Shift+P → "Kilo: Open in Tab" yaz → Enter.
+   Kilo, Claude'un penceresi gibi büyük bir sekmede açılır.
 3. Üstten Dosya → Klasör Aç ile çalışacağın klasörü aç:
    - Video işleri:   Development\DİĞER\paradene
    - GoJump:         Development\OYUN\GoJump
@@ -26,7 +28,11 @@ Sıra şu:
                              rate limit" derse buna geç. Ücretsiz.
   C) GLM 5.4               → En iyisi. Zor iş ya da diğerleri saçmalıyorsa.
                              PARALI: OpenRouter'da kredi olmalı.
-  D) GLM 5.3 Flash         → GLM'nin ucuz hali. Basit işler, kredi varsa.
+  D) DeepSeek V4.1 Flash   → KREDİ YÜKLEDİYSEN EN İYİ SEÇİM. Çok ucuz
+                             ($10 aylarca gider), iyi kod yazar.
+                             Kredi varsa A yerine bunu kullan.
+  F) DeepSeek V4 Pro       → DeepSeek'in güçlü hali, Flash zorlanırsa.
+  G) GLM 5.3 Flash         → GLM'nin ucuz hali.
   E) Gemini Pro            → Kotası az. Sadece A çok zorlanırsa, kısa iş için.
 
 Ne zaman değiştirirsin:
@@ -75,7 +81,7 @@ Claude'a şunu yaz: "Kilo ile şunları yaptım: ..., kontrol et."
 Claude değişiklikleri inceler; bozuk bir şey varsa düzeltir.
 
 
-7) KREDİ YÜKLEME (sadece GLM için, isteğe bağlı)
+7) KREDİ YÜKLEME (DeepSeek ve GLM için)
 ------------------------------------------------
 openrouter.ai → giriş → Credits → $10 yükle.
   - GLM 5.4 ile uzun bir çalışma kabaca $1-4 tutar; GLM 5.3 Flash bunun çok altında.
