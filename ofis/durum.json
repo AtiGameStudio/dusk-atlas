@@ -1,51 +1,270 @@
 {
-  "guncellendi": "2026-12-04T14:10:00+03:00",
-  "mudur_notu": "Ofis kuruldu. Bugünkü iş: s002 göl Short'unu yükle. 002 Pazar 21:00'de otomatik yayına girecek, o zamana kadar ben 003 Noel ve Boğaz denemesine geçiyorum.",
-  "para": { "hedef_usd": 1000, "bu_ay_usd": 0, "not": "Para kazanma onayı yok (1000 abone + 4000 saat gerekli)." },
+  "guncellendi": "2026-12-04T15:00:00+03:00",
+  "mudur_notu": "Yeni ana kol: web oyun fabrikası (tek oyun → web portalları + YouTube Playables + Telegram + Play/App Store). İlk oyun: gece şehri kurma (idle). Ambiyans kanalı aynen sürüyor.",
+  "para": {
+    "hedef_usd": 1000,
+    "bu_ay_usd": 0,
+    "not": "Para kazanma onayı yok (1000 abone + 4000 saat gerekli)."
+  },
   "kanallar": [
-    { "ad": "Dusk Atlas", "handle": "@uykuvemeditasyonn", "abone": 251, "saat": 0, "durum": "aktif", "not": "Uyku/odak ambiyans. Haftada 2 uzun + Shorts." },
-    { "ad": "Asecko Studio", "handle": "@aseckostudio", "abone": null, "saat": null, "durum": "dokunma", "not": "Mevcut içerik korunuyor." },
-    { "ad": "Kozmik Bakış", "handle": "@Kozmikbakis", "abone": null, "saat": null, "durum": "planlanacak", "not": "Boş; yeni seri için aday." },
-    { "ad": "El Misterio Científico", "handle": "@ElMisterioCientifico", "abone": null, "saat": null, "durum": "planlanacak", "not": "Boş; İspanyolca seri için aday." }
+    {
+      "ad": "Dusk Atlas",
+      "handle": "@uykuvemeditasyonn",
+      "abone": 251,
+      "saat": 0,
+      "durum": "aktif",
+      "not": "Uyku/odak ambiyans. Haftada 2 uzun + Shorts."
+    },
+    {
+      "ad": "Asecko Studio",
+      "handle": "@aseckostudio",
+      "abone": null,
+      "saat": null,
+      "durum": "dokunma",
+      "not": "Mevcut içerik korunuyor."
+    },
+    {
+      "ad": "Kozmik Bakış",
+      "handle": "@Kozmikbakis",
+      "abone": null,
+      "saat": null,
+      "durum": "planlanacak",
+      "not": "Boş; yeni seri için aday."
+    },
+    {
+      "ad": "El Misterio Científico",
+      "handle": "@ElMisterioCientifico",
+      "abone": null,
+      "saat": null,
+      "durum": "planlanacak",
+      "not": "Boş; İspanyolca seri için aday."
+    }
   ],
   "senin_isin": [
-    { "baslik": "s002 göl Short'unu yükle", "ne_zaman": "Bugün (4 Ara)", "nasil": "Aşağıda 'Yüklenecekler'den indir, Studio'dan Short olarak yükle, ilgili video: Quiet Lake (001). Başlık/açıklamayı kopyala düğmeleriyle al." },
-    { "baslik": "002 yayına girince Türkçe çeviriyi ekle", "ne_zaman": "6 Ara 21:00'den sonra", "nasil": "Studio → 002 → Altyazılar → Dil ekle: Türkçe → Başlık ve açıklama. Metinler 002 kartında 'TR başlık / TR açıklama' düğmelerinde." },
-    { "baslik": "s001 sokak Short'unu yükle", "ne_zaman": "6 Ara, 002 yayına girdikten sonra", "nasil": "İlgili video olarak 002 Rainy Night Café Corner'ı seç." }
+    {
+      "baslik": "s002 göl Short'unu yükle",
+      "ne_zaman": "Bugün (4 Ara)",
+      "nasil": "Aşağıda 'Yüklenecekler'den indir, Studio'dan Short olarak yükle, ilgili video: Quiet Lake (001). Başlık/açıklamayı kopyala düğmeleriyle al."
+    },
+    {
+      "baslik": "002 yayına girince Türkçe çeviriyi ekle",
+      "ne_zaman": "6 Ara 21:00'den sonra",
+      "nasil": "Studio → 002 → Altyazılar → Dil ekle: Türkçe → Başlık ve açıklama. Metinler 002 kartında 'TR başlık / TR açıklama' düğmelerinde."
+    },
+    {
+      "baslik": "s001 sokak Short'unu yükle",
+      "ne_zaman": "6 Ara, 002 yayına girdikten sonra",
+      "nasil": "İlgili video olarak 002 Rainy Night Café Corner'ı seç."
+    }
   ],
   "yuklenecekler": [
-    { "kod": "s002", "kanal": "Dusk Atlas", "tur": "Short", "release": "shorts", "mp4": "short_s002_gol.mp4", "txt": "short_s002_gol.txt", "yayin": "2026-12-04T19:00:00+03:00", "durum": "yukle", "not": "İlgili video: 001 Quiet Lake" },
-    { "kod": "002", "kanal": "Dusk Atlas", "tur": "Uzun (1 sa)", "release": "hazir", "mp4": "002_rainy_street.mp4", "txt": "002_rainy_street.txt", "jpg": null, "yayin": "2026-12-06T21:00:00+03:00", "durum": "planlandi", "not": "Studio'da planlandı. Kapak: İndirilenler'deki yeni piksel kapak (release'teki jpg eski)." },
-    { "kod": "s001", "kanal": "Dusk Atlas", "tur": "Short", "release": "shorts", "mp4": "short_s001_sokak.mp4", "txt": "short_s001_sokak.txt", "yayin": "2026-12-06T21:30:00+03:00", "durum": "yukle", "not": "İlgili video: 002 (yayına girdikten sonra)" },
-    { "kod": "001", "kanal": "Dusk Atlas", "tur": "Uzun (1 sa)", "release": "hazir", "mp4": "001_quiet_lake.mp4", "txt": "001_quiet_lake.txt", "jpg": "001_quiet_lake.jpg", "yayin": "2026-12-04T21:00:00+03:00", "durum": "yayinda", "not": "" }
+    {
+      "kod": "s002",
+      "kanal": "Dusk Atlas",
+      "tur": "Short",
+      "release": "shorts",
+      "mp4": "short_s002_gol.mp4",
+      "txt": "short_s002_gol.txt",
+      "yayin": "2026-12-04T19:00:00+03:00",
+      "durum": "yukle",
+      "not": "İlgili video: 001 Quiet Lake"
+    },
+    {
+      "kod": "002",
+      "kanal": "Dusk Atlas",
+      "tur": "Uzun (1 sa)",
+      "release": "hazir",
+      "mp4": "002_rainy_street.mp4",
+      "txt": "002_rainy_street.txt",
+      "jpg": null,
+      "yayin": "2026-12-06T21:00:00+03:00",
+      "durum": "planlandi",
+      "not": "Studio'da planlandı. Kapak: İndirilenler'deki yeni piksel kapak (release'teki jpg eski)."
+    },
+    {
+      "kod": "s001",
+      "kanal": "Dusk Atlas",
+      "tur": "Short",
+      "release": "shorts",
+      "mp4": "short_s001_sokak.mp4",
+      "txt": "short_s001_sokak.txt",
+      "yayin": "2026-12-06T21:30:00+03:00",
+      "durum": "yukle",
+      "not": "İlgili video: 002 (yayına girdikten sonra)"
+    },
+    {
+      "kod": "001",
+      "kanal": "Dusk Atlas",
+      "tur": "Uzun (1 sa)",
+      "release": "hazir",
+      "mp4": "001_quiet_lake.mp4",
+      "txt": "001_quiet_lake.txt",
+      "jpg": "001_quiet_lake.jpg",
+      "yayin": "2026-12-04T21:00:00+03:00",
+      "durum": "yayinda",
+      "not": ""
+    }
   ],
   "calisanlar": [
-    { "id": "mudur", "ad": "Müdür", "rol": "Claude: karar, plan, kontrol", "renk": "#ffb347", "akislar": [], "not": "Sohbetlerde çalışıyor; günlük otomatik kontrol kurulacak." },
-    { "id": "ressam", "ad": "Ressam", "rol": "Uzun videoları render eder", "renk": "#6aa8ff", "akislar": ["iso_uzun.yml", "uzun.yml", "render.yml", "iso.yml"] },
-    { "id": "kurgucu", "ad": "Kurgucu", "rol": "Shorts üretir", "renk": "#c38bff", "akislar": ["iso_short.yml"] },
-    { "id": "grafiker", "ad": "Grafiker", "rol": "Kapak + başlık/açıklama", "renk": "#ff7eb6", "akislar": ["kucuk-resim.yml"] },
-    { "id": "analist", "ad": "Analist", "rol": "YouTube verisi (izlenme, saat, gelir)", "renk": "#5fd08a", "akislar": [], "not": "Kuruluyor: YouTube Analytics bağlantısı." },
-    { "id": "kaptan", "ad": "Kaptan", "rol": "Boğaz gemi verisi", "renk": "#4fd1c5", "akislar": [], "not": "Sırada." }
+    {
+      "id": "mudur",
+      "ad": "Müdür",
+      "rol": "Claude: karar, plan, kontrol",
+      "renk": "#ffb347",
+      "akislar": [],
+      "not": "Sohbetlerde çalışıyor; günlük otomatik kontrol kurulacak."
+    },
+    {
+      "id": "ressam",
+      "ad": "Ressam",
+      "rol": "Uzun videoları render eder",
+      "renk": "#6aa8ff",
+      "akislar": [
+        "iso_uzun.yml",
+        "uzun.yml",
+        "render.yml",
+        "iso.yml"
+      ]
+    },
+    {
+      "id": "kurgucu",
+      "ad": "Kurgucu",
+      "rol": "Shorts üretir",
+      "renk": "#c38bff",
+      "akislar": [
+        "iso_short.yml"
+      ]
+    },
+    {
+      "id": "grafiker",
+      "ad": "Grafiker",
+      "rol": "Kapak + başlık/açıklama",
+      "renk": "#ff7eb6",
+      "akislar": [
+        "kucuk-resim.yml"
+      ]
+    },
+    {
+      "id": "analist",
+      "ad": "Analist",
+      "rol": "YouTube verisi (izlenme, saat, gelir)",
+      "renk": "#5fd08a",
+      "akislar": [],
+      "not": "Kuruluyor: YouTube Analytics bağlantısı."
+    },
+    {
+      "id": "kaptan",
+      "ad": "Kaptan",
+      "rol": "Boğaz gemi verisi",
+      "renk": "#4fd1c5",
+      "akislar": [],
+      "not": "Sırada."
+    },
+    {
+      "id": "oyuncu",
+      "ad": "Oyun Ustası",
+      "rol": "HTML5 oyunlar, portallara yayın",
+      "renk": "#ff9f5a",
+      "akislar": [],
+      "not": "Sırada: ilk oyun."
+    }
   ],
   "urunler": [
-    { "ad": "Dusk Atlas kanalı", "durum": "aktif", "ilerleme": 20, "sonraki": "002 yayın (6 Ara), 003 Noel (9–10 Ara)" },
-    { "ad": "Para Ofisi (bu sayfa)", "durum": "v1", "ilerleme": 60, "sonraki": "YouTube verisi canlı, onay düğmeleri" },
-    { "ad": "Boğaz piksel yavaş TV", "durum": "sırada", "ilerleme": 0, "sonraki": "Gemi verisi kaynağı + ilk sahne" },
-    { "ad": "Ortak gece şehri (web)", "durum": "sırada", "ilerleme": 0, "sonraki": "Prototip" },
-    { "ad": "Dusk Atlas Desk (Microsoft Store)", "durum": "sırada", "ilerleme": 0, "sonraki": "Ortak şehirle aynı kod" },
-    { "ad": "Gece şehri mobil oyunu", "durum": "sırada", "ilerleme": 0, "sonraki": "Web prototipinden sonra" },
-    { "ad": "İsim ninnisi", "durum": "beklemede", "ilerleme": 0, "sonraki": "Düşük öncelik" }
+    {
+      "ad": "Dusk Atlas kanalı",
+      "durum": "aktif",
+      "ilerleme": 20,
+      "sonraki": "002 yayın (6 Ara), 003 Noel (9–10 Ara)"
+    },
+    {
+      "ad": "Web oyun fabrikası (Playgama/Yandex/Telegram/mağazalar)",
+      "durum": "yeni",
+      "ilerleme": 0,
+      "sonraki": "İlk oyun: gece şehri kurma (idle)"
+    },
+    {
+      "ad": "Bilim simülasyon kanalları (ES + TR)",
+      "durum": "araştırma",
+      "ilerleme": 0,
+      "sonraki": "İlk bölüm denemesi: gerçek simülasyon + Gemini anlatım"
+    },
+    {
+      "ad": "Para Ofisi (bu sayfa)",
+      "durum": "v1",
+      "ilerleme": 60,
+      "sonraki": "YouTube verisi canlı, onay düğmeleri"
+    },
+    {
+      "ad": "Boğaz piksel yavaş TV",
+      "durum": "sırada",
+      "ilerleme": 0,
+      "sonraki": "Gemi verisi kaynağı + ilk sahne"
+    },
+    {
+      "ad": "Dusk Atlas Desk (Microsoft Store)",
+      "durum": "sırada",
+      "ilerleme": 0,
+      "sonraki": "Ortak şehirle aynı kod"
+    },
+    {
+      "ad": "İsim ninnisi",
+      "durum": "beklemede",
+      "ilerleme": 0,
+      "sonraki": "Düşük öncelik"
+    }
   ],
   "sira": [
-    { "ne": "Ofis v1 yayına", "kim": "Müdür", "tarih": "4 Ara" },
-    { "ne": "003 karlı Noel sahnesi + demo", "kim": "Ressam", "tarih": "5–7 Ara" },
-    { "ne": "Boğaz gemi verisi testi", "kim": "Kaptan", "tarih": "5–8 Ara" },
-    { "ne": "YouTube Analytics → ofis", "kim": "Analist", "tarih": "bağlantı akşamı" },
-    { "ne": "003 yayın", "kim": "Sen (yükle)", "tarih": "9–10 Ara 21:00" }
+    {
+      "ne": "Ofis v1 yayına",
+      "kim": "Müdür",
+      "tarih": "4 Ara"
+    },
+    {
+      "ne": "Web oyunu #1 (gece şehri) prototip",
+      "kim": "Oyun Ustası",
+      "tarih": "5–9 Ara"
+    },
+    {
+      "ne": "003 karlı Noel sahnesi + demo",
+      "kim": "Ressam",
+      "tarih": "5–7 Ara"
+    },
+    {
+      "ne": "Boğaz gemi verisi testi",
+      "kim": "Kaptan",
+      "tarih": "5–8 Ara"
+    },
+    {
+      "ne": "YouTube Analytics → ofis",
+      "kim": "Analist",
+      "tarih": "bağlantı akşamı"
+    },
+    {
+      "ne": "003 yayın",
+      "kim": "Sen (yükle)",
+      "tarih": "9–10 Ara 21:00"
+    }
   ],
   "gunluk": [
-    { "zaman": "2026-12-04T14:10:00+03:00", "kim": "Müdür", "ne": "Para Ofisi v1 kuruldu (ofis.ascdijital.com)." },
-    { "zaman": "2026-12-04T10:30:00+03:00", "kim": "Müdür", "ne": "002 Studio'da 6 Ara 21:00'e planlandı, doğrulandı." },
-    { "zaman": "2026-12-04T09:00:00+03:00", "kim": "Kurgucu", "ne": "s001 sokak + s002 göl Shorts hazır." }
+    {
+      "zaman": "2026-12-04T15:00:00+03:00",
+      "kim": "Müdür",
+      "ne": "Yeni kollar eklendi: web oyun fabrikası, bilim simülasyon kanalları."
+    },
+    {
+      "zaman": "2026-12-04T14:10:00+03:00",
+      "kim": "Müdür",
+      "ne": "Para Ofisi v1 kuruldu (ofis.ascdijital.com)."
+    },
+    {
+      "zaman": "2026-12-04T10:30:00+03:00",
+      "kim": "Müdür",
+      "ne": "002 Studio'da 6 Ara 21:00'e planlandı, doğrulandı."
+    },
+    {
+      "zaman": "2026-12-04T09:00:00+03:00",
+      "kim": "Kurgucu",
+      "ne": "s001 sokak + s002 göl Shorts hazır."
+    }
   ]
 }

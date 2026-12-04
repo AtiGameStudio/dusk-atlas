@@ -150,6 +150,20 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Ek kanallar (video için kullanılabilir): @aseckostudio, @Kozmikbakis, @ElMisterioCientifico.
   - **Ana istek:** her şeyi Claude API ya da tarayıcıyla yapsın; kullanıcı ~%1 dokunsun (sadece onay ya da Claude'un hiçbir yolla yapamadığı şeyler).
   - Sadece kullanıcının görebildiği **komuta merkezi / "ofis"**: kim ne yapıyor, ne ne durumda, sırada ne var, kullanıcının yapması gereken var mı. Canlı olarak takip edilebilmeli.
+- **Para Ofisi (YAPILDI 2026-12-04):** https://ofis.ascdijital.com. Cloudflare Pages projesi `para-ofisi` (pages.dev adresi Türkiye'den engelli, özel alan çalışıyor).
+  - Kod `ofis/` klasöründe: `public/index.html` + `functions/_middleware.js` şifre kapısı (env `OFIS_SIFRE`; şifreyi kullanıcı biliyor).
+  - Veri `ofis/durum.json`: raw GitHub'dan okunur; push edilince ofis güncellenir. Canlı iş durumu ve indirme linkleri GitHub API'den gelir.
+  - Deploy: `cd ofis; npx wrangler@4 pages deploy public --project-name para-ofisi --branch main` (env: CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID=a5d202dfc145ffdd3a0aa67cb45135d4).
+  - **Her iş sonrası `durum.json`'u güncelle:** senin_isin, yuklenecekler, gunluk.
+- **API anahtarları:** `../../OYUN/GoJump/imza/` (cloudflare, google/gemini_key, play/admob, apple p8, codemagic). GitHub'a ASLA koyma; gerekirse GitHub/Cloudflare secret yap.
+  - Cloudflare token: Pages + DNS var; Workers, D1 ve Access yok.
+- **Yeni ana kol (2026-12-04): web oyun fabrikası.** Tek HTML5 oyun → Playgama (YouTube Playables, MSN, Samsung, 15+ portal; geliştiriciye %50–90) + Yandex Games (TR dokümanı var) + Telegram Mini App (Stars) + Play/App Store (GoJump hattı). İlk oyun: gece şehri kurma (idle).
+- **Bilim simülasyon kanalları:** @ElMisterioCientifico (ES) + @Kozmikbakis (TR). Aynı gerçek simülasyon görüntüsü + Gemini anlatım; slayt/stok görüntü YOK.
+- Elenenler:
+  - Roblox: Türkiye'de Ağustos 2024'ten beri engelli.
+  - Sesli kitap: Google Play otomatik anlatımı Türkçe desteklemiyor; YouTube'da "inauthentic" riski var.
+  - Steam: $100 yok.
+  - Etsy.
 - Uyku dışı aday: gerçek veriyle piksel "yavaş TV" (ör. İstanbul Boğazı gemi trafiği; AIS verisi, aisstream.io). Hem kanala video hem siteye canlı.
 
 ## Yol haritası
