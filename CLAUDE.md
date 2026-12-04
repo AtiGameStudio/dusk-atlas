@@ -131,7 +131,12 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
 ## Şu an neredeyiz (2026-12-03, iş PC'si, ~17:30)
-- **2026-12-04:** 001 mp4 + jpg + txt iş PC'sinde İndirilenler'de TAM indi (boyut release ile aynı, ev PC'si gerekmez). Kullanıcı iş PC'sinden Studio'ya yükleyecek. Yüklendi denince → iso yağmurlu sokak demosuna geç.
+- **2026-12-04:** 001 Studio'ya yükleniyor (kullanıcı, iş PC'si). Paralelde iso demosu YAZILDI:
+  - `iso/index.html` (yükleyici, `?s=sokak&t=12` önizleme), `iso/sahneler/sokak.js` (sahne, 640×360), `sokak.json` (süre, araba/damla/yudum zamanları; ses ile senkron), `iso/ses.py` (yağmur, tente, uğultu, damla, araba), `iso/kaydet.js` (kare PNG ya da mp4, neighbor 3x büyütme).
+  - Yerel kare: `node iso/kaydet.js sokak --kare 8 --cikti <scratchpad>` (~1,5 sn/kare, iş PC'sinde hafif). GoJump'taki puppeteer-core'u kullanır.
+  - Bulut: `.github/workflows/iso.yml` (iso/** push) → "demo" release'ine `iso_sokak.mp4` + 4 kare PNG.
+  - ses.py 60 sn için ~2 dk sürüyor (olay başına filtre); 1 saatlik için akışlı/hızlı yazılmalı.
+  - Sıradaki: demo videoyu kontrol et, kullanıcıya göster; beğenilirse 1 saatlik hâl (ışıklar zamanla söner, yağmur şiddeti değişir).
 - v2 demo İndirilenler'de; kullanıcı izleyecek.
 - **ÖNCELİK: ilk video yayınlanacak, ikinci videoya/iso motoruna ONDAN SONRA geçilecek.** Kullanıcı (2026-12-03): "önce ilk videoyu bi yayınlayalım, 2. videoya ondan sonra geçeriz." İzinsiz yeni işe başlama.
 - **001 RENDER BİTTİ (2026-12-03 ~18:00):** "hazir" release'inde 001_quiet_lake.mp4 (863 MB) + .jpg + .txt. Küçük resim kontrol edildi, yayınlanabilir (zayıf yan: kulübe ışığı çok küçük, ay soluk; sonraki videolarda sıcak ışık daha büyük/parlak). İş PC'sinde İndirilenler'e indirme başlatıldı; yarım kalırsa ev PC'sinde Videolari-Indir.bat. SIRADAKİ: kullanıcı Studio'dan yükler.
@@ -156,6 +161,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 6. Karlı göl / kış varyasyonu (001'in kış hali, farklı ses: kar, ateş çıtırtısı).
 7. İzometrik mini dünyalar serisi: kiraz çiçekli balkon + akşam lambası; deniz feneri; dağ kulübesi; gece kütüphanesi. Her biri ayrı video, stil c.
 8. Diğer stil denemeleri: PS1/düşük poligon (b), yağlı boya (d), piksel sanat (e). Her videoda tek stil.
+9. **Meditasyon / beyin dalgası serisi (kullanıcı istedi, 2026-12-04):** kanalın eski 45 dk delta videosu gibi: ambiyans değil, meditasyon odaklı ses (delta/teta/alfa, binaural ya da isokronik) + sürekli dönen/nefes alan hipnotik geometri (daire, halka, mandala; yavaş, ani olay yok). Başlıkta sağlık iddiası yok. Claude eski videoyu henüz izlemedi; gerekirse kullanıcıdan link/kare iste.
 - **Shorts** (büyüme kolu, 30–60 sn): uzun videoların 30 sn'lik kesitleri + fizik simülasyonu / kinetik kum / hücresel büyüme. Her Short uzun videoya yönlendirir.
 - 30 günlük test hedefi: 10 uzun video + 10 Short; sonra tıklama oranı ve izlenme süresine göre stil seçimi.
 
