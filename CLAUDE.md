@@ -130,6 +130,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
 ## Şu an neredeyiz (2026-12-03, iş PC'si, ~17:30)
+- **2026-12-04:** 001 mp4 + jpg + txt iş PC'sinde İndirilenler'de TAM indi (boyut release ile aynı, ev PC'si gerekmez). Kullanıcı iş PC'sinden Studio'ya yükleyecek. Yüklendi denince → iso yağmurlu sokak demosuna geç.
 - v2 demo İndirilenler'de; kullanıcı izleyecek.
 - **ÖNCELİK: ilk video yayınlanacak, ikinci videoya/iso motoruna ONDAN SONRA geçilecek.** Kullanıcı (2026-12-03): "önce ilk videoyu bi yayınlayalım, 2. videoya ondan sonra geçeriz." İzinsiz yeni işe başlama.
 - **001 RENDER BİTTİ (2026-12-03 ~18:00):** "hazir" release'inde 001_quiet_lake.mp4 (863 MB) + .jpg + .txt. Küçük resim kontrol edildi, yayınlanabilir (zayıf yan: kulübe ışığı çok küçük, ay soluk; sonraki videolarda sıcak ışık daha büyük/parlak). İş PC'sinde İndirilenler'e indirme başlatıldı; yarım kalırsa ev PC'sinde Videolari-Indir.bat. SIRADAKİ: kullanıcı Studio'dan yükler.
