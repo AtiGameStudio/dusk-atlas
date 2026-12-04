@@ -134,6 +134,16 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - **3 (büyüme): etkileşimli 7/24 canlı yayın, "izleyicilerin yaşadığı şehir".** Her üyenin adıyla bir pencere yanar ve şehir üye sayısıyla büyür. Sohbetten hava değiştirilebilir. YPP'den sonra Super Chat. Sunucu gerekir.
 - Ek kazanç (aynı render'dan): Spotify/DistroKid albüm (melodili olsun, "gürültü" sayılırsa ödeme 1/5'e düşer); Adobe Stock döngüleri (TR için Payoneer gerekli).
 - Sıra: 003 Noel'den sonra Desk prototipi.
+- **GÜNCELLEME (2026-12-04, kullanıcı):**
+  - Steam için $100 şu an YOK. Kullanıcının App Store + Google Play geliştirici aboneliği var. Microsoft Store bireysel hesap ücretsiz (Eyl 2025).
+  - Site: her şey **ascdijital.com** üzerinden (atikalip.com kullanıcının çalışan işi, ona dokunma). Cloudflare hesabı açılabilir.
+  - Etsy YOK. İsim ninnisi = mobil uygulama + YouTube'da isim videoları (huni).
+  - Cloudflare 7/24 YouTube canlı yayını yapamaz (Workers uzun süre ffmpeg çalıştıramaz). Canlı yayın fikri iptal; yerine ascdijital.com'da ortak şehir (Cloudflare Pages + Workers + D1, ücretsiz katman).
+- **Yeni plan:**
+  - Tek "Dusk Atlas" evreni, tek kod: (1) "Ninni" mobil uygulaması; (2) ascdijital.com'da web Desk + ortak şehir; (3) aynı kod Microsoft Store'a; (4) Steam sonra, para gelince.
+  - İsim videoları ayrı kanalda, çocuklara yönelik ("made for kids"). Sınırlı sayıda (en popüler ~100 TR + EN isim). Her isim farklı sahne ve melodi üretsin (seri üretim cezası riski).
+  - İsim söyleyen ses (TTS fısıltı) kalitesi önce test edilecek.
+- Uyku dışı aday: gerçek veriyle piksel "yavaş TV" (ör. İstanbul Boğazı gemi trafiği; AIS verisi, aisstream.io). Hem kanala video hem siteye canlı.
 
 ## Yol haritası
 1. [x] Kanal adı, marka, açıklama, anahtar kelimeler
