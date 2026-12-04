@@ -140,7 +140,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 ## Şu an neredeyiz (2026-12-04 ~10:30, iş PC'si) — YENİ SOHBET BURADAN BAŞLAR
 - **001 Quiet Lake** (numpy motoru, göl): **YAYINDA (2026-12-04).** TR başlık: "Alacakaranlıkta Sessiz Göl | Cırcır Böcekleri ve Su Sesi | 1 Saat Uyku ve Rahatlama".
 - **002 Rainy Night Café Corner** (iso motoru, yağmurlu sokak, 1 sa) **HAZIR**, İndirilenler'de: `DuskAtlas_hazir_002_rainy_street.mp4` (1,9 GB) + `.jpg` (YENİ piksel kapak; "hazir" release'indeki jpg ESKİ kapak, kullanma) + `.txt`.
-  - **YÜKLENDİ, 6 Aralık Pazar 21:00 TR'ye programlandı (2026-12-04).** Yayından sonra kullanıcıya hatırlat: Altyazılar → Türkçe başlık/açıklama (txt'de).
+  - **YÜKLENDİ, 6 Aralık Pazar 21:00 TR'ye programlandı (2026-12-04), Studio'da "Planlandı" doğrulandı.** Yerel mp4 kullanıcı tarafından silindi; kopya "hazir" release'inde. Yayından sonra kullanıcıya hatırlat: Altyazılar → Türkçe başlık/açıklama (txt'de).
   - Kontrol edildi: kareler iyi, süre tam 1 sa. Ses ortalama -25 dB (biraz kısık); ses.py kazancı 0.85'e çıkarıldı (sonrakiler için).
 - **SIRADAKİ İŞ: 003 karlı Noel gecesi (iso motoru)**, hedef yayın 9–10 Aralık (Noel arama dönemi). Kullanıcı Noel'i öne aldı.
   - Yeni sahne modülü `iso/sahneler/noel.js` (+ `noel.json`): `sokak.js`'i kopyalayıp dönüştür. Kar yağışı (yağmur çizgisi yerine yavaş, sallanan piksel tanecikler; zeminde kar örtüsü, çatılarda kar), Noel ışıkları (tente/pencere kenarında yanıp sönen renkli ampuller; yumuşak, ani parlama yok), süslü ağaç (meydanda ya da vitrinde), çelenk, sıcak pencereler, şemsiyesiz/atkılı yayalar, belki kardan adam, bacadan duman.
