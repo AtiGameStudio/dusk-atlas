@@ -121,6 +121,12 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - YouTube'a yükleme: şimdilik kullanıcı Studio'dan elle (toplu + zamanlanmış). API ile otomatik yükleme ancak YouTube API denetiminden sonra; onaysız projelerin yüklediği videolar "gizli"de kilitli kalır.
 - Güvenlik notu: Claude Code'un otomatik güvenlik kontrolü bazı tarayıcı tıklamalarını engelleyebilir (örn. GitHub'da "Create repository"). O durumda kullanıcıya tek tıklama kalır.
 
+## 30 günlük plan (2026-12-04'te kullanıcıya anlatıldı; kullanıcı planı görmek istiyor, gelişmeleri düzenli bildir)
+- 4 seri: A izometrik gece dünyaları (ana), B meditasyon/beyin dalgası (neon halka, mandala), C prosedürel hipnotik döngü (dişli, kinetik kum, renk), D doğa illüstrasyonu (001 gibi). Her uzun videodan Shorts.
+- Haftada 2 uzun + 3–4 Short. Takvim: H1 001 + 002 iso sokak 1 sa (hafta sonu); H2 003 meditasyon halkaları + 004 karlı Noel iso sokağı (Aralık arama talebi); H3 005 mekanik dişliler + 006 iso tren istasyonu; H4 007 meditasyon #2 + 008 karlı göl; ~2027-01-05 değerlendirme.
+- Akış: demo → kullanıcı onayı → bulutta 1 sa → Claude kontrol + indirme → kullanıcı Studio'dan yükler/zamanlar.
+- Kullanıcı v2 sokak demosunu "çok iyi" buldu; tek istek: arka plan müziği daha duyulur olsun.
+
 ## Yol haritası
 1. [x] Kanal adı, marka, açıklama, anahtar kelimeler
 2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
