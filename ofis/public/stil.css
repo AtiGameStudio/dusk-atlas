@@ -1,0 +1,89 @@
+:root{--bg:#0d1020;--kart:#161a2e;--kart2:#1d2340;--cizgi:#262c4a;--yazi:#ecebf3;--soluk:#9298b8;--sicak:#ffb347;--yesil:#5fd08a;--kirmizi:#ff6b6b;--mavi:#6aa8ff;--mor:#b48cff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--yazi);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+.ust{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:24px;padding:12px 24px;background:#0b0e1bee;backdrop-filter:blur(6px);border-bottom:1px solid var(--cizgi);flex-wrap:wrap}
+.logo{font-weight:800;letter-spacing:.08em;text-decoration:none;font-size:18px}.logo span{color:var(--sicak)}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:8px 14px;border-radius:9px;color:var(--soluk);font-weight:600;font-size:15px}
+nav a:hover{color:var(--yazi);background:var(--kart)}
+nav a.secili{color:#1a1300;background:var(--sicak)}
+main{max-width:1100px;margin:0 auto;padding:24px}
+h1{font-size:26px;margin:0 0 6px}
+.alt{color:var(--soluk);margin:0 0 22px}
+.kart{background:var(--kart);border-radius:16px;padding:20px}
+.izgara{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.izgara3{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.baslik{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--soluk);margin:0 0 12px;font-weight:700}
+.soluk{color:var(--soluk)}
+.kucuk{font-size:14px}
+
+/* Ofis sahnesi */
+.sahne-kutu{position:relative;border-radius:18px;overflow:hidden;background:#0a0c18;margin-bottom:18px;box-shadow:0 20px 60px #0007}
+#ofis{display:block;width:100%;height:auto;image-rendering:pixelated;cursor:pointer}
+.balon{position:absolute;transform:translate(-50%,-100%);background:#fff;color:#111;border-radius:10px;padding:8px 12px;font-size:14px;max-width:260px;box-shadow:0 6px 20px #0008;pointer-events:none}
+.balon b{display:block}
+.balon:after{content:"";position:absolute;left:50%;bottom:-6px;margin-left:-6px;border:6px solid transparent;border-bottom:0;border-top-color:#fff}
+.ipucu{position:absolute;left:14px;bottom:10px;font-size:13px;color:#ffffffaa;background:#0008;padding:4px 10px;border-radius:8px}
+
+/* Büyük kutular */
+.senden{border:2px solid var(--yesil)}
+.senden.var{border-color:var(--sicak)}
+.tamam{font-size:20px;font-weight:700;color:var(--yesil)}
+.gorev{background:var(--kart2);border-radius:12px;padding:14px;margin-top:10px}
+.gorev b{display:block;font-size:17px}
+.gorev .ne-zaman{color:var(--sicak);font-size:14px;font-weight:600}
+.simdi li{margin:6px 0}
+ul.temiz{list-style:none;padding:0;margin:0}
+.cubuk{height:12px;background:#0a0c18;border-radius:8px;overflow:hidden;margin:6px 0 4px}
+.cubuk i{display:block;height:100%;background:linear-gradient(90deg,var(--sicak),#ffd98f);border-radius:8px}
+.sayi{font-size:30px;font-weight:800}
+.satir{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+
+/* Çalışan listesi */
+.ekip{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}
+.uye{display:flex;gap:12px;align-items:center;background:var(--kart2);border-radius:12px;padding:12px}
+.uye canvas{width:36px;height:48px;image-rendering:pixelated;flex:none}
+.uye b{display:block}
+.isik{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+
+/* Deneyler */
+.deney{display:block;text-decoration:none;background:var(--kart);border-radius:16px;padding:18px;border:1px solid transparent;transition:.15s}
+.deney:hover{border-color:var(--sicak);transform:translateY(-2px)}
+.deney h3{margin:8px 0 4px;font-size:18px}
+.etiket{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:20px;letter-spacing:.03em}
+.d-calisiyor{background:#123222;color:var(--yesil)}
+.d-hazirlaniyor{background:#3a2a0c;color:var(--sicak)}
+.d-sirada{background:#1b2547;color:var(--mavi)}
+.d-beklemede{background:#26263a;color:var(--soluk)}
+.d-durdu{background:#3a1616;color:var(--kirmizi)}
+.grup-baslik{margin:28px 0 12px;font-size:15px;color:var(--soluk);font-weight:700}
+.adim{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--cizgi)}
+.adim:last-child{border:0}
+.kutucuk{width:22px;height:22px;border-radius:6px;border:2px solid var(--cizgi);display:grid;place-items:center;flex:none;font-size:14px}
+.kutucuk.ok{background:var(--yesil);border-color:var(--yesil);color:#06200f;font-weight:900}
+.bilgi{display:grid;grid-template-columns:140px 1fr;gap:8px 16px;font-size:15px}
+.bilgi dt{color:var(--soluk)}.bilgi dd{margin:0}
+.geri{display:inline-block;margin-bottom:14px;color:var(--soluk);text-decoration:none}
+
+/* Videolar */
+.video{background:var(--kart);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.video .resim{aspect-ratio:16/9;background:#0a0c18 center/cover no-repeat;display:grid;place-items:center;color:var(--soluk)}
+.video .ic{padding:16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.video h3{margin:0;font-size:17px}
+.dugmeler{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.dugme{border:0;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700;cursor:pointer;background:var(--cizgi);color:var(--yazi);text-decoration:none;font-family:inherit}
+.dugme.ana{background:var(--sicak);color:#1a1300}
+.dugme:hover{filter:brightness(1.15)}
+.v-planlandi{background:#1b2547;color:var(--mavi)}
+.v-yuklendi,.v-yayinda{background:#123222;color:var(--yesil)}
+.v-yukle{background:#3a2a0c;color:var(--sicak)}
+details summary{cursor:pointer;color:var(--soluk);font-weight:700;margin:24px 0 12px}
+
+/* Takvim / Günlük */
+.gun{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--cizgi)}
+.gun .t{color:var(--sicak);font-weight:700}
+.gun.gecti{opacity:.5}
+.bildirim{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:var(--yesil);color:#06200f;padding:12px 20px;border-radius:12px;font-weight:800;opacity:0;transition:.2s;pointer-events:none}
+.bildirim.goster{opacity:1}
+@media(max-width:600px){main{padding:14px}.ust{padding:10px 14px;gap:10px}nav a{padding:6px 10px;font-size:14px}.gun{grid-template-columns:90px 1fr}.bilgi{grid-template-columns:1fr}}

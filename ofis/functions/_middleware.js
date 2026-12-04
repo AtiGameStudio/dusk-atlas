@@ -43,8 +43,19 @@ export async function onRequest({ request, env, next }) {
     return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': 'ofis=; Path=/; Max-Age=0' } });
   }
   if (url.pathname === '/api/durum') {
-    const r = await fetch(DURUM + '?t=' + Date.now(), { cf: { cacheTtl: 20 } });
-    return new Response(await r.text(), { status: r.status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+    let d;
+    try { d = await (await fetch(DURUM + '?t=' + Date.now(), { cf: { cacheTtl: 20 } })).json(); }
+    catch (e) { d = await (await env.ASSETS.fetch(new Request(url.origin + '/durum-yerel.json'))).json(); } // yalnız yerel test
+    d._tamamlar = env.KAYIT ? JSON.parse((await env.KAYIT.get('tamamlar')) || '{}') : {};
+    return new Response(JSON.stringify(d), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+  }
+  if (url.pathname === '/api/tamam' && request.method === 'POST') {
+    if (!env.KAYIT) return new Response('kayit yok', { status: 501 });
+    const { id, ne, cevap } = await request.json();
+    const t = JSON.parse((await env.KAYIT.get('tamamlar')) || '{}');
+    t[String(id).slice(0, 80)] = { zaman: new Date().toISOString(), ne: String(ne || '').slice(0, 200), cevap: cevap ? String(cevap).slice(0, 200) : null };
+    await env.KAYIT.put('tamamlar', JSON.stringify(t));
+    return new Response('ok');
   }
   if (url.pathname === '/api/txt') {
     const u = url.searchParams.get('u') || '';
