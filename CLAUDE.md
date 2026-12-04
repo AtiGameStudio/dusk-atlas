@@ -143,6 +143,13 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Tek "Dusk Atlas" evreni, tek kod: (1) "Ninni" mobil uygulaması; (2) ascdijital.com'da web Desk + ortak şehir; (3) aynı kod Microsoft Store'a; (4) Steam sonra, para gelince.
   - İsim videoları ayrı kanalda, çocuklara yönelik ("made for kids"). Sınırlı sayıda (en popüler ~100 TR + EN isim). Her isim farklı sahne ve melodi üretsin (seri üretim cezası riski).
   - İsim söyleyen ses (TTS fısıltı) kalitesi önce test edilecek.
+- **Kullanıcı (2026-12-04, 2):**
+  - Kabul edilenler: Microsoft Store, Boğaz piksel yavaş TV, ortak şehrin mobil oyunu, ninnide Gemini API ile fısıltı sesi.
+  - ascdijital.com içeriği değişebilir; **alt alan adlarına dokunma**. Cloudflare hesabı açık, ascdijital zaten bağlı.
+  - Noel acil değil.
+  - Ek kanallar (video için kullanılabilir): @aseckostudio, @Kozmikbakis, @ElMisterioCientifico.
+  - **Ana istek:** her şeyi Claude API ya da tarayıcıyla yapsın; kullanıcı ~%1 dokunsun (sadece onay ya da Claude'un hiçbir yolla yapamadığı şeyler).
+  - Sadece kullanıcının görebildiği **komuta merkezi / "ofis"**: kim ne yapıyor, ne ne durumda, sırada ne var, kullanıcının yapması gereken var mı. Canlı olarak takip edilebilmeli.
 - Uyku dışı aday: gerçek veriyle piksel "yavaş TV" (ör. İstanbul Boğazı gemi trafiği; AIS verisi, aisstream.io). Hem kanala video hem siteye canlı.
 
 ## Yol haritası
