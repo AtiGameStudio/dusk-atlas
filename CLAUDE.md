@@ -184,7 +184,16 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
     - Bundan sonra deploy'da bunu kullan.
   - KV `para-ofisi-kayit` (id 4af95b043f764e7f8fe8b7e7fb68c81c), Pages'e `KAYIT` olarak bağlı. Anahtar `tamamlar` = kullanıcının "Yaptım" ve "cevap" kayıtları. **Her sohbette oku.**
   - `git credential` ile GitHub token almak güvenlik kontrolünce ENGELLENDİ; deneme.
-- Sıra (Claude kararı): 1) web oyunu #1 Gece Şehri; 2) 003 Noel (9 Ara 21:00 yayın); 3) bilim bölüm 1 (ES+TR); 4) fizik Shorts; sonra Boğaz, Telegram, mobil, MS Store, stok.
+- **Kullanıcı kararı (2026-12-04):**
+  - Zamanlı bulut Müdür ve ofise "iş ver" kutusu İSTEMİYOR. İşleri sohbetten yazar.
+  - Web oyununa henüz başlama; kullanıcı yeni sohbette ne yapılacağını söyleyecek.
+- **Yeni sohbet başlangıcı:**
+  1. Bu dosyayı oku.
+  2. KV `tamamlar` kaydını oku (kullanıcının "Yaptım" ve cevapları): `curl -H "Authorization: Bearer $(cat imza/cloudflare/token_ofis.txt)" https://api.cloudflare.com/client/v4/accounts/a5d202dfc145ffdd3a0aa67cb45135d4/storage/kv/namespaces/4af95b043f764e7f8fe8b7e7fb68c81c/values/tamamlar`
+  3. Kullanıcının isteğini yap.
+  4. İş bitince `ofis/durum.json`'u güncelle ve push et: ozet, senden, deneyler.adimlar, videolar, takvim, gunluk. Sadece html/js değişince ofisi yeniden deploy et.
+- **12 deney ve durumları** `ofis/durum.json` → `deneyler`. Kullanıcı ikisini onayladı: web oyunları, bilim kanalları (ES @ElMisterioCientifico + TR @Kozmikbakis). @aseckostudio'ya dokunma.
+- Önerilen sıra (Claude): 1) web oyunu #1 Gece Şehri; 2) 003 Noel (9 Ara 21:00 yayın); 3) bilim bölüm 1 (ES+TR); 4) fizik Shorts; sonra Boğaz, Telegram, mobil, MS Store, stok.
 - **001 Quiet Lake** (numpy motoru, göl): **YAYINDA (2026-12-04).** TR başlık: "Alacakaranlıkta Sessiz Göl | Cırcır Böcekleri ve Su Sesi | 1 Saat Uyku ve Rahatlama".
 - **002 Rainy Night Café Corner** (iso motoru, yağmurlu sokak, 1 sa) **HAZIR**, İndirilenler'de: `DuskAtlas_hazir_002_rainy_street.mp4` (1,9 GB) + `.jpg` (YENİ piksel kapak; "hazir" release'indeki jpg ESKİ kapak, kullanma) + `.txt`.
   - **YÜKLENDİ, 6 Aralık Pazar 21:00 TR'ye programlandı (2026-12-04), Studio'da "Planlandı" doğrulandı.** Yerel mp4 kullanıcı tarafından silindi; kopya "hazir" release'inde. Yayından sonra kullanıcıya hatırlat: Altyazılar → Türkçe başlık/açıklama (txt'de).
