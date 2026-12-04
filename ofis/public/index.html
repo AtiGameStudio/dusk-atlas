@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Para Ofisi</title>
+<style>
+:root{--bg:#0e1220;--kart:#161b2e;--kart2:#1c2340;--cizgi:#2a3150;--yazi:#e8e6f0;--soluk:#9aa0bd;--sicak:#ffb347;--yesil:#5fd08a;--kirmizi:#ff6b6b;--mavi:#6aa8ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--yazi);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:var(--mavi)}
+.sar{max-width:1180px;margin:0 auto;padding:18px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+h1{margin:0;font-size:22px;letter-spacing:.06em}h1 span{color:var(--sicak)}
+.ust-bilgi{color:var(--soluk);font-size:13px}
+.ust-bilgi a{color:var(--soluk)}
+#sahne{width:100%;height:auto;display:block;image-rendering:pixelated;border-radius:12px;margin:14px 0;background:#0a0d18}
+.not{background:var(--kart);border-left:4px solid var(--sicak);padding:12px 16px;border-radius:10px;margin-bottom:16px}
+.not b{color:var(--sicak)}
+.izgara{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(340px,1fr))}
+section{background:var(--kart);border-radius:14px;padding:16px}
+section h2{margin:0 0 12px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--soluk)}
+.tam{grid-column:1/-1}
+.isim{background:var(--kart2);border-radius:10px;padding:12px;margin-bottom:10px}
+.isim b{display:block}.isim small{color:var(--sicak)}
+.isim p{margin:6px 0 0;color:var(--soluk);font-size:14px}
+.bos{color:var(--yesil);font-weight:600}
+.cubuk{height:10px;background:#0a0d18;border-radius:6px;overflow:hidden;margin:6px 0 2px}
+.cubuk i{display:block;height:100%;background:linear-gradient(90deg,var(--sicak),#ffd27f)}
+.satir{display:flex;justify-content:space-between;gap:10px;font-size:14px}
+.soluk{color:var(--soluk)}
+.videolar{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(270px,1fr))}
+.video{background:var(--kart2);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.video .resim{aspect-ratio:16/9;background:#0a0d18 center/cover no-repeat;display:grid;place-items:center;color:var(--soluk);font-size:13px}
+.video .ic{padding:12px;display:flex;flex-direction:column;gap:8px;flex:1}
+.video h3{margin:0;font-size:15px}
+.etiket{display:inline-block;font-size:12px;padding:2px 8px;border-radius:20px;background:#0a0d18;color:var(--soluk);margin-right:4px}
+.etiket.yukle{background:#3a2a0c;color:var(--sicak)}.etiket.planlandi{background:#13284a;color:var(--mavi)}.etiket.yayinda{background:#123222;color:var(--yesil)}
+.dugmeler{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.dugme{border:0;border-radius:8px;padding:8px 10px;font-size:13px;font-weight:600;cursor:pointer;background:#2a3150;color:var(--yazi);text-decoration:none}
+.dugme.ana{background:var(--sicak);color:#1a1300}
+.dugme:hover{filter:brightness(1.15)}
+.zaman{font-size:14px}.zaman b{color:var(--sicak)}
+.calisanlar{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.calisan{display:flex;gap:10px;background:var(--kart2);border-radius:10px;padding:10px;align-items:flex-start}
+.calisan canvas{width:40px;height:40px;image-rendering:pixelated;flex:none}
+.calisan b{font-size:14px}.calisan .rol{color:var(--soluk);font-size:12px}
+.calisan .is{font-size:13px;margin-top:4px}
+.isik{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+ul.liste{list-style:none;margin:0;padding:0}
+ul.liste li{padding:8px 0;border-bottom:1px solid var(--cizgi);font-size:14px;display:flex;justify-content:space-between;gap:10px}
+ul.liste li:last-child{border:0}
+.kopyalandi{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--yesil);color:#06200f;padding:10px 18px;border-radius:10px;font-weight:700;opacity:0;transition:.2s;pointer-events:none}
+.kopyalandi.goster{opacity:1}
+</style>
+</head>
+<body>
+<div class="sar">
+  <header>
+    <h1>PARA <span>OFİSİ</span></h1>
+    <div class="ust-bilgi"><span id="yenileme">yükleniyor…</span> · <a href="/cikis">çıkış</a></div>
+  </header>
+  <canvas id="sahne" width="320" height="90"></canvas>
+  <div class="not" id="mudur"></div>
+
+  <div class="izgara">
+    <section id="senin"><h2>Senin işin</h2><div id="senin-ic"></div></section>
+    <section><h2>Hedef</h2><div id="hedef"></div></section>
+
+    <section class="tam"><h2>Yüklenecek videolar</h2><div class="videolar" id="videolar"></div></section>
+
+    <section class="tam"><h2>Çalışanlar · canlı</h2><div class="calisanlar" id="calisanlar"></div></section>
+
+    <section><h2>Ürünler</h2><div id="urunler"></div></section>
+    <section><h2>Sırada</h2><ul class="liste" id="sira"></ul></section>
+    <section class="tam"><h2>Günlük</h2><ul class="liste" id="gunluk"></ul></section>
+  </div>
+</div>
+<div class="kopyalandi" id="bildirim">Kopyalandı</div>
+
+<script>
+const REPO = 'AtiGameStudio/dusk-atlas';
+const TR = { timeZone: 'Europe/Istanbul' };
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let durum = null, kosular = [], surumler = {}, calisanDurum = {};
+
+function tarih(s) { return new Date(s).toLocaleString('tr-TR', { ...TR, day: 'numeric', month: 'long', weekday: 'short', hour: '2-digit', minute: '2-digit' }); }
+function once(s) {
+  const d = (Date.now() - new Date(s)) / 60000;
+  if (d < 1) return 'az önce'; if (d < 60) return Math.round(d) + ' dk önce';
+  if (d < 1440) return Math.round(d / 60) + ' sa önce'; return Math.round(d / 1440) + ' gün önce';
+}
+function kalan(s) {
+  const d = (new Date(s) - Date.now()) / 60000;
+  if (d < 0) return null; if (d < 60) return Math.round(d) + ' dk';
+  if (d < 1440) return Math.round(d / 60) + ' saat'; return Math.round(d / 1440) + ' gün';
+}
+function bildir(m) { const b = $('bildirim'); b.textContent = m; b.classList.add('goster'); setTimeout(() => b.classList.remove('goster'), 1400); }
+
+async function yukle() {
+  try {
+    const [d, r, s] = await Promise.all([
+      fetch('/api/durum').then(x => x.json()),
+      fetch(`https://api.github.com/repos/${REPO}/actions/runs?per_page=40`).then(x => x.ok ? x.json() : { workflow_runs: [] }).catch(() => ({ workflow_runs: [] })),
+      fetch(`https://api.github.com/repos/${REPO}/releases`).then(x => x.ok ? x.json() : []).catch(() => [])
+    ]);
+    durum = d; kosular = r.workflow_runs || [];
+    surumler = {}; for (const rel of s) { surumler[rel.tag_name] = {}; for (const a of rel.assets) surumler[rel.tag_name][a.name] = a; }
+    ciz();
+    $('yenileme').textContent = 'yenilendi ' + new Date().toLocaleTimeString('tr-TR', { ...TR, hour: '2-digit', minute: '2-digit' }) + ' · durum: ' + once(d.guncellendi);
+  } catch (e) { $('yenileme').textContent = 'yüklenemedi: ' + e.message; }
+}
+
+function ciz() {
+  $('mudur').innerHTML = '<b>Müdür:</b> ' + esc(durum.mudur_notu);
+  // Senin işin
+  const si = durum.senin_isin || [];
+  $('senin-ic').innerHTML = si.length ? si.map(x => `<div class="isim"><b>${esc(x.baslik)}</b><small>${esc(x.ne_zaman)}</small><p>${esc(x.nasil)}</p></div>`).join('')
+    : '<div class="bos">✓ Şu an yapman gereken bir şey yok.</div>';
+  // Hedef
+  const p = durum.para, yuzde = Math.min(100, 100 * p.bu_ay_usd / p.hedef_usd);
+  let h = `<div class="satir"><span>Bu ay gelir</span><b>$${p.bu_ay_usd} / $${p.hedef_usd}</b></div><div class="cubuk"><i style="width:${yuzde}%"></i></div><div class="soluk" style="font-size:13px">${esc(p.not)}</div>`;
+  for (const k of durum.kanallar.filter(k => k.durum === 'aktif')) {
+    h += `<div style="margin-top:14px"><b>${esc(k.ad)}</b> <span class="soluk">${esc(k.handle)}</span></div>
+      <div class="satir"><span>Abone</span><span>${k.abone ?? '?'} / 1000</span></div><div class="cubuk"><i style="width:${Math.min(100, (k.abone || 0) / 10)}%"></i></div>
+      <div class="satir"><span>İzlenme saati (12 ay)</span><span>${k.saat ?? '?'} / 4000</span></div><div class="cubuk"><i style="width:${Math.min(100, (k.saat || 0) / 40)}%"></i></div>`;
+  }
+  const diger = durum.kanallar.filter(k => k.durum !== 'aktif');
+  if (diger.length) h += `<div class="soluk" style="font-size:13px;margin-top:12px">Diğer kanallar: ${diger.map(k => esc(k.ad) + ' (' + esc(k.durum) + ')').join(', ')}</div>`;
+  $('hedef').innerHTML = h;
+  videolariCiz(); calisanlariCiz();
+  // Ürünler
+  $('urunler').innerHTML = durum.urunler.map(u => `<div style="margin-bottom:12px"><div class="satir"><b>${esc(u.ad)}</b><span class="soluk">${esc(u.durum)}</span></div>
+    <div class="cubuk"><i style="width:${u.ilerleme}%"></i></div><div class="soluk" style="font-size:13px">Sonraki: ${esc(u.sonraki)}</div></div>`).join('');
+  $('sira').innerHTML = durum.sira.map(s => `<li><span>${esc(s.ne)} <span class="soluk">· ${esc(s.kim)}</span></span><span class="soluk">${esc(s.tarih)}</span></li>`).join('');
+  $('gunluk').innerHTML = durum.gunluk.map(g => `<li><span><b>${esc(g.kim)}:</b> ${esc(g.ne)}</span><span class="soluk">${once(g.zaman)}</span></li>`).join('');
+}
+
+const yuklendi = JSON.parse(localStorage.getItem('yuklendi') || '{}');
+function videolariCiz() {
+  const sirali = [...durum.yuklenecekler].sort((a, b) => (a.durum === 'yayinda') - (b.durum === 'yayinda') || new Date(a.yayin) - new Date(b.yayin));
+  $('videolar').innerHTML = sirali.map(v => {
+    const rel = surumler[v.release] || {};
+    const mp4 = rel[v.mp4], jpg = v.jpg && rel[v.jpg], txt = rel[v.txt];
+    let st = v.durum; if (st === 'yukle' && yuklendi[v.kod]) st = 'yuklendi';
+    const etiketYazi = { yukle: 'YÜKLE', yuklendi: 'yüklendi ✓', planlandi: 'planlandı', yayinda: 'yayında' }[st] || st;
+    const k = kalan(v.yayin);
+    const zaman = v.durum === 'yayinda' ? `Yayına girdi: ${tarih(v.yayin)}` : `Yayın: <b>${tarih(v.yayin)}</b>${k ? ' <span class="soluk">(' + k + ' sonra)</span>' : ''}`;
+    const boyut = mp4 ? ' (' + (mp4.size / 1048576 > 1024 ? (mp4.size / 1073741824).toFixed(1) + ' GB' : Math.round(mp4.size / 1048576) + ' MB') + ')' : '';
+    return `<div class="video">
+      <div class="resim" ${jpg ? `style="background-image:url('${jpg.browser_download_url}')"` : ''}>${jpg ? '' : esc(v.tur)}</div>
+      <div class="ic">
+        <div><span class="etiket ${st === 'yuklendi' ? 'yayinda' : st}">${etiketYazi}</span><span class="etiket">${esc(v.kanal)}</span><span class="etiket">${esc(v.tur)}</span></div>
+        <h3 data-baslik="${v.kod}">${esc(v.kod)}</h3>
+        <div class="zaman">${zaman}</div>
+        ${v.not ? `<div class="soluk" style="font-size:13px">${esc(v.not)}</div>` : ''}
+        <div class="dugmeler">
+          ${mp4 ? `<a class="dugme ana" href="${mp4.browser_download_url}">Videoyu indir${boyut}</a>` : '<span class="soluk">video henüz yok</span>'}
+          ${jpg ? `<a class="dugme" href="${jpg.browser_download_url}">Kapak</a>` : ''}
+          ${txt ? ['Başlık', 'Açıklama', 'Etiketler', 'TR başlık', 'TR açıklama'].map(t => `<button class="dugme" data-kopya="${v.kod}" data-alan="${t}">${t}</button>`).join('') : ''}
+          ${v.durum === 'yukle' ? `<button class="dugme" data-isaret="${v.kod}">${yuklendi[v.kod] ? 'Geri al' : 'Yükledim'}</button>` : ''}
+        </div>
+      </div></div>`;
+  }).join('');
+  for (const v of durum.yuklenecekler) metinGetir(v).then(m => { const e = document.querySelector(`[data-baslik="${v.kod}"]`); if (e && m.Başlık) e.textContent = v.kod + ' · ' + m.Başlık; });
+}
+
+const metinler = {};
+async function metinGetir(v) {
+  if (metinler[v.kod]) return metinler[v.kod];
+  const a = (surumler[v.release] || {})[v.txt]; if (!a) return {};
+  const t = await fetch('/api/txt?u=' + encodeURIComponent(a.browser_download_url)).then(x => x.text());
+  const m = {};
+  if (t.includes('=== ')) {
+    const p = t.split(/^=== (.+?) ===\s*$/m);
+    for (let i = 1; i < p.length; i += 2) {
+      const ad = p[i].toUpperCase(), ic = p[i + 1].trim();
+      if (ad.startsWith('TITLE')) m['Başlık'] = ic; else if (ad.startsWith('DESCRIPTION')) m['Açıklama'] = ic;
+      else if (ad.startsWith('TAGS')) m['Etiketler'] = ic; else if (ad.startsWith('BAŞLIK')) m['TR başlık'] = ic;
+      else if (ad.startsWith('AÇIKLAMA')) m['TR açıklama'] = ic;
+    }
+  } else { const s = t.trim().split('\n'); m['Başlık'] = s[0].trim(); m['Açıklama'] = s.slice(1).join('\n').trim(); }
+  return metinler[v.kod] = m;
+}
+
+document.addEventListener('click', async e => {
+  const k = e.target.dataset.kopya, i = e.target.dataset.isaret;
+  if (k) {
+    const v = durum.yuklenecekler.find(x => x.kod === k), m = await metinGetir(v), t = m[e.target.dataset.alan];
+    if (!t) return bildir('Bu videoda o metin yok');
+    await navigator.clipboard.writeText(t); bildir(e.target.dataset.alan + ' kopyalandı');
+  }
+  if (i) { yuklendi[i] = !yuklendi[i]; localStorage.setItem('yuklendi', JSON.stringify(yuklendi)); videolariCiz(); }
+});
+
+function calisanlariCiz() {
+  calisanDurum = {};
+  $('calisanlar').innerHTML = durum.calisanlar.map(c => {
+    const son = kosular.find(r => c.akislar.some(a => r.path && r.path.endsWith(a)));
+    let renk = '#5a6080', yazi = c.not || 'Boşta.', calisiyor = false;
+    if (son) {
+      if (son.status !== 'completed') { renk = 'var(--sicak)'; calisiyor = true; yazi = `Çalışıyor: ${son.display_title} · ${once(son.run_started_at || son.created_at)} başladı`; }
+      else if (son.conclusion === 'success') { renk = 'var(--yesil)'; yazi = `Son iş tamam: ${son.display_title} · ${once(son.updated_at)}`; }
+      else { renk = 'var(--kirmizi)'; yazi = `Son iş hata verdi: ${son.display_title} · ${once(son.updated_at)} (Müdür bakacak)`; }
+    } else if (c.id === 'mudur') { renk = 'var(--yesil)'; yazi = 'Durum güncellendi ' + once(durum.guncellendi); }
+    calisanDurum[c.id] = calisiyor;
+    return `<div class="calisan"><canvas width="10" height="10" data-avatar="${c.renk}"></canvas>
+      <div><b>${esc(c.ad)}</b> <span class="rol">· ${esc(c.rol)}</span>
+      <div class="is"><span class="isik" style="background:${renk}"></span>${son ? `<a href="${son.html_url}" target="_blank" style="color:inherit">${esc(yazi)}</a>` : esc(yazi)}</div></div></div>`;
+  }).join('');
+  document.querySelectorAll('[data-avatar]').forEach(cv => avatar(cv.getContext('2d'), cv.dataset.avatar, 0, 0));
+}
+
+// 10x10 piksel karakter (baş + gövde)
+const KAFA = ['..####....', '.######...', '.#o##o#...', '.######...', '..####....'];
+function avatar(g, renk, x, y, kare = 1) {
+  const ten = '#f1c7a0', sac = '#2b2233';
+  g.fillStyle = sac; g.fillRect(x + 2, y + 0, 5, 2);
+  g.fillStyle = ten; g.fillRect(x + 2, y + 2, 5, 3);
+  g.fillStyle = '#1a1a22'; g.fillRect(x + 3, y + 3, 1, 1); g.fillRect(x + 5, y + 3, 1, 1);
+  g.fillStyle = renk; g.fillRect(x + 1, y + 5, 7, 5);
+  g.fillStyle = ten; g.fillRect(x + (kare ? 1 : 0), y + 8, 1, 1); g.fillRect(x + (kare ? 7 : 8), y + 8, 1, 1);
+}
+
+// Üst sahne: gece ofisi, masada çalışanlar, pencerede şehir
+const sahne = $('sahne'), sg = sahne.getContext('2d');
+const binalar = Array.from({ length: 22 }, (_, i) => ({ x: i * 15 + (i * 7 % 5), w: 10 + (i * 13 % 7), h: 14 + (i * 29 % 26) }));
+function sahneCiz(t) {
+  const W = 320, H = 90;
+  const gk = sg.createLinearGradient(0, 0, 0, 52); gk.addColorStop(0, '#0b1030'); gk.addColorStop(1, '#2a2350');
+  sg.fillStyle = gk; sg.fillRect(0, 0, W, H);
+  for (let i = 0; i < 40; i++) { if ((i * 7 + Math.floor(t / 900)) % 9) { sg.fillStyle = '#cfd6ff'; sg.fillRect((i * 37) % W, (i * 11) % 30, 1, 1); } }
+  sg.fillStyle = '#f6e7b0'; sg.fillRect(270, 8, 7, 7); sg.fillStyle = '#2a2350'; sg.fillRect(273, 7, 5, 6);
+  for (const b of binalar) {
+    sg.fillStyle = '#151a34'; sg.fillRect(b.x, 52 - b.h, b.w, b.h);
+    for (let yy = 52 - b.h + 3; yy < 50; yy += 4) for (let xx = b.x + 2; xx < b.x + b.w - 2; xx += 3)
+      if (((xx * 7 + yy * 13 + Math.floor(t / 4000)) % 5) === 0) { sg.fillStyle = '#ffcf6e'; sg.fillRect(xx, yy, 1, 2); }
+  }
+  // pencere çerçevesi + oda
+  sg.fillStyle = '#1b1728'; for (let x = 0; x < W; x += 64) sg.fillRect(x, 0, 3, 52);
+  sg.fillStyle = '#231d33'; sg.fillRect(0, 52, W, 38);
+  sg.fillStyle = '#2e2642'; sg.fillRect(0, 52, W, 2);
+  const cs = (durum && durum.calisanlar) || [];
+  const ara = W / Math.max(cs.length, 1);
+  cs.forEach((c, i) => {
+    const x = Math.round(i * ara + ara / 2 - 12), calis = calisanDurum[c.id];
+    const bob = calis ? Math.floor(t / 180) % 2 : 0;
+    avatar(sg, c.renk, x + 2, 60 + bob, (Math.floor(t / 160) % 2) || !calis);
+    sg.fillStyle = '#4a3a2a'; sg.fillRect(x - 4, 70, 30, 3); sg.fillRect(x - 2, 73, 2, 12); sg.fillRect(x + 22, 73, 2, 12);
+    sg.fillStyle = '#10131f'; sg.fillRect(x + 12, 60, 11, 9); sg.fillRect(x + 16, 69, 3, 1);
+    const ekran = calis ? (Math.floor(t / 300) % 2 ? '#ffb347' : '#ffd27f') : '#33406a';
+    sg.fillStyle = ekran; sg.fillRect(x + 13, 61, 9, 7);
+    if (calis) { sg.fillStyle = 'rgba(255,179,71,.12)'; sg.fillRect(x + 6, 56, 22, 18); }
+  });
+  requestAnimationFrame(sahneCiz);
+}
+requestAnimationFrame(sahneCiz);
+yukle(); setInterval(yukle, 5 * 60 * 1000);
+</script>
+</body>
+</html>
