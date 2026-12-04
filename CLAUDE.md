@@ -136,7 +136,11 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Yerel kare: `node iso/kaydet.js sokak --kare 8 --cikti <scratchpad>` (~1,5 sn/kare, iş PC'sinde hafif). GoJump'taki puppeteer-core'u kullanır.
   - Bulut: `.github/workflows/iso.yml` (iso/** push) → "demo" release'ine `iso_sokak.mp4` + 4 kare PNG.
   - ses.py 60 sn için ~2 dk sürüyor (olay başına filtre); 1 saatlik için akışlı/hızlı yazılmalı.
-  - Sıradaki: demo videoyu kontrol et, kullanıcıya göster; beğenilirse 1 saatlik hâl (ışıklar zamanla söner, yağmur şiddeti değişir).
+  - v1 eleştirisi (kullanıcı): karanlık, etraf boş (havada maket), araba kara deliğe girer gibi kayboluyor, kamera statik, her şey hareketsiz, sadece ambiyans var.
+  - **v2 (2026-12-04 ~09:07, İndirilenler: DuskAtlas_demo_iso_sokak_v2.mp4):** tam ekran şehir (`bina()` pencere ızgaralı komşu binalar), durak, ağaç, 5 lamba; `cfg.kamera` anahtar kareli sinematik kamera (son=ilk, döngü); `cfg.araba` [başlangıç, şerit, renk], `cfg.yaya` [başlangıç, z, yön, hız, sıra]; kedi, TV, pencerede gölge. Ses: `cfg.muzik` (FM e-piyano + pad + bas + yankı, Fmaj7-Em7-Dm7-Cmaj7, 64 bpm) + `cfg.binaural` [160, 6, .02]. ses.py artık 60 sn için ~10 sn.
+  - Dosya büyük (1 dk 204 MB, crf 18): 1 saatlikte crf/maxrate ayarlanmalı.
+  - Kullanıcı istiyor: sadece ambiyans kanalı olmasın; melodi, meditasyon müziği, beyin dalgası katmanları.
+  - Sıradaki: kullanıcı v2'yi izler → geri bildirim → 1 saatlik hâl (ışıklar zamanla söner, yağmur değişir, olaylar dağıtılır) ya da düzeltme.
 - v2 demo İndirilenler'de; kullanıcı izleyecek.
 - **ÖNCELİK: ilk video yayınlanacak, ikinci videoya/iso motoruna ONDAN SONRA geçilecek.** Kullanıcı (2026-12-03): "önce ilk videoyu bi yayınlayalım, 2. videoya ondan sonra geçeriz." İzinsiz yeni işe başlama.
 - **001 RENDER BİTTİ (2026-12-03 ~18:00):** "hazir" release'inde 001_quiet_lake.mp4 (863 MB) + .jpg + .txt. Küçük resim kontrol edildi, yayınlanabilir (zayıf yan: kulübe ışığı çok küçük, ay soluk; sonraki videolarda sıcak ışık daha büyük/parlak). İş PC'sinde İndirilenler'e indirme başlatıldı; yarım kalırsa ev PC'sinde Videolari-Indir.bat. SIRADAKİ: kullanıcı Studio'dan yükler.
