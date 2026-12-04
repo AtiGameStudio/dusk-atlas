@@ -128,6 +128,13 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - Kullanıcı (2026-12-04): Noel videosu 002'den hemen sonra (öne alındı). Meditasyon serisi illa neon halka değil: yaratıcı, yapılmamış, izlemesi keyifli olsun. Kullanıcı sadece yükler; **ne zaman paylaşacağını Claude söyler** (yayın tarihi/saatini her video için açıkça ver).
 - Kullanıcı v2 sokak demosunu "çok iyi" buldu; tek istek: arka plan müziği daha duyulur olsun.
 
+## Yeni gelir fikirleri (2026-12-04, Claude kararı; SaaS/B2B yok)
+- **1 (ana): "Dusk Atlas Desk" Steam uygulaması.** Iso gece şehri masaüstünde canlı. Her odak saati şehre yeni bir bina/ışık ekler (Forest uygulamasının mekaniği, ama gece şehri). Sahne kullanıcının şehrindeki gerçek hava ve saate göre değişir: dışarıda yağmur varsa sahnede de yağar. Ekranın altında küçük mod (Bongo Cat tarzı). Ücretli ($4,99) + sahne paketleri. YouTube videoları reklam görevi görür, açıklamaya Steam linki eklenir. Emsal: Spirit City Lofi Sessions, tahmini ~$2,5M; Bongo Cat ücretsiz olduğu için zarar etti, bu yüzden ücretli. Kullanıcının işi: Steamworks hesabı, $100, vergi ve kimlik. Steam sayfası erkenden "yakında" olarak açılır, istek listesi toplanır.
+- **2 (test): "İsminin ninnisi": kişiye özel piksel gece sahnesi (Etsy dijital hediye; bebek/çocuk, sevgili).** İsim, `ses.py` müziğinin tohumu olur, yani her isimden farklı bir melodi çıkar. Pencerede/tabelada isim yazar, evcil hayvan ve mevsim seçilir. Çıktı: animasyon + canlı duvar kâğıdı + 1 saatlik ninni. Form doldurulur, GitHub Actions render eder.
+- **3 (büyüme): etkileşimli 7/24 canlı yayın, "izleyicilerin yaşadığı şehir".** Her üyenin adıyla bir pencere yanar ve şehir üye sayısıyla büyür. Sohbetten hava değiştirilebilir. YPP'den sonra Super Chat. Sunucu gerekir.
+- Ek kazanç (aynı render'dan): Spotify/DistroKid albüm (melodili olsun, "gürültü" sayılırsa ödeme 1/5'e düşer); Adobe Stock döngüleri (TR için Payoneer gerekli).
+- Sıra: 003 Noel'den sonra Desk prototipi.
+
 ## Yol haritası
 1. [x] Kanal adı, marka, açıklama, anahtar kelimeler
 2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
