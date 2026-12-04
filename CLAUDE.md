@@ -123,7 +123,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 
 ## 30 günlük plan (2026-12-04'te kullanıcıya anlatıldı; kullanıcı planı görmek istiyor, gelişmeleri düzenli bildir)
 - 4 seri: A izometrik gece dünyaları (ana), B meditasyon/beyin dalgası (neon halka, mandala), C prosedürel hipnotik döngü (dişli, kinetik kum, renk), D doğa illüstrasyonu (001 gibi). Her uzun videodan Shorts.
-- Haftada 2 uzun + 3–4 Short. Takvim: H1 001 + 002 iso sokak 1 sa (hafta sonu); H2 003 meditasyon halkaları + 004 karlı Noel iso sokağı (Aralık arama talebi); H3 005 mekanik dişliler + 006 iso tren istasyonu; H4 007 meditasyon #2 + 008 karlı göl; ~2027-01-05 değerlendirme.
+- Haftada 2 uzun + 3–4 Short. Takvim (güncel): H1 001 + 002 iso sokak (6 Ara); H2 003 karlı Noel iso (9–10 Ara, öne alındı) + 004 meditasyon #1 (yaratıcı, neon halka şart değil); H3 005 mekanik dişliler + 006 iso tren istasyonu; H4 007 meditasyon #2 + 008 karlı göl; ~2027-01-05 değerlendirme.
 - Akış: demo → kullanıcı onayı → bulutta 1 sa → Claude kontrol + indirme → kullanıcı Studio'dan yükler/zamanlar.
 - Kullanıcı (2026-12-04): Noel videosu 002'den hemen sonra (öne alındı). Meditasyon serisi illa neon halka değil: yaratıcı, yapılmamış, izlemesi keyifli olsun. Kullanıcı sadece yükler; **ne zaman paylaşacağını Claude söyler** (yayın tarihi/saatini her video için açıkça ver).
 - Kullanıcı v2 sokak demosunu "çok iyi" buldu; tek istek: arka plan müziği daha duyulur olsun.
@@ -133,50 +133,48 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 2. [x] Repo + senkron (`GitHub-Gonder.bat` / `GitHub-Al.bat`)
 3. [x] Video motoru + demo (v2: dağ, bulut, sis, kulübe, bloom).
 4. [x] Uzun video altyapısı (paralel parça render) + küçük resim (thumbnail) üretici + başlık/açıklama üretici
-5. [~] İlk 1 saatlik video (001_quiet_lake) hazır → kullanıcı yükleyecek
+5. [x] 001 (göl) ve 002 (iso yağmurlu kafe) hazır; kullanıcı yüklüyor (002: 6 Ara 21:00)
 6. [ ] 30 günlük test: 10 adet 1 saatlik video (farklı sahneler) + 10 Short
 7. [ ] 30. gün değerlendirmesi: gösterim, tıklama oranı (>%4 iyi), izlenme süresi → büyüt / değiştir / bırak
 
-## Şu an neredeyiz (2026-12-03, iş PC'si, ~17:30)
-- **2026-12-04:** 001 Studio'ya yükleniyor (kullanıcı, iş PC'si). Paralelde iso demosu YAZILDI:
-  - `iso/index.html` (yükleyici, `?s=sokak&t=12` önizleme), `iso/sahneler/sokak.js` (sahne, 640×360), `sokak.json` (süre, araba/damla/yudum zamanları; ses ile senkron), `iso/ses.py` (yağmur, tente, uğultu, damla, araba), `iso/kaydet.js` (kare PNG ya da mp4, neighbor 3x büyütme).
-  - Yerel kare: `node iso/kaydet.js sokak --kare 8 --cikti <scratchpad>` (~1,5 sn/kare, iş PC'sinde hafif). GoJump'taki puppeteer-core'u kullanır.
-  - Bulut: `.github/workflows/iso.yml` (iso/** push) → "demo" release'ine `iso_sokak.mp4` + 4 kare PNG.
-  - ses.py 60 sn için ~2 dk sürüyor (olay başına filtre); 1 saatlik için akışlı/hızlı yazılmalı.
-  - v1 eleştirisi (kullanıcı): karanlık, etraf boş (havada maket), araba kara deliğe girer gibi kayboluyor, kamera statik, her şey hareketsiz, sadece ambiyans var.
-  - **v2 (2026-12-04 ~09:07, İndirilenler: DuskAtlas_demo_iso_sokak_v2.mp4):** tam ekran şehir (`bina()` pencere ızgaralı komşu binalar), durak, ağaç, 5 lamba; `cfg.kamera` anahtar kareli sinematik kamera (son=ilk, döngü); `cfg.araba` [başlangıç, şerit, renk], `cfg.yaya` [başlangıç, z, yön, hız, sıra]; kedi, TV, pencerede gölge. Ses: `cfg.muzik` (FM e-piyano + pad + bas + yankı, Fmaj7-Em7-Dm7-Cmaj7, 64 bpm) + `cfg.binaural` [160, 6, .02]. ses.py artık 60 sn için ~10 sn.
-  - Dosya büyük (1 dk 204 MB, crf 18): 1 saatlikte crf/maxrate ayarlanmalı.
-  - Kullanıcı istiyor: sadece ambiyans kanalı olmasın; melodi, meditasyon müziği, beyin dalgası katmanları.
-  - Sıradaki: kullanıcı v2'yi izler → geri bildirim → 1 saatlik hâl (ışıklar zamanla söner, yağmur değişir, olaylar dağıtılır) ya da düzeltme.
-- v2 demo İndirilenler'de; kullanıcı izleyecek.
-- **002 HAZIR (2026-12-04 10:22):** İndirilenler'de `DuskAtlas_hazir_002_rainy_street.mp4` (1 sa, 1,9 GB, 4 Mbps) + jpg (YENİ kapak, release'deki eski kapak değil) + txt. Kontrol: 9/30/57. dk kareleri iyi; ses ortalama -25 dB (biraz kısık) → ses.py kazanç 0.55→0.85 yapıldı (sonraki videolar).
-  - Yayın: 001 hemen; **002 → 6 Aralık Pazar 21:00 TR programla**; 003 Noel → hedef 9–10 Aralık.
-  - Iso uzun hat: `iso/uret.py taban.json videolar/NNN.json --ek taslak/NNN.json` → push → `iso_uzun.yml` (20 parça ~45 dk toplam). Kapak: `--kapak` modu (thumb.kamera, yaya/araba gizli), `iso/kapak.py` piksel yazı + parıltı. Kullanıcı ilk kapağı (büyük beyaz yazı + bant + soldurma) "kötü, atmosferi yansıtmıyor" dedi.
-  - SIRADAKİ: 003 karlı Noel izometrik sahnesi (yeni sahne modülü iso/sahneler/noel.js; kar, Noel ışıkları, ağaç, sıcak pencereler; müzik: noel akorları / çan).
-- **ÖNCELİK: ilk video yayınlanacak, ikinci videoya/iso motoruna ONDAN SONRA geçilecek.** Kullanıcı (2026-12-03): "önce ilk videoyu bi yayınlayalım, 2. videoya ondan sonra geçeriz." İzinsiz yeni işe başlama.
-- **001 RENDER BİTTİ (2026-12-03 ~18:00):** "hazir" release'inde 001_quiet_lake.mp4 (863 MB) + .jpg + .txt. Küçük resim kontrol edildi, yayınlanabilir (zayıf yan: kulübe ışığı çok küçük, ay soluk; sonraki videolarda sıcak ışık daha büyük/parlak). İş PC'sinde İndirilenler'e indirme başlatıldı; yarım kalırsa ev PC'sinde Videolari-Indir.bat. SIRADAKİ: kullanıcı Studio'dan yükler.
-- (eski) Render işi: https://github.com/AtiGameStudio/dusk-atlas/actions/runs/47124055728 (17:12'de başladı; 17:30'da plan+1 iş bitti, 20 parçalık video işleri sırada bekliyordu). Bitince "hazir" release'ine mp4 + jpg + txt düşer.
-  - Uzun video Run 2 (47124759270, commit 4aca9b4) da kuyrukta; plan adımı yeni preset bulmayacağı için render etmemesi beklenir.
-  - Kuyruk uzun sürerse sebep: ücretsiz hesapta eşzamanlı 20 iş sınırı + aynı anda çalışan küçük resim işi.
-- Bitince yapılacaklar (sırayla):
-  1. "hazir" release'inde mp4 + küçük resim + txt var mı, kontrol et.
-  2. `Videolari-Indir.bat` ile İndirilenler'e indir (~1,5 GB; ev PC'sinde yapmak daha iyi).
-  3. Küçük resmi ve videonun birkaç karesini eleştirel kontrol et.
-  4. Kullanıcı Studio'dan yükler: başlık/açıklama txt'den (EN), TR çeviri YouTube çeviri özelliğiyle, özel küçük resim, uygun oynatma listesi.
-  5. Yayından sonra sıradaki: piksel izometrik yağmurlu sokak demosu (aşağıda "Video fikirleri").
-- **Durum takibi:** girişsiz GitHub API saatte 60 sorgu; sınır dolarsa (403 rate limit) API yerine web sayfasını oku: `curl -s https://github.com/AtiGameStudio/dusk-atlas/actions/runs/<id>` içinden `aria-label="queued|in progress|completed successfully|failed"` say. Actions listesi: `https://github.com/AtiGameStudio/dusk-atlas/actions`. En az 3 dakikada bir sorgula.
+## Şu an neredeyiz (2026-12-04 ~10:30, iş PC'si) — YENİ SOHBET BURADAN BAŞLAR
+- **001 Quiet Lake** (numpy motoru, göl): kullanıcı Studio'ya yükledi/yüklüyor → hemen yayınlanacak. TR başlık: "Alacakaranlıkta Sessiz Göl | Cırcır Böcekleri ve Su Sesi | 1 Saat Uyku ve Rahatlama".
+- **002 Rainy Night Café Corner** (iso motoru, yağmurlu sokak, 1 sa) **HAZIR**, İndirilenler'de: `DuskAtlas_hazir_002_rainy_street.mp4` (1,9 GB) + `.jpg` (YENİ piksel kapak; "hazir" release'indeki jpg ESKİ kapak, kullanma) + `.txt`.
+  - Kullanıcı yükleyecek → **6 Aralık Pazar 21:00 TR** programlı yayın. Yayından sonra Altyazılar → Türkçe başlık/açıklama.
+  - Kontrol edildi: kareler iyi, süre tam 1 sa. Ses ortalama -25 dB (biraz kısık); ses.py kazancı 0.85'e çıkarıldı (sonrakiler için).
+- **SIRADAKİ İŞ: 003 karlı Noel gecesi (iso motoru)**, hedef yayın 9–10 Aralık (Noel arama dönemi). Kullanıcı Noel'i öne aldı.
+  - Yeni sahne modülü `iso/sahneler/noel.js` (+ `noel.json`): `sokak.js`'i kopyalayıp dönüştür. Kar yağışı (yağmur çizgisi yerine yavaş, sallanan piksel tanecikler; zeminde kar örtüsü, çatılarda kar), Noel ışıkları (tente/pencere kenarında yanıp sönen renkli ampuller; yumuşak, ani parlama yok), süslü ağaç (meydanda ya da vitrinde), çelenk, sıcak pencereler, şemsiyesiz/atkılı yayalar, belki kardan adam, bacadan duman.
+  - Ses: rüzgâr + kar sessizliği (yağmur yok), uzak çan, `cfg.muzik` Noel havası akorlar (telifli melodi YOK, kendi melodi) + belki çelesta/çan tınısı; binaural hafif.
+  - Akış: yerel kare kontrol (`node iso/kaydet.js noel --kare ...`) → 1 dk demo (`iso.yml` workflow_dispatch input `sahne: noel` ya da varsayılanı değiştir) → kullanıcıya göster → `uret.py` ile 1 sa → push → `iso_uzun.yml`.
+  - DİKKAT: `iso_uzun.yml` video adımı `node iso/kaydet.js sokak --v ...` sabit "sokak" geçiyor; sahne modülü cfg.sahne'den yüklendiği için sorun yok ama `uret.py` çıktısında `"sahne": "noel"` olmalı (taban JSON'da `ad: noel`).
+  - `uret.py`'deki kamera planları (`planlar`) sokak sahnesine göre; Noel sahnesi farklı yerleşimse taban JSON'a `planlar` ekle. Olaylar (araba/yaya/damla) sahneye uymuyorsa noel.js içinde karşılığını yaz ya da boş bırak.
+- **Sonra:** 004 meditasyon serisinin ilki (kullanıcı: illa neon halka değil, yaratıcı/yapılmamış/izlemesi keyifli). Sonra 005 mekanik dişliler/hipnotik döngü, 006 iso tren istasyonu, 007 meditasyon #2, 008 karlı göl. Shorts: her uzun videodan 30 sn dikey kesit (henüz araç yok; 640×360'tan 202×360 orta kesit → 1080×1920 neighbor).
+- **Her video için kullanıcıya yayın tarihi/saati açıkça söyle** (kullanıcı sadece yükler). Haftada 2 uzun video, ~2–3 gün arayla, 21:00 TR.
+- **Durum takibi:** girişsiz GitHub API saatte 60 sorgu. `curl https://api.github.com/repos/AtiGameStudio/dusk-atlas/actions/workflows/iso_uzun.yml/runs?per_page=1`, işler: `.../actions/runs/<id>/jobs?per_page=30`. Sınır dolarsa web sayfasından `aria-label` oku. Bekleme için arka planda döngü (`run_in_background`), ön planda `sleep` engelli.
+- Yerel ffmpeg: `C:/Users/ASUS/AppData/Local/Programs/Python/Python314/Lib/site-packages/imageio_ffmpeg/binaries/ffmpeg-win-x86_64-v7.1.exe` (kare alma, ses seviyesi ölçme için).
 - Kullanıcı "yeni sohbet aç" önerisinden hoşlanmadı: sohbet zaten yeniyse önerme; sadece gerçekten çok uzamışsa söyle.
 
+## Iso motoru (piksel izometrik, Three.js) — nasıl çalışır
+- `iso/index.html?s=<sahne>&v=<videolar/x.json>&t=<sn>&kapak=1`: sahne modülü `iso/sahneler/<cfg.sahne>.js` `kur(cfg)` → `{canvas, ciz(t)}`. 640×360 çizilir, ffmpeg neighbor 3x → 1920×1080. Her şey t'ye bağlı (deterministik).
+- `iso/kaydet.js <sahne> [--v videolar/x.json] [--kapak] --kare 3,20 --cikti <klasör>` (PNG) ya da `--cikti x.mp4 --ses x.wav --bas --son --crf --maxrate`. Yerelde GoJump'taki puppeteer-core + Chrome; bulutta SwiftShader. Yerelde kare ~1,5 sn.
+- `sokak.js` yapısı: `bina()` (pencere ızgaralı cephe dokusu + emissiveMap), `kaldirim()`, `direk()` lamba, `agac()`, durak, `araba()`, `yaya()`, kedi, `yansima()` (ıslak zemin titrek ışık şeridi, kameraya döner), yağmur (LineSegments shader, `yog` yoğunluk), halkalar (InstancedMesh), tente damlası, rögar buharı, figür (nefes, bakış, yudum). Son işlem: bloom + dither/palet (`PIKSEL`).
+- cfg alanları: `sure, fps, kamera [[t,az,el,hx,hy,hz,zoom]...] (son=ilk → döngü), araba [[t,şerit,renk]], yaya [[t,z,yön,hız,sıra]], damla [t], yudum [t], yagmur [[t,yoğunluk]], pencere [başla,bitir] (komşu pencereler söner), ustSon, muzik {bpm,tohum,akorlar,olcek,yogunluk,pad,bas,seviye}, binaural [taşıyıcı,fark,kazanç], thumb {kamera,yagmur,lines,x,y,badge,t|plan}, yt {title,title_tr,description,description_tr,tags}`.
+- `iso/ses.py <cfg> <wav>`: 60 sn bloklar + 4 sn örtüşme (1 sa ≈ 18 dk bulutta), olaylar cfg'den (görüntüyle senkron). Müzik: FM e-piyano + pad + bas + IR yankı; melodi akor başına tohumlu (deterministik).
+- `iso/uret.py <taban.json> <videolar/NNN.json> --sure 3600 --tohum N --ek taslak/NNN.json`: olayları/kamerayı/yağmur eğrisini saate yayar; thumb.t'yi plan adından bulur.
+- `iso/kapak.py <cfg> <kare.png> <jpg> <txt>`: kare `--kapak` moduyla alınır (thumb.kamera, yaya/araba gizli); yazı 640×360'ta yumuşatmasız piksel font + 2x neighbor + sıcak parıltı, sol üst karanlık köşe, sağ alt küçük "1 HOUR". Başlık >100 karakterse hata.
+- Workflow: `iso.yml` (iso/** push, videolar/taslak hariç) → "demo" release'e `iso_<sahne>.mp4` + 4 kare. `iso_uzun.yml` (YENİ `iso/videolar/*.json` push) → 20 paralel parça (crf 22, maxrate 4M; 1 sa ≈ 1,9 GB, 2 GB sınırına yakın) + extras (kapak, txt, ses) → merge → "hazir" release. Toplam ~45–60 dk.
+- Kapak kuralı (iso): videonun atmosferini yansıt; büyük beyaz yazı/koyu bant/soldurma YOK (kullanıcı "kötü" dedi). Yakın, sıcak-soğuk kontrastlı kadraj, figür görünür.
+
 ## Video fikirleri (sıra = öncelik)
-1. **001 Quiet Lake**: göl + kulübe, alacakaranlık → gece, uyku. RENDER EDİLİYOR (numpy motoru, stil a).
-2. **Yağmurlu gece sokak köşesi, piksel izometrik** (stil c, yeni Three.js motoru `iso/`): dükkân ışığı, neon tabela, ıslak zemin yansıması, yağmur, bankta oturan küçük figür, ara sıra geçen araba/otobüs farı. Ses: yağmur + uzak şehir uğultusu + ara sıra damla. Amaç: "lofi rain" uyku/odak. Önce 1 dk demo, beğenilirse 1 saat.
+1. **001 Quiet Lake**: göl + kulübe, alacakaranlık → gece, uyku. HAZIR (numpy motoru, stil a).
+2. **[HAZIR = 002] Yağmurlu gece sokak köşesi, piksel izometrik** (stil c, yeni Three.js motoru `iso/`): dükkân ışığı, neon tabela, ıslak zemin yansıması, yağmur, bankta oturan küçük figür, ara sıra geçen araba/otobüs farı. Ses: yağmur + uzak şehir uğultusu + ara sıra damla. Amaç: "lofi rain" uyku/odak. Önce 1 dk demo, beğenilirse 1 saat.
 3. Yağmurlu kulübe penceresi (içeriden cama yağmur, sıcak lamba).
 4. Gece treni penceresi (akan şehir ışıkları, ray sesi). İzometrik versiyonu da olabilir: küçük istasyon maketi.
 5. Yağmurda araba ön camı (silecek, far yansımaları).
 6. Karlı göl / kış varyasyonu (001'in kış hali, farklı ses: kar, ateş çıtırtısı).
 7. İzometrik mini dünyalar serisi: kiraz çiçekli balkon + akşam lambası; deniz feneri; dağ kulübesi; gece kütüphanesi. Her biri ayrı video, stil c.
 8. Diğer stil denemeleri: PS1/düşük poligon (b), yağlı boya (d), piksel sanat (e). Her videoda tek stil.
-9. **Meditasyon / beyin dalgası serisi (kullanıcı istedi, 2026-12-04):** kanalın eski 45 dk delta videosu gibi: ambiyans değil, meditasyon odaklı ses (delta/teta/alfa, binaural ya da isokronik) + sürekli dönen/nefes alan hipnotik geometri (daire, halka, mandala; yavaş, ani olay yok). Başlıkta sağlık iddiası yok. Claude eski videoyu henüz izlemedi; gerekirse kullanıcıdan link/kare iste.
+9. **Meditasyon / beyin dalgası serisi (kullanıcı istedi, 2026-12-04):** kanalın eski 45 dk delta videosu gibi: ambiyans değil, meditasyon odaklı ses (delta/teta/alfa, binaural ya da isokronik) + sürekli dönen/nefes alan hipnotik geometri (daire, halka, mandala; yavaş, ani olay yok). Başlıkta sağlık iddiası yok. Eski video: https://www.youtube.com/watch?v=DriBm0twzyg (koyu zeminde mavi neon iç içe halkalar, tünel). Kullanıcı: illa neon halka değil, yaratıcı ol.
 - **Shorts** (büyüme kolu, 30–60 sn): uzun videoların 30 sn'lik kesitleri + fizik simülasyonu / kinetik kum / hücresel büyüme. Her Short uzun videoya yönlendirir.
 - 30 günlük test hedefi: 10 uzun video + 10 Short; sonra tıklama oranı ve izlenme süresine göre stil seçimi.
 
