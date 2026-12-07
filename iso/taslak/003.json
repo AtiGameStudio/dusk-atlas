@@ -1,0 +1,17 @@
+{
+  "thumb": {
+    "t": 20, "kamera": [40, 30, -1.0, 2.2, 2.6, 6.4], "yagmur": 0.9,
+    "lines": [
+      {"text": "CHRISTMAS SNOW", "size": 30, "bold": true, "spacing": 1},
+      {"text": "cozy café  ·  snowfall  ·  soft piano", "size": 13, "color": [214, 224, 244]}
+    ],
+    "x": 18, "y": 16, "badge": "1 HOUR"
+  },
+  "yt": {
+    "title": "Snowy Christmas Night Café | Cozy Christmas Lofi & Gentle Snowfall | 1 Hour Ambience",
+    "title_tr": "Karlı Noel Gecesi Kafe | Sakin Noel Müziği ve Kar Yağışı | 1 Saat Huzur",
+    "description": "A small café corner on a snowy Christmas night. Someone sits on the bench under the striped awning with a warm cup, a snowman keeps them company and the little tree across the street glows in every colour.\n\nSnow falls slowly over the rooftops, string lights breathe softly along the awning, smoke curls from the chimney and a distant bell rings now and then. A gentle celesta and piano melody plays underneath it all.\n\nPut it on for sleep, reading, studying, wrapping presents or just to slow down. A gentle 5 Hz binaural layer sits quietly under the music; best with headphones.\n\nAll visuals, music and sounds are original, created from scratch at Dusk Atlas.\n\n#christmasambience #snowfall #cozylofi",
+    "description_tr": "Karlı bir Noel gecesinde küçük bir kafe köşesi. Çizgili tentenin altındaki bankta biri elinde sıcak bir kupayla oturuyor, ona bir kardan adam eşlik ediyor ve karşı kaldırımdaki küçük ağaç rengârenk parlıyor.\n\nKar çatıların üzerine yavaşça yağıyor, tentedeki ışıklar usulca yanıp sönüyor, bacadan duman yükseliyor ve uzaklarda arada bir çan çalıyor. Hepsinin altında yumuşak bir çelesta ve piyano melodisi var.\n\nUyku, okuma, ders çalışma, hediye paketleme ya da sadece yavaşlamak için açın. Müziğin altında hafif bir 5 Hz binaural katman var; kulaklıkla en iyisi.\n\nTüm görüntüler, müzik ve sesler özgündür, Dusk Atlas tarafından sıfırdan üretilmiştir.",
+    "tags": ["christmas ambience", "snowfall", "cozy christmas", "christmas lofi", "snowy night", "christmas music", "winter ambience", "sleep music", "study music", "pixel art", "isometric", "cozy café", "1 hour", "dusk atlas"]
+  }
+}

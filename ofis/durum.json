@@ -1,78 +1,499 @@
 {
-  "guncellendi": "2026-12-04T16:30:00+03:00",
-  "ozet": "Ofis yenilendi. Sıradaki büyük iş: ilk web oyunu (Gece Şehri). Bu arada bilim kanalları için ilk deneme bölümü hazırlanıyor.",
-  "senden": [],
-  "para": { "hedef_usd": 1000, "bu_ay_usd": 0, "not": "Henüz para kazanma açık değil. Web oyunları açılınca ilk gelir oradan gelebilir." },
-  "kanallar": [
-    { "ad": "Dusk Atlas", "handle": "@uykuvemeditasyonn", "abone": 251, "saat": 0, "is": "Uyku ve odak videoları" },
-    { "ad": "El Misterio Científico", "handle": "@ElMisterioCientifico", "abone": null, "saat": null, "is": "İspanyolca bilim simülasyonları (hazırlanıyor)" },
-    { "ad": "Kozmik Bakış", "handle": "@Kozmikbakis", "abone": null, "saat": null, "is": "Türkçe bilim simülasyonları (hazırlanıyor)" }
-  ],
-  "calisanlar": [
-    { "id": "mudur", "ad": "Müdür", "kim": "Claude", "is": "Plan yapar, işleri dağıtır, her şeyi kontrol eder.", "renk": "#ffb347", "sac": "#3a2a1a", "akislar": [] },
-    { "id": "video", "ad": "Video Ustası", "is": "1 saatlik videoları çizer ve sesini yapar.", "renk": "#6aa8ff", "sac": "#1a1a2a", "akislar": ["iso_uzun.yml", "uzun.yml", "render.yml", "iso.yml"] },
-    { "id": "shorts", "ad": "Shorts Ustası", "is": "Kısa dikey videoları hazırlar.", "renk": "#c38bff", "sac": "#5a2a1a", "akislar": ["iso_short.yml"] },
-    { "id": "kapak", "ad": "Kapakçı", "is": "Kapak resmi, başlık ve açıklama yazar.", "renk": "#ff7eb6", "sac": "#d8b060", "akislar": ["kucuk-resim.yml"] },
-    { "id": "oyun", "ad": "Oyun Ustası", "is": "Web ve mobil oyunları yapar, sitelere yükler.", "renk": "#ff9f5a", "sac": "#1a1a1a", "akislar": ["oyun.yml"] },
-    { "id": "anlatici", "ad": "Anlatıcı", "is": "Bilim videolarının metnini ve sesini hazırlar.", "renk": "#4fd1c5", "sac": "#2a1a10", "akislar": ["bilim.yml"] },
-    { "id": "veri", "ad": "Veri Takipçisi", "is": "İzlenme, abone ve geliri toplar.", "renk": "#5fd08a", "sac": "#6a6a6a", "akislar": ["veri.yml"] }
-  ],
-  "deneyler": [
-    { "id": "dusk", "ad": "Dusk Atlas uyku/odak videoları", "kisa": "1 saatlik piksel gece sahneleri, yağmur ve müzik.", "durum": "calisiyor", "ilerleme": 30, "nerede": "YouTube · Dusk Atlas", "olcu": "Tıklama oranı %4+, izlenme saati", "karar": "5 Ocak 2027",
-      "neden": "Uyku videoları saatlerce açık kalır; para kazanma için gereken 4000 saate en hızlı giden yol.",
-      "adimlar": [ { "ne": "001 Quiet Lake yayında", "tamam": true }, { "ne": "002 Rainy Café planlandı (6 Ara 21:00)", "tamam": true }, { "ne": "2 Short yüklendi", "tamam": true }, { "ne": "003 Karlı Noel gecesi", "tamam": false }, { "ne": "004 Meditasyon #1", "tamam": false } ] },
-    { "id": "web-oyun", "ad": "Web oyunları", "kisa": "Tarayıcı oyunu → Playgama, Yandex Games, CrazyGames. Reklam geliri paylaşımı.", "durum": "hazirlaniyor", "ilerleme": 5, "nerede": "Playgama · Yandex Games · CrazyGames", "olcu": "Günlük oyuncu, oyun başı süre, reklam geliri", "karar": "İlk oyundan 30 gün sonra",
-      "neden": "Para kazanma onayı beklemez, ilk günden reklam geliri. Hepsi kod, tamamen otomatik yapılabilir. Çok oyun yap, tutanı büyüt.",
-      "adimlar": [ { "ne": "Oyun 1: Gece Şehri (şehir kurma, idle)", "tamam": false }, { "ne": "Playgama + Yandex geliştirici hesabı", "tamam": false }, { "ne": "İlk yayın", "tamam": false }, { "ne": "Oyun 2 ve 3", "tamam": false } ] },
-    { "id": "bilim-es", "ad": "Bilim simülasyonları (İspanyolca)", "kisa": "\"Ya şöyle olsaydı?\" sorularına gerçek fizik simülasyonuyla cevap. Gemini anlatım.", "durum": "hazirlaniyor", "ilerleme": 5, "nerede": "YouTube · El Misterio Científico", "olcu": "İzlenme süresi, abone artışı", "karar": "5 bölümden sonra",
-      "neden": "İspanyolca 500M+ kişi; simülasyon görüntüsü özgün, stok/yapay resim değil.",
-      "adimlar": [ { "ne": "Kanal yeniden düzenleme (ad, logo, açıklama)", "tamam": false }, { "ne": "Bölüm 1 deneme", "tamam": false }, { "ne": "Haftada 1 bölüm hattı", "tamam": false } ] },
-    { "id": "bilim-tr", "ad": "Bilim simülasyonları (Türkçe)", "kisa": "Aynı bölümler Türkçe anlatımla; görüntü bir kez üretilir, iki kanala gider.", "durum": "hazirlaniyor", "ilerleme": 5, "nerede": "YouTube · Kozmik Bakış", "olcu": "İzlenme süresi, abone artışı", "karar": "5 bölümden sonra",
-      "neden": "Ek maliyet neredeyse sıfır: sadece ses ve metin çevrilir.",
-      "adimlar": [ { "ne": "Kanal yeniden düzenleme", "tamam": false }, { "ne": "Bölüm 1 Türkçe", "tamam": false } ] },
-    { "id": "sim-shorts", "ad": "Tatmin edici fizik Shorts", "kisa": "Top, kum, dişli, zincirleme reaksiyon simülasyonları; 30 sn dikey.", "durum": "sirada", "ilerleme": 0, "nerede": "YouTube Shorts · Kozmik Bakış", "olcu": "Short başı izlenme, abone", "karar": "20 Short'tan sonra",
-      "neden": "Abone kazanmanın en ucuz yolu; bilim kanallarını büyütür.",
-      "adimlar": [ { "ne": "Simülasyon şablonu", "tamam": false }, { "ne": "İlk 5 Short", "tamam": false } ] },
-    { "id": "telegram", "ad": "Telegram mini oyun", "kisa": "Aynı web oyunu Telegram içinde; satın alma Telegram Stars ile.", "durum": "sirada", "ilerleme": 0, "nerede": "Telegram", "olcu": "Oyuncu, Stars geliri", "karar": "Yayından 30 gün sonra",
-      "neden": "Ayda 500M+ kişi mini uygulama kullanıyor; Türkiye'de az kişi deniyor.",
-      "adimlar": [ { "ne": "Web oyunu 1 hazır olunca uyarlama", "tamam": false } ] },
-    { "id": "mobil", "ad": "Mobil oyun (Play + App Store)", "kisa": "Tutan web oyunu telefona; reklam AdMob ile.", "durum": "sirada", "ilerleme": 0, "nerede": "Google Play · App Store", "olcu": "İndirme, reklam geliri", "karar": "Yayından 30 gün sonra",
-      "neden": "Hesaplar ve yayın hattı (GoJump) zaten hazır.",
-      "adimlar": [ { "ne": "Tutan web oyununu seç", "tamam": false }, { "ne": "Play kapalı test (12 kişi, 14 gün)", "tamam": false } ] },
-    { "id": "msstore", "ad": "Masaüstü odak uygulaması", "kisa": "Gece şehri masaüstünde; her odak saati şehre bina ekler.", "durum": "sirada", "ilerleme": 0, "nerede": "Microsoft Store (ücretsiz hesap)", "olcu": "İndirme, satış", "karar": "Yayından 30 gün sonra",
-      "neden": "Web oyunu ile aynı kod; Microsoft Store hesabı ücretsiz.",
-      "adimlar": [ { "ne": "Oyun 1 kodundan masaüstü sürümü", "tamam": false } ] },
-    { "id": "bogaz", "ad": "Boğaz gemi trafiği", "kisa": "Gerçek gemi verisiyle piksel İstanbul Boğazı, gece.", "durum": "sirada", "ilerleme": 0, "nerede": "YouTube · Dusk Atlas", "olcu": "İzlenme, tıklama oranı", "karar": "İlk videodan 14 gün sonra",
-      "neden": "Daha önce yapılmamış; gemi izleme sevenlerin kalabalık bir kitlesi var.",
-      "adimlar": [ { "ne": "Gemi verisi kaynağı testi", "tamam": false }, { "ne": "Boğaz sahnesi", "tamam": false } ] },
-    { "id": "stok", "ad": "Stok video satışı", "kisa": "Videolarımızdan kısa döngü klipler Adobe Stock'a.", "durum": "sirada", "ilerleme": 0, "nerede": "Adobe Stock", "olcu": "Satış", "karar": "100 klipten sonra",
-      "neden": "Zaten ürettiğimiz görüntüden ek gelir; yükleme otomatik yapılabilir.",
-      "adimlar": [ { "ne": "Adobe Stock hesabı + Payoneer (senden 1 kez)", "tamam": false }, { "ne": "Klip kesme hattı", "tamam": false } ] },
-    { "id": "muzik", "ad": "Spotify albümleri", "kisa": "Her videonun müziği albüm olarak Spotify ve Apple Music'te.", "durum": "beklemede", "ilerleme": 0, "nerede": "DistroKid", "olcu": "Dinlenme", "karar": "—",
-      "neden": "Yıllık ~$25 ücret var; ilk gelir gelince açılır.",
-      "adimlar": [] },
-    { "id": "ninni", "ad": "İsim ninnisi", "kisa": "Her isme özel melodi ve gece sahnesi.", "durum": "beklemede", "ilerleme": 0, "nerede": "—", "olcu": "—", "karar": "—",
-      "neden": "Düşük öncelik; diğerleri sonuç verince bakılır.",
-      "adimlar": [] }
-  ],
-  "videolar": [
-    { "kod": "002", "ad": "Rainy Night Café Corner", "kanal": "Dusk Atlas", "tur": "1 saat", "release": "hazir", "mp4": "002_rainy_street.mp4", "txt": "002_rainy_street.txt", "yayin": "2026-12-06T21:00:00+03:00", "durum": "planlandi" },
-    { "kod": "s001", "ad": "Sokak Short", "kanal": "Dusk Atlas", "tur": "Short", "release": "shorts", "mp4": "short_s001_sokak.mp4", "txt": "short_s001_sokak.txt", "yayin": "2026-12-04T19:00:00+03:00", "durum": "yuklendi" },
-    { "kod": "s002", "ad": "Göl Short", "kanal": "Dusk Atlas", "tur": "Short", "release": "shorts", "mp4": "short_s002_gol.mp4", "txt": "short_s002_gol.txt", "yayin": "2026-12-04T19:00:00+03:00", "durum": "yuklendi" },
-    { "kod": "001", "ad": "Quiet Lake", "kanal": "Dusk Atlas", "tur": "1 saat", "release": "hazir", "mp4": "001_quiet_lake.mp4", "txt": "001_quiet_lake.txt", "jpg": "001_quiet_lake.jpg", "yayin": "2026-12-04T21:00:00+03:00", "durum": "yayinda" }
-  ],
-  "takvim": [
-    { "tarih": "2026-12-06", "ne": "002 Rainy Café otomatik yayına girer (21:00)", "kim": "YouTube" },
-    { "tarih": "2026-12-07", "ne": "Web oyunu 1 ilk oynanabilir sürüm", "kim": "Oyun Ustası" },
-    { "tarih": "2026-12-08", "ne": "003 Karlı Noel videosu hazır, sana gelir", "kim": "Video Ustası" },
-    { "tarih": "2026-12-09", "ne": "003 yayın (21:00), yüklemen gerekecek", "kim": "Sen" },
-    { "tarih": "2026-12-11", "ne": "Bilim bölümü 1 deneme (ES + TR)", "kim": "Anlatıcı" }
-  ],
-  "gunluk": [
-    { "zaman": "2026-12-04T16:30:00+03:00", "kim": "Müdür", "ne": "Ofis yenilendi: ayrı sayfalar, 12 deney." },
-    { "zaman": "2026-12-04T15:00:00+03:00", "kim": "Müdür", "ne": "Web oyunları ve bilim kanalları onaylandı." },
-    { "zaman": "2026-12-04T14:10:00+03:00", "kim": "Müdür", "ne": "Ofis ilk sürüm kuruldu." },
-    { "zaman": "2026-12-04T12:00:00+03:00", "kim": "Sen", "ne": "Tüm videolar ve Shorts yüklendi, açıklamalar yazıldı." },
-    { "zaman": "2026-12-04T09:00:00+03:00", "kim": "Shorts Ustası", "ne": "2 Short hazırlandı." }
-  ]
+ "guncellendi": "2026-12-07T15:50:00+03:00",
+ "ozet": "002 yayında. 003 Karlı Noel sahnesi hazır: kar, Noel ışıkları, süslü ağaç, kardan adam, çan sesi. 1 dakikalık deneme videosu çiziliyor; beğenirsen 1 saatlik hali çizilir. Yayın: 10 Aralık Perşembe 21:00.",
+ "senden": [
+  {
+   "id": "002-tr",
+   "baslik": "002'ye Türkçe başlık ve açıklama ekle",
+   "nasil": "Studio → 002 Rainy Café → Altyazılar → Çeviri ekle → Türkçe. Metin, 002'nin txt dosyasında.",
+   "ne_zaman": "Bugün"
+  },
+  {
+   "id": "s001-bagla",
+   "baslik": "s001 Short'una ilgili video olarak 002'yi bağla",
+   "nasil": "Kimlik doğrulaman onaylandıysa: Studio → s001 → İlgili video → 002 Rainy Night Café Corner.",
+   "ne_zaman": "Doğrulama gelince"
+  },
+  {
+   "id": "003-demo",
+   "baslik": "003 Karlı Noel demosuna bak",
+   "nasil": "İndirilenler'de DuskAtlas_demo_iso_noel.mp4 (1 dk). Beğendin mi?",
+   "secenekler": [
+    "Beğendim, 1 saati çiz",
+    "Değişsin (sohbette yazarım)"
+   ]
+  }
+ ],
+ "para": {
+  "hedef_usd": 1000,
+  "bu_ay_usd": 0,
+  "not": "Henüz para kazanma açık değil. Web oyunları açılınca ilk gelir oradan gelebilir."
+ },
+ "kanallar": [
+  {
+   "ad": "Dusk Atlas",
+   "handle": "@uykuvemeditasyonn",
+   "abone": 251,
+   "saat": 0,
+   "is": "Uyku ve odak videoları"
+  },
+  {
+   "ad": "El Misterio Científico",
+   "handle": "@ElMisterioCientifico",
+   "abone": null,
+   "saat": null,
+   "is": "İspanyolca bilim simülasyonları (hazırlanıyor)"
+  },
+  {
+   "ad": "Kozmik Bakış",
+   "handle": "@Kozmikbakis",
+   "abone": null,
+   "saat": null,
+   "is": "Türkçe bilim simülasyonları (hazırlanıyor)"
+  }
+ ],
+ "calisanlar": [
+  {
+   "id": "mudur",
+   "ad": "Müdür",
+   "kim": "Claude",
+   "is": "Plan yapar, işleri dağıtır, her şeyi kontrol eder.",
+   "renk": "#ffb347",
+   "sac": "#3a2a1a",
+   "akislar": []
+  },
+  {
+   "id": "video",
+   "ad": "Video Ustası",
+   "is": "1 saatlik videoları çizer ve sesini yapar.",
+   "renk": "#6aa8ff",
+   "sac": "#1a1a2a",
+   "akislar": [
+    "iso_uzun.yml",
+    "uzun.yml",
+    "render.yml",
+    "iso.yml"
+   ]
+  },
+  {
+   "id": "shorts",
+   "ad": "Shorts Ustası",
+   "is": "Kısa dikey videoları hazırlar.",
+   "renk": "#c38bff",
+   "sac": "#5a2a1a",
+   "akislar": [
+    "iso_short.yml"
+   ]
+  },
+  {
+   "id": "kapak",
+   "ad": "Kapakçı",
+   "is": "Kapak resmi, başlık ve açıklama yazar.",
+   "renk": "#ff7eb6",
+   "sac": "#d8b060",
+   "akislar": [
+    "kucuk-resim.yml"
+   ]
+  },
+  {
+   "id": "oyun",
+   "ad": "Oyun Ustası",
+   "is": "Web ve mobil oyunları yapar, sitelere yükler.",
+   "renk": "#ff9f5a",
+   "sac": "#1a1a1a",
+   "akislar": [
+    "oyun.yml"
+   ]
+  },
+  {
+   "id": "anlatici",
+   "ad": "Anlatıcı",
+   "is": "Bilim videolarının metnini ve sesini hazırlar.",
+   "renk": "#4fd1c5",
+   "sac": "#2a1a10",
+   "akislar": [
+    "bilim.yml"
+   ]
+  },
+  {
+   "id": "veri",
+   "ad": "Veri Takipçisi",
+   "is": "İzlenme, abone ve geliri toplar.",
+   "renk": "#5fd08a",
+   "sac": "#6a6a6a",
+   "akislar": [
+    "veri.yml"
+   ]
+  }
+ ],
+ "deneyler": [
+  {
+   "id": "dusk",
+   "ad": "Dusk Atlas uyku/odak videoları",
+   "kisa": "1 saatlik piksel gece sahneleri, yağmur ve müzik.",
+   "durum": "calisiyor",
+   "ilerleme": 30,
+   "nerede": "YouTube · Dusk Atlas",
+   "olcu": "Tıklama oranı %4+, izlenme saati",
+   "karar": "5 Ocak 2027",
+   "neden": "Uyku videoları saatlerce açık kalır; para kazanma için gereken 4000 saate en hızlı giden yol.",
+   "adimlar": [
+    {
+     "ne": "001 Quiet Lake yayında",
+     "tamam": true
+    },
+    {
+     "ne": "002 Rainy Café yayında (6 Ara)",
+     "tamam": true
+    },
+    {
+     "ne": "2 Short yüklendi",
+     "tamam": true
+    },
+    {
+     "ne": "003 Karlı Noel gecesi: sahne hazır, deneme videosu çiziliyor",
+     "tamam": false
+    },
+    {
+     "ne": "004 Meditasyon #1",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "web-oyun",
+   "ad": "Web oyunları",
+   "kisa": "Tarayıcı oyunu → Playgama, Yandex Games, CrazyGames. Reklam geliri paylaşımı.",
+   "durum": "hazirlaniyor",
+   "ilerleme": 5,
+   "nerede": "Playgama · Yandex Games · CrazyGames",
+   "olcu": "Günlük oyuncu, oyun başı süre, reklam geliri",
+   "karar": "İlk oyundan 30 gün sonra",
+   "neden": "Para kazanma onayı beklemez, ilk günden reklam geliri. Hepsi kod, tamamen otomatik yapılabilir. Çok oyun yap, tutanı büyüt.",
+   "adimlar": [
+    {
+     "ne": "Oyun 1: Gece Şehri (şehir kurma, idle)",
+     "tamam": false
+    },
+    {
+     "ne": "Playgama + Yandex geliştirici hesabı",
+     "tamam": false
+    },
+    {
+     "ne": "İlk yayın",
+     "tamam": false
+    },
+    {
+     "ne": "Oyun 2 ve 3",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "bilim-es",
+   "ad": "Bilim simülasyonları (İspanyolca)",
+   "kisa": "\"Ya şöyle olsaydı?\" sorularına gerçek fizik simülasyonuyla cevap. Gemini anlatım.",
+   "durum": "hazirlaniyor",
+   "ilerleme": 5,
+   "nerede": "YouTube · El Misterio Científico",
+   "olcu": "İzlenme süresi, abone artışı",
+   "karar": "5 bölümden sonra",
+   "neden": "İspanyolca 500M+ kişi; simülasyon görüntüsü özgün, stok/yapay resim değil.",
+   "adimlar": [
+    {
+     "ne": "Kanal yeniden düzenleme (ad, logo, açıklama)",
+     "tamam": false
+    },
+    {
+     "ne": "Bölüm 1 deneme",
+     "tamam": false
+    },
+    {
+     "ne": "Haftada 1 bölüm hattı",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "bilim-tr",
+   "ad": "Bilim simülasyonları (Türkçe)",
+   "kisa": "Aynı bölümler Türkçe anlatımla; görüntü bir kez üretilir, iki kanala gider.",
+   "durum": "hazirlaniyor",
+   "ilerleme": 5,
+   "nerede": "YouTube · Kozmik Bakış",
+   "olcu": "İzlenme süresi, abone artışı",
+   "karar": "5 bölümden sonra",
+   "neden": "Ek maliyet neredeyse sıfır: sadece ses ve metin çevrilir.",
+   "adimlar": [
+    {
+     "ne": "Kanal yeniden düzenleme",
+     "tamam": false
+    },
+    {
+     "ne": "Bölüm 1 Türkçe",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "sim-shorts",
+   "ad": "Tatmin edici fizik Shorts",
+   "kisa": "Top, kum, dişli, zincirleme reaksiyon simülasyonları; 30 sn dikey.",
+   "durum": "sirada",
+   "ilerleme": 0,
+   "nerede": "YouTube Shorts · Kozmik Bakış",
+   "olcu": "Short başı izlenme, abone",
+   "karar": "20 Short'tan sonra",
+   "neden": "Abone kazanmanın en ucuz yolu; bilim kanallarını büyütür.",
+   "adimlar": [
+    {
+     "ne": "Simülasyon şablonu",
+     "tamam": false
+    },
+    {
+     "ne": "İlk 5 Short",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "telegram",
+   "ad": "Telegram mini oyun",
+   "kisa": "Aynı web oyunu Telegram içinde; satın alma Telegram Stars ile.",
+   "durum": "sirada",
+   "ilerleme": 0,
+   "nerede": "Telegram",
+   "olcu": "Oyuncu, Stars geliri",
+   "karar": "Yayından 30 gün sonra",
+   "neden": "Ayda 500M+ kişi mini uygulama kullanıyor; Türkiye'de az kişi deniyor.",
+   "adimlar": [
+    {
+     "ne": "Web oyunu 1 hazır olunca uyarlama",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "mobil",
+   "ad": "Mobil oyun (Play + App Store)",
+   "kisa": "Tutan web oyunu telefona; reklam AdMob ile.",
+   "durum": "sirada",
+   "ilerleme": 0,
+   "nerede": "Google Play · App Store",
+   "olcu": "İndirme, reklam geliri",
+   "karar": "Yayından 30 gün sonra",
+   "neden": "Hesaplar ve yayın hattı (GoJump) zaten hazır.",
+   "adimlar": [
+    {
+     "ne": "Tutan web oyununu seç",
+     "tamam": false
+    },
+    {
+     "ne": "Play kapalı test (12 kişi, 14 gün)",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "msstore",
+   "ad": "Masaüstü odak uygulaması",
+   "kisa": "Gece şehri masaüstünde; her odak saati şehre bina ekler.",
+   "durum": "sirada",
+   "ilerleme": 0,
+   "nerede": "Microsoft Store (ücretsiz hesap)",
+   "olcu": "İndirme, satış",
+   "karar": "Yayından 30 gün sonra",
+   "neden": "Web oyunu ile aynı kod; Microsoft Store hesabı ücretsiz.",
+   "adimlar": [
+    {
+     "ne": "Oyun 1 kodundan masaüstü sürümü",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "bogaz",
+   "ad": "Boğaz gemi trafiği",
+   "kisa": "Gerçek gemi verisiyle piksel İstanbul Boğazı, gece.",
+   "durum": "sirada",
+   "ilerleme": 0,
+   "nerede": "YouTube · Dusk Atlas",
+   "olcu": "İzlenme, tıklama oranı",
+   "karar": "İlk videodan 14 gün sonra",
+   "neden": "Daha önce yapılmamış; gemi izleme sevenlerin kalabalık bir kitlesi var.",
+   "adimlar": [
+    {
+     "ne": "Gemi verisi kaynağı testi",
+     "tamam": false
+    },
+    {
+     "ne": "Boğaz sahnesi",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "stok",
+   "ad": "Stok video satışı",
+   "kisa": "Videolarımızdan kısa döngü klipler Adobe Stock'a.",
+   "durum": "sirada",
+   "ilerleme": 0,
+   "nerede": "Adobe Stock",
+   "olcu": "Satış",
+   "karar": "100 klipten sonra",
+   "neden": "Zaten ürettiğimiz görüntüden ek gelir; yükleme otomatik yapılabilir.",
+   "adimlar": [
+    {
+     "ne": "Adobe Stock hesabı + Payoneer (senden 1 kez)",
+     "tamam": false
+    },
+    {
+     "ne": "Klip kesme hattı",
+     "tamam": false
+    }
+   ]
+  },
+  {
+   "id": "muzik",
+   "ad": "Spotify albümleri",
+   "kisa": "Her videonun müziği albüm olarak Spotify ve Apple Music'te.",
+   "durum": "beklemede",
+   "ilerleme": 0,
+   "nerede": "DistroKid",
+   "olcu": "Dinlenme",
+   "karar": "—",
+   "neden": "Yıllık ~$25 ücret var; ilk gelir gelince açılır.",
+   "adimlar": []
+  },
+  {
+   "id": "ninni",
+   "ad": "İsim ninnisi",
+   "kisa": "Her isme özel melodi ve gece sahnesi.",
+   "durum": "beklemede",
+   "ilerleme": 0,
+   "nerede": "—",
+   "olcu": "—",
+   "karar": "—",
+   "neden": "Düşük öncelik; diğerleri sonuç verince bakılır.",
+   "adimlar": []
+  }
+ ],
+ "videolar": [
+  {
+   "kod": "002",
+   "ad": "Rainy Night Café Corner",
+   "kanal": "Dusk Atlas",
+   "tur": "1 saat",
+   "release": "hazir",
+   "mp4": "002_rainy_street.mp4",
+   "txt": "002_rainy_street.txt",
+   "yayin": "2026-12-06T21:00:00+03:00",
+   "durum": "yayinda"
+  },
+  {
+   "kod": "s001",
+   "ad": "Sokak Short",
+   "kanal": "Dusk Atlas",
+   "tur": "Short",
+   "release": "shorts",
+   "mp4": "short_s001_sokak.mp4",
+   "txt": "short_s001_sokak.txt",
+   "yayin": "2026-12-04T19:00:00+03:00",
+   "durum": "yuklendi"
+  },
+  {
+   "kod": "s002",
+   "ad": "Göl Short",
+   "kanal": "Dusk Atlas",
+   "tur": "Short",
+   "release": "shorts",
+   "mp4": "short_s002_gol.mp4",
+   "txt": "short_s002_gol.txt",
+   "yayin": "2026-12-04T19:00:00+03:00",
+   "durum": "yuklendi"
+  },
+  {
+   "kod": "001",
+   "ad": "Quiet Lake",
+   "kanal": "Dusk Atlas",
+   "tur": "1 saat",
+   "release": "hazir",
+   "mp4": "001_quiet_lake.mp4",
+   "txt": "001_quiet_lake.txt",
+   "jpg": "001_quiet_lake.jpg",
+   "yayin": "2026-12-04T21:00:00+03:00",
+   "durum": "yayinda"
+  },
+  {
+   "kod": "003",
+   "ad": "Snowy Christmas Night Café",
+   "kanal": "Dusk Atlas",
+   "tur": "1 saat",
+   "release": "hazir",
+   "mp4": "003_christmas_snow.mp4",
+   "txt": "003_christmas_snow.txt",
+   "jpg": "003_christmas_snow.jpg",
+   "yayin": "2026-12-10T21:00:00+03:00",
+   "durum": "hazirlaniyor"
+  }
+ ],
+ "takvim": [
+  {
+   "tarih": "2026-12-07",
+   "ne": "003 Noel 1 dk deneme videosu",
+   "kim": "Video Ustası"
+  },
+  {
+   "tarih": "2026-12-08",
+   "ne": "003 Karlı Noel 1 saat hazır, İndirilenler'e iner",
+   "kim": "Video Ustası"
+  },
+  {
+   "tarih": "2026-12-08",
+   "ne": "003 yükle ve 10 Aralık 21:00'e planla",
+   "kim": "Sen"
+  },
+  {
+   "tarih": "2026-12-10",
+   "ne": "003 Karlı Noel yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2026-12-12",
+   "ne": "Bilim bölümü 1 deneme (ES + TR)",
+   "kim": "Anlatıcı"
+  }
+ ],
+ "gunluk": [
+  {
+   "zaman": "2026-12-07T15:50:00+03:00",
+   "kim": "Video Ustası",
+   "ne": "003 Karlı Noel sahnesi kuruldu (kar, ışıklar, ağaç, kardan adam, çan, çelesta müzik). Kapak ve başlık hazır."
+  },
+  {
+   "zaman": "2026-12-04T16:30:00+03:00",
+   "kim": "Müdür",
+   "ne": "Ofis yenilendi: ayrı sayfalar, 12 deney."
+  },
+  {
+   "zaman": "2026-12-04T15:00:00+03:00",
+   "kim": "Müdür",
+   "ne": "Web oyunları ve bilim kanalları onaylandı."
+  },
+  {
+   "zaman": "2026-12-04T14:10:00+03:00",
+   "kim": "Müdür",
+   "ne": "Ofis ilk sürüm kuruldu."
+  },
+  {
+   "zaman": "2026-12-04T12:00:00+03:00",
+   "kim": "Sen",
+   "ne": "Tüm videolar ve Shorts yüklendi, açıklamalar yazıldı."
+  },
+  {
+   "zaman": "2026-12-04T09:00:00+03:00",
+   "kim": "Shorts Ustası",
+   "ne": "2 Short hazırlandı."
+  }
+ ]
 }
