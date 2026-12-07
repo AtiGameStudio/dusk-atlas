@@ -27,7 +27,9 @@ c["sure"] = S
 c["sahne"] = c.get("sahne", c.get("ad", "sokak"))
 c["araba"] = dizi(3, (45, 150), lambda t: [t, r.choice([1, -1]), r.randrange(3)])
 c["yaya"] = dizi(0, (50, 140), lambda t: [t, r.choice([-0.2, 7.6]), r.choice([1, -1]), round(r.uniform(.9, 1.3), 2), r.randrange(3)])
-c["damla"] = dizi(2, (2, 7), lambda t: t)
+c["damla"] = [] if c.get("ortam") == "kar" else dizi(2, (2, 7), lambda t: t)
+if c.get("ortam") == "kar":
+    c["can"] = dizi(90, (420, 900), lambda t: t)  # uzak çan, 7-15 dk arayla
 c["yudum"] = dizi(25, (120, 260), lambda t: t)
 # yağmur yoğunluğu: 6-10 dk'da bir yumuşak değişim
 yk, t = [[0, 1.0]], 0

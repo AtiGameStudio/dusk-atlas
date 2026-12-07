@@ -1,4 +1,4 @@
-"""Iso sahne sesi: yağmur + tente pıtırtısı + şehir uğultusu + damla + geçen araba + müzik + binaural.
+"""Iso sahne sesi (cfg.ortam: "yagmur" varsayılan, "kar" = rüzgâr + uzak çan, tıkırtı/damla yok): yağmur + tente pıtırtısı + şehir uğultusu + damla + geçen araba + müzik + binaural.
 Kullanım: python iso/ses.py <ayar.json> <çıktı.wav>
 Uzun videolar için 60 sn'lik bloklar halinde üretilir (4 sn örtüşmeli geçiş), bellek sabit kalır.
 Olay zamanları JSON'dan okunur (görüntüyle senkron)."""
@@ -51,6 +51,20 @@ def mtof(m):
     return 440 * 2 ** ((m - 69) / 12)
 
 
+def celesta(f, sure, hiz):  # çan/çelesta: parlak kısa tını, yumuşak sönüm
+    L = int(sure * SR); tt = np.arange(L) / SR
+    x = np.sin(2 * np.pi * f * tt + 0.5 * np.exp(-tt * 6) * np.sin(2 * np.pi * 4 * f * tt)) * np.exp(-tt * 1.8)
+    x += 0.18 * np.sin(2 * np.pi * 4.02 * f * tt) * np.exp(-tt * 7)
+    return x * np.minimum(1, tt / 0.003) * hiz
+
+
+def can(f, sure=9):  # uzak kilise çanı: uyumsuz kısmi sesler
+    L = int(sure * SR); tt = np.arange(L) / SR
+    x = sum(a * np.sin(2 * np.pi * f * r * tt) * np.exp(-tt / d) for r, a, d in
+            ((0.5, .6, 4), (1, 1, 2.6), (1.19, .45, 1.8), (1.5, .35, 1.5), (2, .3, 1.1), (2.51, .15, .7), (3.01, .1, .5)))
+    return lp(x * np.minimum(1, tt / 0.01), 2500)
+
+
 def ep(f, sure, hiz):  # FM elektrik piyano
     L = int(sure * SR); tt = np.arange(L) / SR
     ind = 1.6 * np.exp(-tt * 3) + 0.25
@@ -60,6 +74,7 @@ def ep(f, sure, hiz):  # FM elektrik piyano
 
 
 DUSUS = math.sqrt(2.78 / 4.9)
+KAR = cfg.get("ortam") == "kar"
 M = cfg.get("muzik")
 IR = []
 for k in range(2):
@@ -82,8 +97,14 @@ def blok(b0, b1, bi):
         if a < b:
             hedef[a:b] += pan(sig[a - i0:b - i0], p)
 
+    # kar: yumuşak rüzgâr (yavaş esintiler), uzak şehir sessizliği
+    if KAR:
+        for k in range(2):
+            g = rng.standard_normal(n)
+            es = 0.55 + 0.3 * np.sin(2 * np.pi * t / 37 + k * 1.3) + 0.15 * np.sin(2 * np.pi * t / 11.3 + 2 * k)
+            out[:, k] += (lp(g, 380, 2) * 0.55 + bp(g, 600, 2400) * 0.05) * es * 0.22
     # yağmur yatağı
-    for k in range(2):
+    for k in range(2 if not KAR else 0):
         g = rng.standard_normal(n)
         yatak = bp(g, 500, 9000) * 0.5 + lp(g, 900) * 0.6
         mod = 1 + 0.12 * np.sin(2 * np.pi * t / 23 + k) + 0.06 * np.sin(2 * np.pi * t / 7.3 + 2 * k)
@@ -98,16 +119,25 @@ def blok(b0, b1, bi):
             np.add.at(d, idx, rng.uniform(0.3, 1, idx.size))
             m[:, k] = renk(rng.standard_normal(n)) * fftconvolve(d, zarf)[:n] * kazanc
         return m * yog[:, None]
-    out += tikirti(260, 6, lambda x: hp(x, 2500), 0.05)
-    out += pan(tikirti(70, 25, lambda x: bp(x, 250, 1400), 0.09)[:, 0], -0.3)
+    if not KAR:
+        out += tikirti(260, 6, lambda x: hp(x, 2500), 0.05)
+        out += pan(tikirti(70, 25, lambda x: bp(x, 250, 1400), 0.09)[:, 0], -0.3)
 
     # uzak şehir uğultusu
     u = hp(np.cumsum(rng.standard_normal(n)), 8); u = lp(u, 140, 4); u /= np.abs(u).max() + 1e-9
-    out += pan(u * (0.09 + 0.02 * np.sin(2 * np.pi * t / 31)), 0.1)
+    out += pan(u * (0.09 + 0.02 * np.sin(2 * np.pi * t / 31)) * (0.5 if KAR else 1), 0.1)
+
+    # uzak çan (kar): cfg.can zamanlarında 3-5 vuruş, yankılı ve kısık
+    for i, tc in enumerate(cfg.get("can", [])):
+        if tc + 40 < b0 or tc > b1:
+            continue
+        cr = np.random.default_rng(700 + i); f0 = mtof(cr.choice([55, 57, 60]))
+        for v in range(int(cr.integers(3, 6))):
+            koy(can(f0) * 0.05, tc + v * 3.2, 0.45)
 
     # tente damlası
     L = int(0.25 * SR); tt = np.arange(L) / SR
-    for i, td in enumerate(cfg.get("damla", [])):
+    for i, td in enumerate([] if KAR else cfg.get("damla", [])):
         ta = td + DUSUS
         if ta + 0.25 < b0 or ta > b1:
             continue
@@ -127,6 +157,8 @@ def blok(b0, b1, bi):
         yakin = 1 / (1 + ((x + 1.5) ** 2 + (z + 1.5) ** 2) / 10)
         g = np.random.default_rng(500 + j).standard_normal(L)
         m = (bp(g, 700, 5000) * 0.9 + lp(g, 300) * 0.8 + np.sin(2 * np.pi * np.cumsum(55 + 6 * np.sin(ts)) / SR) * 0.25) * yakin * 0.5
+        if KAR:  # karda boğuk teker sesi
+            m = lp(m, 900) * 0.8
         m *= np.minimum(1, np.minimum(ts, 18 - ts) / 2)
         i0 = int(round(s * SR)) - i_b; a, b = max(0, i0), min(n, i0 + L)
         if a < b:
@@ -152,7 +184,8 @@ def blok(b0, b1, bi):
                 if mr.random() < M.get("yogunluk", 0.4):
                     q = M["olcek"][mr.integers(len(M["olcek"]))]
                     ofs = (b_ + (0.5 if mr.random() < 0.3 else 0)) * vurus
-                    koy(ep(mtof(q), 4, mr.uniform(0.08, 0.15)), t0 + ofs, mr.uniform(-0.4, 0.4), kuru)
+                    ins = celesta if M.get("ses") == "celesta" else ep
+                    koy(ins(mtof(q), 4, mr.uniform(0.08, 0.15) * (0.8 if ins is celesta else 1)), t0 + ofs, mr.uniform(-0.4, 0.4), kuru)
         islak = np.stack([fftconvolve(kuru[:, k], IR[k])[:n] for k in range(2)], 1)
         out += lp(kuru * 0.75 + islak * 0.9, 7000) * M.get("seviye", 1.0)
 
