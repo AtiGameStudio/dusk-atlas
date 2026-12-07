@@ -3,21 +3,9 @@
  "ozet": "002 yayında. 003 Karlı Noel sahnesi hazır: kar, Noel ışıkları, süslü ağaç, kardan adam, çan sesi. 1 dakikalık deneme videosu çiziliyor; beğenirsen 1 saatlik hali çizilir. Yayın: 10 Aralık Perşembe 21:00.",
  "senden": [
   {
-   "id": "002-tr",
-   "baslik": "002'ye Türkçe başlık ve açıklama ekle",
-   "nasil": "Studio → 002 Rainy Café → Altyazılar → Çeviri ekle → Türkçe. Metin, 002'nin txt dosyasında.",
-   "ne_zaman": "Bugün"
-  },
-  {
-   "id": "s001-bagla",
-   "baslik": "s001 Short'una ilgili video olarak 002'yi bağla",
-   "nasil": "Kimlik doğrulaman onaylandıysa: Studio → s001 → İlgili video → 002 Rainy Night Café Corner.",
-   "ne_zaman": "Doğrulama gelince"
-  },
-  {
    "id": "003-demo",
    "baslik": "003 Karlı Noel demosuna bak",
-   "nasil": "İndirilenler'de DuskAtlas_demo_iso_noel.mp4 (1 dk). Beğendin mi?",
+   "nasil": "İndirilenler'de DuskAtlas_demo_iso_noel.mp4 (1 dk) hazır. Beğendin mi?",
    "secenekler": [
     "Beğendim, 1 saati çiz",
     "Değişsin (sohbette yazarım)"
@@ -465,6 +453,16 @@
   }
  ],
  "gunluk": [
+  {
+   "zaman": "2026-12-07T16:00:00+03:00",
+   "kim": "Video Ustası",
+   "ne": "003 Noel 1 dk deneme videosu hazır, İndirilenler'e indi."
+  },
+  {
+   "zaman": "2026-12-07T16:00:00+03:00",
+   "kim": "Sen",
+   "ne": "002 Türkçe başlık/açıklama eklendi, s001'e 002 bağlandı."
+  },
   {
    "zaman": "2026-12-07T15:50:00+03:00",
    "kim": "Video Ustası",
