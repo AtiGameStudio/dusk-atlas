@@ -1,0 +1,28 @@
+{
+ "okuyucu": "Hudhaify_128kbps",
+ "ses": "Rasalgethi",
+ "uslup": "Bir hikâye anlatıcısı gibi oku: sıcak, samimi, merak uyandıran ve yavaş; duygulu yerlerde hafifçe dur, sesini yükseltme",
+ "giris": 4,
+ "bolum": [
+  {"etiket": "giris", "tts": "Medine'de herkesin tanıdığı insanlar vardı. Ebû Bekir'ler, Ömer'ler, Osman'lar. Bir de kimsenin pek bakmadığı, adı tarih kitaplarının kenarında kalmış insanlar. Bir fakir, bir kadın, hatta bir hayvan.\n\nBu gece size, Peygamber Efendimizin, kimsenin fark etmediği bu üç canı nasıl fark ettiğini anlatacağım. Hepsi sahih kaynaklarda geçen, ama pek az bilinen hikâyeler."},
+  {"bosluk": 3},
+  {"etiket": "giris", "tilavet": "49:13"},
+  {"bosluk": 3},
+  {"etiket": "Culeybib", "tts": "Birinci hikâye: Cüleybib.\n\nMedine'de Cüleybib adında bir genç vardı. Kısa boyluydu, yüzü pek güzel sayılmazdı. Kimsesi yoktu; ne bilinen bir kabilesi, ne malı mülkü. Adı bile küçültme ekiyle söylenirdi: Cüleybib, yani küçük Celbab. Evlere girdiğinde bazıları onu içeri almak istemezdi.\n\nBir gün Peygamber Efendimiz Ensar'dan bir adamın kapısını çaldı ve dedi ki: Kızını evlendirmek istiyorum.\n\nAdam sevinçten havalara uçtu: Başım gözüm üstüne, ya Resûlallah! Peygamber Efendimiz buyurdu: Kendim için değil. Cüleybib için."},
+  {"bosluk": 2},
+  {"etiket": "Culeybib", "tts": "Adam bir an durdu. Annesine danışayım, dedi. Annesi duyunca itiraz etti: Cüleybib mi? Hayır, olmaz! Bunca kişiyi geri çevirdik, kızımızı Cüleybib'e mi vereceğiz?\n\nPerdenin arkasında kızları her şeyi duyuyordu. Çıktı ve dedi ki: Allah'ın Resûlü'nün isteğini mi geri çevireceksiniz? Beni ona verin. O beni asla zayi etmez.\n\nVe kız, kimsenin istemediği Cüleybib'le evlendi. Peygamber Efendimiz onlar için dua etti: Allah'ım, onların üzerine hayrı bol bol yağdır, hayatlarını sıkıntılı kılma."},
+  {"bosluk": 2},
+  {"etiket": "Culeybib", "tts": "Bir süre sonra bir sefer oldu. Savaş bitince Peygamber Efendimiz ashabına sordu: Kimi kaybettiniz?\n\nŞu şehit oldu, bu şehit oldu, dediler. Tekrar sordu: Kimi kaybettiniz? Yine birkaç isim saydılar.\n\nPeygamber Efendimiz buyurdu ki: Ama ben Cüleybib'i kaybettim. Onu arayın.\n\nKimsenin aklına gelmemişti. Aradılar ve buldular. Cüleybib, karşısında savaştığı yedi düşmanın yanında şehit düşmüştü.\n\nPeygamber Efendimiz geldi, başında durdu ve buyurdu: Yedi kişiyi öldürdü, sonra onu öldürdüler. O bendendir, ben de ondanım. O bendendir, ben de ondanım.\n\nSonra onu iki kolunun üzerine aldı. Mezarı kazılırken onu kucağında tuttu; ona Peygamber Efendimizin kollarından başka bir taşıyıcı yoktu. Kabrine kendi elleriyle koydu.\n\nBu hadisi İmam Müslim, Sahîh'inde rivayet eder. Kızın sözleri ise İmam Ahmed'in Müsned'indedir."},
+  {"bosluk": 5},
+  {"etiket": "Mihcen", "tts": "İkinci hikâye: Mescidi süpüren kadın.\n\nMescid-i Nebevî'yi her gün süpüren bir kadın vardı. Rivayetlerde adı Ümmü Mihcen olarak geçer. Siyahi, yaşlı, fakir bir kadındı. Sessizce gelir, mescidin tozunu, yere düşen hurma çöplerini toplar, sessizce giderdi. Kimse ona pek dikkat etmezdi.\n\nBir gece vefat etti. Ashap, Peygamber Efendimizi gece vakti uyandırıp rahatsız etmek istemediler. Önemsiz bir iş saydılar belki. Cenaze namazını kılıp gece onu defnettiler."},
+  {"bosluk": 2},
+  {"etiket": "Mihcen", "tts": "Birkaç gün sonra Peygamber Efendimiz onu sordu: Mescidi süpüren kadın nerede? Göremiyorum onu.\n\nVefat etti, ya Resûlallah, dediler.\n\nPeygamber Efendimiz buyurdu: Neden bana haber vermediniz?\n\nSonra: Bana kabrini gösterin, dedi. Gitti, o fakir kadının kabrinin başında durdu ve onun için cenaze namazı kıldı.\n\nArdından buyurdu ki: Bu kabirler, sahipleri için karanlıklarla doludur. Allah, benim kıldığım namaz sayesinde onları aydınlatır.\n\nBu hadisi İmam Buhârî ve İmam Müslim rivayet eder. Mescidin tozunu süpüren bir el, Allah'ın Resûlü'nün gözünden kaçmamıştı."},
+  {"bosluk": 5},
+  {"etiket": "deve", "tts": "Üçüncü hikâye: Şikâyet eden deve.\n\nBir gün Peygamber Efendimiz, Ensar'dan birine ait bir hurma bahçesine girdi. Bahçede bağlı bir deve vardı.\n\nDeve Peygamber Efendimizi görünce inledi, inledi. Gözlerinden yaşlar aktı.\n\nPeygamber Efendimiz yanına gitti. Elini devenin başına, kulaklarının arkasına koydu, okşadı. Deve sakinleşti, sustu.\n\nSonra sordu: Bu devenin sahibi kim? Bu deve kimin?\n\nEnsar'dan bir genç koşarak geldi: Benim, ya Resûlallah."},
+  {"bosluk": 2},
+  {"etiket": "deve", "tts": "Peygamber Efendimiz ona şöyle buyurdu: Allah'ın sana mülk olarak verdiği bu hayvan hakkında Allah'tan korkmuyor musun? O bana şikâyet etti ki, sen onu aç bırakıyor ve çok yoruyorsun.\n\nBu hadisi Ebû Dâvûd Sünen'inde, İmam Ahmed de Müsned'inde rivayet eder; hadis âlimleri senedini sahih kabul etmiştir.\n\nBir hayvanın gözyaşı. Kimse için bir şey ifade etmezdi belki. Ama o, onu da duydu."},
+  {"bosluk": 5},
+  {"etiket": "son", "tts": "Kimsenin istemediği bir genç: O bendendir, ben de ondanım.\nKimsenin haber vermediği bir kadın: Neden bana haber vermediniz?\nKimsenin dinlemediği bir deve: Allah'tan korkmuyor musun?\n\nO, görünmeyeni gördü. Ve bize de öğretti: Allah sizin suretlerinize ve mallarınıza bakmaz; kalplerinize ve amellerinize bakar.\n\nAllahümme salli alâ seyyidinâ Muhammed. Hayırlı geceler."}
+ ],
+ "cikis": 14
+}
