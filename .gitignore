@@ -10,3 +10,4 @@ __pycache__/
 node_modules/
 ofis/.wrangler/
 ofis/public/durum-yerel.json
+.tilavet_cache/

@@ -1,0 +1,54 @@
+{
+ "ortam": "cami",
+ "thumb": {
+  "plan": "genel",
+  "kamera": [
+   36,
+   22,
+   0,
+   6.5,
+   -6,
+   10.5
+  ],
+  "x": 16,
+  "y": 14,
+  "badge": "",
+  "lines": [
+   {
+    "text": "İSRÂ SURESİ",
+    "size": 28,
+    "bold": true,
+    "spacing": 1
+   },
+   {
+    "text": "Miraç Kandili gecesine özel",
+    "size": 12,
+    "color": [
+     222,
+     214,
+     190
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "İsra Suresi | Miraç Kandili Gecesi İçin | Minşavi · Türkçe Mealli Tilavet",
+  "description": "Miraç Kandili gecesi için İsrâ Suresi'nin tamamı. Sure, Peygamber Efendimiz'in (s.a.v.) Mescid-i Haram'dan Mescid-i Aksâ'ya gece yolculuğunu anlatan ayetle başlar. Muhammed Sıddık el-Minşavi'nin kıraatiyle, her ayetin Türkçe meali ekranda.\n\nKandil gecesi, cami avlusu: minareler arasında mahya yanıyor, şadırvan akıyor, revakta kandil ışığında Kur'an okunuyor.\n\nKandilinizi tebrik eder, dualarınızın kabulünü dileriz.\n\nEkranı karartıp açabilir, gece boyunca dinleyebilirsiniz. Videoda ani ses ya da parlak ışık yoktur; tilavetin altında yalnızca şadırvan suyu ve hafif bir gece rüzgârı duyulur.\n\nOkuyan: Muhammed Sıddık el-Minşavi\nMeal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTilavet kaydı: everyayah.com arşivi\n\nDualarınızda bizi de unutmayın. Yeni videolar için abone olabilirsiniz.\n\n#miraçkandili #isrâsuresi #kandil",
+  "tags": [
+   "miraç kandili",
+   "isra suresi",
+   "miraç gecesi",
+   "kandil gecesi",
+   "kuran dinle",
+   "minşavi",
+   "türkçe meal",
+   "kandil duası",
+   "huzur veren kuran",
+   "kuran tilaveti",
+   "üç aylar",
+   "recep ayı"
+  ]
+ },
+ "mahya": "MİRAÇ"
+}

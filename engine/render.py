@@ -561,6 +561,9 @@ def write_meta(p, out):
     for k in ("title", "title_tr"):  # YouTube limit: 100 chars incl. spaces
         if len(yt.get(k, "")) > 100:
             raise SystemExit(f"yt.{k} is {len(yt[k])} chars, max 100: {yt[k]}")
+    if yt.get("dil") == "tr":  # Türkçe kanal (Nur Gecesi): tek dil
+        Path(out).write_text(f"=== BAŞLIK ===\n{yt.get('title', '')}\n\n=== AÇIKLAMA ===\n{yt.get('description', '')}\n\n=== ETİKETLER ===\n{tags}\n", encoding="utf-8")
+        return
     txt = (f"=== TITLE (EN) ===\n{yt.get('title', '')}\n\n"
            f"=== DESCRIPTION (EN) ===\n{yt.get('description', '')}\n\n"
            f"=== TAGS ===\n{tags}\n\n"

@@ -8,12 +8,15 @@ ap = argparse.ArgumentParser()
 ap.add_argument("taban"); ap.add_argument("cikti")
 ap.add_argument("--sure", type=float, default=3600); ap.add_argument("--tohum", type=int, default=1)
 ap.add_argument("--ek", help="üstüne yazılacak alanlar (yt, thumb, muzik...)")
+ap.add_argument("--tilavet", help="tilavet.py hazirla çıktısı: süre buradan, ses+altyazı (Nur Gecesi)")
 a = ap.parse_args()
 c = json.load(open(a.taban, encoding="utf-8"))
 if a.ek:
     c.update(json.load(open(a.ek, encoding="utf-8")))
 r = random.Random(a.tohum)
 S = a.sure
+if a.tilavet:
+    c["tilavet"] = json.load(open(a.tilavet, encoding="utf-8")); S = c["tilavet"]["sure"]
 
 
 def dizi(bas, aralik, f):

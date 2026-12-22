@@ -1,0 +1,1780 @@
+{
+"okuyucu": "Abu_Bakr_Ash-Shaatree_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 1690.9,
+"segment": [
+[
+1,
+1,
+8
+],
+[
+55,
+1,
+15.104
+],
+[
+55,
+2,
+19.048
+],
+[
+55,
+3,
+22.496
+],
+[
+55,
+4,
+25.394
+],
+[
+55,
+5,
+28.685
+],
+[
+55,
+6,
+33.256
+],
+[
+55,
+7,
+38.532
+],
+[
+55,
+8,
+44.461
+],
+[
+55,
+9,
+48.848
+],
+[
+55,
+10,
+55.587
+],
+[
+55,
+11,
+59.896
+],
+[
+55,
+12,
+66.949
+],
+[
+55,
+13,
+71.65
+],
+[
+55,
+14,
+79.381
+],
+[
+55,
+15,
+87.609
+],
+[
+55,
+16,
+98.24
+],
+[
+55,
+17,
+104.692
+],
+[
+55,
+18,
+110.359
+],
+[
+55,
+19,
+117.542
+],
+[
+55,
+20,
+122.4
+],
+[
+55,
+21,
+128.042
+],
+[
+55,
+22,
+135.094
+],
+[
+55,
+23,
+141.023
+],
+[
+55,
+24,
+148.258
+],
+[
+55,
+25,
+155.676
+],
+[
+55,
+26,
+164.792
+],
+[
+55,
+27,
+170.12
+],
+[
+55,
+28,
+177.277
+],
+[
+55,
+29,
+184.747
+],
+[
+55,
+30,
+194.412
+],
+[
+55,
+31,
+201.438
+],
+[
+55,
+32,
+206.714
+],
+[
+55,
+33,
+213.975
+],
+[
+55,
+34,
+231.502
+],
+[
+55,
+35,
+238.45
+],
+[
+55,
+36,
+248.768
+],
+[
+55,
+37,
+255.036
+],
+[
+55,
+38,
+263.055
+],
+[
+55,
+39,
+269.663
+],
+[
+55,
+40,
+281.339
+],
+[
+55,
+41,
+287.66
+],
+[
+55,
+42,
+296.933
+],
+[
+55,
+43,
+305.056
+],
+[
+55,
+44,
+312.814
+],
+[
+55,
+45,
+318.847
+],
+[
+55,
+46,
+325.899
+],
+[
+55,
+47,
+332.037
+],
+[
+55,
+48,
+338.541
+],
+[
+55,
+49,
+342.119
+],
+[
+55,
+50,
+348.91
+],
+[
+55,
+51,
+353.063
+],
+[
+55,
+52,
+359.592
+],
+[
+55,
+53,
+365.835
+],
+[
+55,
+54,
+374.063
+],
+[
+55,
+55,
+386.287
+],
+[
+55,
+56,
+392.895
+],
+[
+55,
+57,
+408.646
+],
+[
+55,
+58,
+414.863
+],
+[
+55,
+59,
+421.262
+],
+[
+55,
+60,
+428.419
+],
+[
+55,
+61,
+435.157
+],
+[
+55,
+62,
+442.34
+],
+[
+55,
+63,
+447.538
+],
+[
+55,
+64,
+454.251
+],
+[
+55,
+65,
+459.997
+],
+[
+55,
+66,
+466.187
+],
+[
+55,
+67,
+471.254
+],
+[
+55,
+68,
+477.496
+],
+[
+55,
+69,
+484.34
+],
+[
+55,
+70,
+491.287
+],
+[
+55,
+71,
+496.328
+],
+[
+55,
+72,
+503.276
+],
+[
+55,
+73,
+509.336
+],
+[
+55,
+74,
+516.1
+],
+[
+55,
+75,
+525.739
+],
+[
+55,
+76,
+532.634
+],
+[
+55,
+77,
+540.758
+],
+[
+55,
+78,
+547.784
+],
+[
+1,
+1,
+559.28
+],
+[
+57,
+1,
+566.385
+],
+[
+57,
+2,
+574.482
+],
+[
+57,
+3,
+585.531
+],
+[
+57,
+4,
+594.255
+],
+[
+57,
+5,
+625.653
+],
+[
+57,
+6,
+633.28
+],
+[
+57,
+7,
+645.061
+],
+[
+57,
+8,
+663.581
+],
+[
+57,
+9,
+681.395
+],
+[
+57,
+10,
+699.915
+],
+[
+57,
+11,
+735.154
+],
+[
+57,
+12,
+750.147
+],
+[
+57,
+13,
+777.914
+],
+[
+57,
+14,
+811.011
+],
+[
+57,
+15,
+837.812
+],
+[
+57,
+16,
+851.865
+],
+[
+57,
+17,
+881.304
+],
+[
+57,
+18,
+894.338
+],
+[
+57,
+19,
+909.332
+],
+[
+57,
+20,
+934.121
+],
+[
+57,
+21,
+983.962
+],
+[
+57,
+22,
+1010.371
+],
+[
+57,
+23,
+1028.734
+],
+[
+57,
+24,
+1042.5
+],
+[
+57,
+25,
+1055.221
+],
+[
+57,
+26,
+1091.922
+],
+[
+57,
+27,
+1111.487
+],
+[
+57,
+28,
+1156.861
+],
+[
+57,
+29,
+1178.202
+],
+[
+59,
+21,
+1209.316
+],
+[
+59,
+22,
+1232.695
+],
+[
+59,
+23,
+1245.886
+],
+[
+59,
+24,
+1266.548
+],
+[
+1,
+1,
+1287.031
+],
+[
+73,
+1,
+1294.135
+],
+[
+73,
+2,
+1298.601
+],
+[
+73,
+3,
+1302.414
+],
+[
+73,
+4,
+1307.638
+],
+[
+73,
+5,
+1313.332
+],
+[
+73,
+6,
+1319.339
+],
+[
+73,
+7,
+1326.862
+],
+[
+73,
+8,
+1332.634
+],
+[
+73,
+9,
+1338.694
+],
+[
+73,
+10,
+1347.235
+],
+[
+73,
+11,
+1354.601
+],
+[
+73,
+12,
+1362.567
+],
+[
+73,
+13,
+1369.358
+],
+[
+73,
+14,
+1376.071
+],
+[
+73,
+15,
+1385.108
+],
+[
+73,
+16,
+1400.258
+],
+[
+73,
+17,
+1407.65
+],
+[
+73,
+18,
+1418.255
+],
+[
+73,
+19,
+1427.972
+],
+[
+73,
+20,
+1439.439
+],
+[
+1,
+1,
+1528.676
+],
+[
+93,
+1,
+1535.78
+],
+[
+93,
+2,
+1538.0
+],
+[
+93,
+3,
+1541.134
+],
+[
+93,
+4,
+1545.417
+],
+[
+93,
+5,
+1550.588
+],
+[
+93,
+6,
+1555.525
+],
+[
+93,
+7,
+1560.618
+],
+[
+93,
+8,
+1566.547
+],
+[
+93,
+9,
+1572.162
+],
+[
+93,
+10,
+1576.864
+],
+[
+93,
+11,
+1582.479
+],
+[
+1,
+1,
+1592.095
+],
+[
+94,
+1,
+1599.199
+],
+[
+94,
+2,
+1602.646
+],
+[
+94,
+3,
+1606.825
+],
+[
+94,
+4,
+1611.735
+],
+[
+94,
+5,
+1615.261
+],
+[
+94,
+6,
+1619.832
+],
+[
+94,
+7,
+1624.011
+],
+[
+94,
+8,
+1628.059
+],
+[
+1,
+1,
+1635.689
+],
+[
+97,
+1,
+1642.793
+],
+[
+97,
+2,
+1649.611
+],
+[
+97,
+3,
+1655.043
+],
+[
+97,
+4,
+1660.554
+],
+[
+97,
+5,
+1673.458
+]
+],
+"altyazi": [
+[
+8,
+14.5,
+"Rahmân Suresi",
+"Rahmân ve Rahîm olan Allah'ın adıyla"
+],
+[
+15.1,
+18.45,
+"Rahmân Suresi · 1",
+"Rahmân (çok merhametli olan Allah)"
+],
+[
+19.05,
+21.9,
+"Rahmân Suresi · 2",
+"Kurân'ı öğretti"
+],
+[
+22.5,
+24.79,
+"Rahmân Suresi · 3",
+"İnsanı yarattı"
+],
+[
+25.39,
+28.08,
+"Rahmân Suresi · 4",
+"Ona beyanı öğretti"
+],
+[
+28.68,
+32.66,
+"Rahmân Suresi · 5",
+"Güneş de ay da bir hesab iledir"
+],
+[
+33.26,
+37.93,
+"Rahmân Suresi · 6",
+"Bitkiler ve ağaçlar secde etmektedirler"
+],
+[
+38.53,
+43.86,
+"Rahmân Suresi · 7",
+"Göğü yükseltti ve mizanı koydu"
+],
+[
+44.46,
+48.25,
+"Rahmân Suresi · 8",
+"Sakın tartıda taşkınlık etmeyin"
+],
+[
+48.85,
+54.99,
+"Rahmân Suresi · 9",
+"Tartıyı adaletle yapın, terazide eksiklik yapmayın"
+],
+[
+55.59,
+59.3,
+"Rahmân Suresi · 10",
+"(Allah) yeri mahlukat için (aşağıya) koydu"
+],
+[
+59.9,
+66.35,
+"Rahmân Suresi · 11",
+"Orada meyvalar ve salkımlı hurma ağaçları vardır"
+],
+[
+66.95,
+71.05,
+"Rahmân Suresi · 12",
+"Yapraklı taneler ve hoş kokulu bitkiler vardır"
+],
+[
+71.65,
+78.78,
+"Rahmân Suresi · 13",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+79.38,
+87.01,
+"Rahmân Suresi · 14",
+"Allah insanı, pişmiş bir çamura benzeyen bir balçıktan yarattı"
+],
+[
+87.61,
+97.64,
+"Rahmân Suresi · 15",
+"Cinleri de hâlis ateşten yarattı"
+],
+[
+98.24,
+104.09,
+"Rahmân Suresi · 16",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+104.69,
+109.76,
+"Rahmân Suresi · 17",
+"iki doğunun ve iki batının Rabbidir"
+],
+[
+110.36,
+116.94,
+"Rahmân Suresi · 18",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+117.54,
+121.8,
+"Rahmân Suresi · 19",
+"(Acı ve tatlı) iki denizi salıverdi birbirine kavuşuyorlar"
+],
+[
+122.4,
+127.44,
+"Rahmân Suresi · 20",
+"Fakat aralarında bir engel vardır, birbirlerine geçip karışmıyorlar"
+],
+[
+128.04,
+134.49,
+"Rahmân Suresi · 21",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+135.09,
+140.42,
+"Rahmân Suresi · 22",
+"İkisinden de inci ve mercan çıkar"
+],
+[
+141.02,
+147.66,
+"Rahmân Suresi · 23",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+148.26,
+155.08,
+"Rahmân Suresi · 24",
+"Denizde koca dağlar gibi yükselen gemiler de onundur"
+],
+[
+155.68,
+164.19,
+"Rahmân Suresi · 25",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+164.79,
+169.52,
+"Rahmân Suresi · 26",
+"Yer üzerinde bulunan her şey fânidir"
+],
+[
+170.12,
+176.68,
+"Rahmân Suresi · 27",
+"Yalnız celâl ve ikram sahibi Rabbinin yüzü (zâtı) baki kalacaktır"
+],
+[
+177.28,
+184.15,
+"Rahmân Suresi · 28",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+184.75,
+193.81,
+"Rahmân Suresi · 29",
+"Göklerde ve yerde bulunanlar, O'ndan isterler. O, her gün yeni bir iştedir"
+],
+[
+194.41,
+200.84,
+"Rahmân Suresi · 30",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+201.44,
+206.11,
+"Rahmân Suresi · 31",
+"Ey insan ve cin! sizin de hesabınızı ele alacağız"
+],
+[
+206.71,
+213.38,
+"Rahmân Suresi · 32",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+213.98,
+230.9,
+"Rahmân Suresi · 33",
+"Ey cin ve insan toplulukları! Göklerin ve yerin çevresinden geçmeye gücünüz yeterse geçin gidin. Allah'ın verdiği bir güç olmadan geçemezsiniz"
+],
+[
+231.5,
+237.85,
+"Rahmân Suresi · 34",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+238.45,
+248.17,
+"Rahmân Suresi · 35",
+"Üzerinize ateşten alev ve duman gönderilir, kendinizi savunamazsınız"
+],
+[
+248.77,
+254.44,
+"Rahmân Suresi · 36",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+255.04,
+262.46,
+"Rahmân Suresi · 37",
+"Gök yarılıp da, erimiş yağ gibi kıpkırmızı bir gül olduğu zaman"
+],
+[
+263.06,
+269.06,
+"Rahmân Suresi · 38",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+269.66,
+280.74,
+"Rahmân Suresi · 39",
+"İşte o gün, ne insana ne de cinne günahından sorulmaz"
+],
+[
+281.34,
+287.06,
+"Rahmân Suresi · 40",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+287.66,
+296.33,
+"Rahmân Suresi · 41",
+"Suçlular simalarından tanınır, alınlarından ve ayaklarından tutulur"
+],
+[
+296.93,
+304.46,
+"Rahmân Suresi · 42",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+305.06,
+312.21,
+"Rahmân Suresi · 43",
+"İşte bu, suçluların yalanladığı cehennemdir"
+],
+[
+312.81,
+318.25,
+"Rahmân Suresi · 44",
+"Onunla kaynar su arasında dolaşırlar"
+],
+[
+318.85,
+325.3,
+"Rahmân Suresi · 45",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+325.9,
+331.44,
+"Rahmân Suresi · 46",
+"Rabbinin makamından korkan kimselere iki cennet vardır"
+],
+[
+332.04,
+337.94,
+"Rahmân Suresi · 47",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+338.54,
+341.52,
+"Rahmân Suresi · 48",
+"İkisinin de çeşitli ağaçları, meyvaları vardır"
+],
+[
+342.12,
+348.31,
+"Rahmân Suresi · 49",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+348.91,
+352.46,
+"Rahmân Suresi · 50",
+"İkisinde de akıp giden iki kaynak vardır"
+],
+[
+353.06,
+358.99,
+"Rahmân Suresi · 51",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+359.59,
+365.23,
+"Rahmân Suresi · 52",
+"İkisinde de her türlü meyvadan çift çift vardır"
+],
+[
+365.83,
+373.46,
+"Rahmân Suresi · 53",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+374.06,
+385.69,
+"Rahmân Suresi · 54",
+"Astarları atlastan yataklara yaslanırlar. İki cennetin de devşirmesi yakındır"
+],
+[
+386.29,
+392.3,
+"Rahmân Suresi · 55",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+392.9,
+408.05,
+"Rahmân Suresi · 56",
+"Oralarda gözlerini yalnız eşlerine çevirmiş dilberler var ki, bunlardan önce onlara ne insan ne de cin dokunmuştur"
+],
+[
+408.65,
+414.26,
+"Rahmân Suresi · 57",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+414.86,
+420.66,
+"Rahmân Suresi · 58",
+"Sanki onlar yâkut ve mercandırlar"
+],
+[
+421.26,
+427.82,
+"Rahmân Suresi · 59",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+428.42,
+434.56,
+"Rahmân Suresi · 60",
+"İyiliğin karşılığı, yalnız iyilik değil midir"
+],
+[
+435.16,
+441.74,
+"Rahmân Suresi · 61",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+442.34,
+446.94,
+"Rahmân Suresi · 62",
+"Bu ikisinden başka iki cennet daha vardır"
+],
+[
+447.54,
+453.65,
+"Rahmân Suresi · 63",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+454.25,
+459.4,
+"Rahmân Suresi · 64",
+"(Bu cennetler) yemyeşildirler"
+],
+[
+460.0,
+465.59,
+"Rahmân Suresi · 65",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+466.19,
+470.65,
+"Rahmân Suresi · 66",
+"İkisinde de fışkıran iki kaynak vardır"
+],
+[
+471.25,
+476.9,
+"Rahmân Suresi · 67",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+477.5,
+483.74,
+"Rahmân Suresi · 68",
+"İkisinde de her türlü meyva, hurma ve nar vardır"
+],
+[
+484.34,
+490.69,
+"Rahmân Suresi · 69",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+491.29,
+495.73,
+"Rahmân Suresi · 70",
+"İçlerinde güzel huylu, güzel yüzlü kadınlar vardır"
+],
+[
+496.33,
+502.68,
+"Rahmân Suresi · 71",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+503.28,
+508.74,
+"Rahmân Suresi · 72",
+"Çadırlar içerisinde gözlerini yalnız kocalarına çevirmiş hûriler vardır"
+],
+[
+509.34,
+515.5,
+"Rahmân Suresi · 73",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+516.1,
+525.14,
+"Rahmân Suresi · 74",
+"Bunlardan önce onlara ne insan ne de cin dokunmuştur"
+],
+[
+525.74,
+532.03,
+"Rahmân Suresi · 75",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+532.63,
+540.16,
+"Rahmân Suresi · 76",
+"Yeşil yastıklara ve hârikulâde güzel işlemeli döşeklere yaslanırlar"
+],
+[
+540.76,
+547.18,
+"Rahmân Suresi · 77",
+"Şimdi Rabbinizin hangi nimetlerini yalanlıyorsunuz"
+],
+[
+547.78,
+554.68,
+"Rahmân Suresi · 78",
+"Büyüklük ve ikram sahibi Rabbinin adı ne yücedir"
+],
+[
+559.28,
+565.78,
+"Hadîd Suresi",
+"Rahmân ve Rahîm olan Allah'ın adıyla"
+],
+[
+566.38,
+573.88,
+"Hadîd Suresi · 1",
+"Göklerde ve yerde bulunan her şey Allah'ı tesbih etmektedir. O, çok güçlüdür, hüküm ve hikmet sahibidir"
+],
+[
+574.48,
+584.93,
+"Hadîd Suresi · 2",
+"Göklerin ve yerin mülkü O'nundur. O, diriltir, öldürür, O, her şeye kadirdir"
+],
+[
+585.53,
+593.65,
+"Hadîd Suresi · 3",
+"O ilktir, sondur, zahirdir, bâtındır. O herşeyi bilendir"
+],
+[
+594.25,
+625.05,
+"Hadîd Suresi · 4",
+"O'dur ki gökleri ve yeri altı günde yarattı. Sonra arş üzerine istivâ etti (hükümran oldu). Yere gireni, ondan çıkanı, gökten ineni, ona çıkanı bilir. Nerede olsanız O sizinle beraberdir. Allah yaptıklarınızı görmektedir"
+],
+[
+625.65,
+632.68,
+"Hadîd Suresi · 5",
+"Göklerin ve yerin mülkü O'nundur. Bütün işler O'na döndürülecektir"
+],
+[
+633.28,
+644.46,
+"Hadîd Suresi · 6",
+"Geceyi gündüzün içine sokar, gündüzü gecenin içine sokar. O, göğüslerin özünü bilir"
+],
+[
+645.06,
+662.98,
+"Hadîd Suresi · 7",
+"Allah'a ve Resulüne iman edin. Sizi hâkim kıldığı, sizin yönetiminize verdiği şeylerden harcayın. Sizden, inanan ve harcayanlar için büyük mükafat vardır"
+],
+[
+663.58,
+680.8,
+"Hadîd Suresi · 8",
+"Size ne oldu ki, Resul sizi Rabbinize inanmanız için davet ettiği halde Allah'a inanmıyorsunuz? Oysa O, sizden kesin söz almıştı. Eğer inanacaksanız"
+],
+[
+681.4,
+699.32,
+"Hadîd Suresi · 9",
+"Sizi karanlıklardan aydınlığa çıkarmak için kuluna apaçık âyetler indiren O'dur. Şüphesiz Allah, size karşı çok şefkatli, çok merhametlidir"
+],
+[
+699.92,
+734.55,
+"Hadîd Suresi · 10",
+"Neden siz Allah yolunda harcamayasınız ki? Göklerin ve yerin mirası zaten Allah'ındır. Elbette içinizden, fetihten önce harcayan ve savaşan bir olmaz. Onların derecesi, sonradan infak eden ve savaşanlardan daha büyüktür. Bununla beraber Allah hepsinede en güzel sonucu vaad etmiştir. Allah yaptıklarınızdan haberdardır"
+],
+[
+735.15,
+749.55,
+"Hadîd Suresi · 11",
+"Kimdir o, Allah'a güzel bir borç verecek olan ki, Allah da onun verdiğini kat kat artırsın ve onun için şerefli bir mükafat da versin"
+],
+[
+750.15,
+777.31,
+"Hadîd Suresi · 12",
+"O gün inanan erkekleri ve inanan kadınları görürsün ki nurları, önlerinde ve sağlarında koşuyor. (Kendilerine): \"Bugün müjdeniz altlarından ırmaklar akan, içlerinde ebedi kalacağınız cennetlerdir.\" (denilir) İşte büyük kurtuluş budur"
+],
+[
+777.91,
+810.41,
+"Hadîd Suresi · 13",
+"O gün münafık erkekler ve münafık kadınlar o iman edenlere şöyle diyeceklerdir: \"Bize bakın da sizin nurunuzdan alalım?\" Onlara: \"Arkanıza dönün de nur arayın!\" denilir. Aralarına kapılı bir sur çekilir ki, onun içinde rahmet, dışında da azap vardır"
+],
+[
+811.01,
+837.21,
+"Hadîd Suresi · 14",
+"(Münafıklar) onlara: \"Biz sizinle beraber değil miydik?\" diye seslenirler. (Müminler) de derler ki: \"Evet ama, siz kendi canlarınıza kötülük ettiniz, gözlediniz, şüpheye düştünüz ve kuruntular sizi aldattı. O çok aldatan (şeytan) sizi, Allah hakkında bile aldattı. Nihayet Allah'ın emri gelip çattı"
+],
+[
+837.81,
+851.26,
+"Hadîd Suresi · 15",
+"Bugün artık ne sizden ne de inkar edenlerden fidye kabul edilir, varacağınız yer ateştir. Size yaraşan odur. Orası ne kötü bir dönüş yeridir"
+],
+[
+851.86,
+880.7,
+"Hadîd Suresi · 16",
+"İnananlar için hâlâ vakit gelmedi mi ki, kalbleri Allah'ın zikrine ve inen hakka saygı duysun ve bundan önce kendilerine verilmiş, sonra üzerlerinden uzun zaman geçmekle kalbleri katılaşmış, çoğu da yoldan çıkmış kimseler gibi olmasınlar"
+],
+[
+881.3,
+893.74,
+"Hadîd Suresi · 17",
+"Biliniz ki Allah yer yüzünü ölümünden sonra diriltir. Belki aklınızı kullanırsınız diye size âyetleri açıkladık"
+],
+[
+894.34,
+908.73,
+"Hadîd Suresi · 18",
+"Şüphesiz sadaka veren erkeklere ve sadaka veren kadınlara ve Allah'a güzel bir ödünç verenlere, verdikleri kat kat artırılır ve onlara şerefli bir mükafat vardır"
+],
+[
+909.33,
+933.52,
+"Hadîd Suresi · 19",
+"Allah'a ve peygamberine iman edenler var ya, işte onlar, Rableri yanında sözü özü doğru olanlar ve şehitlik mertebesine erenlerdir. Onların mükafatları ve nurları vardır. İnkar edip de âyetlerimizi yalanlayanlara gelince, onlar da cehennemin adamlarıdır"
+],
+[
+934.12,
+983.36,
+"Hadîd Suresi · 20",
+"Biliniz ki dünya hayatı bir oyun, bir eğlence, bir süs ve kendi aranızda övünme, mal ve evlat çoğaltma yarışından ibarettir. Bu, tıpkı bir yağmura benzer ki; bitirdiği ot, ekincilerin hoşuna gider, sonra kurur, onu sapsarı görürsün, sonra çerçöp olur. Ahirette ise çetin bir azab; Allah'tan mağfiret ve rıza vardır. Dünya hayatı, aldatıcı bir zevkten başka bir şey değildir"
+],
+[
+983.96,
+1009.77,
+"Hadîd Suresi · 21",
+"Rabbinizden bir mağfirete; Allah'a ve peygamberine inananlar için hazırlanmış olup, genişliği gökle yerin genişliği kadar olan cennete koşuşun. İşte bu Allah'ın lütfudur. Onu dilediğine verir. Allah büyük lütuf sahibidir"
+],
+[
+1010.37,
+1028.13,
+"Hadîd Suresi · 22",
+"Yeryüzünde vuku bulan ve sizin başınıza gelen herhangi bir musibet yoktur ki biz onu yaratmadan önce, bir kitapta yazılmış olmasın. Şüphesiz bu Allah'a göre kolaydır"
+],
+[
+1028.73,
+1041.9,
+"Hadîd Suresi · 23",
+"Böylece elinizden çıkana üzülmeyesiniz ve Allah'ın size verdiği nimetlerle şımarmayasınız. Çünkü Allah, kendini beğenip böbürlenen kimseleri sevmez"
+],
+[
+1042.5,
+1054.62,
+"Hadîd Suresi · 24",
+"Onlar cimrilik edip insanlara da cimriliği emrederler. Kim yüz çevirirse Allah, zengindir, övgüye layıktır"
+],
+[
+1055.22,
+1091.32,
+"Hadîd Suresi · 25",
+"Andolsun biz peygamberlerimizi açık delillerle gönderdik ve insanların adaleti yerine getirmeleri için beraberlerinde kitabı ve ölçüyü indirdik. Biz demiri de indirdik ki onda büyük bir kuvvet ve insanlar için faydalar vardır. Bu, Allah'ın dinine ve peygamberlerine görmeden yardım edenleri belirlemesi içindir. Şüphesiz Allah kuvvetlidir, daima üstündür"
+],
+[
+1091.92,
+1110.89,
+"Hadîd Suresi · 26",
+"Andolsun, Nuh'u ve İbrahim'i elçi gönderdik, peygamberliği ve kitabı bunların zürriyetleri arasına koyduk. Onlardan yola gelen de vardı, ama onlardan çoğu yoldan çıkmışlardı"
+],
+[
+1111.49,
+1156.26,
+"Hadîd Suresi · 27",
+"Sonra bunların izinden ard arda peygamberlerimizi gönderdik. Meryem oğlu İsa'yı da arkalarından gönderdik, ona İncil'i verdik ve ona uyanların yüreklerine bir şefkat ve merhamet koyduk. Uydurdukları ruhbanlığa gelince onu, biz yazmadık. Fakat kendileri Allah rızasını kazanmak için yaptılar. Ama buna da gereği gibi uymadılar. Biz de onlardan iman edenlere mükafatlarını verdik. İçlerinden çoğu da yoldan çıkmışlardır"
+],
+[
+1156.86,
+1177.6,
+"Hadîd Suresi · 28",
+"Ey inananlar! Allah'tan korkun, O'nun Resulü'ne inanın ki size rahmetinden iki pay versin, sizin için ışığında yürüyeceğiniz bir nur yaratsın ve sizi bağışlasın. Allah çok bağışlayan, çok merhamet edendir"
+],
+[
+1178.2,
+1204.72,
+"Hadîd Suresi · 29",
+"Böylece Kitab ehli, Allah'ın lütfundan hiçbir şey elde edemiyeceklerini bilsinler. Lütuf bütünüyle Allah'ın elindedir, onu dilediğine verir. Allah, büyük lütuf sahibidir"
+],
+[
+1209.32,
+1232.1,
+"Haşr Suresi · 21",
+"Biz bu Kur'ân'ı bir dağa indirseydik, Allah'ın korkusundan onu baş eğmiş, parça, parça olmuş görürdün. Bu misalleri düşünsünler diye insanlara veriyoruz"
+],
+[
+1232.7,
+1245.29,
+"Haşr Suresi · 22",
+"O, öyle Allah'tır ki O'ndan başka tanrı yoktur. Görülmeyeni ve görüleni bilendir. O, esirgeyen bağışlayandır"
+],
+[
+1245.89,
+1265.95,
+"Haşr Suresi · 23",
+"O, öyle bir Allah'tır ki, kendisinden başka hiçbir tanrı yoktur. O, mâlik ve sahiptir, münezzehtir, selâmet verendir, emniyete kavuşturandır, gözetip koruyandır, üstündür, istediğini zorla yaptıran, büyüklükte eşi olmayandır. Allah puta tapanların ortak koştukları şeylerden münezzehtir"
+],
+[
+1266.55,
+1282.43,
+"Haşr Suresi · 24",
+"O, yaratan, var eden, varlıklara şekil veren Allah'tır. En güzel isimler O'nundur. Göklerde ve yerde olanlar O'nun şânını yüceltmektedirler. O, gâlib olan, her şeyi hikmeti uyarınca yapandır"
+],
+[
+1287.03,
+1293.54,
+"Müzzemmil Suresi",
+"Rahmân ve Rahîm olan Allah'ın adıyla"
+],
+[
+1294.14,
+1298.0,
+"Müzzemmil Suresi · 1",
+"Ey örtünen! (Peygamber)"
+],
+[
+1298.6,
+1301.81,
+"Müzzemmil Suresi · 2",
+"Gecenin birazı hariç olmak üzere geceleyin kalk (namaz kıl)"
+],
+[
+1302.41,
+1307.04,
+"Müzzemmil Suresi · 3",
+"Gecenin yarısında kalk, yahut yarısından biraz eksilt"
+],
+[
+1307.64,
+1312.73,
+"Müzzemmil Suresi · 4",
+"Veya bunu artır ve ağır ağır Kur'ân oku"
+],
+[
+1313.33,
+1318.74,
+"Müzzemmil Suresi · 5",
+"Doğrusu biz, senin üzerine ağır bir söz bırakacağız (Kur'an vahyedeceğiz)"
+],
+[
+1319.34,
+1326.26,
+"Müzzemmil Suresi · 6",
+"Çünkü gece kalkışı hem daha etkili, hem de söz bakımından daha sağlamdır"
+],
+[
+1326.86,
+1332.03,
+"Müzzemmil Suresi · 7",
+"Çünkü gündüz senin için uzun bir meşguliyet vardır"
+],
+[
+1332.63,
+1338.09,
+"Müzzemmil Suresi · 8",
+"Rabbinin adını an ve bütün gönlünle ona yönel"
+],
+[
+1338.69,
+1346.63,
+"Müzzemmil Suresi · 9",
+"O, doğunun ve batının Rabbidir. Ondan başka tanrı yoktur. O halde yalnız O'nu vekil tut"
+],
+[
+1347.23,
+1354.0,
+"Müzzemmil Suresi · 10",
+"Başkalarının diyeceklerine sabret, güzellikle onlardan ayrıl"
+],
+[
+1354.6,
+1361.97,
+"Müzzemmil Suresi · 11",
+"O yalanlayıcı zevk ve refah sahiplerini bana bırak, onlara biraz mühlet ver"
+],
+[
+1362.57,
+1368.76,
+"Müzzemmil Suresi · 12",
+"Zira bizim yanımızda bukağılar var, bir cehennem var"
+],
+[
+1369.36,
+1375.47,
+"Müzzemmil Suresi · 13",
+"Boğaza duran bir yiyecek, elem verici bir azap var"
+],
+[
+1376.07,
+1384.51,
+"Müzzemmil Suresi · 14",
+"O gün yer ve dağlar sarsılacak, dağlar erimiş bir kum yığınına dönecek"
+],
+[
+1385.11,
+1399.66,
+"Müzzemmil Suresi · 15",
+"Doğrusu biz size tanıklık edecek bir elçi gönderdik. Nitekim Firavun'a da bir elçi göndermiştik"
+],
+[
+1400.26,
+1407.05,
+"Müzzemmil Suresi · 16",
+"Firavun o elçiye isyan etmişti. Biz de onu ağır bir yakalayışla yakaladık"
+],
+[
+1407.65,
+1417.66,
+"Müzzemmil Suresi · 17",
+"Peki inkâr ederseniz, çocukları ihtiyarlatacak o günden (kıyamet gününden) kendinizi nasıl kurtaracaksınız"
+],
+[
+1418.26,
+1427.37,
+"Müzzemmil Suresi · 18",
+"O günün dehşetinden gök yarılır. Allah'ın sözü kesinlikle gerçekleşmiştir"
+],
+[
+1427.97,
+1438.84,
+"Müzzemmil Suresi · 19",
+"İşte bu bir öğüttür. Artık dileyen Rabbine bir yol tutar"
+],
+[
+1439.44,
+1524.08,
+"Müzzemmil Suresi · 20",
+"Rabbin, senin gecenin üçte ikisinden daha azında, yarısında ve üçte birinde kalktığını, seninle beraber bulunanlardan bir topluluğun da böyle yaptığını biliyor. Gece ve gündüzü Allah takdir eder. O, sizin onu sayamayacağınızı bildi de sizi affetti. Bundan böyle Kur'ân'dan size ne kolay gelirse okuyun. Allah, içinizden hastalar, yeryüzünde gezip Allah'ın lütfunu arayan başka kimseler ve Allah yolunda savaşan daha başka insanlar olacağını bilmiştir. Onun için Kur'ân'dan kolayınıza geldiği kadar okuyun, namazı kılın, zekatı verin ve Allah'a güzel bir borç verin (Hayırlı işlere mal sarfedin). Kendiniz için gönderdiğiniz her iyiliği, Allah katında daha hayırlı ve sevapça daha büyük olarak bulacaksınız. Allah'tan bağış dileyin. Kuşkusuz Allah bağışlayandır, merhamet edendir"
+],
+[
+1528.68,
+1535.18,
+"Duhâ Suresi",
+"Rahmân ve Rahîm olan Allah'ın adıyla"
+],
+[
+1535.78,
+1537.4,
+"Duhâ Suresi · 1",
+"Andolsun kuşluk vaktine"
+],
+[
+1538.0,
+1540.53,
+"Duhâ Suresi · 2",
+"Ve sakinleştiği zaman geceye ki"
+],
+[
+1541.13,
+1544.82,
+"Duhâ Suresi · 3",
+"Rabbin seni bırakmadı ve darılmadı"
+],
+[
+1545.42,
+1549.99,
+"Duhâ Suresi · 4",
+"Ahiret senin için dünyadan iyi olacaktır"
+],
+[
+1550.59,
+1554.92,
+"Duhâ Suresi · 5",
+"Rabbın sana verecek ve sen hoşnut olacaksın"
+],
+[
+1555.52,
+1560.02,
+"Duhâ Suresi · 6",
+"O seni yetim bulup da barındırmadı mı"
+],
+[
+1560.62,
+1565.95,
+"Duhâ Suresi · 7",
+"Seni yol bilmez bulup yola iletmedi mi"
+],
+[
+1566.55,
+1571.56,
+"Duhâ Suresi · 8",
+"Seni yoksul bulup zengin etmedi mi"
+],
+[
+1572.16,
+1576.26,
+"Duhâ Suresi · 9",
+"Öyleyse sakın yetimi ezme"
+],
+[
+1576.86,
+1581.88,
+"Duhâ Suresi · 10",
+"Dilenciyi de azarlama"
+],
+[
+1582.48,
+1587.49,
+"Duhâ Suresi · 11",
+"Fakat Rabbinin nimetini anlat da anlat"
+],
+[
+1592.09,
+1598.6,
+"İnşirâh Suresi",
+"Rahmân ve Rahîm olan Allah'ın adıyla"
+],
+[
+1599.2,
+1602.05,
+"İnşirâh Suresi · 1",
+"Biz senin için (mutluluğun) göğsünü açmadık mı"
+],
+[
+1602.65,
+1606.23,
+"İnşirâh Suresi · 2",
+"Senden yükünü indirmedik mi"
+],
+[
+1606.83,
+1611.14,
+"İnşirâh Suresi · 3",
+"O senin sırtını ezen yükü"
+],
+[
+1611.74,
+1614.66,
+"İnşirâh Suresi · 4",
+"Senin şanını yüceltmedik mi"
+],
+[
+1615.26,
+1619.23,
+"İnşirâh Suresi · 5",
+"Demek ki, zorlukla beraber bir kolaylık vardır"
+],
+[
+1619.83,
+1623.41,
+"İnşirâh Suresi · 6",
+"Evet, zorlukla beraber bir kolaylık vardır"
+],
+[
+1624.01,
+1627.46,
+"İnşirâh Suresi · 7",
+"O halde boş kaldın mı, yine kalk (başka bir iş ve ibadetle) yorul"
+],
+[
+1628.06,
+1631.09,
+"İnşirâh Suresi · 8",
+"Ancak Rabbine yönel"
+],
+[
+1635.69,
+1642.19,
+"Kadir Suresi",
+"Rahmân ve Rahîm olan Allah'ın adıyla"
+],
+[
+1642.79,
+1649.01,
+"Kadir Suresi · 1",
+"Biz o (Kur'ân)nu Kadir gecesinde indirdik"
+],
+[
+1649.61,
+1654.44,
+"Kadir Suresi · 2",
+"Kadir gecesinin ne olduğunu sen nereden bileceksin"
+],
+[
+1655.04,
+1659.95,
+"Kadir Suresi · 3",
+"Kadir gecesi bin aydan daha hayırlıdır"
+],
+[
+1660.55,
+1672.86,
+"Kadir Suresi · 4",
+"Melekler ve Ruh (Cebrail veya Ruh adındaki melek) o gece Rablerinin izniyle, her iş için inerler"
+],
+[
+1673.46,
+1678.29,
+"Kadir Suresi · 5",
+"O gece, tanyeri ağarıncaya kadar süren bir selâmettir"
+]
+]
+}

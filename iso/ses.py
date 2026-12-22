@@ -9,6 +9,10 @@ from scipy.io import wavfile
 
 SR = 48000
 cfg = json.load(open(sys.argv[1], encoding="utf-8"))
+if cfg.get("tilavet"):  # Nur Gecesi: tilavet + sakin ortam, müzik yok
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    from tilavet import karisim
+    karisim(cfg, sys.argv[2]); sys.exit(0)
 SURE = cfg["sure"]
 NT = int(SURE * SR)
 AZ = math.radians(40)
