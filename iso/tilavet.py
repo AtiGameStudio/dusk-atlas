@@ -207,6 +207,43 @@ def ortam(n, rng, tur="cami"):
     return out
 
 
+def kenar_temizle(x, kenar=0.6, w=0.02):
+    """Gemini TTS'in baş/sondaki tiz gürültü patlaması: kenarlarda konuşma yoksa sustur, varsa >5 kHz bandı gövde seviyesine sınırla."""
+    from scipy.signal import butter, sosfiltfilt
+    lo = sosfiltfilt(butter(4, 5000, "lowpass", fs=SR, output="sos"), x, axis=0)
+    hi = x - lo
+    W, K = int(w * SR), int(kenar * SR)
+    n = len(x) // W
+    if n < 10:
+        return x
+    rms = lambda a: np.sqrt(np.mean(a[: n * W].reshape(n, W, -1) ** 2, axis=(1, 2))) + 1e-9
+    rl, rh = rms(lo), rms(hi)
+    govde = slice(n // 5, n - n // 5)
+    hi_tavan = np.percentile(rh[govde], 90)
+    lo_konusma = np.percentile(rl[govde], 50)
+    g_hi, g_hepsi = np.ones(n), np.ones(n)
+    for i in list(range(0, min(n, K // W))) + list(range(max(0, n - K // W), n)):
+        if rl[i] < lo_konusma * 0.06:      # konuşma yok (~-24 dB altı): sadece gürültü -> sustur
+            g_hepsi[i] = 0.0
+        elif rh[i] > hi_tavan:             # konuşma var ama tiz patlama -> sınırla
+            g_hi[i] = hi_tavan / rh[i]
+    up = lambda g: np.interp(np.arange(len(x)), np.arange(n) * W + W / 2, g)[:, None].astype(np.float32)
+    return ((lo + hi * up(g_hi)) * up(g_hepsi)).astype(np.float32)
+
+
+def temizle(x, tts=False):
+    """Tık/cızırtı önleme: 70 Hz altı süzülür (DC, boğuk pat), baş ve sona yumuşak geçiş (yükseltilmiş kosinüs)."""
+    from scipy.signal import butter, sosfiltfilt
+    x = sosfiltfilt(butter(2, 70, "highpass", fs=SR, output="sos"), x, axis=0).astype(np.float32)
+    if tts:
+        x = kenar_temizle(x)
+    fi, fo = int((0.025 if tts else 0.012) * SR), int((0.09 if tts else 0.04) * SR)
+    fi, fo = min(fi, len(x) // 4), min(fo, len(x) // 4)
+    x[:fi] *= (0.5 - 0.5 * np.cos(np.linspace(0, np.pi, fi)))[:, None]
+    x[len(x) - fo:] *= (0.5 + 0.5 * np.cos(np.linspace(0, np.pi, fo)))[:, None]
+    return x
+
+
 def karisim(cfg, cikti):
     from scipy.io import wavfile
     T = cfg["tilavet"]; S = cfg["sure"]; N = int(S * SR)
@@ -217,7 +254,7 @@ def karisim(cfg, cikti):
         e = min(N, b + B); son[b:e] = 1.6 * ortam(e - b, rng, cfg.get("ortam", "cami"))
     hedef = 10 ** (-18 / 20)  # tilavet RMS ~ -18 dBFS
     for s, a, t in T["segment"]:
-        x = coz(a) if s == "tts" else coz(mp3(T["okuyucu"], s, a))
+        x = temizle(coz(a) if s == "tts" else coz(mp3(T["okuyucu"], s, a)), s == "tts")
         rms = math.sqrt(float(np.mean(x ** 2))) + 1e-9
         x = x * min(hedef / rms, 3.0)
         i = int(t * SR); j = min(N, i + len(x))

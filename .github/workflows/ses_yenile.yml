@@ -1,0 +1,47 @@
+name: Ses yenile
+
+# iso/ses_yenile/<ad>.txt YENI eklenince: icindeki her satir bir video adi.
+# Videonun sesi guncel kodla yeniden uretilir, mevcut mp4'un goruntusu korunur (yeniden render yok), release'e geri yuklenir.
+# "ns..." adlari Shorts ("shorts" release, short_<ad>.mp4, iso/shorts/<ad>.json); digerleri "hazir" release (iso/videolar/<ad>.json).
+on:
+  push:
+    branches: [main]
+    paths:
+      - "iso/ses_yenile/*.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  yenile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q numpy scipy
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/ses_yenile/*.txt' | xargs cat | tr -d '\r' > adlar.txt
+          cat adlar.txt
+          mkdir -p cikti
+          while read -r N; do
+            [ -z "$N" ] && continue
+            case "$N" in
+              ns*) REL=shorts; DOSYA="short_$N.mp4"; CFG="iso/shorts/$N.json";;
+              *)   REL=hazir;  DOSYA="$N.mp4";       CFG="iso/videolar/$N.json";;
+            esac
+            gh release download "$REL" -p "$DOSYA" -D eski --clobber
+            python iso/ses.py "$CFG" "ses_$N.wav"
+            ffmpeg -y -loglevel error -i "eski/$DOSYA" -i "ses_$N.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "cikti/$DOSYA"
+            gh release upload "$REL" "cikti/$DOSYA" --clobber
+            rm -f "eski/$DOSYA" "ses_$N.wav" "cikti/$DOSYA"
+            echo "yenilendi: $N"
+          done < adlar.txt
