@@ -28,7 +28,10 @@ jobs:
           pip install -q numpy scipy
       - env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
         run: |
+          set -x
+          exec > >(tee kayit.txt) 2>&1
           git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/ses_yenile/*.txt' | xargs cat | tr -d '\r' > adlar.txt
           cat adlar.txt
           mkdir -p cikti
@@ -45,3 +48,8 @@ jobs:
             rm -f "eski/$DOSYA" "ses_$N.wav" "cikti/$DOSYA"
             echo "yenilendi: $N"
           done < adlar.txt
+      - if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh release upload shorts kayit.txt --clobber || true
