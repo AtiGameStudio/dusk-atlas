@@ -78,7 +78,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && (sudo apt-get install -y -qq fonts-dejavu-core fonts-montserrat || sudo apt-get install -y -qq fonts-dejavu-core)
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core && (sudo apt-get install -y -qq fonts-dejavu-core fonts-montserrat || sudo apt-get install -y -qq fonts-dejavu-core)
           pip install -q numpy scipy pillow
           cd iso && npm i --no-save --silent puppeteer-core
       - run: |

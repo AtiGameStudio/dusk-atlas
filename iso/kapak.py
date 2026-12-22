@@ -12,6 +12,9 @@ from render import _font, write_meta
 p = json.load(open(sys.argv[1], encoding="utf-8"))
 th = p.get("thumb", {})
 img = Image.open(sys.argv[2]).convert("RGB")
+if th.get("hazir"):  # sahne kapağı kendisi çizdi (yazı dahil): sadece 1280x720 + metin
+    img.resize((1280, 720), Image.LANCZOS).save(sys.argv[3], quality=94)
+    write_meta(p, sys.argv[4]); print("kapak:", sys.argv[3]); sys.exit(0)
 yazi = Image.new("RGBA", img.size, (0, 0, 0, 0)); d = ImageDraw.Draw(yazi); d.fontmode = "1"
 x0, y = th.get("x", 22), th.get("y", 18)
 for l in th.get("lines", []):

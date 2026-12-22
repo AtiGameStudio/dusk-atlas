@@ -12,7 +12,7 @@ SR = 48000
 KOK = os.path.dirname(os.path.abspath(__file__))
 ONBELLEK = os.environ.get("TILAVET_CACHE", os.path.join(KOK, "..", ".tilavet_cache"))
 MEAL = "tur-elmalilihamdiya"
-ADLAR = {1: "Fâtiha", 2: "Bakara", 17: "İsrâ", 18: "Kehf", 19: "Meryem", 32: "Secde", 36: "Yâsîn", 48: "Fetih", 55: "Rahmân", 56: "Vâkıa", 57: "Hadîd", 59: "Haşr",
+ADLAR = {76: "İnsân", 77: "Mürselât", 79: "Nâziât", 50: "Kâf", 1: "Fâtiha", 2: "Bakara", 17: "İsrâ", 18: "Kehf", 19: "Meryem", 32: "Secde", 36: "Yâsîn", 48: "Fetih", 55: "Rahmân", 56: "Vâkıa", 57: "Hadîd", 59: "Haşr",
          67: "Mülk", 73: "Müzzemmil", 78: "Nebe", 93: "Duhâ", 94: "İnşirâh", 97: "Kadir", 103: "Asr", 112: "İhlâs", 113: "Felak", 114: "Nâs"}
 BESMELE = "Rahmân ve Rahîm olan Allah'ın adıyla"
 
@@ -204,6 +204,23 @@ def ortam(n, rng, tur="cami"):
             out[:, k] += 0.022 * f(rng.standard_normal(n), 500, 9000) * (0.85 + 0.15 * np.sin(2 * np.pi * t / 31 + k))
         elif tur == "kar":  # kar sessizliği: su biraz kısılır, rüzgâr biraz artar
             out[:, k] = 0.006 * su + 0.03 * ruzgar
+        elif tur == "sessiz":  # sadece çok hafif oda tonu
+            out[:, k] = 0.006 * f(rng.standard_normal(n), 60, 400)
+        elif tur == "col":  # çöl/gece rüzgârı: uzun dalgalı, kumlu hışırtı
+            g = (0.35 + 0.65 * (0.5 + 0.5 * np.sin(2 * np.pi * t / (17 + 5 * k) + k)) * (0.6 + 0.4 * np.sin(2 * np.pi * t / 53)))
+            out[:, k] = 0.03 * ruzgar * g + 0.006 * f(rng.standard_normal(n), 2000, 7000) * g ** 2
+        elif tur == "ates":  # soba: alçak uğultu + seyrek çıtırtı
+            cit = np.zeros(n); m = rng.random(n) < 2.2 / SR
+            cit[m] = rng.standard_normal(m.sum()) * 3
+            cit = f(cit, 1500, 8000) + f(cit, 300, 1500) * .5
+            out[:, k] = 0.014 * f(rng.standard_normal(n), 40, 220) + 0.05 * cit + 0.008 * ruzgar
+        elif tur == "gece":  # yaz gecesi: cırcır böceği (aralıklı) + hafif rüzgâr
+            fr = 4300 + 300 * k
+            zarf = (np.sin(2 * np.pi * 30 * t) > 0) * (np.sin(2 * np.pi * (0.9 + .13 * k) * t + k) > 0.2)
+            out[:, k] = 0.004 * np.sin(2 * np.pi * fr * t) * zarf + 0.012 * ruzgar + 0.003 * su
+        elif tur == "kalem":  # gece masası: oda tonu + uzak saat tıkırtısı
+            tik = np.zeros(n); tik[(np.arange(n) % SR) == 0] = 1
+            out[:, k] = 0.006 * f(rng.standard_normal(n), 60, 400) + 0.03 * f(tik, 2000, 6000)
     return out
 
 
