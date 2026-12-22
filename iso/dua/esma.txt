@@ -1,0 +1,100 @@
+Allah|الله|Bütün güzel isimlerin sahibi, eşi ve benzeri olmayan, ibadete layık tek ilah
+Er-Rahmân|الرحمن|Dünyada bütün yaratılmışlara merhamet eden
+Er-Rahîm|الرحيم|Ahirette müminlere sonsuz rahmet eden
+El-Melik|الملك|Mülkün ve kâinatın tek sahibi
+El-Kuddûs|القدوس|Her türlü eksiklikten uzak, tertemiz olan
+Es-Selâm|السلام|Kullarını esenliğe çıkaran
+El-Mü'min|المؤمن|Güven veren, vaadine güvenilen
+El-Müheymin|المهيمن|Her şeyi gözetip koruyan
+El-Azîz|العزيز|İzzet sahibi, her şeye galip olan
+El-Cebbâr|الجبار|Dilediğini yaptıran, kırıkları onaran
+El-Mütekebbir|المتكبر|Büyüklükte eşi olmayan
+El-Hâlık|الخالق|Her şeyi yoktan yaratan
+El-Bârî|البارئ|Her şeyi kusursuz ve uyumlu yaratan
+El-Musavvir|المصور|Her varlığa ayrı bir şekil veren
+El-Gaffâr|الغفار|Günahları tekrar tekrar bağışlayan
+El-Kahhâr|القهار|Her şeye galip gelen
+El-Vehhâb|الوهاب|Karşılıksız, bol bol veren
+Er-Rezzâk|الرزاق|Bütün yaratılmışların rızkını veren
+El-Fettâh|الفتاح|Her türlü darlığı açan
+El-Alîm|العليم|Her şeyi en iyi bilen
+El-Kâbız|القابض|Dilediğine darlık veren
+El-Bâsıt|الباسط|Dilediğine bolluk veren
+El-Hâfıd|الخافض|Dilediğini alçaltan
+Er-Râfi|الرافع|Dilediğini yükselten
+El-Muiz|المعز|Dilediğini aziz kılan
+El-Müzil|المذل|Dilediğini zillete düşüren
+Es-Semî|السميع|Her şeyi işiten
+El-Basîr|البصير|Her şeyi gören
+El-Hakem|الحكم|Hükmeden, hakkı yerine koyan
+El-Adl|العدل|Mutlak adalet sahibi
+El-Latîf|اللطيف|Lütfu bol, en ince işleri bilen
+El-Habîr|الخبير|Her şeyden haberdar olan
+El-Halîm|الحليم|Cezada acele etmeyen, yumuşak davranan
+El-Azîm|العظيم|Büyüklüğünün sınırı olmayan
+El-Gafûr|الغفور|Affı ve bağışlaması bol olan
+Eş-Şekûr|الشكور|Az amele çok sevap veren
+El-Aliyy|العلي|Yüceler yücesi
+El-Kebîr|الكبير|Büyüklükte benzeri olmayan
+El-Hafîz|الحفيظ|Her şeyi koruyan
+El-Mukît|المقيت|Her yaratılmışın gıdasını veren
+El-Hasîb|الحسيب|Kullarının hesabını gören
+El-Celîl|الجليل|Celal ve azamet sahibi
+El-Kerîm|الكريم|Cömertliği sonsuz olan
+Er-Rakîb|الرقيب|Her şeyi gözetleyen
+El-Mucîb|المجيب|Duaları kabul eden
+El-Vâsi|الواسع|İlmi ve rahmeti her şeyi kuşatan
+El-Hakîm|الحكيم|Her işi hikmetli olan
+El-Vedûd|الودود|Kullarını seven, sevilmeye layık olan
+El-Mecîd|المجيد|Şanı yüce olan
+El-Bâis|الباعث|Ölüleri dirilten
+Eş-Şehîd|الشهيد|Her şeye şahit olan
+El-Hak|الحق|Varlığı hiç değişmeden duran, gerçek olan
+El-Vekîl|الوكيل|Kendisine güvenilip dayanılan
+El-Kaviyy|القوي|Kudreti en üstün olan
+El-Metîn|المتين|Çok sağlam, sarsılmaz olan
+El-Veliyy|الولي|Müminlerin dostu ve yardımcısı
+El-Hamîd|الحميد|Övülmeye layık olan
+El-Muhsî|المحصي|Her şeyi tek tek sayıp bilen
+El-Mübdi|المبدئ|Varlıkları ilk defa yaratan
+El-Muîd|المعيد|Yaratılmışları yeniden dirilten
+El-Muhyî|المحيي|Hayat veren
+El-Mümît|المميت|Ölümü yaratan
+El-Hayy|الحي|Ezelî ve ebedî diri olan
+El-Kayyûm|القيوم|Varlıkları ayakta tutan
+El-Vâcid|الواجد|Dilediğini dilediği anda bulan
+El-Mâcid|الماجد|Kadri ve şanı büyük olan
+El-Vâhid|الواحد|Bir olan, eşi olmayan
+El-Ehad|الأحد|Tek olan, hiçbir şekilde bölünmeyen
+Es-Samed|الصمد|Hiçbir şeye muhtaç olmayan, her şeyin kendisine muhtaç olduğu
+El-Kâdir|القادر|Her şeye gücü yeten
+El-Muktedir|المقتدر|Bütün kudret sahiplerinin üstünde kudreti olan
+El-Mukaddim|المقدم|Dilediğini öne alan
+El-Muahhir|المؤخر|Dilediğini geriye bırakan
+El-Evvel|الأول|Başlangıcı olmayan
+El-Âhir|الآخر|Sonu olmayan
+Ez-Zâhir|الظاهر|Varlığı apaçık olan
+El-Bâtın|الباطن|Akılların kavrayamayacağı kadar gizli olan
+El-Vâlî|الوالي|Bütün kâinatı idare eden
+El-Müteâlî|المتعالي|Yüceliğin en yükseğinde olan
+El-Berr|البر|İyiliği bol olan
+Et-Tevvâb|التواب|Tövbeleri kabul eden
+El-Müntekim|المنتقم|Suçluların cezasını veren
+El-Afüvv|العفو|Affı çok olan
+Er-Raûf|الرءوف|Çok şefkatli olan
+Mâlikü'l-Mülk|مالك الملك|Mülkün ebedî sahibi
+Zü'l-Celâli ve'l-İkrâm|ذو الجلال والإكرام|Celal ve ikram sahibi
+El-Muksit|المقسط|Bütün işlerini adaletle yapan
+El-Câmi|الجامع|Dilediğini dilediği yerde toplayan
+El-Ganiyy|الغني|Her bakımdan zengin, hiçbir şeye muhtaç olmayan
+El-Muğnî|المغني|Dilediğini zengin eden
+El-Mâni|المانع|Dilemediği şeye engel olan
+Ed-Dârr|الضار|Zarar verecek şeyleri de yaratan
+En-Nâfi|النافع|Fayda veren şeyleri yaratan
+En-Nûr|النور|Âlemleri nurlandıran
+El-Hâdî|الهادي|Hidayet veren
+El-Bedî|البديع|Eşsiz yaratan
+El-Bâkî|الباقي|Varlığının sonu olmayan
+El-Vâris|الوارث|Her şeyin asıl sahibi olan
+Er-Reşîd|الرشيد|Doğru yolu gösteren
+Es-Sabûr|الصبور|Çok sabırlı olan

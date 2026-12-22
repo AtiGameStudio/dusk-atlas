@@ -147,6 +147,41 @@ def cumleler(m):
     return [c.strip() for c in re.split(r"(?<=[.!?])\s+", m) if c.strip()]
 
 
+def sessizlikler(x, w=0.02, esik=0.08, en_az=0.22):
+    """Konuşmadaki duraklamaların orta noktaları (sn)."""
+    m = x.mean(axis=1) if x.ndim > 1 else x
+    n = len(m) // int(w * SR)
+    e = np.sqrt(np.mean(m[: n * int(w * SR)].reshape(n, -1) ** 2, axis=1))
+    sus = e < np.percentile(e, 70) * esik
+    out, i = [], 0
+    while i < n:
+        if sus[i]:
+            j = i
+            while j < n and sus[j]:
+                j += 1
+            if (j - i) * w >= en_az:
+                out.append(((i + j) / 2 * w, (j - i) * w))
+            i = j
+        else:
+            i += 1
+    return out
+
+
+def hizala(parcalar, n, x):
+    """Uzunlukla orantılı parça sınırlarını en yakın (tercihen uzun) duraklamaya oturt."""
+    top = sum(len(p) for p in parcalar) or 1
+    sinir, u = [], 0
+    for p in parcalar[:-1]:
+        u += n * len(p) / top; sinir.append(u)
+    bos = sessizlikler(x)
+    out, onceki = [], 0.0
+    for b in sinir:
+        aday = [(abs(c - b) - d * 2, c) for c, d in bos if onceki + 0.4 < c and abs(c - b) < 3.5]
+        k = min(aday)[1] if aday else b
+        out.append(max(k, onceki + 0.4)); onceki = out[-1]
+    return [0.0] + out + [n]
+
+
 def plan_hazirla(plan_yol, cikti):
     import hashlib
     P = json.load(open(plan_yol, encoding="utf-8"))
@@ -156,6 +191,17 @@ def plan_hazirla(plan_yol, cikti):
     for b in P["bolum"]:
         if "bosluk" in b:
             t += b["bosluk"]; continue
+        if "meal" in b:  # sadece Türkçe meal: ayetler tek seste, altyazı ayet ayet
+            s_, r_ = b["meal"].split(":"); s_ = int(s_); a0, a1 = map(int, r_.split("-"))
+            M = meal(s_); import re
+            temiz = lambda m: re.sub(r"\s+", " ", re.sub(r"[()\[\]]", "", m)).strip().rstrip(".") + "."
+            ay = []
+            for k in range(a0, a1 + 1):
+                if ay and temiz(M[k]) == ay[-1][1]:
+                    ay[-1] = (f"{str(ay[-1][0]).split('-')[0]}-{k}", ay[-1][1])
+                else:
+                    ay.append((k, temiz(M[k])))
+            b = dict(b, tts="\n".join(m for _, m in ay), _ayet=ay)
         if "tts" in b:
             bs, bu = b.get("ses", ses), b.get("uslup", uslup)
             h = hashlib.sha1((bs + bu + b["tts"]).encode()).hexdigest()[:12]
@@ -163,9 +209,15 @@ def plan_hazirla(plan_yol, cikti):
             tts(b["tts"], bs, bu, yol)
             n = len(coz(yol)) / SR
             seg.append(["tts", yol.replace(os.sep, "/"), round(t, 3)])
-            C = cumleler(b["tts"]); top = sum(len(c) for c in C); u = t
-            for c in C:  # altyazı: cümle cümle, süre karakterle orantılı
-                d = n * len(c) / top; alt.append([round(u, 2), round(u + d, 2), b.get("etiket", "Dua"), c]); u += d
+            if "_ayet" in b:
+                C = [m for _, m in b["_ayet"]]; E = [f"{b.get('etiket', '')} · {k}" for k, _ in b["_ayet"]]
+            elif b.get("satir"):  # her satır ayrı öğe (Esmâ gibi listeler)
+                C = [l.strip() for l in b["tts"].split("\n") if l.strip()]; E = [b.get("etiket", "")] * len(C)
+            else:
+                C = cumleler(b["tts"]); E = [b.get("etiket", "Dua")] * len(C)
+            S_ = hizala(C, n, coz(yol))
+            for k, c in enumerate(C):  # altyazı: duraklamalara oturtulmuş
+                alt.append([round(t + S_[k], 2), round(t + S_[k + 1], 2), E[k], c])
             t += n + 1.2
             print(f"  tts {b.get('etiket','')}: {n:.0f} sn")
             continue

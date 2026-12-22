@@ -1,0 +1,100 @@
+{
+ "okuyucu": "Ali_Jaber_64kbps",
+ "ses": "Schedar",
+ "uslup": "Ağırbaşlı, huşu dolu ve çok sakin oku. Her satırda önce ismi tane tane söyle, kısa dur, sonra anlamını yumuşakça oku; her satırın sonunda iki saniye sus",
+ "giris": 4,
+ "bolum": [
+  {
+   "etiket": "giris",
+   "tts": "Peygamber Efendimiz buyurdu: Allah'ın doksan dokuz ismi vardır. Kim onları ezberler, anlamlarını kavrar ve onlarla yaşarsa, cennete girer. Bu hadisi İmam Buhârî ve İmam Müslim rivayet eder.\n\nŞimdi Allah lafzıyla birlikte, Esmâ-ül Hüsnâ'yı, Allah'ın en güzel isimlerini, anlamlarıyla birlikte tek tek dinleyeceğiz. Siz de içinizden tekrar edebilirsiniz."
+  },
+  {
+   "bosluk": 3
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "Allah: Bütün güzel isimlerin sahibi, eşi ve benzeri olmayan, ibadete layık tek ilah.\nEr-Rahmân: Dünyada bütün yaratılmışlara merhamet eden.\nEr-Rahîm: Ahirette müminlere sonsuz rahmet eden.\nEl-Melik: Mülkün ve kâinatın tek sahibi.\nEl-Kuddûs: Her türlü eksiklikten uzak, tertemiz olan.\nEs-Selâm: Kullarını esenliğe çıkaran.\nEl-Mü'min: Güven veren, vaadine güvenilen.\nEl-Müheymin: Her şeyi gözetip koruyan.\nEl-Azîz: İzzet sahibi, her şeye galip olan.\nEl-Cebbâr: Dilediğini yaptıran, kırıkları onaran."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "El-Mütekebbir: Büyüklükte eşi olmayan.\nEl-Hâlık: Her şeyi yoktan yaratan.\nEl-Bârî: Her şeyi kusursuz ve uyumlu yaratan.\nEl-Musavvir: Her varlığa ayrı bir şekil veren.\nEl-Gaffâr: Günahları tekrar tekrar bağışlayan.\nEl-Kahhâr: Her şeye galip gelen.\nEl-Vehhâb: Karşılıksız, bol bol veren.\nEr-Rezzâk: Bütün yaratılmışların rızkını veren.\nEl-Fettâh: Her türlü darlığı açan.\nEl-Alîm: Her şeyi en iyi bilen."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "El-Kâbız: Dilediğine darlık veren.\nEl-Bâsıt: Dilediğine bolluk veren.\nEl-Hâfıd: Dilediğini alçaltan.\nEr-Râfi: Dilediğini yükselten.\nEl-Muiz: Dilediğini aziz kılan.\nEl-Müzil: Dilediğini zillete düşüren.\nEs-Semî: Her şeyi işiten.\nEl-Basîr: Her şeyi gören.\nEl-Hakem: Hükmeden, hakkı yerine koyan.\nEl-Adl: Mutlak adalet sahibi."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "El-Latîf: Lütfu bol, en ince işleri bilen.\nEl-Habîr: Her şeyden haberdar olan.\nEl-Halîm: Cezada acele etmeyen, yumuşak davranan.\nEl-Azîm: Büyüklüğünün sınırı olmayan.\nEl-Gafûr: Affı ve bağışlaması bol olan.\nEş-Şekûr: Az amele çok sevap veren.\nEl-Aliyy: Yüceler yücesi.\nEl-Kebîr: Büyüklükte benzeri olmayan.\nEl-Hafîz: Her şeyi koruyan.\nEl-Mukît: Her yaratılmışın gıdasını veren."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "El-Hasîb: Kullarının hesabını gören.\nEl-Celîl: Celal ve azamet sahibi.\nEl-Kerîm: Cömertliği sonsuz olan.\nEr-Rakîb: Her şeyi gözetleyen.\nEl-Mucîb: Duaları kabul eden.\nEl-Vâsi: İlmi ve rahmeti her şeyi kuşatan.\nEl-Hakîm: Her işi hikmetli olan.\nEl-Vedûd: Kullarını seven, sevilmeye layık olan.\nEl-Mecîd: Şanı yüce olan.\nEl-Bâis: Ölüleri dirilten."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "Eş-Şehîd: Her şeye şahit olan.\nEl-Hak: Varlığı hiç değişmeden duran, gerçek olan.\nEl-Vekîl: Kendisine güvenilip dayanılan.\nEl-Kaviyy: Kudreti en üstün olan.\nEl-Metîn: Çok sağlam, sarsılmaz olan.\nEl-Veliyy: Müminlerin dostu ve yardımcısı.\nEl-Hamîd: Övülmeye layık olan.\nEl-Muhsî: Her şeyi tek tek sayıp bilen.\nEl-Mübdi: Varlıkları ilk defa yaratan.\nEl-Muîd: Yaratılmışları yeniden dirilten."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "El-Muhyî: Hayat veren.\nEl-Mümît: Ölümü yaratan.\nEl-Hayy: Ezelî ve ebedî diri olan.\nEl-Kayyûm: Varlıkları ayakta tutan.\nEl-Vâcid: Dilediğini dilediği anda bulan.\nEl-Mâcid: Kadri ve şanı büyük olan.\nEl-Vâhid: Bir olan, eşi olmayan.\nEl-Ehad: Tek olan, hiçbir şekilde bölünmeyen.\nEs-Samed: Hiçbir şeye muhtaç olmayan, her şeyin kendisine muhtaç olduğu.\nEl-Kâdir: Her şeye gücü yeten."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "El-Muktedir: Bütün kudret sahiplerinin üstünde kudreti olan.\nEl-Mukaddim: Dilediğini öne alan.\nEl-Muahhir: Dilediğini geriye bırakan.\nEl-Evvel: Başlangıcı olmayan.\nEl-Âhir: Sonu olmayan.\nEz-Zâhir: Varlığı apaçık olan.\nEl-Bâtın: Akılların kavrayamayacağı kadar gizli olan.\nEl-Vâlî: Bütün kâinatı idare eden.\nEl-Müteâlî: Yüceliğin en yükseğinde olan.\nEl-Berr: İyiliği bol olan."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "Et-Tevvâb: Tövbeleri kabul eden.\nEl-Müntekim: Suçluların cezasını veren.\nEl-Afüvv: Affı çok olan.\nEr-Raûf: Çok şefkatli olan.\nMâlikü'l-Mülk: Mülkün ebedî sahibi.\nZü'l-Celâli ve'l-İkrâm: Celal ve ikram sahibi.\nEl-Muksit: Bütün işlerini adaletle yapan.\nEl-Câmi: Dilediğini dilediği yerde toplayan.\nEl-Ganiyy: Her bakımdan zengin, hiçbir şeye muhtaç olmayan.\nEl-Muğnî: Dilediğini zengin eden."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "esma",
+   "satir": true,
+   "tts": "El-Mâni: Dilemediği şeye engel olan.\nEd-Dârr: Zarar verecek şeyleri de yaratan.\nEn-Nâfi: Fayda veren şeyleri yaratan.\nEn-Nûr: Âlemleri nurlandıran.\nEl-Hâdî: Hidayet veren.\nEl-Bedî: Eşsiz yaratan.\nEl-Bâkî: Varlığının sonu olmayan.\nEl-Vâris: Her şeyin asıl sahibi olan.\nEr-Reşîd: Doğru yolu gösteren.\nEs-Sabûr: Çok sabırlı olan."
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "son",
+   "tts": "Ve Kur'an-ı Kerim buyurur: En güzel isimler Allah'ındır. O halde O'na bu isimlerle dua edin.\n\nYâ Rahmân, yâ Rahîm. Yâ Vedûd, yâ Latîf. Bizi rahmetinden, sevginden ve lütfundan mahrum eyleme. Âmin."
+  }
+ ],
+ "cikis": 14
+}

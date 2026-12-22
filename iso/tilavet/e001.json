@@ -1,0 +1,735 @@
+{
+"okuyucu": "Ali_Jaber_64kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 640.8,
+"segment": [
+[
+"tts",
+"iso/dua/ses/c67468225de9.ogg",
+4
+],
+[
+"tts",
+"iso/dua/ses/452bc3a6348b.ogg",
+46.23
+],
+[
+"tts",
+"iso/dua/ses/19efedb5c3c1.ogg",
+105.43
+],
+[
+"tts",
+"iso/dua/ses/890221487364.ogg",
+165.15
+],
+[
+"tts",
+"iso/dua/ses/084d59256926.ogg",
+217.14
+],
+[
+"tts",
+"iso/dua/ses/3cc7197cda36.ogg",
+267.64
+],
+[
+"tts",
+"iso/dua/ses/d660938b7d0c.ogg",
+315.87
+],
+[
+"tts",
+"iso/dua/ses/a17ecefd21c6.ogg",
+368.06
+],
+[
+"tts",
+"iso/dua/ses/d64ff974d0a6.ogg",
+427.09
+],
+[
+"tts",
+"iso/dua/ses/89638d56ff7f.ogg",
+485.32
+],
+[
+"tts",
+"iso/dua/ses/af243eee25f5.ogg",
+545.09
+],
+[
+"tts",
+"iso/dua/ses/89d0f91d4501.ogg",
+595.87
+]
+],
+"altyazi": [
+[
+4.0,
+10.49,
+"giris",
+"Peygamber Efendimiz buyurdu: Allah'ın doksan dokuz ismi vardır."
+],
+[
+10.49,
+17.93,
+"giris",
+"Kim onları ezberler, anlamlarını kavrar ve onlarla yaşarsa, cennete girer."
+],
+[
+17.93,
+25.45,
+"giris",
+"Bu hadisi İmam Buhârî ve İmam Müslim rivayet eder."
+],
+[
+25.45,
+37.08,
+"giris",
+"Şimdi Allah lafzıyla birlikte, Esmâ-ül Hüsnâ'yı, Allah'ın en güzel isimlerini, anlamlarıyla birlikte tek tek dinleyeceğiz."
+],
+[
+37.08,
+42.03,
+"giris",
+"Siz de içinizden tekrar edebilirsiniz."
+],
+[
+46.23,
+56.77,
+"esma",
+"Allah: Bütün güzel isimlerin sahibi, eşi ve benzeri olmayan, ibadete layık tek ilah."
+],
+[
+56.77,
+62.67,
+"esma",
+"Er-Rahmân: Dünyada bütün yaratılmışlara merhamet eden."
+],
+[
+62.67,
+67.65,
+"esma",
+"Er-Rahîm: Ahirette müminlere sonsuz rahmet eden."
+],
+[
+67.65,
+72.02,
+"esma",
+"El-Melik: Mülkün ve kâinatın tek sahibi."
+],
+[
+72.02,
+79.01,
+"esma",
+"El-Kuddûs: Her türlü eksiklikten uzak, tertemiz olan."
+],
+[
+79.01,
+82.49,
+"esma",
+"Es-Selâm: Kullarını esenliğe çıkaran."
+],
+[
+82.49,
+87.15,
+"esma",
+"El-Mü'min: Güven veren, vaadine güvenilen."
+],
+[
+87.15,
+90.98,
+"esma",
+"El-Müheymin: Her şeyi gözetip koruyan."
+],
+[
+90.98,
+96.7,
+"esma",
+"El-Azîz: İzzet sahibi, her şeye galip olan."
+],
+[
+96.7,
+101.73,
+"esma",
+"El-Cebbâr: Dilediğini yaptıran, kırıkları onaran."
+],
+[
+105.43,
+109.41,
+"esma",
+"El-Mütekebbir: Büyüklükte eşi olmayan."
+],
+[
+109.41,
+115.72,
+"esma",
+"El-Hâlık: Her şeyi yoktan yaratan."
+],
+[
+115.72,
+123.03,
+"esma",
+"El-Bârî: Her şeyi kusursuz ve uyumlu yaratan."
+],
+[
+123.03,
+128.62,
+"esma",
+"El-Musavvir: Her varlığa ayrı bir şekil veren."
+],
+[
+128.62,
+136.61,
+"esma",
+"El-Gaffâr: Günahları tekrar tekrar bağışlayan."
+],
+[
+136.61,
+141.35,
+"esma",
+"El-Kahhâr: Her şeye galip gelen."
+],
+[
+141.35,
+145.11,
+"esma",
+"El-Vehhâb: Karşılıksız, bol bol veren."
+],
+[
+145.11,
+151.5,
+"esma",
+"Er-Rezzâk: Bütün yaratılmışların rızkını veren."
+],
+[
+151.5,
+155.94,
+"esma",
+"El-Fettâh: Her türlü darlığı açan."
+],
+[
+155.94,
+161.45,
+"esma",
+"El-Alîm: Her şeyi en iyi bilen."
+],
+[
+165.15,
+171.1,
+"esma",
+"El-Kâbız: Dilediğine darlık veren."
+],
+[
+171.1,
+177.12,
+"esma",
+"El-Bâsıt: Dilediğine bolluk veren."
+],
+[
+177.12,
+180.89,
+"esma",
+"El-Hâfıd: Dilediğini alçaltan."
+],
+[
+180.89,
+184.69,
+"esma",
+"Er-Râfi: Dilediğini yükselten."
+],
+[
+184.69,
+189.83,
+"esma",
+"El-Muiz: Dilediğini aziz kılan."
+],
+[
+189.83,
+195.62,
+"esma",
+"El-Müzil: Dilediğini zillete düşüren."
+],
+[
+195.62,
+199.48,
+"esma",
+"Es-Semî: Her şeyi işiten."
+],
+[
+199.48,
+202.65,
+"esma",
+"El-Basîr: Her şeyi gören."
+],
+[
+202.65,
+210.12,
+"esma",
+"El-Hakem: Hükmeden, hakkı yerine koyan."
+],
+[
+210.12,
+213.44,
+"esma",
+"El-Adl: Mutlak adalet sahibi."
+],
+[
+217.14,
+223.06,
+"esma",
+"El-Latîf: Lütfu bol, en ince işleri bilen."
+],
+[
+223.06,
+228.43,
+"esma",
+"El-Habîr: Her şeyden haberdar olan."
+],
+[
+228.43,
+232.97,
+"esma",
+"El-Halîm: Cezada acele etmeyen, yumuşak davranan."
+],
+[
+232.97,
+237.86,
+"esma",
+"El-Azîm: Büyüklüğünün sınırı olmayan."
+],
+[
+237.86,
+242.2,
+"esma",
+"El-Gafûr: Affı ve bağışlaması bol olan."
+],
+[
+242.2,
+247.93,
+"esma",
+"Eş-Şekûr: Az amele çok sevap veren."
+],
+[
+247.93,
+251.39,
+"esma",
+"El-Aliyy: Yüceler yücesi."
+],
+[
+251.39,
+255.72,
+"esma",
+"El-Kebîr: Büyüklükte benzeri olmayan."
+],
+[
+255.72,
+258.99,
+"esma",
+"El-Hafîz: Her şeyi koruyan."
+],
+[
+258.99,
+263.94,
+"esma",
+"El-Mukît: Her yaratılmışın gıdasını veren."
+],
+[
+267.64,
+270.71,
+"esma",
+"El-Hasîb: Kullarının hesabını gören."
+],
+[
+270.71,
+276.54,
+"esma",
+"El-Celîl: Celal ve azamet sahibi."
+],
+[
+276.54,
+281.06,
+"esma",
+"El-Kerîm: Cömertliği sonsuz olan."
+],
+[
+281.06,
+284.45,
+"esma",
+"Er-Rakîb: Her şeyi gözetleyen."
+],
+[
+284.45,
+289.75,
+"esma",
+"El-Mucîb: Duaları kabul eden."
+],
+[
+289.75,
+295.62,
+"esma",
+"El-Vâsi: İlmi ve rahmeti her şeyi kuşatan."
+],
+[
+295.62,
+299.55,
+"esma",
+"El-Hakîm: Her işi hikmetli olan."
+],
+[
+299.55,
+306.83,
+"esma",
+"El-Vedûd: Kullarını seven, sevilmeye layık olan."
+],
+[
+306.83,
+308.08,
+"esma",
+"El-Mecîd: Şanı yüce olan."
+],
+[
+308.08,
+312.17,
+"esma",
+"El-Bâis: Ölüleri dirilten."
+],
+[
+315.87,
+318.82,
+"esma",
+"Eş-Şehîd: Her şeye şahit olan."
+],
+[
+318.82,
+325.85,
+"esma",
+"El-Hak: Varlığı hiç değişmeden duran, gerçek olan."
+],
+[
+325.85,
+330.7,
+"esma",
+"El-Vekîl: Kendisine güvenilip dayanılan."
+],
+[
+330.7,
+335.26,
+"esma",
+"El-Kaviyy: Kudreti en üstün olan."
+],
+[
+335.26,
+340.32,
+"esma",
+"El-Metîn: Çok sağlam, sarsılmaz olan."
+],
+[
+340.32,
+346.09,
+"esma",
+"El-Veliyy: Müminlerin dostu ve yardımcısı."
+],
+[
+346.09,
+350.17,
+"esma",
+"El-Hamîd: Övülmeye layık olan."
+],
+[
+350.17,
+354.87,
+"esma",
+"El-Muhsî: Her şeyi tek tek sayıp bilen."
+],
+[
+354.87,
+358.54,
+"esma",
+"El-Mübdi: Varlıkları ilk defa yaratan."
+],
+[
+358.54,
+364.36,
+"esma",
+"El-Muîd: Yaratılmışları yeniden dirilten."
+],
+[
+368.06,
+371.05,
+"esma",
+"El-Muhyî: Hayat veren."
+],
+[
+371.05,
+375.36,
+"esma",
+"El-Mümît: Ölümü yaratan."
+],
+[
+375.36,
+380.36,
+"esma",
+"El-Hayy: Ezelî ve ebedî diri olan."
+],
+[
+380.36,
+385.01,
+"esma",
+"El-Kayyûm: Varlıkları ayakta tutan."
+],
+[
+385.01,
+392.77,
+"esma",
+"El-Vâcid: Dilediğini dilediği anda bulan."
+],
+[
+392.77,
+396.62,
+"esma",
+"El-Mâcid: Kadri ve şanı büyük olan."
+],
+[
+396.62,
+401.05,
+"esma",
+"El-Vâhid: Bir olan, eşi olmayan."
+],
+[
+401.05,
+409.29,
+"esma",
+"El-Ehad: Tek olan, hiçbir şekilde bölünmeyen."
+],
+[
+409.29,
+420.39,
+"esma",
+"Es-Samed: Hiçbir şeye muhtaç olmayan, her şeyin kendisine muhtaç olduğu."
+],
+[
+420.39,
+423.39,
+"esma",
+"El-Kâdir: Her şeye gücü yeten."
+],
+[
+427.09,
+435.21,
+"esma",
+"El-Muktedir: Bütün kudret sahiplerinin üstünde kudreti olan."
+],
+[
+435.21,
+440.41,
+"esma",
+"El-Mukaddim: Dilediğini öne alan."
+],
+[
+440.41,
+446.67,
+"esma",
+"El-Muahhir: Dilediğini geriye bırakan."
+],
+[
+446.67,
+450.81,
+"esma",
+"El-Evvel: Başlangıcı olmayan."
+],
+[
+450.81,
+455.03,
+"esma",
+"El-Âhir: Sonu olmayan."
+],
+[
+455.03,
+458.7,
+"esma",
+"Ez-Zâhir: Varlığı apaçık olan."
+],
+[
+458.7,
+465.93,
+"esma",
+"El-Bâtın: Akılların kavrayamayacağı kadar gizli olan."
+],
+[
+465.93,
+472.13,
+"esma",
+"El-Vâlî: Bütün kâinatı idare eden."
+],
+[
+472.13,
+478.92,
+"esma",
+"El-Müteâlî: Yüceliğin en yükseğinde olan."
+],
+[
+478.92,
+481.62,
+"esma",
+"El-Berr: İyiliği bol olan."
+],
+[
+485.32,
+488.65,
+"esma",
+"Et-Tevvâb: Tövbeleri kabul eden."
+],
+[
+488.65,
+495.04,
+"esma",
+"El-Müntekim: Suçluların cezasını veren."
+],
+[
+495.04,
+500.07,
+"esma",
+"El-Afüvv: Affı çok olan."
+],
+[
+500.07,
+502.45,
+"esma",
+"Er-Raûf: Çok şefkatli olan."
+],
+[
+502.45,
+508.89,
+"esma",
+"Mâlikü'l-Mülk: Mülkün ebedî sahibi."
+],
+[
+508.89,
+514.65,
+"esma",
+"Zü'l-Celâli ve'l-İkrâm: Celal ve ikram sahibi."
+],
+[
+514.65,
+521.37,
+"esma",
+"El-Muksit: Bütün işlerini adaletle yapan."
+],
+[
+521.37,
+528.22,
+"esma",
+"El-Câmi: Dilediğini dilediği yerde toplayan."
+],
+[
+528.22,
+538.13,
+"esma",
+"El-Ganiyy: Her bakımdan zengin, hiçbir şeye muhtaç olmayan."
+],
+[
+538.13,
+541.39,
+"esma",
+"El-Muğnî: Dilediğini zengin eden."
+],
+[
+545.09,
+551.32,
+"esma",
+"El-Mâni: Dilemediği şeye engel olan."
+],
+[
+551.32,
+557.02,
+"esma",
+"Ed-Dârr: Zarar verecek şeyleri de yaratan."
+],
+[
+557.02,
+562.58,
+"esma",
+"En-Nâfi: Fayda veren şeyleri yaratan."
+],
+[
+562.58,
+566.56,
+"esma",
+"En-Nûr: Âlemleri nurlandıran."
+],
+[
+566.56,
+570.2,
+"esma",
+"El-Hâdî: Hidayet veren."
+],
+[
+570.2,
+573.67,
+"esma",
+"El-Bedî: Eşsiz yaratan."
+],
+[
+573.67,
+578.29,
+"esma",
+"El-Bâkî: Varlığının sonu olmayan."
+],
+[
+578.29,
+583.57,
+"esma",
+"El-Vâris: Her şeyin asıl sahibi olan."
+],
+[
+583.57,
+587.36,
+"esma",
+"Er-Reşîd: Doğru yolu gösteren."
+],
+[
+587.36,
+592.17,
+"esma",
+"Es-Sabûr: Çok sabırlı olan."
+],
+[
+595.87,
+604.86,
+"son",
+"Ve Kur'an-ı Kerim buyurur: En güzel isimler Allah'ındır."
+],
+[
+604.86,
+609.67,
+"son",
+"O halde O'na bu isimlerle dua edin."
+],
+[
+609.67,
+615.06,
+"son",
+"Yâ Rahmân, yâ Rahîm."
+],
+[
+615.06,
+616.63,
+"son",
+"Yâ Vedûd, yâ Latîf."
+],
+[
+616.63,
+624.86,
+"son",
+"Bizi rahmetinden, sevginden ve lütfundan mahrum eyleme."
+],
+[
+624.86,
+625.59,
+"son",
+"Âmin."
+]
+]
+}

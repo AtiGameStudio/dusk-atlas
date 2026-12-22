@@ -1,0 +1,55 @@
+{
+ "okuyucu": "Ali_Jaber_64kbps",
+ "ses": "Iapetus",
+ "uslup": "Kur'an mealini okuyan biri gibi: sakin, ağır, derin ve saygılı; ünlemleri abartma, her ayetten sonra kısa dur",
+ "giris": 4,
+ "bolum": [
+  {
+   "etiket": "giris",
+   "tts": "Yâsîn Suresi. Kur'an'ın kalbi olarak bilinen bu sureyi bu gece Arapçasıyla değil, Türkçe anlamıyla dinleyeceğiz. Arapça bilmeyen, okuduğunu anlamak isteyen herkes için. Gözlerinizi kapatın ve sadece anlamı dinleyin.\n\nRahmân ve Rahîm olan Allah'ın adıyla."
+  },
+  {
+   "bosluk": 3
+  },
+  {
+   "meal": "36:1-17",
+   "etiket": "Yâsîn"
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "meal": "36:18-32",
+   "etiket": "Yâsîn"
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "meal": "36:33-50",
+   "etiket": "Yâsîn"
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "meal": "36:51-67",
+   "etiket": "Yâsîn"
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "meal": "36:68-83",
+   "etiket": "Yâsîn"
+  },
+  {
+   "bosluk": 2.5
+  },
+  {
+   "etiket": "son",
+   "tts": "Sadakallâhül azîm. Yüce Allah doğru söylemiştir.\n\nRabbimiz, bize anladığımızla amel etmeyi, Kur'an'ı kalbimizin baharı kılmayı nasip eyle. Hayırlı geceler."
+  }
+ ],
+ "cikis": 14
+}
