@@ -294,7 +294,7 @@ export async function kur(cfg) {
   const toz = new THREE.Points(tozG, new THREE.PointsMaterial({ color: new THREE.Color(0xffd08a).multiplyScalar(1.6), size: H / 360, sizeAttenuation: false, transparent: true, opacity: .8 })); toz.frustumCulled = false; D.add(toz);
 
   // ---------- meal altyazısı (kameraya bağlı katman, piksel yazı) ----------
-  const ALT = (cfg.tilavet && cfg.tilavet.altyazi) || cfg.altyazi || [];
+  const ALT = cfg.hudAltyazi ? ((cfg.tilavet && cfg.tilavet.altyazi) || cfg.altyazi || []) : [];
   const hc = document.createElement('canvas'); hc.width = W; hc.height = H; const hg = hc.getContext('2d');
   const htx = new THREE.CanvasTexture(hc); htx.colorSpace = THREE.SRGBColorSpace; htx.magFilter = htx.minFilter = THREE.NearestFilter; htx.generateMipmaps = false;
   const hm = new THREE.MeshBasicMaterial({ map: htx, transparent: true, depthTest: false, depthWrite: false, toneMapped: false });

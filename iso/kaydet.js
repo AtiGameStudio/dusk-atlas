@@ -24,10 +24,31 @@ const sv = http.createServer((q, r) => { const f = path.join(kok, decodeURICompo
     const FPS = +arg('fps', 30), SURE = await pg.evaluate(() => window.SURE), bas = +arg('bas', 0), son = +arg('son', SURE), ses = arg('ses');
     fs.mkdirSync(path.dirname(cikti), { recursive: true });
     const girdi = ['-y', '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'png', '-i', '-'];
+    // meal altyazısı: 1080p'de, düzgün yazı tipiyle (ASS), sahnenin piksel çözünürlüğünden bağımsız
+    let vf = 'scale=iw*3:ih*3:flags=neighbor', ffCwd;
+    const cfgYol = arg('v') && path.join(kok, arg('v')), cfg = cfgYol ? JSON.parse(fs.readFileSync(cfgYol, 'utf8')) : {};
+    const ALT = (cfg.tilavet && cfg.tilavet.altyazi) || [];
+    if (ALT.length && !process.argv.includes('--altyazisiz')) {
+      const dik = !!cfg.dikey, RX = dik ? 1080 : 1920, RY = dik ? 1920 : 1080;
+      const zt = s => { s = Math.max(0, s); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60), x = (s % 60).toFixed(2).padStart(5, '0'); return `${h}:${String(m).padStart(2, '0')}:${x}`; };
+      const temiz = t => String(t).replace(/[{}]/g, '').replace(/\n/g, ' ');
+      let ass = `[Script Info]\nScriptType: v4.00+\nPlayResX: ${RX}\nPlayResY: ${RY}\nWrapStyle: 0\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\n` +
+        'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n' +
+        `Style: Meal,Noto Serif,${dik ? 54 : 44},&H00E6F0F5,&H000000FF,&H00140C08,&H96000000,0,0,0,0,100,100,0.5,0,1,${dik ? 3 : 2.4},${dik ? 2 : 1.6},2,${dik ? 90 : 300},${dik ? 90 : 300},${dik ? 560 : 64},1\n\n` +
+        '[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n';
+      ALT.forEach(([t0, t1, etiket, yazi], i) => {
+        const son_ = ALT[i + 1] ? Math.min(ALT[i + 1][0] - .15, t1 + 1.5) : t1 + 1.5;
+        if (son_ < bas || t0 > son) return;
+        ass += `Dialogue: 0,${zt(t0 - .2 - bas)},${zt(son_ - bas)},Meal,,0,0,0,,{\\fad(450,450)}{\\fs${dik ? 34 : 27}\\c&H6AB4D8&\\b1}${temiz(etiket).toLocaleUpperCase('tr')}{\\r}\\N${temiz(yazi)}\n`;
+      });
+      const af = path.resolve(path.dirname(cikti), `alt_${path.basename(cikti, '.mp4')}.ass`);
+      fs.writeFileSync(af, ass, 'utf8'); ffCwd = path.dirname(af);
+      vf += `,subtitles=${path.basename(af)}`;
+    }
     if (ses) girdi.push('-ss', String(bas), '-t', String(son - bas), '-i', ses);
     const ff = spawn(process.env.FFMPEG || 'ffmpeg', [...girdi, '-map', '0:v', ...(ses ? ['-map', '1:a', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000'] : []),
-      '-vf', 'scale=iw*3:ih*3:flags=neighbor', '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', arg('crf', '18'), ...(arg('maxrate') ? ['-maxrate', arg('maxrate'), '-bufsize', String(parseFloat(arg('maxrate')) * 2) + 'M'] : []), '-pix_fmt', 'yuv420p', '-r', String(FPS),
-      '-movflags', '+faststart', '-shortest', cikti], { stdio: ['pipe', 'ignore', 'pipe'] });
+      '-vf', vf, '-c:v', 'libx264', '-preset', 'medium', '-tune', 'animation', '-crf', arg('crf', '18'), ...(arg('maxrate') ? ['-maxrate', arg('maxrate'), '-bufsize', String(parseFloat(arg('maxrate')) * 2) + 'M'] : []), '-pix_fmt', 'yuv420p', '-r', String(FPS),
+      '-movflags', '+faststart', '-shortest', path.resolve(cikti)], { stdio: ['pipe', 'ignore', 'pipe'], cwd: ffCwd });
     let hata = ''; ff.stderr.on('data', d => hata = (hata + d).slice(-2000));
     const n = Math.round((son - bas) * FPS), t0 = Date.now();
     for (let i = 0; i < n; i++) {
