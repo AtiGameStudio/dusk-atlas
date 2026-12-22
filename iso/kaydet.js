@@ -35,7 +35,7 @@ const sv = http.createServer((q, r) => { const f = path.join(kok, decodeURICompo
       const temiz = t => String(t).replace(/[{}]/g, '').replace(/\n/g, ' ');
       let ass = `[Script Info]\nScriptType: v4.00+\nPlayResX: ${RX}\nPlayResY: ${RY}\nWrapStyle: 0\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\n` +
         'Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n' +
-        `Style: Meal,${st.font || 'Noto Serif'},${st.boy || (dik ? 54 : 44)},${st.renk || '&H00E6F0F5'},&H000000FF,&H00140C08,&H96000000,${st.kalin ? -1 : 0},${st.italik ? -1 : 0},0,0,100,100,0.5,0,1,${dik ? 3 : 2.4},${dik ? 2 : 1.6},${st.konum === 'ust' ? 8 : 2},${dik ? 90 : 300},${dik ? 90 : 300},${st.marj || (dik ? 560 : 64)},1\n\n` +
+        `Style: Meal,${st.font || 'Noto Serif'},${st.boy || (dik ? 54 : 44)},${st.renk || '&H00E6F0F5'},&H000000FF,${st.kenar || '&H00140C08'},&H96000000,${st.kalin ? -1 : 0},${st.italik ? -1 : 0},0,0,100,100,0.5,0,1,${st.cizgi || (dik ? 3 : 2.4)},${dik ? 2 : 1.6},${st.konum === 'ust' ? 8 : 2},${st.yan || (dik ? 90 : 300)},${st.yan || (dik ? 90 : 300)},${st.marj || (dik ? 560 : 64)},1\n\n` +
         '[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n';
       ALT.forEach(([t0, t1, etiket, yazi], i) => {
         const son_ = ALT[i + 1] ? Math.min(ALT[i + 1][0] - .15, t1 + 1.5) : t1 + 1.5;

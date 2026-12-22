@@ -141,6 +141,7 @@ export async function kur(cfg) {
   }
   const [DOKU, dk] = yeni(W, H); for (let i = 0; i < 14000; i++) { dk.fillStyle = `rgba(${R() < .5 ? '255,245,220' : '60,40,20'},${R() * .05})`; dk.fillRect(R() * W, R() * H, 1 + R() * 2, 1 + R() * 2); }
   const LEV = {}; const lv = t => LEV[t] || (LEV[t] = levha(t));
+  const PL = 21;
   const SAH = cfg.levhalar || { giris: { tur: 'medine' }, son: { tur: 'gece' } };
 
   // bölümler: etiket değişim zamanları
@@ -161,9 +162,10 @@ export async function kur(cfg) {
     c.restore();
   }
 
-  function sahne(tur, p, t) { // p: bölüm içi ilerleme 0..1 ; levha + hareketli parçalar
+  function sahne(tur, p, t, cam) { // p: bölüm içi ilerleme 0..1 ; levha + hareketli parçalar
     const L = lv(tur), ox = -(PW - IW) * (tur === 'col' ? .08 + .84 * Math.min(1, p * 1.25) : .5 + .45 * Math.sin(p * Math.PI * 1.3 - .7));
-    c.save(); c.beginPath(); c.rect(IX, IY, IW, IH); c.clip(); c.translate(IX + ox, IY);
+    c.save(); c.beginPath(); c.rect(IX, IY, IW, IH); c.clip();
+    if (cam) { c.translate(IX + IW / 2, IY + IH / 2); c.scale(cam.z, cam.z); c.translate(-IW / 2 - cam.fx + ox, -IH / 2 - cam.fy); } else c.translate(IX + ox, IY);
     c.drawImage(L, 0, 0);
     if (tur === 'medine' || tur === 'gece' || tur === 'col') { // hurma yaprakları + kuşlar
       const PALM = tur === 'col' ? [[620, 330, 1.2, 10, 150], [1660, 600, 1.3, -12, 260]] : [60, 470, 820, 1330, 1640].map(x => [x, 470, 1.35, -14, 200]);
@@ -209,9 +211,17 @@ export async function kur(cfg) {
     }
     const i = BOL.findIndex(b => t >= b.t0 - .01 && t < b.t1); const b = BOL[Math.max(0, i)] || { e: 'giris', t0: 0, t1: S };
     const sh = SAH[b.e] || { tur: 'medine' }, p = (t - b.t0) / (b.t1 - b.t0);
-    sahne(sh.tur, p, t);
+    // çekimler: her PL saniyede yeni kadraj (yakınlaş/kay), bölüm içinde levhalar dönüşümlü
+    const TL = sh.turler || [sh.tur], yer = t - b.t0, si = Math.floor(yer / PL), q = yer - si * PL;
+    const kam = (j, n) => { let r = ((j + 1) * 7919 + (n + 3) * 104729) % 2147483647; const R2 = () => (r = (r * 16807) % 2147483647) / 2147483647;
+      const z = n === 0 ? 1.0 : 1.12 + R2() * .38, mx = IW / 2 * (1 - 1 / z), my = IH / 2 * (1 - 1 / z); return { z, fx: (R2() * 2 - 1) * mx * .9, fy: (R2() * .9 - .2) * my }; };
+    const k0 = kam(i, Math.max(0, si - 1)), k1 = kam(i, si), u = si === 0 ? 1 : (x => x * x * (3 - 2 * x))(Math.min(1, q / 7));
+    const cam = { z: (k0.z + (k1.z - k0.z) * u) * (1 + .0025 * q), fx: k0.fx + (k1.fx - k0.fx) * u, fy: k0.fy + (k1.fy - k0.fy) * u };
+    const turA = TL[si % TL.length];
+    sahne(turA, p, t, cam);
+    if (si > 0 && q < 2.5 && TL[(si - 1) % TL.length] !== turA) { c.save(); c.globalAlpha = 1 - q / 2.5; sahne(TL[(si - 1) % TL.length], p, t, cam); c.restore(); }
     const gecis = 2.5; // bölüm başında önceki levhadan çözülme
-    if (i > 0 && t - b.t0 < gecis) { const o = BOL[i - 1], so = SAH[o.e] || { tur: 'medine' }; c.save(); c.globalAlpha = 1 - (t - b.t0) / gecis; sahne(so.tur, 1, t); c.restore(); }
+    if (i > 0 && t - b.t0 < gecis) { const o = BOL[i - 1], so = SAH[o.e] || { tur: 'medine' }; c.save(); c.globalAlpha = 1 - (t - b.t0) / gecis; sahne((so.turler || [so.tur])[0], 1, t); c.restore(); }
     if (t < 3 && i <= 0) { c.fillStyle = `rgba(29,52,122,${1 - t / 3})`; c.fillRect(0, 0, W, H); }
     if (S - t < 4) { c.fillStyle = `rgba(29,52,122,${1 - (S - t) / 4})`; c.fillRect(0, 0, W, H); }
     c.drawImage(DOKU, 0, 0); cerceve();

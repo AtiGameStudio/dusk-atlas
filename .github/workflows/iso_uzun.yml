@@ -112,7 +112,7 @@ jobs:
       - name: Birlestir
         run: |
           N="${{ needs.plan.outputs.name }}"
-          ls parts | sort | sed "s|^|file '$PWD/parts/|; s|$|'|" > list.txt
+          ls parts | grep '\.mp4$' | sort | sed "s|^|file '$PWD/parts/|; s|$|'|" > list.txt
           ls -la parts extras > hata.txt; df -h . >> hata.txt
           for f in parts/*.mp4; do echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)" >> hata.txt; done
           ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -i extras/audio.wav \
