@@ -1,11 +1,11 @@
 {
- "guncellendi": "2026-12-22T17:30:00+03:00",
- "ozet": "Nur Gecesi: 12 video hazırlandı, her biri farklı tarz (minyatür, hat, suluboya, yağlı boya, ebru, tezhip, yıldız atlası…). Yayın planı D:\\NurGecesi\\YAYIN_PLANI.pdf: 24 Aralık'tan 15 Ocak'a iki günde bir, 21:00. Videolar bittikçe D:\\NurGecesi'ye iniyor.",
+ "guncellendi": "2026-12-22T17:45:00+03:00",
+ "ozet": "Nur Gecesi: 12 uzun video + Shorts. 01-04 ve 07 yüklendi. 05,06,09,10,11,12 altyazılı/hareketli yeniden çiziliyor (bulutta). Plan: D:\\NurGecesi\\YAYIN_PLANI.html (kopyala düğmeleri, Yükledim işareti).",
  "senden": [
   {
-   "id": "nurgecesi-12",
-   "baslik": "Nur Gecesi: 12 videoyu planla",
-   "nasil": "D:\\NurGecesi\\YAYIN_PLANI.pdf'teki tarihlere göre yükle ve planla (her video .mp4 + .jpg + .txt).",
+   "id": "nurgecesi-plan",
+   "baslik": "Nur Gecesi: sıradaki videoları yükle",
+   "nasil": "D:\\NurGecesi\\YAYIN_PLANI.html'i aç, turuncu çerçeveli kart sıradaki. 'yeni hali iniyor' yazanı bekle.",
    "secenekler": [
     "Yaptım"
    ]
@@ -512,6 +512,11 @@
   }
  ],
  "gunluk": [
+  {
+   "zaman": "2026-12-22T17:45:00+03:00",
+   "kim": "Video Ustası",
+   "ne": "Birleştirme ve ebru hataları düzeltildi; 6 video altyazılı yeniden çiziliyor; ilk 3 Short hazır; HTML yayın planı."
+  },
   {
    "zaman": "2026-12-22T17:30:00+03:00",
    "kim": "Video Ustası",
