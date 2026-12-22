@@ -303,7 +303,7 @@ export async function kur(cfg) {
   function satirlar(txt, maks) { const k = txt.split(' '), out = []; let s_ = ''; for (const w of k) { const d = s_ ? s_ + ' ' + w : w; if (hg.measureText(d).width > maks && s_) { out.push(s_); s_ = w; } else s_ = d; } if (s_) out.push(s_); return out; }
   function hud(i) {
     hg.clearRect(0, 0, W, H); if (i < 0) { htx.needsUpdate = true; return; }
-    const [, , etiket, yazi] = ALT[i], ol = H / 360, alt = H - 22 * ol;
+    const [, , etiket, yazi] = ALT[i], ol = H / 360, alt = cfg.dikey ? H * .7 : H - 22 * ol;
     hg.font = `${Math.round(12 * ol)}px Georgia, serif`; const L = satirlar('“' + yazi + '”', W * .8); const lh = Math.round(15 * ol);
     const y0 = alt - (L.length - 1) * lh;
     { const gw = Math.min(W * .86, Math.max(...L.map(l => hg.measureText(l).width)) + 40 * ol), gy0 = y0 - 30 * ol, gy1 = alt + 8 * ol; // yumuşak koyu zemin
