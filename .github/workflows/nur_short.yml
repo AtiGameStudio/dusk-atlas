@@ -1,0 +1,39 @@
+name: Nur Gecesi Shorts
+
+# iso/nur_shorts/*.json YENI eklenince: "hazir" release'teki uzun videolardan dikey kesit -> "shorts" release.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "iso/nur_shorts/*.json"
+
+permissions:
+  contents: write
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
+      - name: Uret
+        run: |
+          P=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/nur_shorts/*.json' | head -1)
+          if [ -z "$P" ]; then echo "yeni parti yok"; exit 0; fi
+          mkdir -p kaynak cikti
+          for k in $(python3 -c "import json;print(' '.join(sorted({x['kaynak'] for x in json.load(open('$P'))})))"); do
+            curl -sL -o kaynak/$k.mp4 "https://github.com/${{ github.repository }}/releases/download/hazir/$k.mp4"
+          done
+          python3 iso/nur_short.py "$P" kaynak cikti
+          ls -la cikti
+      - name: Yayinla ("shorts")
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          [ -d cikti ] || exit 0
+          gh release view shorts >/dev/null 2>&1 || gh release create shorts --title "Shorts" --notes "Dikey kisa videolar"
+          gh release upload shorts cikti/short_* --clobber
