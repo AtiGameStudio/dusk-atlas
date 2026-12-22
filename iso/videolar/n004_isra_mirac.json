@@ -1,0 +1,2354 @@
+{
+ "ad": "cami",
+ "sahne": "cami",
+ "ortam": "cami",
+ "sure": 2008.9,
+ "fps": 30,
+ "kamera": [
+  [
+   0,
+   40,
+   26,
+   -1,
+   6,
+   -5,
+   14
+  ],
+  [
+   75.6,
+   41.43,
+   22,
+   0.21,
+   12,
+   -7.91,
+   8.76
+  ],
+  [
+   135.6,
+   37.1,
+   30,
+   -0.19,
+   9,
+   -11.74,
+   7.88
+  ],
+  [
+   191.0,
+   51.82,
+   20,
+   -8.41,
+   1.0,
+   -0.5,
+   2.62
+  ],
+  [
+   251.7,
+   35.73,
+   28,
+   0.83,
+   2.2,
+   0.98,
+   6.16
+  ],
+  [
+   300.4,
+   50.14,
+   20,
+   -8.39,
+   1.0,
+   -0.53,
+   2.48
+  ],
+  [
+   378.5,
+   40.36,
+   26,
+   -0.62,
+   6,
+   -4.75,
+   14.1
+  ],
+  [
+   440.5,
+   34.3,
+   28,
+   1.35,
+   2.2,
+   0.77,
+   6.48
+  ],
+  [
+   496.9,
+   40.27,
+   26,
+   -0.84,
+   6,
+   -5.04,
+   13.25
+  ],
+  [
+   545.3,
+   32.67,
+   28,
+   1.28,
+   2.2,
+   0.85,
+   6.73
+  ],
+  [
+   595.9,
+   39.06,
+   22,
+   -0.19,
+   12,
+   -7.99,
+   8.65
+  ],
+  [
+   670.5,
+   51.01,
+   20,
+   -8.59,
+   1.0,
+   -0.77,
+   2.6
+  ],
+  [
+   716.8,
+   37.59,
+   30,
+   0.05,
+   9,
+   -12.35,
+   7.46
+  ],
+  [
+   781.2,
+   40.65,
+   26,
+   -0.67,
+   6,
+   -4.76,
+   13.98
+  ],
+  [
+   848.8,
+   32.79,
+   28,
+   1.1,
+   2.2,
+   1.32,
+   6.9
+  ],
+  [
+   894.3,
+   40.84,
+   22,
+   -0.17,
+   12,
+   -7.64,
+   9.37
+  ],
+  [
+   966.3,
+   38.02,
+   26,
+   -1.09,
+   6,
+   -5.35,
+   13.5
+  ],
+  [
+   1030.5,
+   52.3,
+   20,
+   -8.78,
+   1.0,
+   -1.18,
+   2.46
+  ],
+  [
+   1099.0,
+   39.29,
+   26,
+   -1.21,
+   6,
+   -5.16,
+   14.82
+  ],
+  [
+   1149.6,
+   39.42,
+   30,
+   -0.08,
+   9,
+   -11.78,
+   7.45
+  ],
+  [
+   1212.8,
+   40.64,
+   22,
+   0.06,
+   12,
+   -7.96,
+   9.48
+  ],
+  [
+   1260.0,
+   38.67,
+   26,
+   -0.91,
+   6,
+   -4.83,
+   14.19
+  ],
+  [
+   1320.4,
+   39.26,
+   30,
+   0.03,
+   9,
+   -11.93,
+   8.44
+  ],
+  [
+   1379.9,
+   38.18,
+   26,
+   -0.68,
+   6,
+   -4.86,
+   13.73
+  ],
+  [
+   1433.3,
+   34.52,
+   28,
+   1.52,
+   2.2,
+   0.8,
+   6.69
+  ],
+  [
+   1498.2,
+   39.14,
+   22,
+   0.36,
+   12,
+   -8.23,
+   8.6
+  ],
+  [
+   1545.2,
+   36.42,
+   30,
+   0.26,
+   9,
+   -11.65,
+   7.75
+  ],
+  [
+   1606.5,
+   39.95,
+   22,
+   -0.15,
+   12,
+   -7.67,
+   9.63
+  ],
+  [
+   1659.8,
+   40.93,
+   26,
+   -1.29,
+   6,
+   -4.6,
+   13.65
+  ],
+  [
+   1719.5,
+   36.1,
+   30,
+   0.36,
+   9,
+   -12.18,
+   7.48
+  ],
+  [
+   1771.7,
+   38.39,
+   26,
+   -0.8,
+   6,
+   -5.22,
+   14.52
+  ],
+  [
+   1820.8,
+   36.93,
+   30,
+   0.1,
+   9,
+   -11.81,
+   8.22
+  ],
+  [
+   1886.1,
+   38.33,
+   22,
+   -0.02,
+   12,
+   -7.74,
+   8.46
+  ],
+  [
+   2008.9,
+   40,
+   26,
+   -1,
+   6,
+   -5,
+   14
+  ]
+ ],
+ "thumb": {
+  "plan": "genel",
+  "kamera": [
+   36,
+   22,
+   0,
+   6.5,
+   -6,
+   10.5
+  ],
+  "x": 16,
+  "y": 14,
+  "badge": "",
+  "lines": [
+   {
+    "text": "İSRÂ SURESİ",
+    "size": 28,
+    "bold": true,
+    "spacing": 1
+   },
+   {
+    "text": "Miraç Kandili gecesine özel",
+    "size": 12,
+    "color": [
+     222,
+     214,
+     190
+    ]
+   }
+  ],
+  "t": 0
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "İsra Suresi | Miraç Kandili Gecesi İçin | Minşavi · Türkçe Mealli Tilavet",
+  "description": "Miraç Kandili gecesi için İsrâ Suresi'nin tamamı. Sure, Peygamber Efendimiz'in (s.a.v.) Mescid-i Haram'dan Mescid-i Aksâ'ya gece yolculuğunu anlatan ayetle başlar. Muhammed Sıddık el-Minşavi'nin kıraatiyle, her ayetin Türkçe meali ekranda.\n\nKandil gecesi, cami avlusu: minareler arasında mahya yanıyor, şadırvan akıyor, revakta kandil ışığında Kur'an okunuyor.\n\nKandilinizi tebrik eder, dualarınızın kabulünü dileriz.\n\nEkranı karartıp açabilir, gece boyunca dinleyebilirsiniz. Videoda ani ses ya da parlak ışık yoktur; tilavetin altında yalnızca şadırvan suyu ve hafif bir gece rüzgârı duyulur.\n\nOkuyan: Muhammed Sıddık el-Minşavi\nMeal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTilavet kaydı: everyayah.com arşivi\n\nDualarınızda bizi de unutmayın. Yeni videolar için abone olabilirsiniz.\n\n#miraçkandili #isrâsuresi #kandil",
+  "tags": [
+   "miraç kandili",
+   "isra suresi",
+   "miraç gecesi",
+   "kandil gecesi",
+   "kuran dinle",
+   "minşavi",
+   "türkçe meal",
+   "kandil duası",
+   "huzur veren kuran",
+   "kuran tilaveti",
+   "üç aylar",
+   "recep ayı"
+  ]
+ },
+ "mahya": "MİRAÇ",
+ "tilavet": {
+  "okuyucu": "Minshawy_Murattal_128kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 2008.9,
+  "segment": [
+   [
+    1,
+    1,
+    8
+   ],
+   [
+    17,
+    1,
+    13.563
+   ],
+   [
+    17,
+    2,
+    38.196
+   ],
+   [
+    17,
+    3,
+    54.574
+   ],
+   [
+    17,
+    4,
+    65.78
+   ],
+   [
+    17,
+    5,
+    84.509
+   ],
+   [
+    17,
+    6,
+    107.156
+   ],
+   [
+    17,
+    7,
+    122.907
+   ],
+   [
+    17,
+    8,
+    161.463
+   ],
+   [
+    17,
+    9,
+    176.352
+   ],
+   [
+    17,
+    10,
+    195.159
+   ],
+   [
+    17,
+    11,
+    206.574
+   ],
+   [
+    17,
+    12,
+    219.713
+   ],
+   [
+    17,
+    13,
+    252.208
+   ],
+   [
+    17,
+    14,
+    270.467
+   ],
+   [
+    17,
+    15,
+    278.146
+   ],
+   [
+    17,
+    16,
+    302.91
+   ],
+   [
+    17,
+    17,
+    321.795
+   ],
+   [
+    17,
+    18,
+    336.972
+   ],
+   [
+    17,
+    19,
+    357.477
+   ],
+   [
+    17,
+    20,
+    373.202
+   ],
+   [
+    17,
+    21,
+    392.662
+   ],
+   [
+    17,
+    22,
+    407.447
+   ],
+   [
+    17,
+    23,
+    416.798
+   ],
+   [
+    17,
+    24,
+    458.802
+   ],
+   [
+    17,
+    25,
+    471.105
+   ],
+   [
+    17,
+    26,
+    486.568
+   ],
+   [
+    17,
+    27,
+    497.853
+   ],
+   [
+    17,
+    28,
+    511.07
+   ],
+   [
+    17,
+    29,
+    526.481
+   ],
+   [
+    17,
+    30,
+    540.613
+   ],
+   [
+    17,
+    31,
+    557.382
+   ],
+   [
+    17,
+    32,
+    575.824
+   ],
+   [
+    17,
+    33,
+    587.552
+   ],
+   [
+    17,
+    34,
+    612.864
+   ],
+   [
+    17,
+    35,
+    630.888
+   ],
+   [
+    17,
+    36,
+    645.019
+   ],
+   [
+    17,
+    37,
+    659.934
+   ],
+   [
+    17,
+    38,
+    672.577
+   ],
+   [
+    17,
+    39,
+    680.569
+   ],
+   [
+    17,
+    40,
+    701.022
+   ],
+   [
+    17,
+    41,
+    718.132
+   ],
+   [
+    17,
+    42,
+    729.703
+   ],
+   [
+    17,
+    43,
+    742.398
+   ],
+   [
+    17,
+    44,
+    751.566
+   ],
+   [
+    17,
+    45,
+    776.852
+   ],
+   [
+    17,
+    46,
+    791.323
+   ],
+   [
+    17,
+    47,
+    815.198
+   ],
+   [
+    17,
+    48,
+    838.734
+   ],
+   [
+    17,
+    49,
+    849.521
+   ],
+   [
+    17,
+    50,
+    863.339
+   ],
+   [
+    17,
+    51,
+    869.138
+   ],
+   [
+    17,
+    52,
+    897.532
+   ],
+   [
+    17,
+    53,
+    909.391
+   ],
+   [
+    17,
+    54,
+    929.165
+   ],
+   [
+    17,
+    55,
+    945.151
+   ],
+   [
+    17,
+    56,
+    963.619
+   ],
+   [
+    17,
+    57,
+    977.254
+   ],
+   [
+    17,
+    58,
+    999.483
+   ],
+   [
+    17,
+    59,
+    1019.048
+   ],
+   [
+    17,
+    60,
+    1046.084
+   ],
+   [
+    17,
+    61,
+    1075.523
+   ],
+   [
+    17,
+    62,
+    1091.509
+   ],
+   [
+    17,
+    63,
+    1115.019
+   ],
+   [
+    17,
+    64,
+    1128.419
+   ],
+   [
+    17,
+    65,
+    1151.432
+   ],
+   [
+    17,
+    66,
+    1162.716
+   ],
+   [
+    17,
+    67,
+    1176.899
+   ],
+   [
+    17,
+    68,
+    1197.927
+   ],
+   [
+    17,
+    69,
+    1213.626
+   ],
+   [
+    17,
+    70,
+    1241.628
+   ],
+   [
+    17,
+    71,
+    1268.429
+   ],
+   [
+    17,
+    72,
+    1288.229
+   ],
+   [
+    17,
+    73,
+    1300.036
+   ],
+   [
+    17,
+    74,
+    1317.119
+   ],
+   [
+    17,
+    75,
+    1329.422
+   ],
+   [
+    17,
+    76,
+    1341.255
+   ],
+   [
+    17,
+    77,
+    1356.614
+   ],
+   [
+    17,
+    78,
+    1369.518
+   ],
+   [
+    17,
+    79,
+    1384.694
+   ],
+   [
+    17,
+    80,
+    1398.433
+   ],
+   [
+    17,
+    81,
+    1414.132
+   ],
+   [
+    17,
+    82,
+    1426.069
+   ],
+   [
+    17,
+    83,
+    1443.074
+   ],
+   [
+    17,
+    84,
+    1458.669
+   ],
+   [
+    17,
+    85,
+    1470.893
+   ],
+   [
+    17,
+    86,
+    1486.122
+   ],
+   [
+    17,
+    87,
+    1503.388
+   ],
+   [
+    17,
+    88,
+    1515.769
+   ],
+   [
+    17,
+    89,
+    1540.637
+   ],
+   [
+    17,
+    90,
+    1558.269
+   ],
+   [
+    17,
+    91,
+    1569.553
+   ],
+   [
+    17,
+    92,
+    1584.154
+   ],
+   [
+    17,
+    93,
+    1599.644
+   ],
+   [
+    17,
+    94,
+    1627.803
+   ],
+   [
+    17,
+    95,
+    1648.361
+   ],
+   [
+    17,
+    96,
+    1666.803
+   ],
+   [
+    17,
+    97,
+    1682.815
+   ],
+   [
+    17,
+    98,
+    1718.497
+   ],
+   [
+    17,
+    99,
+    1742.555
+   ],
+   [
+    17,
+    100,
+    1773.118
+   ],
+   [
+    17,
+    101,
+    1793.806
+   ],
+   [
+    17,
+    102,
+    1820.189
+   ],
+   [
+    17,
+    103,
+    1843.176
+   ],
+   [
+    17,
+    104,
+    1856.079
+   ],
+   [
+    17,
+    105,
+    1874.443
+   ],
+   [
+    17,
+    106,
+    1890.507
+   ],
+   [
+    17,
+    107,
+    1904.456
+   ],
+   [
+    17,
+    108,
+    1926.319
+   ],
+   [
+    17,
+    109,
+    1938.335
+   ],
+   [
+    17,
+    110,
+    1947.216
+   ],
+   [
+    17,
+    111,
+    1970.281
+   ]
+  ],
+  "altyazi": [
+   [
+    8,
+    12.96,
+    "İsrâ Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    13.56,
+    37.6,
+    "İsrâ Suresi · 1",
+    "Kulu Muhammed'i geceleyin, Mescidi Haram'dan kendisine bazı âyetlerimizi göstermek için, etrafını mübarek kıldığımız Mescidi Aksâ'ya götüren Allah, her türlü noksan sıfatlardan münezzehtir. Şüphesiz ki her şeyi hakkıyla işiten, hakkıyla gören O'dur"
+   ],
+   [
+    38.2,
+    53.97,
+    "İsrâ Suresi · 2",
+    "Musa'ya da kitap verdik ve beni bırakıp başkasını vekil edinmeyiniz diye onu İsrail oğulları için bir hidayet rehberi kıldık"
+   ],
+   [
+    54.57,
+    65.18,
+    "İsrâ Suresi · 3",
+    "Ey Nuh'la beraber gemiye taşıyarak kurtardığımız kimselerin soyundan olanlar! Doğrusu o çok şükredici bir kuldu"
+   ],
+   [
+    65.78,
+    83.91,
+    "İsrâ Suresi · 4",
+    "Biz İsrailoğulları'na Tevrat'ta şu hükmü verdik: \"Muhakkak siz, yeryüzünde iki defa fesat çıkaracaksınız ve muhakkak büyük bir yükselişle yükseleceksiniz"
+   ],
+   [
+    84.51,
+    106.56,
+    "İsrâ Suresi · 5",
+    "Birincisinin zamanı gelince, üzerinize güçlü kuvvetli kullarımızı gönderdik. Onlar, evlerin aralarına girip araştırdılar. Bu yerine getirilmesi gereken bir vaad idi"
+   ],
+   [
+    107.16,
+    122.31,
+    "İsrâ Suresi · 6",
+    "Sonra sizi tekrar o istilacılar üzerine galip kıldık ve size mallarla ve oğullarla yardım ettik. Ve toplum olarak sizin sayınızı artırdık"
+   ],
+   [
+    122.91,
+    160.86,
+    "İsrâ Suresi · 7",
+    "Eğer iyilik ederseniz, kendinize iyilik etmiş olursunuz ve eğer kötülük ederseniz yine kendinizedir. Artık diğer fesadınızın zamanı gelince, yüzlerinizi üzüntüye sokmaları, kötülük yapmaları ve ilk kez girdikleri gibi yine Beyti Makdis'e girmeleri, ele geçirdikleri yerleri mahvetmeleri için onları tekrar göndereceğiz"
+   ],
+   [
+    161.46,
+    175.75,
+    "İsrâ Suresi · 8",
+    "Olur ki Rabbiniz size merhamet eder. Ama siz tekrar dönerseniz biz de döneriz. Cehennemi, kâfirler için kuşatıcı bir zindan yaptık"
+   ],
+   [
+    176.35,
+    194.56,
+    "İsrâ Suresi · 9",
+    "Şüphesiz ki bu Kur'ân, insanları en doğru ve en sağlam yola iletir ve salih amel işleyen müminlere büyük bir ecir olduğunu müjdeler"
+   ],
+   [
+    195.16,
+    205.97,
+    "İsrâ Suresi · 10",
+    "Ahirete inanmayanlara da can yakıcı bir azab hazırlamışızdır"
+   ],
+   [
+    206.57,
+    219.11,
+    "İsrâ Suresi · 11",
+    "İnsan, hayrın gelmesine dua ettiği gibi kötülüğün gelmesine de dua eder. İnsan pek acelecidir"
+   ],
+   [
+    219.71,
+    251.61,
+    "İsrâ Suresi · 12",
+    "Biz geceyi ve gündüzü varlığımıza delalet eden birer delil kıldık. Sonra Rabbinizden bir lütuf aramanız, yılların sayısını ve hesabını bilmeniz için gecenin karanlığını silip (yerine) eşyayı aydınlatan gündüzün aydınlığını getirdik. İşte biz her şeyi uzun uzadıya anlattık"
+   ],
+   [
+    252.21,
+    269.87,
+    "İsrâ Suresi · 13",
+    "Her insanın amel defterini boynuna doladık, kıyamet günü açılmış bulacağı kitabı önüne çıkarırız"
+   ],
+   [
+    270.47,
+    277.55,
+    "İsrâ Suresi · 14",
+    "Kitabını oku! Bugün hesap görücü olarak sana nefsin yeter!\" deriz"
+   ],
+   [
+    278.15,
+    302.31,
+    "İsrâ Suresi · 15",
+    "Kim doğru yola gelirse sırf kendi iyiliği için gelir. Kim de saparsa ancak kendi aleyhine sapar. Hiçbir günahkar başkasının günah yükünü çekmez. Biz bir Peygamber göndermedikçe, hiç kimseye azab edecek değiliz"
+   ],
+   [
+    302.91,
+    321.2,
+    "İsrâ Suresi · 16",
+    "Biz bir ülkeyi yok etmek istediğimiz zaman, şımarık varlıklılarına emrederiz, onlar itaat etmeyip orada kötülük işlerler. Böylece, o ülke helaka müstahak olur, biz de onu yerle bir ederiz"
+   ],
+   [
+    321.8,
+    336.37,
+    "İsrâ Suresi · 17",
+    "Hem Nuh'tan sonra nice nesilleri helak ettik. Kullarının günahlarını bilmek ve görmekte Rabbin yeter"
+   ],
+   [
+    336.97,
+    356.88,
+    "İsrâ Suresi · 18",
+    "Her kim peşin isterse, dünyada ona, istediğimiz kimseye, dilediğimiz kadarını peşin veririz. Sonra ona cehennemi hazırlarız; kınanmış ve (rahmetimizden) kovulmuş olarak oraya girer"
+   ],
+   [
+    357.48,
+    372.6,
+    "İsrâ Suresi · 19",
+    "Kim de ahireti isterse ve mümin olarak kendine yaraşır bir çaba ile onun için çalışırsa, öylelerinin çalışmalarının karşılığı verilir"
+   ],
+   [
+    373.2,
+    392.06,
+    "İsrâ Suresi · 20",
+    "Hepsine; (dünyayı isteyenlere de, ahireti isteyenlere de) Rabbinin ihsanından veririz. Rabbinin ihsanı kısıtlanmış değildir"
+   ],
+   [
+    392.66,
+    406.85,
+    "İsrâ Suresi · 21",
+    "Bak! Onların bir kısmını diğerine nasıl üstün kıldık! Elbette ahiret, hem dereceler bakımından daha büyüktür, hem de üstünlük bakımından daha büyüktür"
+   ],
+   [
+    407.45,
+    416.2,
+    "İsrâ Suresi · 22",
+    "Allah ile birlikte başka bir ilâh edinme! Yoksa kınanmış ve yalnız başına bırakılmış olarak oturup kalırsın"
+   ],
+   [
+    416.8,
+    458.2,
+    "İsrâ Suresi · 23",
+    "Rabbin kesin olarak şunları emretti: Ancak kendisine ibadet edin, anne ve babaya iyilik edin. Onlardan biri veya her ikisi senin yanında yaşlanırsa, sakın onlara \"öf\" bile deme ve onları azarlama. İkisine de tatlı ve güzel söz söyle"
+   ],
+   [
+    458.8,
+    470.5,
+    "İsrâ Suresi · 24",
+    "İkisine de acıyarak tevazu kanatlarını indir. Ve şöyle de: \"Ey Rabbim! Onların beni küçükten terbiye edip yetiştirdikleri gibi, sen de kendilerine merhamet et"
+   ],
+   [
+    471.1,
+    485.97,
+    "İsrâ Suresi · 25",
+    "Rabbiniz içinizden geçenleri çok iyi bilir. Eğer iyi kimseler olursanız elbette Allah çok tevbe edenleri bağışlayıcıdır"
+   ],
+   [
+    486.57,
+    497.25,
+    "İsrâ Suresi · 26",
+    "Akrabaya, yoksula ve yolda kalmışa hakkını ver. Bununla beraber malını saçıp savurma"
+   ],
+   [
+    497.85,
+    510.47,
+    "İsrâ Suresi · 27",
+    "Çünkü (malını) saçıp savuranlar, şeytanların kardeşleridir. Şeytan ise Rabbine karşı çok nankördür"
+   ],
+   [
+    511.07,
+    525.88,
+    "İsrâ Suresi · 28",
+    "Eğer Rabbinden beklediğin bir rahmet (rızık) için, onlardan yüz çevirmek mecburiyetinde kalırsan, o vakit de onlara yumuşak ve tatlı bir söz söyle"
+   ],
+   [
+    526.48,
+    540.01,
+    "İsrâ Suresi · 29",
+    "Elini boynuna asıp bağlama (cimri olma), hem de onu büsbütün açıp saçma (israf etme); aksi halde kınanmış olursun ve eli boş açıkta kalırsın"
+   ],
+   [
+    540.61,
+    556.78,
+    "İsrâ Suresi · 30",
+    "Gerçekten senin Rabbin, kullarından dilediğinin rızkını genişletir ve dilediğini kısar. Şüphesiz ki Allah, kullarının durumlarından haberdardır, her şeyi görendir"
+   ],
+   [
+    557.38,
+    575.22,
+    "İsrâ Suresi · 31",
+    "Bir de geçim korkusuyla çocuklarınızı öldürmeyin, onlara da, size de rızkı biz veririz. Şüphesiz ki onları öldürmek, çok büyük bir suçtur"
+   ],
+   [
+    575.82,
+    586.95,
+    "İsrâ Suresi · 32",
+    "Zinaya da yaklaşmayın, çünkü o pek çirkindir ve kötü bir yoldur"
+   ],
+   [
+    587.55,
+    612.26,
+    "İsrâ Suresi · 33",
+    "Haklı bir sebep olmadıkça, Allah'ın öldürülmesini haram kıldığı canı öldürmeyin. Kim haksız yere öldürülürse, biz onun velisine bir yetki verdik. O da öldürmede aşırı gitmesin. Çünkü ona (dinin kendisine verdiği yetki ile) yardım olunmuştur"
+   ],
+   [
+    612.86,
+    630.29,
+    "İsrâ Suresi · 34",
+    "Yetimin malına da yaklaşmayın. Ancak rüşdüne erinceye kadar en güzel bir şekilde yaklaşabilirsiniz. Ahdi de yerine getirin. Çünkü verilen sözde elbette sorumluluk bulunuyor"
+   ],
+   [
+    630.89,
+    644.42,
+    "İsrâ Suresi · 35",
+    "Ölçtüğünüz zaman tam ölçün ve doğru terazi ile tartın. Bu hem daha hayırlıdır ve sonuç itibariyle de daha güzeldir"
+   ],
+   [
+    645.02,
+    659.33,
+    "İsrâ Suresi · 36",
+    "Bir de hiç bilmediğin bir şeyin ardına düşme! Çünkü kulak, göz, gönül, bunların her biri yaptıklarından sorumludurlar"
+   ],
+   [
+    659.93,
+    671.98,
+    "İsrâ Suresi · 37",
+    "Yeryüzünde kibir ve azametle yürüme! Çünkü sen asla yeri yaramazsın ve boyca da dağlara erişemezsin"
+   ],
+   [
+    672.58,
+    679.97,
+    "İsrâ Suresi · 38",
+    "Kötü olan bütün bu yasaklar, Rabbinizin sevmediği şeylerdir"
+   ],
+   [
+    680.57,
+    700.42,
+    "İsrâ Suresi · 39",
+    "İşte bunlar, Rabbinin sana vahyettiği hikmetlerdendir. Sakın Allah'la beraber başka bir ilâh uydurma. Aksi halde kötülenmiş ve Allah'ın rahmetinden uzaklaştırılmış olarak cehenneme atılırsın"
+   ],
+   [
+    701.02,
+    717.53,
+    "İsrâ Suresi · 40",
+    "Rabbiniz, size oğulları tahsis etti de, kendisi meleklerden dişiler mi edindi? Gerçekten siz çok büyük bir söz söylüyorsunuz"
+   ],
+   [
+    718.13,
+    729.1,
+    "İsrâ Suresi · 41",
+    "Biz, bu Kur'ân'da akıllarını başlarına almaları için türlü şekillerde (ikaz ve ihtarı) açıkladık. Fakat bu açıklamalar ancak onların nefretini artırmıştır"
+   ],
+   [
+    729.7,
+    741.8,
+    "İsrâ Suresi · 42",
+    "(Ey Muhammed!) De ki: \"Eğer dedikleri gibi Allah ile birlikte ilâhlar olsaydı, o zaman bu ilâhlar Arş'ın sahibine bir yol ararlardı"
+   ],
+   [
+    742.4,
+    750.97,
+    "İsrâ Suresi · 43",
+    "Allah, onların dediklerinden çok münezzeh ve çok yüksek, hem pek büyük bir yükseklikle yücedir"
+   ],
+   [
+    751.57,
+    776.25,
+    "İsrâ Suresi · 44",
+    "Yedi gök, yer ve bunların içinde bulunanlar, Allah'ı tesbih ederler. O'nu hamd ile tesbih etmeyen hiçbir varlık yoktur. Fakat siz, onların tesbihlerini iyi anlamazsınız. Şüphesiz O, halimdir çok bağışlayandır"
+   ],
+   [
+    776.85,
+    790.72,
+    "İsrâ Suresi · 45",
+    "Sen Kur'ân'ı okuduğun zaman biz, seninle ahirete inanmayanların arasına görünmez bir perde çekeriz"
+   ],
+   [
+    791.32,
+    814.6,
+    "İsrâ Suresi · 46",
+    "Ve kalblerinin üzerine, Kur'ân'ı anlamalarına engel perdeler geçiririz ve kulaklarına bir ağırlık veririz. Rabbini Kur'ân'da bir tek olarak andığın zaman da ürkerek arkalarına döner kaçarlar"
+   ],
+   [
+    815.2,
+    838.13,
+    "İsrâ Suresi · 47",
+    "Biz onların, seni dinlerken nasıl dinlediklerini çok iyi biliriz. Birbiriyle fısıldaşırlarken de o zalimlerin: \"Siz büyülenmiş bir adamdan başkasına uymuyorsunuz!\" dediklerini biz çok iyi biliriz"
+   ],
+   [
+    838.73,
+    848.92,
+    "İsrâ Suresi · 48",
+    "Bak senin için nasıl misaller verdiler de bu yüzden nasıl sapıklığa düştüler! Artık hak yolu bulmaya güçleri yetmez"
+   ],
+   [
+    849.52,
+    862.74,
+    "İsrâ Suresi · 49",
+    "Bir de onlar dediler ki: \"Biz, bir kemik yığını olduğumuz ve ufalanıp toz olduğumuz vakit mi, gerçekten biz mi, yeni bir yaratılışla diriltileceğiz"
+   ],
+   [
+    863.34,
+    868.54,
+    "İsrâ Suresi · 50",
+    "De ki: \"İster taş olun, ister demir"
+   ],
+   [
+    869.14,
+    896.93,
+    "İsrâ Suresi · 51",
+    "İsterse gönlünüzde büyüyen başka bir yaratık olun, (Muhakkak öldürülecek ve diriltileceksiniz.) \"Onlar: \"Bizi kim tekrar diriltecek?\" diyecekler. De ki: \"Sizi ilk defa yaratmış olan o kudret sahibi.\" Sana başlarını sallayarak: \"Ne zamandır bu.\" diyecekler. De ki: \"Yakın olması gerekir"
+   ],
+   [
+    897.53,
+    908.79,
+    "İsrâ Suresi · 52",
+    "(Allah) sizi çağıracağı gün, tam bir hürmetle onun emrine koşacaksınız ve zannedeceksiniz ki, kabirlerinizde pek az bir müddet kaldınız"
+   ],
+   [
+    909.39,
+    928.56,
+    "İsrâ Suresi · 53",
+    "Mümin kullarıma söyle de (kâfirlere) en güzel olan sözü söylesinler. Çünkü şeytan aralarına fesat sokar. Şüphesiz şeytan, insan için apaçık bir düşmandır"
+   ],
+   [
+    929.16,
+    944.55,
+    "İsrâ Suresi · 54",
+    "Rabbiniz sizi çok daha iyi bilir. Dilerse tevbeniz sebebiyle size merhamet eder, dilerse azab eder. Seni de onların üzerine vekil göndermedik"
+   ],
+   [
+    945.15,
+    963.02,
+    "İsrâ Suresi · 55",
+    "Rabbin göklerde ve yerde olan kimselerin hepsini en iyi bilendir. Andolsun ki biz, peygamberlerin kimini kimine üstün kıldık. Davud'a da Zebur'u verdik"
+   ],
+   [
+    963.62,
+    976.65,
+    "İsrâ Suresi · 56",
+    "De ki: \"Allah'tan başka, ilâh olduğunu sandığınız şeyleri çağırın, size yardım etsinler. Onlar, ne sizden sıkıntıyı kaldırabilirler, ne de değiştirebilirler"
+   ],
+   [
+    977.25,
+    998.88,
+    "İsrâ Suresi · 57",
+    "Onların yalvardıkları da, Rablerine daha yakın olmak için vesile ararlar. Ve O'nun merhametini umarlar, azabından korkarlar. Çünkü Rabbinin azabı korkunçtur"
+   ],
+   [
+    999.48,
+    1018.45,
+    "İsrâ Suresi · 58",
+    "Hiç bir şehir (halkı) yoktur ki, kıyamet gününden önce biz onu helak etmeyelim, yahut şiddetli bir azab ile azablandırmayalım. Bu, Kitap'ta (Levhi Mahfuzda) yazılıdır"
+   ],
+   [
+    1019.05,
+    1045.48,
+    "İsrâ Suresi · 59",
+    "Bizi, âyetler (mucizeler) ve peygamber göndermekten alıkoyan şey, ancak öncekilerin onları yalanlamış olmalarıdır. Semûd'a, açık bir mucize olarak o dişi deveyi vermiştik de ona zulmetmişlerdi (deveyi boğazlayarak kendilerine yazık etmişlerdi). Oysa biz, o mucizeleri ancak korkutmak için göndeririz"
+   ],
+   [
+    1046.08,
+    1074.92,
+    "İsrâ Suresi · 60",
+    "Vaktiyle sana şöyle vahyettiğimizi hatırla: \"Şüphesiz Rabbin insanları kuşatmıştır.\" (İsrâ gecesi) sana açıkça gösterdiğimiz o temâşâyı ve Kur'ân'da lanet edilen ağacı da, yalnız insanlara bir imtihan için yapmışızdır. Biz onları, korkutuyoruz, fakat bu onlara ancak büyük bir taşkınlıktan başka bir sonuç vermiyor"
+   ],
+   [
+    1075.52,
+    1090.91,
+    "İsrâ Suresi · 61",
+    "(Yine unutma ki) Bir vakit meleklere: \"Âdem'e secde edin\" demiştik. İblis'ten başka hepsi secde ettiler. O ise: \"Ben bir çamurdan yarattığın kimseye mi secde ederim?\" demişti"
+   ],
+   [
+    1091.51,
+    1114.42,
+    "İsrâ Suresi · 62",
+    "(Yine İblis) dedi ki: \"Şu benden üstün kıldığını gördün mü? Yemin ederim ki, eğer beni kıyamet gününe kadar ertelersen, pek azı hariç, onun zürriyetini kendi buyruğum altına alacağım"
+   ],
+   [
+    1115.02,
+    1127.82,
+    "İsrâ Suresi · 63",
+    "Allah buyurdu ki: \"Haydi git! Onlardan kim sana uyarsa, şüphesiz ki, cezanız cehennemdir, hem de mükemmel bir ceza"
+   ],
+   [
+    1128.42,
+    1150.83,
+    "İsrâ Suresi · 64",
+    "Onlardan gücünün yettiğini yerinden oynat. Atlıların ve yayalarınla onların üzerine yaygarayı bas! Mallarda ve çocuklarda onlara ortak ol! Ve onlara vaadlerde bulun.\" Fakat şeytan onlara aldatmadan başka bir şey vaad etmez"
+   ],
+   [
+    1151.43,
+    1162.12,
+    "İsrâ Suresi · 65",
+    "Doğrusu benim (ihlaslı) kullarım üzerinde senin hiçbir hakimiyetin yoktur. Vekil olarak Rabbin yeter"
+   ],
+   [
+    1162.72,
+    1176.3,
+    "İsrâ Suresi · 66",
+    "Rabbiniz, lütfundan nasib arayasınız diye, sizin için denizde gemileri yürüten kudret sahibidir. Şüphesiz O, size çok merhametlidir"
+   ],
+   [
+    1176.9,
+    1197.33,
+    "İsrâ Suresi · 67",
+    "Denizde başınıza bir felaket geldiği zaman, Allah'tan başka yalvardığınız bütün putlar kaybolur. Allah sizi tehlikeden kurtarıp karaya çıkarınca da yüz çevirirsiniz. Zaten insan çok nankördür"
+   ],
+   [
+    1197.93,
+    1213.03,
+    "İsrâ Suresi · 68",
+    "(Denizden karaya çıktığınızda) O'nun sizi karada yerin dibine geçirmeyeceğinden, yahut üzerinize taş yağdıran bir kasırga gördermeyeceğinden emin misiniz? Sonra kendinize bir vekil de bulamazsınız"
+   ],
+   [
+    1213.63,
+    1241.03,
+    "İsrâ Suresi · 69",
+    "Yoksa sizi tekrar denize döndürüp de üzerinize kasırgalar göndermeyeceğinden ve böylece ettiğiniz nankörlük sebebiyle sizi boğmayacağından emin misiniz? Sonra bu yaptığımıza karşı, bizim aleyhimize size yardım edecek bir koruyucu bulamazsınız"
+   ],
+   [
+    1241.63,
+    1267.83,
+    "İsrâ Suresi · 70",
+    "Andolsun ki biz, insanoğlunu şan ve şeref sahibi kıldık. Karada ve denizde taşıtlara yükledik ve temiz yiyeceklerden onları rızıklandırdık. Onları yarattıklarımızın birçoğundan üstün kıldık"
+   ],
+   [
+    1268.43,
+    1287.63,
+    "İsrâ Suresi · 71",
+    "Kıyamet günü bütün insanları önderleriyle çağıracağız. O gün, kimin amel defteri sağ eline verilirse, işte onlar kitaplarını okuyacaklar ve en küçük bir haksızlığa uğratılmayacaklar"
+   ],
+   [
+    1288.23,
+    1299.44,
+    "İsrâ Suresi · 72",
+    "Her kim bu dünyada (manen) kör ise ahirette de kördür. Ve gidişçe daha şaşkındır"
+   ],
+   [
+    1300.04,
+    1316.52,
+    "İsrâ Suresi · 73",
+    "(Ey Muhammed!) Az kalsın seni bile, sana vahyettiğimizden başkasını bize karşı iftira edesin diye, fitneye düşüreceklerdi ve o takdirde seni dost edineceklerdi"
+   ],
+   [
+    1317.12,
+    1328.82,
+    "İsrâ Suresi · 74",
+    "Eğer biz sana sebat vermemiş olsaydık, nerdeyse sen onlara birazcık meyledecektin"
+   ],
+   [
+    1329.42,
+    1340.65,
+    "İsrâ Suresi · 75",
+    "O takdirde, muhakkak hayatın da, ölümün de azabını sana kat kat tattırırdık. Sonra bize karşı kendin için hiçbir yardımcı bulamazdın"
+   ],
+   [
+    1341.25,
+    1356.01,
+    "İsrâ Suresi · 76",
+    "(Ey Muhammed!) Yakında seni yurdundan çıkarmak için, muhakkak ki rahatsız edecekler ve o takdirde onlar da senin ardından pek az kalacaklardır"
+   ],
+   [
+    1356.61,
+    1368.92,
+    "İsrâ Suresi · 77",
+    "Bu, senden önce gönderdiğimiz bütün peygamberlerimiz hakkındaki sünnetimizdir. Bizim sünnetimizde herhangi bir değişme göremezsin"
+   ],
+   [
+    1369.52,
+    1384.09,
+    "İsrâ Suresi · 78",
+    "Güneşin batıya kaymasından, gecenin karanlığına kadar (belirli vakitlerde) gereği üzere namazı kıl, bir de sabah namazını kıl. Çünkü sabah namazında, gece ve gündüz melekleri hazır bulunur"
+   ],
+   [
+    1384.69,
+    1397.83,
+    "İsrâ Suresi · 79",
+    "Gecenin bir kısmında da sadece sana mahsus bir nafile olmak üzere uykudan kalk, Kur'ân ile teheccüd namazı kıl, Rabbinin seni bir makamı mahmuda (şefaat makamına) göndermesi kesindir"
+   ],
+   [
+    1398.43,
+    1413.53,
+    "İsrâ Suresi · 80",
+    "(Ey Muhammed!) De ki: \"Rabbim! Beni, takdir ettiğin yere gönül rahatlığı ve huzur içinde koy ve çıkacağım yerden de dürüstlükle ve selametle çıkmamı sağla. Bana katından yardım edici bir kuvvet ver"
+   ],
+   [
+    1414.13,
+    1425.47,
+    "İsrâ Suresi · 81",
+    "(Ey Muhammed!) De ki: \"Hak geldi, batıl yok oldu. Elbette batıl yok olmaya mahkumdur"
+   ],
+   [
+    1426.07,
+    1442.47,
+    "İsrâ Suresi · 82",
+    "Biz Kur'ân'dan, iman edenler için bir şifa ve rahmet kaynağı olan âyetler indiriyoruz. Zalimlerin de ancak zararını artırır"
+   ],
+   [
+    1443.07,
+    1458.07,
+    "İsrâ Suresi · 83",
+    "Biz insana nimet verdiğimiz zaman, Allah'ı anmaktan yüz çevirip uzaklaşır. Ona fenalık dokununca da ümitsizliğe kapılır"
+   ],
+   [
+    1458.67,
+    1470.29,
+    "İsrâ Suresi · 84",
+    "De ki: \"Herkes bulunduğu hal ve niyetine göre iş yapar. Bu durumda kimin en doğru yolda olduğunu Rabbiniz daha iyi bilir"
+   ],
+   [
+    1470.89,
+    1485.52,
+    "İsrâ Suresi · 85",
+    "Ey Muhammed! Sana ruhtan soruyorlar. De ki: \"Ruh Rabbimin bildiği bir iştir ve size ilimden ancak az bir şey verilmiştir"
+   ],
+   [
+    1486.12,
+    1502.79,
+    "İsrâ Suresi · 86",
+    "Yemin olsun ki, dilersek sana vahyettiğimizi ortadan kaldırırız; sonra bize karşı kendine bir vekil (koruyucu) bulamazsın"
+   ],
+   [
+    1503.39,
+    1515.17,
+    "İsrâ Suresi · 87",
+    "Fakat Rabbinden bir rahmet olarak (biz bunu yapmadık). Gerçekten O'nun senin üzerindeki lütfu çok büyüktür"
+   ],
+   [
+    1515.77,
+    1540.04,
+    "İsrâ Suresi · 88",
+    "Ey Muhammed! De ki: \"Yemin olsun, eğer insanlar ve cinler bu Kur'ân'ın benzerini getirmek üzere toplansalar ve birbirlerine yardımcı olsalar bile, yine onun bir benzerini meydana getiremeyeceklerdir"
+   ],
+   [
+    1540.64,
+    1557.67,
+    "İsrâ Suresi · 89",
+    "Yemin olsun ki biz bu Kur'ân'da insanlar için çeşitli misaller vermişizdir. Yine de insanların çoğu inkârlarında ısrar ederler"
+   ],
+   [
+    1558.27,
+    1568.95,
+    "İsrâ Suresi · 90",
+    "Kâfirler şöyle dediler: \"Sen, bizim için yerden suyu kesilmeyen bir kaynak fışkırtmadıkça sana asla inanmayacağız"
+   ],
+   [
+    1569.55,
+    1583.55,
+    "İsrâ Suresi · 91",
+    "Veyahut hurmalıklardan ve üzümlüklerden senin bir bahçen olsun da ortasından şarıl şarıl ırmaklar akıtmalısın"
+   ],
+   [
+    1584.15,
+    1599.04,
+    "İsrâ Suresi · 92",
+    "Yahut söyleyip zannettiğin gibi, göğü başımıza parça parça düşüresin veya Allah'ı ve melekleri söylediğine şahit getiresin"
+   ],
+   [
+    1599.64,
+    1627.2,
+    "İsrâ Suresi · 93",
+    "Yahut altından bir evin olsun, ya da göğe çıkmalısın. Ona çıktığına da asla inanmayız. Ta ki bize, okuyacağımız bir kitap indiresin.\" De ki: \"Rabbimi tenzih ederim. Nihayet ben de, peygamber olan bir insandan başka bir şey değilim"
+   ],
+   [
+    1627.8,
+    1647.76,
+    "İsrâ Suresi · 94",
+    "Kendilerine doğru yolu gösteren peygamber gelince, insanların iman etmelerine engel olan sebep sadece: \"Allah bir insanı mı Peygamber gönderdi?\" demeleridir"
+   ],
+   [
+    1648.36,
+    1666.2,
+    "İsrâ Suresi · 95",
+    "(Ey Muhammed! Mekkelilere) şöyle de: \"Eğer yeryüzünde huzur içinde yürüyüp duran melekler olsaydı, elbette onlara gökten peygamber olarak bir melek indirirdik"
+   ],
+   [
+    1666.8,
+    1682.21,
+    "İsrâ Suresi · 96",
+    "De ki: \"Benimle sizin aranızda şahit olarak Allah yeter. Çünkü O, kullarının yaptığından haberdardır, yaptıklarını çok iyi görendir"
+   ],
+   [
+    1682.81,
+    1717.9,
+    "İsrâ Suresi · 97",
+    "Allah kime hidayet verirse, o doğru yoldadır. Kimi de hidayetten uzak tutarsa, artık bunlar için Allah'tan başka hiçbir yardımcı bulamazsın. Ve biz, o kâfirleri kıyamet günü kör, dilsiz ve sağır oldukları halde, yüzleri üstü sürünerek haşredeceğiz. Varacakları yer cehennemdir; ateşi dindikçe onun ateşini artırırız"
+   ],
+   [
+    1718.5,
+    1741.96,
+    "İsrâ Suresi · 98",
+    "Bu onların cezasıdır! Çünkü onlar, âyetlerimizi inkâr etmişler ve: \"Sahi bizler, bir yığın kemik ve ufalanmış toz olduğumuz zaman mı, yeni bir yaratılışla diriltilmiş olacağız?\" demişlerdir"
+   ],
+   [
+    1742.56,
+    1772.52,
+    "İsrâ Suresi · 99",
+    "Onlar, gökleri ve yeri yaratan Allah'ın, kendilerinin aynı olan insanları yaratmaya da kadir olduğunu görüp bilmediler mi? Allah onlar için şüphe edilmeyen bir vâde takdir etmiştir. Fakat zalimler, inkârlarında yine de ısrar ederler"
+   ],
+   [
+    1773.12,
+    1793.21,
+    "İsrâ Suresi · 100",
+    "(Ey Muhammed!) De ki: \"Eğer siz Rabbimin rahmet hazinelerine sahip olsaydınız, fakirlik korkusunu yine de elden bırakmazdınız.\" Doğrusu insan çok cimridir"
+   ],
+   [
+    1793.81,
+    1819.59,
+    "İsrâ Suresi · 101",
+    "Andolsun biz Musa'ya apaçık dokuz mucize verdik. (Ey Peygamber!) İsrailoğullarına sor, Musa kendilerine geldiğinde Firavun ona: \"Ey Musa! Ben senin büyülenmiş olduğunu sanıyorum\" demişti"
+   ],
+   [
+    1820.19,
+    1842.58,
+    "İsrâ Suresi · 102",
+    "Musa dedi ki: \"Ey Firavun! Pekâlâ bilirsin ki, bu mucizeleri, birer ibret olmak üzere, ancak göklerin ve yerin Rabbi indirdi. Ey Firavun! Ben de seni helak olmuş zannediyorum"
+   ],
+   [
+    1843.18,
+    1855.48,
+    "İsrâ Suresi · 103",
+    "Derken Firavun, Musa'yı ve İsrailoğullarını Mısır'dan sürmek istedi. Biz de onu ve beraberindekilerin hepsini suda boğduk"
+   ],
+   [
+    1856.08,
+    1873.84,
+    "İsrâ Suresi · 104",
+    "Arkasından İsrailoğullarına şöyle dedik: \"Firavun\"un sizi çıkarmak istediği arazide siz oturun! Sonra ahiret vaadi (kıyamet) geldiği vakit, hepinizi toplayıp bir araya getireceğiz"
+   ],
+   [
+    1874.44,
+    1889.91,
+    "İsrâ Suresi · 105",
+    "Biz bu Kur'an'ı hak olarak indirdik, O, bütün hakikatleri içinde toplayarak indi. Ey Peygamber! Biz seni ancak müjdeci ve uyarıcı olarak gönderdik"
+   ],
+   [
+    1890.51,
+    1903.86,
+    "İsrâ Suresi · 106",
+    "Sana Kur'ân'ı verdik ve onu insanlara sindire sindire okuyasın diye (kısımlara) ayırdık ve biz onu yavaş yavaş indirdik"
+   ],
+   [
+    1904.46,
+    1925.72,
+    "İsrâ Suresi · 107",
+    "Ey Muhammed! De ki: İster ona (Kur'ân'a) inanın, ister inanmayın; o daha önce kendilerine ilim verilenlere okunduğunda onlar, yüzleri üstü secdeye kapanırlar"
+   ],
+   [
+    1926.32,
+    1937.73,
+    "İsrâ Suresi · 108",
+    "Ve derler ki: Rabbimizi tenzih ederiz. Şüphesiz ki Rabbimizin vaadi gerçekleşir"
+   ],
+   [
+    1938.33,
+    1946.62,
+    "İsrâ Suresi · 109",
+    "Ve ağlayarak yüzleri üstü secdeye kapanırlar. Hem de bu Kur'ân'ı işitmek onların Allah'a teslimiyetlerini daha da artırır"
+   ],
+   [
+    1947.22,
+    1969.68,
+    "İsrâ Suresi · 110",
+    "(Sen onlara) de ki: İster \"Allah\" deyin, ister \"Rahmân\" deyin, nasıl çağırırsanız çağırın. En güzel isimler O'nundur. Namazında sesini pek yükseltme, çok da gizli okuma, orta yolu seç"
+   ],
+   [
+    1970.28,
+    1996.3,
+    "İsrâ Suresi · 111",
+    "Ve şöyle de: Hamd o Allah'a ki, hiçbir çocuk edinmedi, mülkte ortağı yoktur, aciz olmayıp bir yardımcıya da ihtiyacı yoktur. Tekbir getirerek O'nu noksanlıklardan yücelt de yücelt"
+   ]
+  ]
+ },
+ "araba": [
+  [
+   3,
+   1,
+   2
+  ],
+  [
+   121.77,
+   1,
+   1
+  ],
+  [
+   243.96,
+   -1,
+   2
+  ],
+  [
+   296.59,
+   -1,
+   1
+  ],
+  [
+   390.58,
+   -1,
+   1
+  ],
+  [
+   517.22,
+   1,
+   1
+  ],
+  [
+   585.66,
+   -1,
+   1
+  ],
+  [
+   715.49,
+   -1,
+   2
+  ],
+  [
+   826.81,
+   1,
+   0
+  ],
+  [
+   929.7,
+   -1,
+   0
+  ],
+  [
+   975.82,
+   1,
+   0
+  ],
+  [
+   1083.27,
+   1,
+   0
+  ],
+  [
+   1157.05,
+   -1,
+   1
+  ],
+  [
+   1263.29,
+   -1,
+   2
+  ],
+  [
+   1318.2,
+   1,
+   2
+  ],
+  [
+   1425.06,
+   -1,
+   0
+  ],
+  [
+   1560.87,
+   -1,
+   2
+  ],
+  [
+   1676.45,
+   -1,
+   1
+  ],
+  [
+   1786.99,
+   -1,
+   1
+  ],
+  [
+   1884.54,
+   1,
+   0
+  ]
+ ],
+ "yaya": [
+  [
+   0,
+   -0.2,
+   -1,
+   1.01,
+   0
+  ],
+  [
+   64.55,
+   7.6,
+   1,
+   1.17,
+   2
+  ],
+  [
+   122.92,
+   7.6,
+   1,
+   1.11,
+   1
+  ],
+  [
+   200.78,
+   7.6,
+   -1,
+   1.07,
+   0
+  ],
+  [
+   273.85,
+   7.6,
+   1,
+   1.08,
+   2
+  ],
+  [
+   408.37,
+   -0.2,
+   1,
+   1.1,
+   1
+  ],
+  [
+   509.8,
+   -0.2,
+   -1,
+   1.28,
+   1
+  ],
+  [
+   561.67,
+   7.6,
+   -1,
+   1.01,
+   1
+  ],
+  [
+   659.37,
+   -0.2,
+   -1,
+   1.22,
+   0
+  ],
+  [
+   744.29,
+   -0.2,
+   1,
+   1.02,
+   0
+  ],
+  [
+   847.03,
+   7.6,
+   -1,
+   1.3,
+   0
+  ],
+  [
+   900.19,
+   -0.2,
+   1,
+   0.9,
+   1
+  ],
+  [
+   1028.76,
+   7.6,
+   1,
+   1.0,
+   2
+  ],
+  [
+   1139.97,
+   7.6,
+   -1,
+   1.19,
+   1
+  ],
+  [
+   1192.81,
+   -0.2,
+   1,
+   1.05,
+   1
+  ],
+  [
+   1264.85,
+   7.6,
+   -1,
+   1.1,
+   2
+  ],
+  [
+   1317.69,
+   7.6,
+   -1,
+   1.21,
+   0
+  ],
+  [
+   1391.33,
+   -0.2,
+   1,
+   0.98,
+   2
+  ],
+  [
+   1524.9,
+   -0.2,
+   -1,
+   1.09,
+   0
+  ],
+  [
+   1623.92,
+   7.6,
+   1,
+   1.21,
+   1
+  ],
+  [
+   1737.27,
+   7.6,
+   -1,
+   0.95,
+   0
+  ],
+  [
+   1795.38,
+   -0.2,
+   1,
+   0.91,
+   0
+  ],
+  [
+   1933.71,
+   7.6,
+   1,
+   1.13,
+   1
+  ]
+ ],
+ "damla": [
+  2,
+  6.35,
+  13.02,
+  19.34,
+  21.65,
+  27.05,
+  33.72,
+  38.43,
+  40.91,
+  47.25,
+  51.38,
+  58.28,
+  64.65,
+  70.8,
+  77.45,
+  79.79,
+  85.76,
+  89.29,
+  91.97,
+  95.86,
+  100.81,
+  102.83,
+  107.08,
+  113.0,
+  117.48,
+  122.12,
+  125.6,
+  132.46,
+  135.7,
+  141.1,
+  146.33,
+  148.33,
+  155.32,
+  158.49,
+  165.44,
+  172.08,
+  178.58,
+  184.86,
+  188.85,
+  193.08,
+  196.81,
+  203.49,
+  205.63,
+  208.32,
+  215.1,
+  221.13,
+  226.66,
+  233.5,
+  238.12,
+  244.29,
+  248.51,
+  255.01,
+  257.36,
+  261.55,
+  266.44,
+  272.41,
+  276.52,
+  281.92,
+  288.76,
+  292.86,
+  295.86,
+  298.01,
+  304.32,
+  308.7,
+  312.64,
+  317.23,
+  319.84,
+  322.95,
+  326.13,
+  329.4,
+  335.7,
+  338.93,
+  341.38,
+  347.72,
+  352.51,
+  354.65,
+  360.03,
+  365.46,
+  370.7,
+  376.58,
+  380.7,
+  383.82,
+  389.54,
+  394.67,
+  400.19,
+  403.11,
+  406.97,
+  412.42,
+  416.35,
+  421.36,
+  425.72,
+  431.5,
+  435.24,
+  439.73,
+  445.87,
+  449.42,
+  452.3,
+  457.49,
+  460.15,
+  466.44,
+  469.81,
+  476.33,
+  481.0,
+  483.77,
+  488.38,
+  493.79,
+  498.22,
+  503.4,
+  507.24,
+  514.04,
+  516.91,
+  522.9,
+  525.02,
+  529.55,
+  531.88,
+  534.54,
+  539.49,
+  546.01,
+  549.55,
+  553.57,
+  557.95,
+  562.97,
+  566.72,
+  570.48,
+  576.75,
+  581.53,
+  585.29,
+  591.38,
+  598.38,
+  602.54,
+  604.61,
+  608.14,
+  614.63,
+  617.49,
+  620.48,
+  626.44,
+  629.02,
+  635.26,
+  638.39,
+  642.33,
+  647.31,
+  649.87,
+  655.74,
+  659.93,
+  665.78,
+  671.6,
+  673.99,
+  680.1,
+  686.21,
+  689.41,
+  694.37,
+  697.4,
+  702.09,
+  707.85,
+  711.73,
+  716.4,
+  719.06,
+  725.37,
+  730.5,
+  736.66,
+  739.06,
+  744.79,
+  747.24,
+  752.02,
+  755.17,
+  761.68,
+  764.21,
+  768.58,
+  772.93,
+  776.86,
+  779.19,
+  784.52,
+  791.38,
+  795.18,
+  801.67,
+  805.37,
+  808.73,
+  813.01,
+  819.87,
+  825.77,
+  830.93,
+  833.13,
+  837.39,
+  839.46,
+  841.77,
+  845.65,
+  848.87,
+  851.39,
+  855.95,
+  861.86,
+  868.49,
+  875.07,
+  879.2,
+  882.1,
+  888.91,
+  893.03,
+  896.74,
+  902.87,
+  907.66,
+  914.42,
+  919.92,
+  926.65,
+  929.42,
+  936.14,
+  940.84,
+  946.33,
+  949.83,
+  953.05,
+  956.54,
+  959.39,
+  966.19,
+  968.79,
+  972.0,
+  977.17,
+  980.19,
+  983.26,
+  986.52,
+  989.69,
+  991.74,
+  997.44,
+  1002.74,
+  1006.29,
+  1012.79,
+  1017.58,
+  1020.68,
+  1027.51,
+  1030.66,
+  1036.71,
+  1042.79,
+  1044.8,
+  1051.04,
+  1055.14,
+  1059.65,
+  1066.38,
+  1070.64,
+  1073.85,
+  1076.1,
+  1082.52,
+  1086.8,
+  1092.35,
+  1097.56,
+  1104.46,
+  1111.14,
+  1117.82,
+  1122.34,
+  1128.89,
+  1132.42,
+  1135.05,
+  1140.24,
+  1142.39,
+  1149.25,
+  1152.87,
+  1156.99,
+  1160.45,
+  1164.06,
+  1168.75,
+  1174.75,
+  1176.83,
+  1180.54,
+  1183.77,
+  1190.57,
+  1194.76,
+  1198.98,
+  1205.67,
+  1209.6,
+  1213.53,
+  1217.52,
+  1220.71,
+  1226.23,
+  1229.66,
+  1234.21,
+  1239.07,
+  1244.9,
+  1250.6,
+  1255.01,
+  1261.76,
+  1268.48,
+  1275.17,
+  1280.74,
+  1285.02,
+  1288.81,
+  1295.12,
+  1299.48,
+  1305.22,
+  1309.16,
+  1312.99,
+  1315.08,
+  1320.73,
+  1324.18,
+  1328.65,
+  1334.28,
+  1340.44,
+  1347.16,
+  1352.48,
+  1355.64,
+  1362.29,
+  1364.56,
+  1368.62,
+  1375.25,
+  1381.47,
+  1386.45,
+  1392.79,
+  1395.68,
+  1397.87,
+  1401.36,
+  1408.01,
+  1410.21,
+  1413.83,
+  1418.37,
+  1421.4,
+  1427.76,
+  1430.29,
+  1432.72,
+  1439.71,
+  1441.77,
+  1444.88,
+  1448.92,
+  1455.32,
+  1459.0,
+  1463.85,
+  1469.88,
+  1474.97,
+  1481.12,
+  1483.2,
+  1487.91,
+  1490.02,
+  1496.28,
+  1498.41,
+  1500.88,
+  1505.02,
+  1510.13,
+  1512.2,
+  1517.4,
+  1519.91,
+  1523.53,
+  1525.74,
+  1531.37,
+  1537.53,
+  1543.38,
+  1546.99,
+  1550.24,
+  1557.05,
+  1563.14,
+  1569.98,
+  1574.05,
+  1580.45,
+  1585.84,
+  1591.77,
+  1596.33,
+  1602.25,
+  1606.74,
+  1610.11,
+  1614.5,
+  1616.7,
+  1622.07,
+  1625.74,
+  1628.65,
+  1634.61,
+  1639.24,
+  1642.82,
+  1649.44,
+  1656.12,
+  1660.25,
+  1664.98,
+  1666.98,
+  1670.77,
+  1677.71,
+  1682.26,
+  1689.23,
+  1691.37,
+  1693.46,
+  1695.76,
+  1698.14,
+  1703.92,
+  1710.86,
+  1716.66,
+  1721.69,
+  1725.59,
+  1729.5,
+  1732.16,
+  1736.14,
+  1738.75,
+  1744.8,
+  1749.49,
+  1753.38,
+  1759.64,
+  1763.14,
+  1769.5,
+  1775.09,
+  1780.23,
+  1785.2,
+  1790.36,
+  1796.88,
+  1803.85,
+  1808.65,
+  1815.45,
+  1818.68,
+  1825.31,
+  1831.73,
+  1836.91,
+  1839.46,
+  1845.9,
+  1849.79,
+  1853.46,
+  1860.21,
+  1862.65,
+  1867.88,
+  1871.01,
+  1877.36,
+  1880.44,
+  1882.97,
+  1887.4,
+  1891.69,
+  1897.45,
+  1900.85,
+  1904.31,
+  1907.78,
+  1912.54,
+  1915.19,
+  1920.0,
+  1926.1,
+  1931.54,
+  1934.82,
+  1939.22,
+  1941.69,
+  1946.05,
+  1951.85,
+  1953.86,
+  1959.09,
+  1965.7,
+  1969.09,
+  1972.69,
+  1978.09,
+  1980.87,
+  1984.22
+ ],
+ "yudum": [
+  25,
+  217.55,
+  361.0,
+  508.76,
+  697.51,
+  938.94,
+  1087.03,
+  1302.9,
+  1497.29,
+  1656.21,
+  1834.07
+ ],
+ "yagmur": [
+  [
+   0,
+   1.0
+  ],
+  [
+   385,
+   0.88
+  ],
+  [
+   859,
+   0.62
+  ],
+  [
+   1319,
+   0.65
+  ],
+  [
+   1776,
+   0.57
+  ],
+  [
+   2009,
+   1.0
+  ]
+ ],
+ "pencere": [
+  341.51300000000003,
+  1848.188
+ ],
+ "ustSon": 1326
+}
