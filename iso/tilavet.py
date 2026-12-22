@@ -157,9 +157,10 @@ def plan_hazirla(plan_yol, cikti):
         if "bosluk" in b:
             t += b["bosluk"]; continue
         if "tts" in b:
-            h = hashlib.sha1((ses + uslup + b["tts"]).encode()).hexdigest()[:12]
+            bs, bu = b.get("ses", ses), b.get("uslup", uslup)
+            h = hashlib.sha1((bs + bu + b["tts"]).encode()).hexdigest()[:12]
             yol = os.path.join("iso", "dua", "ses", f"{h}.ogg")
-            tts(b["tts"], ses, uslup, yol)
+            tts(b["tts"], bs, bu, yol)
             n = len(coz(yol)) / SR
             seg.append(["tts", yol.replace(os.sep, "/"), round(t, 3)])
             C = cumleler(b["tts"]); top = sum(len(c) for c in C); u = t
