@@ -1,0 +1,43 @@
+{
+"okuyucu": "Minshawy_Murattal_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 50.7,
+"segment": [
+[
+17,
+24,
+1.5
+],
+[
+"tts",
+"iso/dua/ses/e8a60f1dba21.ogg",
+15.803
+]
+],
+"altyazi": [
+[
+1.5,
+13.2,
+"İsrâ Suresi · 24",
+"İkisine de acıyarak tevazu kanatlarını indir. Ve şöyle de: \"Ey Rabbim! Onların beni küçükten terbiye edip yetiştirdikleri gibi, sen de kendilerine merhamet et"
+],
+[
+15.8,
+25.71,
+"Rabbirhamhümâ",
+"Rabbim, onlar beni küçükken nasıl şefkatle büyüttülerse, sen de onlara öyle merhamet et."
+],
+[
+25.71,
+37.98,
+"Rabbirhamhümâ",
+"Uykusuz kaldıkları geceleri, bizim için döktükleri alın terini, gizli gizli ettikleri duaları sen biliyorsun."
+],
+[
+37.98,
+46.53,
+"Rabbirhamhümâ",
+"Bizim teşekkürümüz onlara yetmez, sen onları en güzel şekilde mükâfatlandır."
+]
+]
+}

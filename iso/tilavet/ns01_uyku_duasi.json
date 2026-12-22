@@ -1,0 +1,32 @@
+{
+"okuyucu": "Husary_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 35.7,
+"segment": [
+[
+"tts",
+"iso/dua/ses/f43aff20f5e4.ogg",
+1.5
+]
+],
+"altyazi": [
+[
+1.5,
+19.22,
+"Uyku Duası",
+"Peygamber Efendimiz yatağına uzandığında elini yanağının altına koyar ve şöyle derdi: Allah'ım, senin adınla ölür, senin adınla dirilirim."
+],
+[
+19.22,
+29.36,
+"Uyku Duası",
+"Uyandığında ise şöyle derdi: Bizi öldürdükten sonra dirilten Allah'a hamdolsun."
+],
+[
+29.36,
+31.54,
+"Uyku Duası",
+"Dönüş de O'nadır."
+]
+]
+}

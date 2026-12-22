@@ -1,0 +1,43 @@
+{
+"okuyucu": "Saood_ash-Shuraym_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 44.8,
+"segment": [
+[
+21,
+87,
+1.5
+],
+[
+"tts",
+"iso/dua/ses/80de8c8529a7.ogg",
+19.199
+]
+],
+"altyazi": [
+[
+1.5,
+16.6,
+"Hz. Yûnus'un duası",
+"Zünnun'u (balık sahibi Yunus'u) da hatırla. Hani o, öfkelenerek gitmişti de, bizim kendisini hiçbir zaman sıkıştırmayacağımızı sanmıştı. Fakat sonunda karanlıklar içinde: \"Senden başka ilâh yoktur, sen münezzehsin, Şüphesiz ben haksızlık edenlerden oldum\" diye seslenmişti"
+],
+[
+19.2,
+19.63,
+"Hz. Yûnus",
+"Hz."
+],
+[
+19.63,
+35.01,
+"Hz. Yûnus",
+"Yûnus, kavmini bırakıp gittikten sonra bir balığın karnında, gecenin, denizin ve balığın karanlığında kaldı."
+],
+[
+35.01,
+40.57,
+"Hz. Yûnus",
+"O üç karanlığın içinden şöyle seslendi."
+]
+]
+}

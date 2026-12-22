@@ -1,0 +1,76 @@
+{
+"okuyucu": "Saood_ash-Shuraym_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 39.9,
+"segment": [
+[
+20,
+25,
+1.5
+],
+[
+20,
+26,
+4.19
+],
+[
+20,
+27,
+6.305
+],
+[
+20,
+28,
+9.178
+],
+[
+"tts",
+"iso/dua/ses/b3d763f77ea9.ogg",
+13.789
+]
+],
+"altyazi": [
+[
+1.5,
+3.59,
+"Rabbişrahlî",
+"Musa dedi ki: \"Ey Rabbim! Benim göğsüme genişlik ver"
+],
+[
+4.19,
+5.7,
+"Rabbişrahlî",
+"İşimi kolaylaştır"
+],
+[
+6.3,
+8.58,
+"Rabbişrahlî",
+"Dilimden düğümü çöz"
+],
+[
+9.18,
+11.19,
+"Rabbişrahlî",
+"Ki, sözümü iyi anlasınlar"
+],
+[
+13.79,
+14.43,
+"Hz. Mûsâ",
+"Hz."
+],
+[
+14.43,
+30.78,
+"Hz. Mûsâ",
+"Mûsâ, Firavun'a gitmekle görevlendirildiğinde kalbi sıkıştı, dili düğümlendi."
+],
+[
+30.78,
+35.67,
+"Hz. Mûsâ",
+"Rabbine şöyle yalvardı."
+]
+]
+}
