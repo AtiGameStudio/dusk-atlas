@@ -113,8 +113,10 @@ jobs:
         run: |
           N="${{ needs.plan.outputs.name }}"
           ls parts | sort | sed "s|^|file '$PWD/parts/|; s|$|'|" > list.txt
+          ls -la parts extras > hata.txt; df -h . >> hata.txt
+          for f in parts/*.mp4; do echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)" >> hata.txt; done
           ffmpeg -y -loglevel error -f concat -safe 0 -i list.txt -i extras/audio.wav \
-            -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$N.mp4"
+            -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "$N.mp4" 2>> hata.txt || { cat hata.txt; exit 1; }
           ls -la "$N.mp4"; ffprobe -v error -show_entries format=duration -of csv=p=0 "$N.mp4"
       - name: Yayinla ("hazir")
         env:
@@ -124,3 +126,13 @@ jobs:
           N="${{ needs.plan.outputs.name }}"
           gh release view hazir >/dev/null 2>&1 || gh release create hazir --title "Hazir videolar" --notes "YouTube'a yuklenmeye hazir videolar: mp4 + kucuk resim + baslik/aciklama."
           gh release upload hazir "$N.mp4" "extras/$N.jpg" "extras/$N.txt" --clobber
+      - name: Hata kaydi
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          N="${{ needs.plan.outputs.name }}"
+          gh release view hata >/dev/null 2>&1 || gh release create hata --title "Hata kayitlari" --notes "Birlestirme hatalari"
+          cp hata.txt "${N}_hata.txt" 2>/dev/null || echo yok > "${N}_hata.txt"
+          gh release upload hata "${N}_hata.txt" --clobber
