@@ -1,0 +1,62 @@
+{
+"ad": "ns05_ayetel_kursi",
+"sahne": "cami",
+"ortam": "cami",
+"sure": 58.2,
+"fps": 30,
+"dikey": true,
+"kamera": [
+[
+0,
+40,
+22,
+0,
+9,
+-8,
+12
+],
+[
+58.2,
+44,
+22,
+0,
+9,
+-8,
+11.040000000000001
+]
+],
+"tilavet": {
+"okuyucu": "Hani_Rifai_192kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 58.2,
+"segment": [
+[
+2,
+255,
+1.5
+]
+],
+"altyazi": [
+[
+1.5,
+52.6,
+"Ayetel Kürsi",
+"Allah'tan başka hiçbir ilâh yoktur. O daima diridir (hayydır), bütün varlığın idaresini yürüten (kayyum)dir. O'nu ne gaflet basar, ne de uyku. Göklerde ve yerde ne varsa hepsi O'nundur. İzni olmadan huzurunda şefaat edecek olan kimdir? O, kullarının önlerinde ve arkalarında ne varsa hepsini bilir. Onlar ise, O'nun dilediği kadarından başka ilminden hiç bir şey kavrayamazlar. O'nun kürsisi, bütün gökleri ve yeri kucaklamıştır. Onların her ikisini de görüp gözetmek O'na bir ağırlık vermez. O çok yücedir, çok büyüktür"
+]
+]
+},
+"short": {
+"dil": "tr",
+"title": "Yatmadan önce Ayetel Kürsi 🌙 Türkçe mealiyle #ayetelkürsi #kuran #shorts",
+"description": "Tamamı kanalda: Yatmadan Önce Okunacak Dualar. Uyumadan önce, ekranı karartıp dinleyebilirsiniz.\n\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir; ayetler everyayah.com arşivinden.\n#dua #kuran #nurgecesi",
+"tags": [
+"dua",
+"kuran",
+"shorts",
+"uyku duası",
+"türkçe meal",
+"nur gecesi"
+]
+},
+"mahya": "HUZUR"
+}

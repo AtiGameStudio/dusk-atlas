@@ -1,0 +1,73 @@
+{
+"ad": "ns01_uyku_duasi",
+"sahne": "cami",
+"ortam": "cami",
+"sure": 35.7,
+"fps": 30,
+"dikey": true,
+"kamera": [
+[
+0,
+52,
+20,
+-8.6,
+1.1,
+-0.9,
+2.0
+],
+[
+35.7,
+56,
+20,
+-8.6,
+1.1,
+-0.9,
+1.84
+]
+],
+"tilavet": {
+"okuyucu": "Husary_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 35.7,
+"segment": [
+[
+"tts",
+"iso/dua/ses/f43aff20f5e4.ogg",
+1.5
+]
+],
+"altyazi": [
+[
+1.5,
+19.22,
+"Uyku Duası",
+"Peygamber Efendimiz yatağına uzandığında elini yanağının altına koyar ve şöyle derdi: Allah'ım, senin adınla ölür, senin adınla dirilirim."
+],
+[
+19.22,
+29.36,
+"Uyku Duası",
+"Uyandığında ise şöyle derdi: Bizi öldürdükten sonra dirilten Allah'a hamdolsun."
+],
+[
+29.36,
+31.54,
+"Uyku Duası",
+"Dönüş de O'nadır."
+]
+]
+},
+"short": {
+"dil": "tr",
+"title": "Peygamber Efendimizin yatarken okuduğu dua 🌙 #uykuduası #dua #shorts",
+"description": "Tamamı kanalda: Yatmadan Önce Okunacak Dualar. Uyumadan önce, ekranı karartıp dinleyebilirsiniz.\n\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir; ayetler everyayah.com arşivinden.\n#dua #kuran #nurgecesi",
+"tags": [
+"dua",
+"kuran",
+"shorts",
+"uyku duası",
+"türkçe meal",
+"nur gecesi"
+]
+}
+}

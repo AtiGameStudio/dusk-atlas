@@ -1,0 +1,67 @@
+{
+"ad": "ns06_cocuk_koruma",
+"sahne": "cami",
+"ortam": "kar",
+"sure": 36.2,
+"fps": 30,
+"dikey": true,
+"kamera": [
+[
+0,
+34,
+26,
+1.2,
+2.6,
+1,
+5.5
+],
+[
+36.2,
+38,
+26,
+1.2,
+2.6,
+1,
+5.0600000000000005
+]
+],
+"tilavet": {
+"okuyucu": "Abdullah_Basfar_192kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 36.2,
+"segment": [
+[
+"tts",
+"iso/dua/ses/3d2d604f0011.ogg",
+1.5
+]
+],
+"altyazi": [
+[
+1.5,
+21.6,
+"Koruma duası",
+"Peygamber Efendimiz torunları Hasan ile Hüseyin'i şu sözlerle Allah'a sığındırırdı: Sizi her türlü şeytandan, zararlı şeyden ve kem gözden, Allah'ın eksiksiz kelimelerine sığındırırım."
+],
+[
+21.6,
+31.98,
+"Koruma duası",
+"Ve şöyle derdi: Atanız İbrahim de oğulları İsmâil ile İshâk'ı bu sözlerle Allah'a sığındırırdı."
+]
+]
+},
+"short": {
+"dil": "tr",
+"title": "Peygamber Efendimizin torunlarını koruduğu dua 🤍 #çocuklariçindua #shorts",
+"description": "Tamamı kanalda: Çocuklar İçin Dualar. Uyumadan önce, ekranı karartıp dinleyebilirsiniz.\n\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir; ayetler everyayah.com arşivinden.\n#dua #kuran #nurgecesi",
+"tags": [
+"dua",
+"kuran",
+"shorts",
+"uyku duası",
+"türkçe meal",
+"nur gecesi"
+]
+}
+}
