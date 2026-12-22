@@ -24,7 +24,7 @@ export async function kur(cfg) {
       let px = x, py = y, dc = -1, kenar = 0;
       // ebru damlası: p' = c + (p-c)*sqrt(1 - r²/|p-c|²) (damarları dışa iter); en yeni damla önce
       for (let j = akt.length - 1; j >= 0; j--) { const [t0, dx, dy, ci] = akt[j], a = t - t0, r = 46 * (1 - Math.exp(-a / 3)) * (1 + .15 * Math.sin(t0)) * (1 - fade(Math.min(1, Math.max(0, (a - 50) / 20)))), ex = px - dx * 1.5, ey = py - dy * 1.5, d2 = ex * ex + ey * ey;
-        if (d2 < r * r) { dc = ci; kenar = Math.sqrt(d2) / r; break; } const k2 = Math.sqrt(1 - r * r / d2); px = dx * 1.5 + ex * k2; py = dy * 1.5 + ey * k2; }
+        if (r < .01) continue; if (d2 < r * r) { dc = ci; kenar = Math.sqrt(d2) / r; break; } const k2 = Math.sqrt(1 - r * r / d2); px = dx * 1.5 + ex * k2; py = dy * 1.5 + ey * k2; }
       const i = (y * w + x) * 4; let col;
       if (dc >= 0) { const cc = pal[1 + dc], hal = kenar > .82 ? .55 : kenar < .45 ? .0 : .0; col = [cc[0] + (kr[0] - cc[0]) * hal * .4, cc[1] + (kr[1] - cc[1]) * hal * .4, cc[2] + (kr[2] - cc[2]) * hal * .4]; if (kenar < .5) col = col.map((v, k) => v + (kr[k] - v) * .25); }
       else {
