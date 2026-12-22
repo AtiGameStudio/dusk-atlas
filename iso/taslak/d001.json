@@ -1,0 +1,54 @@
+{
+ "ortam": "cami",
+ "thumb": {
+  "plan": "genel",
+  "kamera": [
+   36,
+   22,
+   0,
+   6.5,
+   -6,
+   10.5
+  ],
+  "x": 16,
+  "y": 14,
+  "badge": "",
+  "lines": [
+   {
+    "text": "YATMADAN ÖNCE",
+    "size": 26,
+    "bold": true,
+    "spacing": 1
+   },
+   {
+    "text": "Ayetel Kürsi · 3 Kul · Uyku Duası · Mülk",
+    "size": 12,
+    "color": [
+     222,
+     214,
+     190
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Yatmadan Önce Okunacak Dualar ve Sureler | Ayetel Kürsi, Üç Kul, Mülk Suresi | Uyku Duası",
+  "description": "Peygamber Efendimizin (s.a.v.) yatmadan önce okuduğu sureler ve ettiği dualar, sırasıyla ve Türkçe açıklamalarıyla: Ayetel Kürsi, Âmenerrasûlü, üçer kez İhlâs, Felak ve Nâs, uyku duası, yatmadan önce tesbih için sessiz bir bölüm, gece duası ve Mülk Suresi.\n\nEkranı karartıp açabilir, gece boyunca dinleyebilirsiniz. Videoda ani ses ya da parlak ışık yoktur.\n\nAyetler: Mahmud Halil el-Husarî (everyayah.com arşivi) · Meal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir.\n\nDualarınızda bizi de unutmayın. Yeni videolar için abone olabilirsiniz.\n\n#yatmadanönceokunacakdualar #uykuduası #ayetelkürsi",
+  "tags": [
+   "yatmadan önce okunacak dualar",
+   "uyku duası",
+   "yatarken okunacak dualar",
+   "ayetel kürsi",
+   "amenerrasulü",
+   "ihlas felak nas",
+   "mülk suresi",
+   "gece duası",
+   "uyumadan önce dinle",
+   "kuran dinle",
+   "türkçe meal",
+   "huzur"
+  ]
+ },
+ "mahya": "HUZUR"
+}

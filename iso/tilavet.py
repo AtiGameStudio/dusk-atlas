@@ -88,6 +88,106 @@ def hazirla(a):
     print(a.cikti, f"toplam {son / 60:.1f} dk, {len(seg)} ayet")
 
 
+# ---------- dua planı: tilavet + Gemini TTS (Türkçe dua) + sessiz boşluk ----------
+# plan: {"okuyucu":..., "ses":"Algieba", "uslup":"...", "bolum":[{"tilavet":"2:255"}, {"tts":"metin", "etiket":"Uyku Duası"}, {"bosluk":8}]}
+DEV = os.path.join(KOK, "..", "..", "..")
+
+
+def anahtar_listesi():  # sadece ÜCRETSİZ anahtarlar (Sesli Kitap) + GoJump anahtarı; ücretli asla
+    out = []
+    try:
+        d = json.load(open(os.path.join(DEV, "DİĞER", "Claude Sesli Kitap", "cikti", "_anahtarlar.json"), encoding="utf-8"))
+        out += [a["anahtar"] for a in d["gemini"] if not a.get("ucretli")]
+    except OSError:
+        pass
+    g = os.path.join(DEV, "OYUN", "GoJump", "imza", "google", "gemini_key.txt")
+    if os.path.exists(g):
+        out.append(open(g).read().strip())
+    if not out:
+        raise SystemExit("Gemini anahtarı bulunamadı")
+    return out
+TTS_MODEL = os.environ.get("TTS_MODEL", "gemini-3.8-flash-tts")
+_anahtar_i = [0]
+
+
+def tts(metin, ses, uslup, yol):
+    if os.path.exists(yol):
+        return yol
+    import base64, time, hashlib
+    anahtarlar = anahtar_listesi()
+    body = {"contents": [{"parts": [{"text": f"{uslup}:\n{metin}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}
+    for deneme in range(len(anahtarlar) * 3):
+        k = anahtarlar[_anahtar_i[0] % len(anahtarlar)]
+        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{TTS_MODEL}:generateContent?key={k}",
+                                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=600)); break
+        except urllib.error.HTTPError as e:
+            print("  TTS hata", e.code, "-> sonraki anahtar"); _anahtar_i[0] += 1; time.sleep(5 if e.code == 429 else 2)
+    else:
+        raise SystemExit("TTS: tüm anahtarlar başarısız")
+    d = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+    i = d.find(b"RIFF")
+    ham = yol + ".wav"
+    os.makedirs(os.path.dirname(yol) or ".", exist_ok=True)
+    if i >= 0:
+        open(ham, "wb").write(d[i:])
+        girdi = ["-i", ham]
+    else:
+        open(ham, "wb").write(d); girdi = ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", ham]
+    os.makedirs(os.path.dirname(yol), exist_ok=True)
+    subprocess.run([ffmpeg(), "-v", "error", "-y", *girdi, "-c:a", "libopus", "-b:a", "40k", yol], check=True)
+    os.remove(ham)
+    return yol
+
+
+def cumleler(m):
+    import re
+    return [c.strip() for c in re.split(r"(?<=[.!?])\s+", m) if c.strip()]
+
+
+def plan_hazirla(plan_yol, cikti):
+    import hashlib
+    P = json.load(open(plan_yol, encoding="utf-8"))
+    say = sayac(); oku = P["okuyucu"]; ses = P.get("ses", "Algieba")
+    uslup = P.get("uslup", "Gece yatmadan önce, sakin, yavaş, sıcak ve huşu dolu bir sesle, cümleler arasında kısa duraklarla oku")
+    t, seg, alt = P.get("giris", 8), [], []
+    for b in P["bolum"]:
+        if "bosluk" in b:
+            t += b["bosluk"]; continue
+        if "tts" in b:
+            h = hashlib.sha1((ses + uslup + b["tts"]).encode()).hexdigest()[:12]
+            yol = os.path.join("iso", "dua", "ses", f"{h}.ogg")
+            tts(b["tts"], ses, uslup, yol)
+            n = len(coz(yol)) / SR
+            seg.append(["tts", yol.replace(os.sep, "/"), round(t, 3)])
+            C = cumleler(b["tts"]); top = sum(len(c) for c in C); u = t
+            for c in C:  # altyazı: cümle cümle, süre karakterle orantılı
+                d = n * len(c) / top; alt.append([round(u, 2), round(u + d, 2), b.get("etiket", "Dua"), c]); u += d
+            t += n + 1.2
+            print(f"  tts {b.get('etiket','')}: {n:.0f} sn")
+            continue
+        p = b["tilavet"]; s, r = p.split(":") if ":" in p else (p, None); s = int(s)
+        if r:
+            a0, a1 = (map(int, r.split("-")) if "-" in r else (int(r), int(r)))
+        else:
+            a0, a1 = 1, say[s - 1]
+        tekrar = b.get("tekrar", 1)
+        M = meal(s)
+        for _ in range(tekrar):
+            if not r and s not in (1, 9):
+                n = len(coz(mp3(oku, 1, 1))) / SR; seg.append([1, 1, round(t, 3)]); alt.append([round(t, 2), round(t + n, 2), f"{ADLAR.get(s, s)} Suresi", BESMELE]); t += n + .6
+            for k in range(a0, a1 + 1):
+                n = len(coz(mp3(oku, s, k))) / SR
+                seg.append([s, k, round(t, 3)]); alt.append([round(t, 2), round(t + n, 2), b.get("etiket", f"{ADLAR.get(s, s)} Suresi · {k}"), M[k]]); t += n + .6
+            t += 2
+        print(f"  tilavet {p} x{tekrar} -> {t / 60:.1f} dk")
+    son = round(t + P.get("cikis", 12), 1)
+    json.dump({"okuyucu": oku, "meal": MEAL, "sure": son, "segment": seg, "altyazi": alt}, open(cikti, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(cikti, f"toplam {son / 60:.1f} dk")
+
+
 # ---------- ortam: şadırvan suyu + hafif rüzgâr + oda tonu (sakin, sabit) ----------
 def ortam(n, rng, tur="cami"):
     from scipy.signal import butter, sosfilt
@@ -117,7 +217,7 @@ def karisim(cfg, cikti):
         e = min(N, b + B); son[b:e] = 1.6 * ortam(e - b, rng, cfg.get("ortam", "cami"))
     hedef = 10 ** (-18 / 20)  # tilavet RMS ~ -18 dBFS
     for s, a, t in T["segment"]:
-        x = coz(mp3(T["okuyucu"], s, a))
+        x = coz(a) if s == "tts" else coz(mp3(T["okuyucu"], s, a))
         rms = math.sqrt(float(np.mean(x ** 2))) + 1e-9
         x = x * min(hedef / rms, 3.0)
         i = int(t * SR); j = min(N, i + len(x))
@@ -134,7 +234,8 @@ def karisim(cfg, cikti):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("is", choices=["hazirla", "karistir"])
+    ap.add_argument("is", choices=["hazirla", "karistir", "plan"])
+    ap.add_argument("--plan")
     ap.add_argument("--okuyucu", default="Hani_Rifai_192kbps")
     ap.add_argument("--parca", action="append", default=[])
     ap.add_argument("--giris", type=float, default=8); ap.add_argument("--cikis", type=float, default=12)
@@ -143,5 +244,7 @@ if __name__ == "__main__":
     a = ap.parse_args()
     if getattr(a, "is") == "hazirla":
         hazirla(a)
+    elif getattr(a, "is") == "plan":
+        plan_hazirla(a.plan, a.cikti)
     else:
         karisim(json.load(open(a.cfg, encoding="utf-8")), a.cikti)

@@ -1,0 +1,53 @@
+{
+ "ortam": "cami",
+ "thumb": {
+  "plan": "genel",
+  "kamera": [
+   36,
+   22,
+   0,
+   6.5,
+   -6,
+   10.5
+  ],
+  "x": 16,
+  "y": 14,
+  "badge": "",
+  "lines": [
+   {
+    "text": "PEYGAMBER DUALARI",
+    "size": 26,
+    "bold": true,
+    "spacing": 1
+   },
+   {
+    "text": "Âdem · Yûnus · Eyyûb · Mûsâ · İbrâhim",
+    "size": 12,
+    "color": [
+     222,
+     214,
+     190
+    ]
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Kur'an'daki Peygamber Duaları | Hz. Yunus, Hz. Eyüp, Hz. Musa Duası ve Hikâyeleri",
+  "description": "Kur'an-ı Kerim'de geçen peygamber duaları ve kısa hikâyeleri: Hz. Âdem'in tövbesi, Hz. Yûnus'un balığın karnındaki duası, Hz. Eyyûb'un sabrı, Hz. Mûsâ'nın Rabbişrahlî duası, Hz. İbrâhim ile İsmâil'in Kâbe duası, Hz. Süleymân'ın şükrü ve Rabbenâ âtinâ. Her duanın ayeti, Türkçe meali ve hikâyesiyle.\n\nEkranı karartıp açabilir, gece boyunca dinleyebilirsiniz. Videoda ani ses ya da parlak ışık yoktur.\n\nAyetler: Suud eş-Şureym (everyayah.com arşivi) · Meal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir.\n\nDualarınızda bizi de unutmayın. Yeni videolar için abone olabilirsiniz.\n\n#peygamberduaları #yunusduası #rabbişrahli",
+  "tags": [
+   "peygamber duaları",
+   "hz yunus duası",
+   "la ilahe illa ente",
+   "hz eyüp duası",
+   "rabbişrahli sadri",
+   "hz musa duası",
+   "rabbena atina",
+   "kuranda geçen dualar",
+   "dua dinle",
+   "kuran dinle",
+   "türkçe meal"
+  ]
+ },
+ "mahya": "RABBENA"
+}

@@ -1,0 +1,53 @@
+{
+ "ortam": "kar",
+ "thumb": {
+  "plan": "genel",
+  "kamera": [
+   36,
+   22,
+   0,
+   6.5,
+   -6,
+   10.5
+  ],
+  "x": 16,
+  "y": 14,
+  "badge": "",
+  "lines": [
+   {
+    "text": "ÇOCUKLAR İÇİN DUA",
+    "size": 26,
+    "bold": true,
+    "spacing": 1
+   },
+   {
+    "text": "koruma duası · Ayetel Kürsi · Meryem",
+    "size": 12,
+    "color": [
+     222,
+     214,
+     190
+    ]
+   }
+  ],
+  "yagmur": 0.7
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Çocuklar İçin Dualar | Uyurken Dinletilecek Koruma Duası, Ayetel Kürsi ve Meryem Suresi",
+  "description": "Uyuyan yavrularımızın başında, onları Allah'a emanet ederek: Furkân 74, Hz. Zekeriyyâ'nın duası, Peygamber Efendimizin torunlarını Allah'a sığındırdığı koruma duası, çocuklar için Türkçe dualar, Fâtiha, Ayetel Kürsi, üç kul sureleri ve Meryem Suresi. Çocuğunuzun odasında sesi kısık açabilirsiniz.\n\nEkranı karartıp açabilir, gece boyunca dinleyebilirsiniz. Videoda ani ses ya da parlak ışık yoktur.\n\nAyetler: Abdullah Basfar (everyayah.com arşivi) · Meal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir.\n\nDualarınızda bizi de unutmayın. Yeni videolar için abone olabilirsiniz.\n\n#çocuklariçindua #korumaduası #meryemsuresi",
+  "tags": [
+   "çocuklar için dua",
+   "çocuk için koruma duası",
+   "bebek için dua",
+   "nazar duası",
+   "uyurken dinletilecek dua",
+   "hayırlı evlat duası",
+   "ayetel kürsi",
+   "meryem suresi",
+   "felak nas",
+   "kuran dinle",
+   "türkçe meal"
+  ]
+ }
+}

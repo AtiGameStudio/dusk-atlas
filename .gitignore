@@ -11,3 +11,5 @@ node_modules/
 ofis/.wrangler/
 ofis/public/durum-yerel.json
 .tilavet_cache/
+gemini_anahtarlar.txt
+*anahtar*.txt

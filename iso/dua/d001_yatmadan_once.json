@@ -1,0 +1,82 @@
+{
+ "okuyucu": "Husary_128kbps",
+ "ses": "Algieba",
+ "bolum": [
+  {
+   "tts": "Hoş geldiniz. Günün yorgunluğunu geride bırakıp yatağa uzandığınız bu saatte, Peygamber Efendimizin yatmadan önce okuduğu sureleri ve ettiği duaları birlikte dinleyeceğiz. Işığı kısabilir, gözlerinizi kapatabilir, sadece dinleyebilirsiniz.",
+   "etiket": "Hoş geldiniz"
+  },
+  {
+   "bosluk": 6
+  },
+  {
+   "tts": "İlk olarak Ayetel Kürsi. Ebû Hüreyre'den rivayet edilen hadiste, yatağına girerken Ayetel Kürsi'yi okuyan kimse için sabaha kadar Allah tarafından bir koruyucu bulunduğu bildirilir.",
+   "etiket": "Ayetel Kürsi"
+  },
+  {
+   "tilavet": "2:255",
+   "etiket": "Ayetel Kürsi"
+  },
+  {
+   "bosluk": 8
+  },
+  {
+   "tts": "Şimdi Bakara Suresinin son iki ayeti, Âmenerrasûlü. Peygamber Efendimiz, geceleyin bu iki ayeti okuyana bunların yeteceğini haber vermiştir.",
+   "etiket": "Âmenerrasûlü"
+  },
+  {
+   "tilavet": "2:285-286",
+   "etiket": "Âmenerrasûlü"
+  },
+  {
+   "bosluk": 8
+  },
+  {
+   "tts": "Âişe annemiz anlatıyor: Peygamber Efendimiz her gece yatağına girdiğinde avuçlarını birleştirir, İhlâs, Felak ve Nâs surelerini okuyarak içine üfler, sonra elleriyle bedeninin ulaşabildiği yerleri meshederdi. Bunu üç kez yapardı. Biz de üçer kez dinleyelim.",
+   "etiket": "İhlâs, Felak, Nâs"
+  },
+  {
+   "tilavet": "112",
+   "tekrar": 3
+  },
+  {
+   "tilavet": "113",
+   "tekrar": 3
+  },
+  {
+   "tilavet": "114",
+   "tekrar": 3
+  },
+  {
+   "bosluk": 8
+  },
+  {
+   "tts": "Peygamber Efendimiz yatağına uzandığında elini yanağının altına koyar ve şöyle derdi: Allah'ım, senin adınla ölür, senin adınla dirilirim. Uyandığında ise şöyle derdi: Bizi öldürdükten sonra dirilten Allah'a hamdolsun. Dönüş de O'nadır.",
+   "etiket": "Uyku Duası"
+  },
+  {
+   "bosluk": 6
+  },
+  {
+   "tts": "Yine Peygamber Efendimiz kızı Fâtıma'ya ve Hz. Ali'ye, yatmadan önce otuz üç kez Sübhânallah, otuz üç kez Elhamdülillah ve otuz dört kez Allâhu Ekber demelerini tavsiye etmiş, bunun onlar için bir hizmetçiden daha hayırlı olduğunu söylemiştir. Dilerseniz şimdi sessizce, kendi içinizden tesbihinizi çekebilirsiniz.",
+   "etiket": "Yatmadan önce tesbih"
+  },
+  {
+   "bosluk": 75
+  },
+  {
+   "tts": "Allah'ım, bu günü bize verdiğin için sana şükrederiz. Bilerek ya da bilmeyerek işlediğimiz hataları bağışla. Kalbimizi kırgınlıklardan, zihnimizi endişelerden arındır. Bu geceyi bize huzurla, sabahı sağlıkla ve hayırla göster. Sevdiklerimizi koru; uzakta olanları, yolda olanları, hastaları, yalnız olanları rahmetinle kuşat. Bizi sana güvenen ve sana dönen kullarından eyle. Âmin.",
+   "etiket": "Gece Duası"
+  },
+  {
+   "bosluk": 8
+  },
+  {
+   "tts": "Son olarak Mülk Suresi. Peygamber Efendimiz Secde ve Mülk surelerini okumadan uyumazdı. Huzurla dinleyin, uykunuz geldiyse bırakın gelsin. Hayırlı geceler.",
+   "etiket": "Mülk Suresi"
+  },
+  {
+   "tilavet": "67"
+  }
+ ]
+}
