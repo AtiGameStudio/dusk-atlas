@@ -169,6 +169,8 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - TTS baş/son cızırtısı (kullanıcı fark etti): `temizle/kenar_temizle` düzeltir. 22 Ara'da d001–d004 + ns01–ns06 ESKİ kodla işlendi → bitince `iso/ses_yenile/<x>.txt` (satır satır adlar) push et → `ses_yenile.yml` sadece sesi yeniler.
   - Teslim: videolar D:\NurGecesi (C dolu). Yardımcı dosyaları sil, sadece yüklenecekler kalsın; kullanıcı yükleyince siler.
   - Okuyucu her videoda farklı (farklılık): n001 Abdulbasit (Yasin+Fetih), n002 Hani Rifai (Secde+Mülk+Vakıa, yağmur), n003 Muhammed Eyyub (Rahmân+Müzzemmil..., kar), n004 Minşavi (İsrâ, mahya MİRAÇ). Miraç Kandili 4 Oca 2027 Pzt akşamı.
+  - **İlk 12 video ÜRETİLDİ (2026-12-22)**: `iso/videolar/y01..y12`, takvim `nurgecesi/PLAN.md` §C + `D:\NurGecesi\YAYIN_PLANI.pdf` (24 Ara–15 Oca, 21:00). Sahne modülleri (her biri tek videoya özgü stil): minyatur, hat, kagit, kapadokya, tezhip, ebru, mirac, suluboya, yagliboya, yildiz, gecelambasi. 1280x720 + `buyut:"yumusak"`, `altyazi:false` (metin sahnenin içinde), `thumb.hazir:true` (kapak yazısını sahne çizer). Plan bölüm tipleri: tts / tilavet / meal / bosluk.
+  - n001'e Content ID hak talebi geldi (Abdulbasit kaydı): ceza değil, o videonun geliri hak sahibine. İtiraz etme. Para kazanan kol = kendi anlatımımız.
   - Elenen: AI hatim/dua satışı (dinen geçersiz, aldatma), vekâleten namaz/oruç, ortak hatim uygulaması (pazar dolu: Ortak Hatim, Hatim Dua, Hatemât, Online Hatim, E-Hatim).
 - Elenenler:
   - Roblox: Türkiye'de Ağustos 2024'ten beri engelli.

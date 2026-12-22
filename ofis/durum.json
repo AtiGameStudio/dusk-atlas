@@ -1,14 +1,13 @@
 {
- "guncellendi": "2026-12-07T15:50:00+03:00",
- "ozet": "002 yayında. 003 Karlı Noel sahnesi hazır: kar, Noel ışıkları, süslü ağaç, kardan adam, çan sesi. 1 dakikalık deneme videosu çiziliyor; beğenirsen 1 saatlik hali çizilir. Yayın: 10 Aralık Perşembe 21:00.",
+ "guncellendi": "2026-12-22T17:30:00+03:00",
+ "ozet": "Nur Gecesi: 12 video hazırlandı, her biri farklı tarz (minyatür, hat, suluboya, yağlı boya, ebru, tezhip, yıldız atlası…). Yayın planı D:\\NurGecesi\\YAYIN_PLANI.pdf: 24 Aralık'tan 15 Ocak'a iki günde bir, 21:00. Videolar bittikçe D:\\NurGecesi'ye iniyor.",
  "senden": [
   {
-   "id": "003-demo",
-   "baslik": "003 Karlı Noel demosuna bak",
-   "nasil": "İndirilenler'de DuskAtlas_demo_iso_noel.mp4 (1 dk) hazır. Beğendin mi?",
+   "id": "nurgecesi-12",
+   "baslik": "Nur Gecesi: 12 videoyu planla",
+   "nasil": "D:\\NurGecesi\\YAYIN_PLANI.pdf'teki tarihlere göre yükle ve planla (her video .mp4 + .jpg + .txt).",
    "secenekler": [
-    "Beğendim, 1 saati çiz",
-    "Değişsin (sohbette yazarım)"
+    "Yaptım"
    ]
   }
  ],
@@ -450,9 +449,74 @@
    "tarih": "2026-12-12",
    "ne": "Bilim bölümü 1 deneme (ES + TR)",
    "kim": "Anlatıcı"
+  },
+  {
+   "tarih": "2026-12-24",
+   "ne": "Nur Gecesi y02 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2026-12-26",
+   "ne": "Nur Gecesi y03 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2026-12-28",
+   "ne": "Nur Gecesi y08 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2026-12-30",
+   "ne": "Nur Gecesi y11 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2027-01-01",
+   "ne": "Nur Gecesi y04 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2027-01-03",
+   "ne": "Nur Gecesi y06 Miraç yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2027-01-05",
+   "ne": "Nur Gecesi y09 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2027-01-07",
+   "ne": "Nur Gecesi y07 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2027-01-09",
+   "ne": "Nur Gecesi y12 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2027-01-11",
+   "ne": "Nur Gecesi y05 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2027-01-13",
+   "ne": "Nur Gecesi y10 yayın (21:00)",
+   "kim": "YouTube"
+  },
+  {
+   "tarih": "2027-01-15",
+   "ne": "Nur Gecesi y01 yayın (21:00)",
+   "kim": "YouTube"
   }
  ],
  "gunluk": [
+  {
+   "zaman": "2026-12-22T17:30:00+03:00",
+   "kim": "Video Ustası",
+   "ne": "Nur Gecesi 12 video üretildi (11 farklı sahne), yayın planı PDF'i D:\\NurGecesi'ye kondu."
+  },
   {
    "zaman": "2026-12-07T16:00:00+03:00",
    "kim": "Video Ustası",

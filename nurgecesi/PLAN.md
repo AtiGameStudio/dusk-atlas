@@ -44,25 +44,28 @@ Ortak olan tek şey görünmeyen altyapı (kayıt, kodlama, yükleme). İzleyici
 
 **Tilavet (F7)**: Mülk · Yasin · Vakıa · Rahmân · Kehf · Meryem · Yusuf · Taha · Furkan · Secde · Fetih · Hadîd · Haşr · Cuma · Müzzemmil · Nebe · Âl-i İmrân son · Bakara son · Ayetel Kürsî tekrar · İhlâs-Felak-Nâs tekrar · cüz cüz … (114 sure). Hafız havuzu (everyayah): Abdulbasit, Minşavi, Husary, Hani Rifai, Şuraym, Sudeys, Mişari Afasi, Maher Muaykli, Saad Ğamidi, Yasir Dosari, Nasser Kataami, Ahmed Acemi, Ebu Bekir Şatıri, Ali Cabir, Muhammed Cibril, Fares Abbad, Abdullah Matrood, Hüzeyfi, Muhsin Kasım, Abdullah Basfar, Salah Budayr, İbrahim Ahdar, Ayman Suwayd, Mustafa İsmail, Muhammad Tablawi, Hatem Fareed, Akram Alaqimy… (her videoda yeni).
 
-## C. İlk 12 video (her biri farklı format, ilk ayın test seti)
+## C. İlk 12 video (ÜRETİLDİ 2026-12-22; kullanıcıya D:\NurGecesi\YAYIN_PLANI.pdf verildi)
 
 Yayın 21:00, iki günde bir. Hangisi tutarsa (izlenme süresi + tıklama) o formatı çoğaltırız.
+Kural: siyer = az bilinen hikâyeler, kancalı başlık.
 
-| Tarih | Video | Format |
-|-------|-------|--------|
-| 24 Ara Per | Mülk Sûresi — Kapadokya gecesi, sobalı mağara ev, Minşavi değil Husary | F7 |
-| 26 Ara Cmt | Peygamberimizin Hayatı 1: Fil Yılı ve Doğum | F1 minyatür |
-| 28 Ara Pzt | Yatmadan önce okunacak dualar (hat yazılıyor) | F6 |
-| 30 Ara Çar | Yunus Peygamber'in kıssası | F2 kâğıt kesik |
-| 1 Oca Cum | Anne babanın dindeki yeri — sohbet | F4 yağlı boya |
-| 4 Oca Pzt | **Miraç Kandili özel**: İsrâ sûresi + Miraç anlatımı, yıldız yolu | F15 |
-| 6 Oca Çar | Esmâ-ül Hüsnâ, 99 isim | F9 |
-| 8 Oca Cum | Kıssadan hisse: Mesnevi'den 5 hikâye | F3 |
-| 10 Oca Paz | Çocuklar için uyku hikâyesi: Nuh'un gemisi | F11 |
-| 12 Oca Sal | Yasin meali (sadece Türkçe) | F8 |
-| 14 Oca Per | Namaz sonrası tesbihat | F10 |
-| 16 Oca Cmt | Peygamberimizin Hayatı 2: Halime annenin yanında | F1 |
-+ Shorts: her gün 1 → F5 hüküm, F16 bir ayet, uzun videolardan kesit.
+| Tarih | Dosya | Sahne (iso/sahneler) | Ses |
+|-------|-------|-------|-----|
+| 24 Ara Per | y02 Az Bilinen Hikâyeler 1 (Zâhir, Nugayr, Hannâne) | minyatur | Charon TTS + Ali Jaber |
+| 26 Ara Cmt | y03 Peygamberimizin yatmadan önce okudukları | hat | Husary + TTS |
+| 28 Ara Pzt | y08 Mesnevî: papağan, bakkal, karınca | suluboya | Enceladus TTS |
+| 30 Ara Çar | y11 Çocuklar için dualar | gecelambasi | Sulafat TTS + Basfar |
+| 1 Oca Cum | y04 100 yıl uyuyan adam (Bakara 259-260) | kagit | Sadaltager TTS + Matroud |
+| 3 Oca Paz | y06 **Miraç** İsrâ suresi (kandil 4 Oca, 1 gün önce yayın) | mirac | Minşavi |
+| 5 Oca Sal | y09 7 peygamber duası | yildiz | TTS + Şuraym |
+| 7 Oca Per | y07 Esmâ-ül Hüsnâ | tezhip | Schedar TTS |
+| 9 Oca Cmt | y12 Az Bilinen Hikâyeler 2 (Cüleybib, Ümmü Mihcen, deve) | minyatur | Rasalgethi TTS + Hudhaify |
+| 11 Oca Pzt | y05 Anne baba duaları | yagliboya | d002 sesi |
+| 13 Oca Çar | y10 Yasin meali (sadece Türkçe) | ebru | Iapetus TTS |
+| 15 Oca Cum | y01 Mülk + Kâf, İnsân, Nebe… (35 dk) | kapadokya | Yasser Dossary |
+
+Sonraki parti: Shorts (kesit + Diyanet hüküm), Az Bilinen 3–4, Mesnevî 2, kâğıt kesik kıssalar, tesbihat (F10), Ramazan (~8 Şub).
+Content ID: tilavetli videolara hak talebi gelebilir (n001 Abdulbasit aldı); itiraz yok. Para kazandıran asıl kol kendi anlatımımız olan videolar.
 
 ## D. Doğruluk ve hassasiyet
 
