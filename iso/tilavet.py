@@ -12,7 +12,7 @@ SR = 48000
 KOK = os.path.dirname(os.path.abspath(__file__))
 ONBELLEK = os.environ.get("TILAVET_CACHE", os.path.join(KOK, "..", ".tilavet_cache"))
 MEAL = "tur-elmalilihamdiya"
-ADLAR = {76: "İnsân", 77: "Mürselât", 79: "Nâziât", 50: "Kâf", 1: "Fâtiha", 2: "Bakara", 17: "İsrâ", 18: "Kehf", 19: "Meryem", 32: "Secde", 36: "Yâsîn", 48: "Fetih", 55: "Rahmân", 56: "Vâkıa", 57: "Hadîd", 59: "Haşr",
+ADLAR = {3: "Âl-i İmrân", 7: "A'râf", 20: "Tâhâ", 21: "Enbiyâ", 25: "Furkân", 27: "Neml", 76: "İnsân", 77: "Mürselât", 79: "Nâziât", 50: "Kâf", 1: "Fâtiha", 2: "Bakara", 17: "İsrâ", 18: "Kehf", 19: "Meryem", 32: "Secde", 36: "Yâsîn", 48: "Fetih", 55: "Rahmân", 56: "Vâkıa", 57: "Hadîd", 59: "Haşr",
          67: "Mülk", 73: "Müzzemmil", 78: "Nebe", 93: "Duhâ", 94: "İnşirâh", 97: "Kadir", 103: "Asr", 112: "İhlâs", 113: "Felak", 114: "Nâs"}
 BESMELE = "Rahmân ve Rahîm olan Allah'ın adıyla"
 
