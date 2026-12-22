@@ -159,6 +159,9 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Cloudflare token: Pages + DNS var; Workers, D1 ve Access yok.
 - **Yeni ana kol (2026-12-04): web oyun fabrikası.** Tek HTML5 oyun → Playgama (YouTube Playables, MSN, Samsung, 15+ portal; geliştiriciye %50–90) + Yandex Games (TR dokümanı var) + Telegram Mini App (Stars) + Play/App Store (GoJump hattı). İlk oyun: gece şehri kurma (idle).
 - **Bilim simülasyon kanalları:** @ElMisterioCientifico (ES) + @Kozmikbakis (TR). Aynı gerçek simülasyon görüntüsü + Gemini anlatım; slayt/stok görüntü YOK.
+- **Dini kanal "Nur Gecesi" (@nurgecesi, 2026-12-22 açıldı):** ayrı TR kanal (Dusk Atlas'a karıştırma: kitle/algoritma). İçerik: uyku öncesi Kur'an (Mülk, Yasin, Vakıa, Ayetel Kürsi) + piksel gece camii sahneleri + TR meal; kandil/Ramazan özel; umre/hac adım adım piksel rehber. Marka `nurgecesi/brand/` (make_brand.py, logo, banner, kanal_aciklamasi.txt). Hedef: Miraç Kandili (~5 Oca 2027) ilk video; Ramazan ~8 Şub 2027.
+  - Tilavet yapay zekaya OKUTULMAZ; lisanslı/izinli kayıt şart (sıradaki iş: lisans araştırması).
+  - Elenen: AI hatim/dua satışı (dinen geçersiz, aldatma), vekâleten namaz/oruç, ortak hatim uygulaması (pazar dolu: Ortak Hatim, Hatim Dua, Hatemât, Online Hatim, E-Hatim).
 - Elenenler:
   - Roblox: Türkiye'de Ağustos 2024'ten beri engelli.
   - Sesli kitap: Google Play otomatik anlatımı Türkçe desteklemiyor; YouTube'da "inauthentic" riski var.
