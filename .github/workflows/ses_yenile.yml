@@ -41,10 +41,10 @@ jobs:
               ns*) REL=shorts; DOSYA="short_$N.mp4"; CFG="iso/shorts/$N.json";;
               *)   REL=hazir;  DOSYA="$N.mp4";       CFG="iso/videolar/$N.json";;
             esac
-            gh release download "$REL" -p "$DOSYA" -D eski --clobber
-            python iso/ses.py "$CFG" "ses_$N.wav"
-            ffmpeg -y -loglevel error -i "eski/$DOSYA" -i "ses_$N.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "cikti/$DOSYA"
-            gh release upload "$REL" "cikti/$DOSYA" --clobber
+            gh release download "$REL" -p "$DOSYA" -D eski --clobber < /dev/null
+            python iso/ses.py "$CFG" "ses_$N.wav" < /dev/null
+            ffmpeg -nostdin -y -loglevel error -i "eski/$DOSYA" -i "ses_$N.wav" -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -shortest -movflags +faststart "cikti/$DOSYA"
+            gh release upload "$REL" "cikti/$DOSYA" --clobber < /dev/null
             rm -f "eski/$DOSYA" "ses_$N.wav" "cikti/$DOSYA"
             echo "yenilendi: $N"
           done < adlar.txt
