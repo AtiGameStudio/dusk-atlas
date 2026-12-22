@@ -1,0 +1,2640 @@
+{
+ "ad": "cami",
+ "sahne": "cami",
+ "ortam": "cami",
+ "sure": 1983.1,
+ "fps": 30,
+ "kamera": [
+  [
+   0,
+   40,
+   26,
+   -1,
+   6,
+   -5,
+   14
+  ],
+  [
+   53.4,
+   34.01,
+   28,
+   1.32,
+   2.2,
+   0.76,
+   6.67
+  ],
+  [
+   120.4,
+   39.08,
+   26,
+   -1.06,
+   6,
+   -4.9,
+   13.22
+  ],
+  [
+   184.3,
+   53.02,
+   20,
+   -8.27,
+   1.0,
+   -1.17,
+   2.5
+  ],
+  [
+   263.7,
+   37.91,
+   30,
+   -0.23,
+   9,
+   -12.13,
+   8.27
+  ],
+  [
+   338.0,
+   41.21,
+   26,
+   -1.04,
+   6,
+   -4.74,
+   14.66
+  ],
+  [
+   409.9,
+   37.7,
+   30,
+   -0.19,
+   9,
+   -11.75,
+   7.85
+  ],
+  [
+   477.8,
+   33.16,
+   28,
+   1.41,
+   2.2,
+   1.26,
+   6.21
+  ],
+  [
+   545.7,
+   39.85,
+   26,
+   -1.14,
+   6,
+   -4.97,
+   13.87
+  ],
+  [
+   610.6,
+   37.2,
+   30,
+   0.22,
+   9,
+   -12.34,
+   7.68
+  ],
+  [
+   678.8,
+   40.78,
+   26,
+   -1.0,
+   6,
+   -4.79,
+   13.66
+  ],
+  [
+   754.6,
+   33.43,
+   28,
+   1.38,
+   2.2,
+   0.89,
+   6.15
+  ],
+  [
+   824.4,
+   39.75,
+   22,
+   0.24,
+   12,
+   -8.16,
+   8.77
+  ],
+  [
+   883.4,
+   50.34,
+   20,
+   -8.34,
+   1.0,
+   -1.28,
+   2.66
+  ],
+  [
+   948.9,
+   34.96,
+   28,
+   1.09,
+   2.2,
+   0.91,
+   6.19
+  ],
+  [
+   1014.6,
+   50.71,
+   20,
+   -8.39,
+   1.0,
+   -0.6,
+   2.52
+  ],
+  [
+   1060.4,
+   40.18,
+   26,
+   -0.95,
+   6,
+   -4.63,
+   14.3
+  ],
+  [
+   1133.5,
+   52.33,
+   20,
+   -8.76,
+   1.0,
+   -0.86,
+   2.54
+  ],
+  [
+   1188.1,
+   41.6,
+   26,
+   -1.33,
+   6,
+   -4.89,
+   13.3
+  ],
+  [
+   1259.2,
+   36.98,
+   30,
+   -0.22,
+   9,
+   -11.79,
+   8.02
+  ],
+  [
+   1331.0,
+   39.4,
+   22,
+   0.25,
+   12,
+   -8.13,
+   8.54
+  ],
+  [
+   1393.0,
+   40.83,
+   26,
+   -0.67,
+   6,
+   -5.07,
+   14.64
+  ],
+  [
+   1461.4,
+   53.22,
+   20,
+   -8.33,
+   1.0,
+   -0.59,
+   2.77
+  ],
+  [
+   1528.8,
+   40.84,
+   22,
+   0.24,
+   12,
+   -8.06,
+   8.9
+  ],
+  [
+   1578.9,
+   53.96,
+   20,
+   -8.7,
+   1.0,
+   -1.17,
+   2.49
+  ],
+  [
+   1638.8,
+   39.1,
+   22,
+   0.31,
+   12,
+   -8.02,
+   9.29
+  ],
+  [
+   1694.4,
+   53.1,
+   20,
+   -8.86,
+   1.0,
+   -1.25,
+   2.58
+  ],
+  [
+   1759.8,
+   39.25,
+   26,
+   -1.24,
+   6,
+   -5.11,
+   14.17
+  ],
+  [
+   1825.8,
+   38.38,
+   30,
+   -0.22,
+   9,
+   -12.25,
+   7.75
+  ],
+  [
+   1876.9,
+   34.51,
+   28,
+   1.55,
+   2.2,
+   1.04,
+   6.82
+  ],
+  [
+   1983.1,
+   40,
+   26,
+   -1,
+   6,
+   -5,
+   14
+  ]
+ ],
+ "thumb": {
+  "plan": "genel",
+  "kamera": [
+   36,
+   22,
+   0,
+   6.5,
+   -6,
+   10.5
+  ],
+  "x": 16,
+  "y": 14,
+  "badge": "",
+  "lines": [
+   {
+    "text": "YASİN-İ ŞERİF",
+    "size": 28,
+    "bold": true,
+    "spacing": 1
+   },
+   {
+    "text": "Fetih  ·  Ayetel Kürsi  ·  İhlâs, Felak, Nâs",
+    "size": 12,
+    "color": [
+     222,
+     214,
+     190
+    ]
+   }
+  ],
+  "t": 0
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Yasin ve Fetih Suresi, Ayetel Kürsi | Uyumadan Önce Dinle | Abdulbasit Abdussamed · Türkçe Meal",
+  "description": "Cuma gecesi için sakin bir tilavet: Fâtiha, Yâsîn-i Şerif, Fetih Suresi, Ayetel Kürsi ve üç kul sureleri (İhlâs, Felak, Nâs). Abdulbasit Abdussamed'in ağır ve huzurlu kıraatiyle, her ayetin Türkçe meali ekranda.\n\nGece, küçük bir cami avlusu: şadırvanın suyu akıyor, revakta yaşlı bir amca kandil ışığında Kur'an okuyor, minarelerin şerefeleri yanıyor.\n\nEkranı karartıp açabilir, gece boyunca dinleyebilirsiniz. Videoda ani ses ya da parlak ışık yoktur; tilavetin altında yalnızca şadırvan suyu ve hafif bir gece rüzgârı duyulur.\n\nOkuyan: Abdulbasit Abdussamed\nMeal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTilavet kaydı: everyayah.com arşivi\n\nDualarınızda bizi de unutmayın. Yeni videolar için abone olabilirsiniz.\n\n#yasinsuresi #ayetelkürsi #uyumadanöncedinle",
+  "tags": [
+   "yasin suresi",
+   "fetih suresi",
+   "yasin fetih",
+   "yasin-i şerif",
+   "ayetel kürsi",
+   "uyumadan önce dinle",
+   "cuma gecesi",
+   "kuran dinle",
+   "abdulbasit abdussamed",
+   "türkçe meal",
+   "uyku öncesi kuran",
+   "huzur veren kuran",
+   "kuran tilaveti",
+   "ihlas felak nas",
+   "fatiha"
+  ]
+ },
+ "tilavet": {
+  "okuyucu": "Abdul_Basit_Murattal_192kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 1983.1,
+  "segment": [
+   [
+    1,
+    1,
+    8
+   ],
+   [
+    1,
+    2,
+    12.962
+   ],
+   [
+    1,
+    3,
+    18.865
+   ],
+   [
+    1,
+    4,
+    23.488
+   ],
+   [
+    1,
+    5,
+    28.634
+   ],
+   [
+    1,
+    6,
+    34.85
+   ],
+   [
+    1,
+    7,
+    40.256
+   ],
+   [
+    1,
+    1,
+    57.996
+   ],
+   [
+    36,
+    1,
+    62.958
+   ],
+   [
+    36,
+    2,
+    67.581
+   ],
+   [
+    36,
+    3,
+    71.368
+   ],
+   [
+    36,
+    4,
+    76.043
+   ],
+   [
+    36,
+    5,
+    80.692
+   ],
+   [
+    36,
+    6,
+    85.498
+   ],
+   [
+    36,
+    7,
+    96.103
+   ],
+   [
+    36,
+    8,
+    105.088
+   ],
+   [
+    36,
+    9,
+    117.234
+   ],
+   [
+    36,
+    10,
+    131.105
+   ],
+   [
+    36,
+    11,
+    142.467
+   ],
+   [
+    36,
+    12,
+    158.741
+   ],
+   [
+    36,
+    13,
+    175.981
+   ],
+   [
+    36,
+    14,
+    186.69
+   ],
+   [
+    36,
+    15,
+    203.904
+   ],
+   [
+    36,
+    16,
+    220.909
+   ],
+   [
+    36,
+    17,
+    229.293
+   ],
+   [
+    36,
+    18,
+    235.745
+   ],
+   [
+    36,
+    19,
+    254.343
+   ],
+   [
+    36,
+    20,
+    269.964
+   ],
+   [
+    36,
+    21,
+    280.882
+   ],
+   [
+    36,
+    22,
+    289.789
+   ],
+   [
+    36,
+    23,
+    298.304
+   ],
+   [
+    36,
+    24,
+    315.518
+   ],
+   [
+    36,
+    25,
+    323.093
+   ],
+   [
+    36,
+    26,
+    331.138
+   ],
+   [
+    36,
+    27,
+    339.862
+   ],
+   [
+    36,
+    28,
+    346.313
+   ],
+   [
+    36,
+    29,
+    362.691
+   ],
+   [
+    36,
+    30,
+    373.348
+   ],
+   [
+    36,
+    31,
+    385.52
+   ],
+   [
+    36,
+    32,
+    396.674
+   ],
+   [
+    36,
+    33,
+    405.137
+   ],
+   [
+    36,
+    34,
+    416.813
+   ],
+   [
+    36,
+    35,
+    430.004
+   ],
+   [
+    36,
+    36,
+    439.903
+   ],
+   [
+    36,
+    37,
+    454.818
+   ],
+   [
+    36,
+    38,
+    464.614
+   ],
+   [
+    36,
+    39,
+    474.069
+   ],
+   [
+    36,
+    40,
+    482.819
+   ],
+   [
+    36,
+    41,
+    499.72
+   ],
+   [
+    36,
+    42,
+    508.653
+   ],
+   [
+    36,
+    43,
+    516.175
+   ],
+   [
+    36,
+    44,
+    525.396
+   ],
+   [
+    36,
+    45,
+    533.258
+   ],
+   [
+    36,
+    46,
+    544.281
+   ],
+   [
+    36,
+    47,
+    555.8
+   ],
+   [
+    36,
+    48,
+    592.893
+   ],
+   [
+    36,
+    49,
+    601.565
+   ],
+   [
+    36,
+    50,
+    613.005
+   ],
+   [
+    36,
+    51,
+    623.036
+   ],
+   [
+    36,
+    52,
+    632.961
+   ],
+   [
+    36,
+    53,
+    647.511
+   ],
+   [
+    36,
+    54,
+    659.134
+   ],
+   [
+    36,
+    55,
+    670.993
+   ],
+   [
+    36,
+    56,
+    680.762
+   ],
+   [
+    36,
+    57,
+    689.617
+   ],
+   [
+    36,
+    58,
+    697.819
+   ],
+   [
+    36,
+    59,
+    704.296
+   ],
+   [
+    36,
+    60,
+    709.494
+   ],
+   [
+    36,
+    61,
+    724.252
+   ],
+   [
+    36,
+    62,
+    732.01
+   ],
+   [
+    36,
+    63,
+    743.503
+   ],
+   [
+    36,
+    64,
+    751.757
+   ],
+   [
+    36,
+    65,
+    758.365
+   ],
+   [
+    36,
+    66,
+    772.784
+   ],
+   [
+    36,
+    67,
+    785.504
+   ],
+   [
+    36,
+    68,
+    798.173
+   ],
+   [
+    36,
+    69,
+    807.916
+   ],
+   [
+    36,
+    70,
+    821.029
+   ],
+   [
+    36,
+    71,
+    830.51
+   ],
+   [
+    36,
+    72,
+    845.06
+   ],
+   [
+    36,
+    73,
+    853.131
+   ],
+   [
+    36,
+    74,
+    861.515
+   ],
+   [
+    36,
+    75,
+    870.396
+   ],
+   [
+    36,
+    76,
+    879.355
+   ],
+   [
+    36,
+    77,
+    890.587
+   ],
+   [
+    36,
+    78,
+    903.647
+   ],
+   [
+    36,
+    79,
+    914.383
+   ],
+   [
+    36,
+    80,
+    927.365
+   ],
+   [
+    36,
+    81,
+    940.765
+   ],
+   [
+    36,
+    82,
+    956.542
+   ],
+   [
+    36,
+    83,
+    970.595
+   ],
+   [
+    1,
+    1,
+    984.26
+   ],
+   [
+    48,
+    1,
+    989.222
+   ],
+   [
+    48,
+    2,
+    997.581
+   ],
+   [
+    48,
+    3,
+    1017.563
+   ],
+   [
+    48,
+    4,
+    1024.694
+   ],
+   [
+    48,
+    5,
+    1054.447
+   ],
+   [
+    48,
+    6,
+    1083.834
+   ],
+   [
+    48,
+    7,
+    1124.871
+   ],
+   [
+    48,
+    8,
+    1137.2
+   ],
+   [
+    48,
+    9,
+    1149.163
+   ],
+   [
+    48,
+    10,
+    1164.575
+   ],
+   [
+    48,
+    11,
+    1198.899
+   ],
+   [
+    48,
+    12,
+    1244.586
+   ],
+   [
+    48,
+    13,
+    1279.59
+   ],
+   [
+    48,
+    14,
+    1294.113
+   ],
+   [
+    48,
+    15,
+    1315.663
+   ],
+   [
+    48,
+    16,
+    1359.261
+   ],
+   [
+    48,
+    17,
+    1398.235
+   ],
+   [
+    48,
+    18,
+    1432.141
+   ],
+   [
+    48,
+    19,
+    1456.669
+   ],
+   [
+    48,
+    20,
+    1469.155
+   ],
+   [
+    48,
+    21,
+    1502.956
+   ],
+   [
+    48,
+    22,
+    1518.916
+   ],
+   [
+    48,
+    23,
+    1534.902
+   ],
+   [
+    48,
+    24,
+    1549.635
+   ],
+   [
+    48,
+    25,
+    1573.64
+   ],
+   [
+    48,
+    26,
+    1630.9
+   ],
+   [
+    48,
+    27,
+    1674.706
+   ],
+   [
+    48,
+    28,
+    1712.662
+   ],
+   [
+    48,
+    29,
+    1730.659
+   ],
+   [
+    2,
+    255,
+    1812.033
+   ],
+   [
+    1,
+    1,
+    1871.151
+   ],
+   [
+    112,
+    1,
+    1876.113
+   ],
+   [
+    112,
+    2,
+    1879.874
+   ],
+   [
+    112,
+    3,
+    1883.321
+   ],
+   [
+    112,
+    4,
+    1887.369
+   ],
+   [
+    1,
+    1,
+    1896.227
+   ],
+   [
+    113,
+    1,
+    1901.19
+   ],
+   [
+    113,
+    2,
+    1905.996
+   ],
+   [
+    113,
+    3,
+    1910.305
+   ],
+   [
+    113,
+    4,
+    1916.156
+   ],
+   [
+    113,
+    5,
+    1922.921
+   ],
+   [
+    1,
+    1,
+    1932.667
+   ],
+   [
+    114,
+    1,
+    1937.629
+   ],
+   [
+    114,
+    2,
+    1943.297
+   ],
+   [
+    114,
+    3,
+    1947.345
+   ],
+   [
+    114,
+    4,
+    1951.498
+   ],
+   [
+    114,
+    5,
+    1958.289
+   ],
+   [
+    114,
+    6,
+    1965.367
+   ]
+  ],
+  "altyazi": [
+   [
+    8,
+    12.36,
+    "Fâtiha Suresi · 1",
+    "Rahmân ve Rahîm olan Allah'ın ismiyle"
+   ],
+   [
+    12.96,
+    18.27,
+    "Fâtiha Suresi · 2",
+    "Hamd o âlemlerin Rabbi"
+   ],
+   [
+    18.87,
+    22.89,
+    "Fâtiha Suresi · 3",
+    "O Rahmân ve Rahim"
+   ],
+   [
+    23.49,
+    28.03,
+    "Fâtiha Suresi · 4",
+    "O, din gününün maliki Allah'ın"
+   ],
+   [
+    28.63,
+    34.25,
+    "Fâtiha Suresi · 5",
+    "Ancak sana ederiz kulluğu, ibadeti ve ancak senden dileriz yardımı, inayeti. (Ya Rab)"
+   ],
+   [
+    34.85,
+    39.66,
+    "Fâtiha Suresi · 6",
+    "Hidayet eyle bizi doğru yola"
+   ],
+   [
+    40.26,
+    53.4,
+    "Fâtiha Suresi · 7",
+    "O kendilerine nimet verdiğin mutlu kimselerin yoluna; o gazaba uğramışların ve o sapmışların yoluna değil"
+   ],
+   [
+    58.0,
+    62.36,
+    "Yâsîn Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    62.96,
+    66.98,
+    "Yâsîn Suresi · 1",
+    "Yâsîn"
+   ],
+   [
+    67.58,
+    70.77,
+    "Yâsîn Suresi · 2",
+    "Ey Muhammed! Hikmetli Kur'ân'a andolsun ki, sen risâlet görevi ile gönderilen peygamberlerdensin"
+   ],
+   [
+    71.37,
+    75.44,
+    "Yâsîn Suresi · 3",
+    "Ey Muhammed! Hikmetli Kur'ân'a andolsun ki, sen risâlet görevi ile gönderilen peygamberlerdensin"
+   ],
+   [
+    76.04,
+    80.09,
+    "Yâsîn Suresi · 4",
+    "Dosdoğru bir yol üzerindesin"
+   ],
+   [
+    80.69,
+    84.9,
+    "Yâsîn Suresi · 5",
+    "Babaları korkutulmamış ve kendileri de gafil olan bir kavmi, çok güçlü ve çok merhametli olan Allah'ın indirdiği (Kur'ân) ile korkutasın"
+   ],
+   [
+    85.5,
+    95.5,
+    "Yâsîn Suresi · 6",
+    "Babaları korkutulmamış ve kendileri de gafil olan bir kavmi, çok güçlü ve çok merhametli olan Allah'ın indirdiği (Kur'ân) ile korkutasın"
+   ],
+   [
+    96.1,
+    104.49,
+    "Yâsîn Suresi · 7",
+    "Andolsun ki onların çoğunun üzerine azab sözü hak olmuştur. Onlar imana gelmezler"
+   ],
+   [
+    105.09,
+    116.63,
+    "Yâsîn Suresi · 8",
+    "Çünkü biz onların boyunlarına kelepçeler geçirmişiz. O kelepçeler çenelerine dayanmıştır da burunları yukarı, gözleri aşağı somurtmaktadırlar"
+   ],
+   [
+    117.23,
+    130.5,
+    "Yâsîn Suresi · 9",
+    "Hem önlerinden bir sed, arkalarından bir sed çekmişiz, kendilerini sarmışızdır. Baksalar da görmezler"
+   ],
+   [
+    131.1,
+    141.87,
+    "Yâsîn Suresi · 10",
+    "Onları korkutsan da korkutmasan da onlara göre birdir, inanmazlar"
+   ],
+   [
+    142.47,
+    158.14,
+    "Yâsîn Suresi · 11",
+    "Sen ancak Kur'ân'a tabi olan ve görünmediği halde Rahman olan Allah'tan korkan kimseyi sakındırırsın. İşte onu bir bağışlanma ve çok şerefli bir mükafatla müjdele"
+   ],
+   [
+    158.74,
+    175.38,
+    "Yâsîn Suresi · 12",
+    "Gerçekten biz ölüleri diriltiriz, onların önceden yapıp gönderdiklerini ve bıraktıkları eserlerini yazarız. Zaten biz her şeyi açık bir kütükte, bir \"imamı mübin\"de (ana kitapta, yani Levhi mahfuzda) sayıp tesbit etmişizdir"
+   ],
+   [
+    175.98,
+    186.09,
+    "Yâsîn Suresi · 13",
+    "Sen onlara, o şehir halkını örnek ver. Hani oraya peygamberler gelmişti"
+   ],
+   [
+    186.69,
+    203.3,
+    "Yâsîn Suresi · 14",
+    "Hani biz onlara iki peygamber göndermiştik, fakat onlar ikisini de yalanlamışlardı. Biz de (onları) üçüncü bir peygamberle destekledik. Onlara: \"Şüphesiz ki biz size gönderilmiş elçileriz.\" dediler"
+   ],
+   [
+    203.9,
+    220.31,
+    "Yâsîn Suresi · 15",
+    "Onlar da: \"Siz bizim gibi insandan başka birşey değilsiniz, hem Rahman olan Allah, hiçbir şey indirmedi. Siz sadece yalan söylüyorsunuz.\" dediler"
+   ],
+   [
+    220.91,
+    228.69,
+    "Yâsîn Suresi · 16",
+    "Peygamberler dediler ki: \"Rabbimiz biliyor ki biz gerçekten size gönderilmiş elçileriz"
+   ],
+   [
+    229.29,
+    235.14,
+    "Yâsîn Suresi · 17",
+    "Bize düşen de sadece apaçık tebliğdir"
+   ],
+   [
+    235.74,
+    253.74,
+    "Yâsîn Suresi · 18",
+    "Onlar dediler ki: \"Herhalde biz sizin yüzünüzden uğursuzluğa uğradık. Eğer bu işten vazgeçmezseniz, andolsun ki, sizi hiç tınmadan taşlarız ve mutlaka bizden size pek acıklı bir azab dokunur"
+   ],
+   [
+    254.34,
+    269.36,
+    "Yâsîn Suresi · 19",
+    "Peygamberler de şöyle cevap verdiler: \"Sizin uğursuzluğunuz beraberinizdedir. Size öğüt verildi diye mi (uğursuzluğa uğradınız)? Doğrusu siz israfı âdet etmiş bir kavimsiniz"
+   ],
+   [
+    269.96,
+    280.28,
+    "Yâsîn Suresi · 20",
+    "O sırada şehrin ta ucundan bir adam koşarak geldi ve: \"Ey kavmim! Uyun o elçilere"
+   ],
+   [
+    280.88,
+    289.19,
+    "Yâsîn Suresi · 21",
+    "Uyun sizden hiçbir ücret istemeyen o zatlara ki, onlar hidayete ermişlerdir"
+   ],
+   [
+    289.79,
+    297.7,
+    "Yâsîn Suresi · 22",
+    "Bana ne oluyor da kulluk etmeyecekmişim beni yaratana? Hep döndürülüp O'na götürüleceksiniz"
+   ],
+   [
+    298.3,
+    314.92,
+    "Yâsîn Suresi · 23",
+    "Hiç ben O'ndan başka ilâhlar edinir miyim? Eğer O Rahman, bana bir zarar dileyecek olsa, onların şefaati benden yana hiçbir şeye yaramaz ve onlar beni kurtaramazlar"
+   ],
+   [
+    315.52,
+    322.49,
+    "Yâsîn Suresi · 24",
+    "Şüphesiz ki ben, o zaman apaçık bir sapıklık içinde olurum"
+   ],
+   [
+    323.09,
+    330.54,
+    "Yâsîn Suresi · 25",
+    "Şüphesiz ki ben, Rabbinize iman getirdim, gelin dinleyin beni"
+   ],
+   [
+    331.14,
+    339.26,
+    "Yâsîn Suresi · 26",
+    "(Sonra ona) \"haydi gir cennete!\" denildi. O da dedi ki: \"Ne olurdu kavmim bilseydi"
+   ],
+   [
+    339.86,
+    345.71,
+    "Yâsîn Suresi · 27",
+    "Rabbimin beni bağışladığını ve beni kendilerine ikram edilen kullarından kıldığını"
+   ],
+   [
+    346.31,
+    362.09,
+    "Yâsîn Suresi · 28",
+    "Biz arkasından kavminin üzerine bir ordu indirmedik, indirecek de değildik"
+   ],
+   [
+    362.69,
+    372.75,
+    "Yâsîn Suresi · 29",
+    "Sadece bir gürültü oldu, onlar da hemen sönüverdiler"
+   ],
+   [
+    373.35,
+    384.92,
+    "Yâsîn Suresi · 30",
+    "Yazıklar olsun o kullara ki, kendilerine glen her bir peygamberle mutlaka alay ediyorlardı"
+   ],
+   [
+    385.52,
+    396.07,
+    "Yâsîn Suresi · 31",
+    "Görmediler mi ki, kendilerinden önce nice kuşakları helak etmişiz. Onlar artık kendilerine dönüp gelmiyorlar"
+   ],
+   [
+    396.67,
+    404.54,
+    "Yâsîn Suresi · 32",
+    "Onların hepsi toplanıp, sadece bizim huzurumuza getirilmişlerdir"
+   ],
+   [
+    405.14,
+    416.21,
+    "Yâsîn Suresi · 33",
+    "Hem bir delildir onlara ölü toprak. Biz ona hayat verdik ve ondan taneler çıkardık da ondan yiyip duruyorlar"
+   ],
+   [
+    416.81,
+    429.4,
+    "Yâsîn Suresi · 34",
+    "Biz orada hurmalıklardan, üzüm bağlarından bahçeler yaptık. İçlerinde pınarlardan sular fışkırttık"
+   ],
+   [
+    430.0,
+    439.3,
+    "Yâsîn Suresi · 35",
+    "(Bunu), Onun ürününden ve kendi elleriyle yaptıklarından yesinler diye (yaptık). Hâlâ şükretmeyecekler mi"
+   ],
+   [
+    439.9,
+    454.22,
+    "Yâsîn Suresi · 36",
+    "Yerin bitkilerinden, kendi nefislerinden ve daha bilemeyecekleri şeylerden bütün çiftleri yaratan Allah'ın şanı ne yücedir"
+   ],
+   [
+    454.82,
+    464.01,
+    "Yâsîn Suresi · 37",
+    "Gece de onlara bir delildir. Biz ondan gündüzü soyar çıkarırız, bir de bakarlar ki karanlığa dalmışlar"
+   ],
+   [
+    464.61,
+    473.47,
+    "Yâsîn Suresi · 38",
+    "Güneş de bir delildir ki kendi yolunda akıp gidiyor. İşte bu çok güçlü ve her şeyi bilen Allah'ın takdiridir"
+   ],
+   [
+    474.07,
+    482.22,
+    "Yâsîn Suresi · 39",
+    "Ay'a gelince, ona menziller tayin ettik. Nihayet o eski hurma salkımının çöpü gibi (yay haline) dönmüştür"
+   ],
+   [
+    482.82,
+    499.12,
+    "Yâsîn Suresi · 40",
+    "Ne güneşin aya çatması yaraşır, ne de gece gündüzü geçebilir; onların her biri kendi yörüngesinde yüzerler"
+   ],
+   [
+    499.72,
+    508.05,
+    "Yâsîn Suresi · 41",
+    "Onlar için bir delil de bizim, onların neslini dolu bir gemide taşımamızdır"
+   ],
+   [
+    508.65,
+    515.58,
+    "Yâsîn Suresi · 42",
+    "Yine kendileri için onun gibi binecek şeyler yaratmamızdır"
+   ],
+   [
+    516.18,
+    524.8,
+    "Yâsîn Suresi · 43",
+    "Eğer dilesek onları boğarız da o zaman ne onların feryadına yetişen bulunur, ne de onlar kurtarılır"
+   ],
+   [
+    525.4,
+    532.66,
+    "Yâsîn Suresi · 44",
+    "Ancak tarafımızdan bir rahmet ve bir zamana kadar yaşatmak başka"
+   ],
+   [
+    533.26,
+    543.68,
+    "Yâsîn Suresi · 45",
+    "Durum böyle iken onlara: \"Önünüzdekinden ve arkanızdakinden korkun ki size rahmet edilsin\" denildiği zaman"
+   ],
+   [
+    544.28,
+    555.2,
+    "Yâsîn Suresi · 46",
+    "Ve kendilerine Rablerinin âyetlerinden herhangi bir âyet geldiği zaman mutlaka ondan yüz çevirirler"
+   ],
+   [
+    555.8,
+    592.29,
+    "Yâsîn Suresi · 47",
+    "Onlara: \"Allah'ın size rızık olarak verdiği şeylerden hayra harcayın\" dendiği zaman, o kâfirler, müminler için: \"Allah'ın dileyince doyurabileceği kimseyi biz mi doyuracağız? Siz apaçık bir sapıklık içinde değil de nesiniz?\" dediler"
+   ],
+   [
+    592.89,
+    600.96,
+    "Yâsîn Suresi · 48",
+    "Yine onlar: \"Eğer doğru söylüyorsanız bu (kıyamet) vaadi ne zaman?\" diyorlar"
+   ],
+   [
+    601.56,
+    612.41,
+    "Yâsîn Suresi · 49",
+    "Onlar sadece bir tek çığlığa bakıyorlar, bir çığlık ki, onlar çekişip dururken kendilerini yakalayıverir"
+   ],
+   [
+    613.01,
+    622.44,
+    "Yâsîn Suresi · 50",
+    "O zaman bir vasiyette bile bulunamazlar. Ailelerine de dönemezler"
+   ],
+   [
+    623.04,
+    632.36,
+    "Yâsîn Suresi · 51",
+    "Sûr'a üfürülmüştür, bir de ne baksınlar kabirlerinden Rablerine doğru akın ediyorlar"
+   ],
+   [
+    632.96,
+    646.91,
+    "Yâsîn Suresi · 52",
+    "Onlar: \"Eyvah başımıza gelenlere! Mezarımızdan bizi kim kaldırdı? O Rahmân'ın vaad buyurduğu işte bu imiş. Gönderilen peygamberler de doğru söylemişler\" derler"
+   ],
+   [
+    647.51,
+    658.53,
+    "Yâsîn Suresi · 53",
+    "Başka değil, sadece bir tek çığlık olmuş, derhal hepsi toplanmış huzurumuza getirilmişlerdir"
+   ],
+   [
+    659.13,
+    670.39,
+    "Yâsîn Suresi · 54",
+    "Artık bugün hiç kimseye zerre kadar zulmedilmez. Ancak yaptıklarınızın cezasını çekeceksiniz"
+   ],
+   [
+    670.99,
+    680.16,
+    "Yâsîn Suresi · 55",
+    "Gerçekten cennetlik olanlar bugün bir meşguliyet içinde zevk etmektedirler"
+   ],
+   [
+    680.76,
+    689.02,
+    "Yâsîn Suresi · 56",
+    "Kendileri ve eşleri gölgelerde koltuklar üzerine kurulmuşlardır"
+   ],
+   [
+    689.62,
+    697.22,
+    "Yâsîn Suresi · 57",
+    "Onlara orada bir meyve vardır. İsteyecekleri her şey onlarındır"
+   ],
+   [
+    697.82,
+    703.7,
+    "Yâsîn Suresi · 58",
+    "(Onlara) Rahîm olan Rab'den \"selâm\" sözü vardır"
+   ],
+   [
+    704.3,
+    708.89,
+    "Yâsîn Suresi · 59",
+    "Ey günahkârlar! Bugün siz bir tarafa ayrılın"
+   ],
+   [
+    709.49,
+    723.65,
+    "Yâsîn Suresi · 60",
+    "Ey Âdemoğulları! Şeytana tapmayın, o size apaçık bir düşmandır ve bana kulluk edin, doğru yol budur, diye size and vermedim mi?\" (buyurulacak)"
+   ],
+   [
+    724.25,
+    731.41,
+    "Yâsîn Suresi · 61",
+    "Ey Âdemoğulları! Şeytana tapmayın, o size apaçık bir düşmandır ve bana kulluk edin, doğru yol budur, diye size and vermedim mi?\" (buyurulacak)"
+   ],
+   [
+    732.01,
+    742.9,
+    "Yâsîn Suresi · 62",
+    "Böyle iken o sizden birçok nesilleri yoldan çıkardı. Ya o zaman düşünmüyor muydunuz"
+   ],
+   [
+    743.5,
+    751.16,
+    "Yâsîn Suresi · 63",
+    "İşte bu size vaad edilen cehennemdir"
+   ],
+   [
+    751.76,
+    757.76,
+    "Yâsîn Suresi · 64",
+    "Bugün yaslanın ona bakalım inkâr ettiğiniz için"
+   ],
+   [
+    758.36,
+    772.18,
+    "Yâsîn Suresi · 65",
+    "Bugün biz onların ağızlarını mühürleriz de neler kazandıklarını bize elleri söyler, ayakları da şahitlik eder"
+   ],
+   [
+    772.78,
+    784.9,
+    "Yâsîn Suresi · 66",
+    "Hem dileseydik gözlerini üzerinden silme kör ediverirdik de yola dökülürlerdi. Fakat nereden görecekler"
+   ],
+   [
+    785.5,
+    797.57,
+    "Yâsîn Suresi · 67",
+    "Yine dileseydik oldukları yerde kılıklarını değiştirirdik de ne ileri gidebilirlerdi, ne de geri dönebilirlerdi"
+   ],
+   [
+    798.17,
+    807.32,
+    "Yâsîn Suresi · 68",
+    "Bununla beraber kimin ömrünü uzatıyorsak, yaratılışta onu (güç ve kuvvetini alarak) tersine çeviriyoruz. Hâlâ akıllanmayacaklar mı"
+   ],
+   [
+    807.92,
+    820.43,
+    "Yâsîn Suresi · 69",
+    "Biz ona şiir öğretmedik. Bu ona yaraşmaz da... O sadece bir öğüt ve apaçık bir Kur'ân'dır"
+   ],
+   [
+    821.03,
+    829.91,
+    "Yâsîn Suresi · 70",
+    "(Bu), diri olanları uyarmak ve kâfirlere de azab sözünün hak olması içindir"
+   ],
+   [
+    830.51,
+    844.46,
+    "Yâsîn Suresi · 71",
+    "Şunu da görmediler mi: Biz onlar için kudretimizin meydana getirdiklerinden birtakım hayvanlar yaratmışız da onlara sahip bulunuyorlar"
+   ],
+   [
+    845.06,
+    852.53,
+    "Yâsîn Suresi · 72",
+    "Onları, kendilerinin hizmetine vermişiz de, hem onlardan binekleri var, hem de onlardan yiyorlar"
+   ],
+   [
+    853.13,
+    860.92,
+    "Yâsîn Suresi · 73",
+    "Onlarda daha birçok menfaatleri ve türlü içecekleri de var. Hâlâ şükretmeyecekler mi"
+   ],
+   [
+    861.52,
+    869.8,
+    "Yâsîn Suresi · 74",
+    "Onlar, Allah'tan başka birtakım ilâhlar edindiler. Güya yardım olunacaklar"
+   ],
+   [
+    870.4,
+    878.76,
+    "Yâsîn Suresi · 75",
+    "Onların, onlara yardıma güçleri yetmez. Kendileri ise onlar için bazı askerlerdir"
+   ],
+   [
+    879.36,
+    889.99,
+    "Yâsîn Suresi · 76",
+    "O halde onların sözleri seni üzmesin. Biz onların içlerini de biliriz, dışlarını da"
+   ],
+   [
+    890.59,
+    903.05,
+    "Yâsîn Suresi · 77",
+    "İnsan, kendisini bir damla sudan yarattığımızı görmedi mi de, şimdi apaçık bir hasım kesildi"
+   ],
+   [
+    903.65,
+    913.78,
+    "Yâsîn Suresi · 78",
+    "Yaratılışını unutarak bize bir de mesel fırlattı: \"Kim diriltecekmiş o çürümüş kemikleri?\" dedi"
+   ],
+   [
+    914.38,
+    926.76,
+    "Yâsîn Suresi · 79",
+    "De ki: \"Onları ilk defa yaratan diriltecek ve o her yaratmayı bilir"
+   ],
+   [
+    927.36,
+    940.16,
+    "Yâsîn Suresi · 80",
+    "Size o yeşil ağaçtan bir ateş yapan O'dur. Şimdi siz ondan tutuşturmaktasınız"
+   ],
+   [
+    940.76,
+    955.94,
+    "Yâsîn Suresi · 81",
+    "Gökleri ve yeri yaratan, onlar gibisini yaratmaya kâdir değil midir? Elbette kâdirdir. Çünkü o her şeyi yaratandır, her şeyi bilendir"
+   ],
+   [
+    956.54,
+    970.0,
+    "Yâsîn Suresi · 82",
+    "O'nun emri, bir şeyi dileyince ona sadece \"Ol!\" demektir. O da hemen oluverir"
+   ],
+   [
+    970.6,
+    979.66,
+    "Yâsîn Suresi · 83",
+    "O halde her şeyin mülkü ve tasarrufu (hükümranlığı) elinde bulunan Allah'ın şanı ne yücedir. Siz de yalnız O'na döndürüleceksiniz"
+   ],
+   [
+    984.26,
+    988.62,
+    "Fetih Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    989.22,
+    996.98,
+    "Fetih Suresi · 1",
+    "Doğrusu biz sana apaçık bir fetih ihsân ettik"
+   ],
+   [
+    997.58,
+    1016.96,
+    "Fetih Suresi · 2",
+    "Böylece Allah senin geçmiş ve gelecek günahını bağışlar. Sana olan nimetini tamamlar ve seni doğru yola iletir"
+   ],
+   [
+    1017.56,
+    1024.09,
+    "Fetih Suresi · 3",
+    "Ve sana Allah, şanlı bir zaferle yardım eder"
+   ],
+   [
+    1024.69,
+    1053.85,
+    "Fetih Suresi · 4",
+    "İmanlarına iman katsınlar diye müminlerin kalplerine güven indiren O'dur. Göklerin ve yerin orduları Allah'ındır. Allah bilendir, herşeyi hikmetle yapandır"
+   ],
+   [
+    1054.45,
+    1083.23,
+    "Fetih Suresi · 5",
+    "Mümin erkeklerle mümin kadınları, içinde ebedi kalacakları, altlarından ırmaklar akan cennetlere koyması, onların günahlarını örtmesi içindir. İşte bu, Allah katında büyük bir kurtuluştur"
+   ],
+   [
+    1083.83,
+    1124.27,
+    "Fetih Suresi · 6",
+    "Ve o Allah hakkında kötü zanda bulunan münâfık erkeklere ve münâfık kadınlara, Allah'a ortak koşan erkeklere ve ortak koşan kadınlara azap etmesi içindir. Kötülük onların başlarına gelmiştir. Allah onlara gazap etmiş, lânetlemiş ve cehennemi kendilerine hazırlamıştır. Orası ne kötü bir yerdir"
+   ],
+   [
+    1124.87,
+    1136.6,
+    "Fetih Suresi · 7",
+    "Göklerin ve yerin orduları Allah'ındır. Allah çok güçlüdür, hüküm ve hikmet sahibidir"
+   ],
+   [
+    1137.2,
+    1148.56,
+    "Fetih Suresi · 8",
+    "Şüphesiz biz seni, şâhit, müjdeleyici ve uyarıcı olarak gönderdik"
+   ],
+   [
+    1149.16,
+    1163.97,
+    "Fetih Suresi · 9",
+    "Ki, Allah'a ve Resulüne iman edesiniz, ve bunu takviye edip, O'na saygı gösteresiniz ve sabah akşam O'nu tesbih edesiniz"
+   ],
+   [
+    1164.57,
+    1198.3,
+    "Fetih Suresi · 10",
+    "Herhalde sana bey'at edenler ancak Allah'a bey'at etmektedirler. Allah'ın eli onların ellerinin üzerindedir. Kim ahdi bozarsa ancak kendi aleyhine bozmuş olur. Kim de Allah'a verdiği ahde vefa gösterirse Allah ona büyük bir mükâfat verecektir"
+   ],
+   [
+    1198.9,
+    1243.99,
+    "Fetih Suresi · 11",
+    "yakında a'râbilerden geri kalmış olanlar sana diyecekler ki, \"Mallarımız ve ailelerimiz bizi alıkoydu. Allah'tan bizim bağışlanmamızı dile.\" Onlar kalplerinde olmayanı dilleriyle söylerler. De ki: Allah size bir zarar gelmesini dilerse veya bir fayda elde etmenizi isterse O'na karşı kimin bir şeye gücü yetebilir? Hayır! Allah yaptıklarınızdan haberdardır"
+   ],
+   [
+    1244.59,
+    1278.99,
+    "Fetih Suresi · 12",
+    "Aslında siz Peygamber ve müminlerin, ailelerine geri dönmeyeceklerini sanmıştınız. Bu sizin gönüllerinize güzel göründü de kötü zanda bulundunuz ve helâki hak etmiş bir topluluk oldunuz"
+   ],
+   [
+    1279.59,
+    1293.51,
+    "Fetih Suresi · 13",
+    "Kim Allah'a ve Rasulüne iman etmezse şüphesiz biz, kâfirler için çılgın bir ateş hazırlamışızdır"
+   ],
+   [
+    1294.11,
+    1315.06,
+    "Fetih Suresi · 14",
+    "Göklerin ve yerin mülkü Allah'ındır. O, dilediğini bağışlar dilediğini azaplandırır. Allah çok bağışlayan çok merhamet edendir"
+   ],
+   [
+    1315.66,
+    1358.66,
+    "Fetih Suresi · 15",
+    "Siz ganimetleri almak için gittiğinizde geri kalanlar: \"Bırakın biz de arkanıza düşelim.\" diyeceklerdir. Onlar, Allah'ın sözünü değiştirmek isterler. De ki: Siz bizimle gelemeyeceksiniz. Allah daha önce böyle buyurmuştur. Onlar size: \"Bizi kıskanıyorsunuz.\" diyeceklerdir. Bilakis onlar, pek az anlayan kimselerdir"
+   ],
+   [
+    1359.26,
+    1397.63,
+    "Fetih Suresi · 16",
+    "A'rabilerin geri bırakılmış olanlarına de ki: Siz yakında çok kuvvetli bir kavme karşı savaşmaya çağırılacaksınız. Onlarla savaşırsınız veya müslüman olurlar. Eğer itaat ederseniz, Allah size güzel bir mükâfat verir. Ama önceden döndüğünüz gibi yine dönecek olursanız sizi acıklı bir azaba uğratır"
+   ],
+   [
+    1398.23,
+    1431.54,
+    "Fetih Suresi · 17",
+    "Köre vebal yoktur, topala da vebal yoktur, hastaya da vebal yoktur. Bununla beraber kim Allah'a ve peygamberine itâat ederse, Allah onu, altından ırmaklar akan cennetlere sokar. Kim de geri kalırsa, onu acı bir azaba uğratır"
+   ],
+   [
+    1432.14,
+    1456.07,
+    "Fetih Suresi · 18",
+    "Andolsun o ağacın altında (Hudeybiye'de) sana bey'at ederlerken Allah, müminlerden razı olmuştur. Kalplerinde olanı bilmiş onlara güven indirmiş ve onları pek yakın bir fetih ile mükâfatlandırmıştır"
+   ],
+   [
+    1456.67,
+    1468.55,
+    "Fetih Suresi · 19",
+    "Allah onları elde edecekleri birçok ganimetlerle de mükâfatlandırdı. Allah çok güçlüdür, hüküm ve hikmet sahibidir"
+   ],
+   [
+    1469.15,
+    1502.36,
+    "Fetih Suresi · 20",
+    "Allah size, elde edeceğiniz birçok ganimetler vaad etmiştir. Bunu size hemen vermiş ve insanların ellerini sizden çekmiştir ki bu, müminlere bir işaret olsun ve Allah sizi doğru yola iletsin"
+   ],
+   [
+    1502.96,
+    1518.32,
+    "Fetih Suresi · 21",
+    "Bundan başka sizin güç yetiremediğiniz, ama Allah'ın sizin için kuşattığı ganimetler de vardır. Allah herşeye kâdirdir"
+   ],
+   [
+    1518.92,
+    1534.3,
+    "Fetih Suresi · 22",
+    "Eğer kâfirler sizinle savaşsalardı arkalarına dönüp kaçarlardı. Sonra bir dost ve yardımcı da bulamazlardı"
+   ],
+   [
+    1534.9,
+    1549.03,
+    "Fetih Suresi · 23",
+    "Allah'ın öteden beri gelen kanunu budur. Allah'ın kanununda asla bir değişiklik bulamazsın"
+   ],
+   [
+    1549.63,
+    1573.04,
+    "Fetih Suresi · 24",
+    "O sizi onlara karşı muzaffer kıldıktan sonra Mekke'nin göbeğinde onların ellerini sizden, sizin ellerinizi de onlardan çekendir. Allah, yaptıklarınızı görendir"
+   ],
+   [
+    1573.64,
+    1630.3,
+    "Fetih Suresi · 25",
+    "Onlar inkâr eden ve sizin Mescidi Haram'ı ziyaretinizi ve bekletilen kurbanların yerlerine ulaşmasını men edenlerdir. Eğer kendilerini henüz tanımadığınız mümin erkeklerle, mümin kadınları bilmeyerek ezmek suretiyle bir vebalin altında kalmanız ihtimali olmasaydı, Allah savaşı önlemezdi. Dilediklerine rahmet etmek için Allah böyle yapmıştır. Eğer onlar birbirinden ayrılmış olsalardı elbette onlardan inkâr edenleri elemli bir azaba çarptırırdık"
+   ],
+   [
+    1630.9,
+    1674.11,
+    "Fetih Suresi · 26",
+    "O zaman inkâr edenler, kalplerine taassubu, câhiliyet taassubunu yerleştirmişlerdi. Allah da elçisine ve müminlere sükûnet ve güvenini indirdi. Onları takva sözü üzerinde durdurdu. Zaten onlar buna pek layık ve ehil kimselerdi. Allah herşeyi bilendir"
+   ],
+   [
+    1674.71,
+    1712.06,
+    "Fetih Suresi · 27",
+    "Andolsun ki Allah, elçisinin rüyasını doğru çıkardı. Allah dilerse siz güven içinde başlarınızı tıraş etmiş ve saçlarınızı kısaltmış olarak, korkmadan Mescidi Haram'a gireceksiniz. Allah sizin bilmediğinzi bilir. İşte bundan önce size yakın bir fetih verdi"
+   ],
+   [
+    1712.66,
+    1730.06,
+    "Fetih Suresi · 28",
+    "Bütün dinlerden üstün kılmak üzere, Peygamberini hidayet ve hak din ile gönderen O'dur. Şahit olarak Allah yeter"
+   ],
+   [
+    1730.66,
+    1807.43,
+    "Fetih Suresi · 29",
+    "Muhammed Allah'ın elçisidir. Onun yanında bulunanlar da kâfirlere karşı çetin, kendi aralarında merhametlidirler. Onları rükûa varırken secde ederken görürsün. Allah'tan lütuf ve rıza isterler. Yüzlerinde secdelerin izinden nişanları vardır. Bu, onların Tevrat'taki vasıflarıdır. İncil'deki vasıfları da şöyledir: Onlar filizini yarıp çıkarmış, gittikçe onu kuvvetlendirerek kalınlaşmış, gövdesi üzerine dikilmiş bir ekine benzerler ki bu, ziraatçıların da hoşuna gider. Allah böylece onları çoğaltıp kuvvetlendirmekle kâfirleri öfkelendirir. Allah inanıp iyi işler yapanlara mağfiret ve büyük bir mükâfat vaad etmiştir"
+   ],
+   [
+    1812.03,
+    1866.55,
+    "Bakara Suresi · 255",
+    "Allah'tan başka hiçbir ilâh yoktur. O daima diridir (hayydır), bütün varlığın idaresini yürüten (kayyum)dir. O'nu ne gaflet basar, ne de uyku. Göklerde ve yerde ne varsa hepsi O'nundur. İzni olmadan huzurunda şefaat edecek olan kimdir? O, kullarının önlerinde ve arkalarında ne varsa hepsini bilir. Onlar ise, O'nun dilediği kadarından başka ilminden hiç bir şey kavrayamazlar. O'nun kürsisi, bütün gökleri ve yeri kucaklamıştır. Onların her ikisini de görüp gözetmek O'na bir ağırlık vermez. O çok yücedir, çok büyüktür"
+   ],
+   [
+    1871.15,
+    1875.51,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    1876.11,
+    1879.27,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    1879.87,
+    1882.72,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    1883.32,
+    1886.77,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    1887.37,
+    1891.63,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    1896.23,
+    1900.59,
+    "Felak Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    1901.19,
+    1905.4,
+    "Felak Suresi · 1",
+    "De ki: \"Ben, ağaran sabahın Rabbine sığınırım"
+   ],
+   [
+    1906.0,
+    1909.7,
+    "Felak Suresi · 2",
+    "Yarattığı şeylerin şerrinden"
+   ],
+   [
+    1910.3,
+    1915.56,
+    "Felak Suresi · 3",
+    "Karanlığı çöktüğü zaman gecenin şerrinden"
+   ],
+   [
+    1916.16,
+    1922.32,
+    "Felak Suresi · 4",
+    "Ve düğümlere üfleyen büyücülerin şerrinden"
+   ],
+   [
+    1922.92,
+    1928.07,
+    "Felak Suresi · 5",
+    "Ve hased ettiği zaman hasetçinin şerrinden"
+   ],
+   [
+    1932.67,
+    1937.03,
+    "Nâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    1937.63,
+    1942.7,
+    "Nâs Suresi · 1",
+    "De ki: Sığınırım ben insanların Rabbine"
+   ],
+   [
+    1943.3,
+    1946.75,
+    "Nâs Suresi · 2",
+    "İnsanların hükümdârına"
+   ],
+   [
+    1947.35,
+    1950.9,
+    "Nâs Suresi · 3",
+    "İnsanların ilâhına"
+   ],
+   [
+    1951.5,
+    1957.69,
+    "Nâs Suresi · 4",
+    "O sinsi vesvesecinin şerrinden"
+   ],
+   [
+    1958.29,
+    1964.77,
+    "Nâs Suresi · 5",
+    "O ki, insanların göğüslerine vesveseler fısıldar"
+   ],
+   [
+    1965.37,
+    1970.51,
+    "Nâs Suresi · 6",
+    "Gerek cinlerden, gerek insanlardan"
+   ]
+  ]
+ },
+ "araba": [
+  [
+   3,
+   -1,
+   2
+  ],
+  [
+   137.97,
+   -1,
+   1
+  ],
+  [
+   236.29,
+   1,
+   0
+  ],
+  [
+   365.7,
+   -1,
+   2
+  ],
+  [
+   475.17,
+   1,
+   0
+  ],
+  [
+   567.06,
+   1,
+   0
+  ],
+  [
+   668.62,
+   1,
+   2
+  ],
+  [
+   816.75,
+   -1,
+   2
+  ],
+  [
+   939.34,
+   1,
+   2
+  ],
+  [
+   985.92,
+   1,
+   0
+  ],
+  [
+   1034.66,
+   1,
+   2
+  ],
+  [
+   1082.82,
+   -1,
+   1
+  ],
+  [
+   1174.07,
+   1,
+   2
+  ],
+  [
+   1243.61,
+   -1,
+   1
+  ],
+  [
+   1289.09,
+   1,
+   1
+  ],
+  [
+   1402.84,
+   -1,
+   2
+  ],
+  [
+   1552.39,
+   1,
+   2
+  ],
+  [
+   1624.06,
+   1,
+   2
+  ],
+  [
+   1699.41,
+   1,
+   2
+  ],
+  [
+   1824.87,
+   -1,
+   0
+  ],
+  [
+   1958.76,
+   -1,
+   0
+  ]
+ ],
+ "yaya": [
+  [
+   0,
+   -0.2,
+   1,
+   0.98,
+   0
+  ],
+  [
+   92.3,
+   7.6,
+   -1,
+   0.93,
+   2
+  ],
+  [
+   160.16,
+   7.6,
+   -1,
+   0.93,
+   1
+  ],
+  [
+   211.53,
+   7.6,
+   1,
+   0.95,
+   2
+  ],
+  [
+   270.62,
+   -0.2,
+   -1,
+   1.22,
+   0
+  ],
+  [
+   382.01,
+   -0.2,
+   -1,
+   1.1,
+   2
+  ],
+  [
+   501.26,
+   7.6,
+   -1,
+   0.95,
+   1
+  ],
+  [
+   640.37,
+   -0.2,
+   -1,
+   1.25,
+   2
+  ],
+  [
+   717.74,
+   -0.2,
+   1,
+   0.97,
+   2
+  ],
+  [
+   825.51,
+   -0.2,
+   1,
+   1.3,
+   0
+  ],
+  [
+   915.25,
+   -0.2,
+   -1,
+   1.23,
+   1
+  ],
+  [
+   971.85,
+   -0.2,
+   1,
+   1.13,
+   0
+  ],
+  [
+   1023.25,
+   7.6,
+   -1,
+   1.15,
+   0
+  ],
+  [
+   1159.57,
+   7.6,
+   1,
+   1.25,
+   0
+  ],
+  [
+   1266.02,
+   7.6,
+   1,
+   1.23,
+   0
+  ],
+  [
+   1381.31,
+   -0.2,
+   1,
+   1.17,
+   1
+  ],
+  [
+   1510.7,
+   -0.2,
+   -1,
+   0.92,
+   0
+  ],
+  [
+   1564.19,
+   7.6,
+   1,
+   1.2,
+   1
+  ],
+  [
+   1637.32,
+   7.6,
+   -1,
+   1.11,
+   2
+  ],
+  [
+   1775.26,
+   -0.2,
+   1,
+   1.09,
+   2
+  ],
+  [
+   1901.98,
+   -0.2,
+   -1,
+   0.98,
+   0
+  ]
+ ],
+ "damla": [
+  2,
+  4.35,
+  8.4,
+  11.65,
+  13.88,
+  17.29,
+  21.95,
+  28.81,
+  31.27,
+  33.96,
+  38.22,
+  41.87,
+  47.54,
+  52.15,
+  58.88,
+  63.83,
+  70.45,
+  74.82,
+  78.61,
+  82.17,
+  84.33,
+  89.33,
+  91.7,
+  94.04,
+  97.59,
+  100.28,
+  102.64,
+  106.9,
+  110.74,
+  112.96,
+  119.65,
+  125.33,
+  127.98,
+  134.8,
+  138.5,
+  140.93,
+  145.3,
+  147.68,
+  153.97,
+  160.69,
+  162.84,
+  167.34,
+  169.41,
+  174.73,
+  178.62,
+  180.68,
+  183.05,
+  185.5,
+  188.08,
+  191.36,
+  195.44,
+  199.09,
+  205.77,
+  211.24,
+  215.53,
+  219.84,
+  224.54,
+  229.14,
+  233.71,
+  237.26,
+  239.7,
+  241.81,
+  248.6,
+  251.16,
+  257.06,
+  262.36,
+  266.8,
+  273.28,
+  277.12,
+  279.83,
+  284.89,
+  289.48,
+  295.25,
+  298.97,
+  305.62,
+  310.11,
+  313.32,
+  317.34,
+  320.59,
+  325.76,
+  331.78,
+  337.56,
+  340.56,
+  343.63,
+  346.73,
+  353.33,
+  356.38,
+  359.05,
+  362.81,
+  369.28,
+  371.49,
+  373.81,
+  380.71,
+  386.82,
+  389.38,
+  393.74,
+  400.37,
+  406.52,
+  410.44,
+  415.04,
+  420.4,
+  425.98,
+  432.19,
+  437.31,
+  440.91,
+  447.06,
+  450.45,
+  455.48,
+  460.88,
+  464.28,
+  468.05,
+  473.3,
+  478.12,
+  483.32,
+  487.35,
+  490.3,
+  496.15,
+  499.48,
+  505.37,
+  511.36,
+  518.28,
+  520.85,
+  523.4,
+  528.08,
+  533.28,
+  537.12,
+  539.51,
+  542.5,
+  548.62,
+  551.9,
+  557.47,
+  563.25,
+  567.92,
+  570.1,
+  573.23,
+  579.13,
+  583.82,
+  590.56,
+  595.06,
+  602.04,
+  604.84,
+  611.08,
+  616.58,
+  619.7,
+  623.76,
+  630.22,
+  634.16,
+  638.41,
+  641.4,
+  647.83,
+  649.87,
+  654.62,
+  659.88,
+  664.39,
+  670.49,
+  674.2,
+  677.84,
+  684.75,
+  687.24,
+  693.57,
+  699.57,
+  706.19,
+  708.8,
+  712.02,
+  715.97,
+  718.41,
+  721.96,
+  728.84,
+  735.5,
+  738.81,
+  744.4,
+  746.48,
+  751.0,
+  753.19,
+  756.9,
+  761.01,
+  764.38,
+  770.98,
+  774.07,
+  780.41,
+  784.56,
+  786.73,
+  791.4,
+  796.83,
+  803.41,
+  807.76,
+  814.76,
+  821.26,
+  825.86,
+  831.24,
+  835.45,
+  841.85,
+  846.74,
+  852.19,
+  857.97,
+  862.17,
+  866.97,
+  873.12,
+  877.93,
+  880.75,
+  885.32,
+  891.86,
+  895.14,
+  900.5,
+  907.27,
+  913.62,
+  918.67,
+  922.19,
+  924.9,
+  929.62,
+  932.98,
+  937.47,
+  941.53,
+  944.1,
+  946.12,
+  950.01,
+  954.7,
+  956.92,
+  963.51,
+  968.23,
+  975.17,
+  977.78,
+  980.25,
+  983.08,
+  989.74,
+  994.03,
+  1000.64,
+  1006.64,
+  1010.66,
+  1013.89,
+  1018.36,
+  1022.05,
+  1028.56,
+  1035.24,
+  1041.84,
+  1046.46,
+  1049.01,
+  1053.1,
+  1055.25,
+  1058.55,
+  1064.06,
+  1070.95,
+  1073.13,
+  1075.9,
+  1077.96,
+  1081.38,
+  1087.0,
+  1090.22,
+  1094.72,
+  1099.22,
+  1104.13,
+  1110.39,
+  1115.51,
+  1121.09,
+  1126.6,
+  1132.99,
+  1135.11,
+  1140.28,
+  1146.4,
+  1151.48,
+  1156.17,
+  1162.49,
+  1167.16,
+  1170.25,
+  1173.33,
+  1178.05,
+  1182.98,
+  1185.66,
+  1192.24,
+  1197.38,
+  1201.11,
+  1204.02,
+  1209.04,
+  1215.49,
+  1218.46,
+  1224.35,
+  1227.33,
+  1229.81,
+  1236.26,
+  1238.92,
+  1241.36,
+  1245.3,
+  1249.47,
+  1256.18,
+  1260.9,
+  1266.42,
+  1269.42,
+  1274.56,
+  1280.56,
+  1283.04,
+  1287.89,
+  1291.67,
+  1297.78,
+  1301.59,
+  1307.11,
+  1312.28,
+  1316.0,
+  1322.99,
+  1329.16,
+  1335.17,
+  1339.58,
+  1341.7,
+  1347.51,
+  1352.58,
+  1359.11,
+  1363.51,
+  1366.46,
+  1369.04,
+  1371.9,
+  1374.69,
+  1378.1,
+  1383.47,
+  1388.37,
+  1391.04,
+  1396.44,
+  1398.83,
+  1401.32,
+  1405.27,
+  1409.4,
+  1413.18,
+  1416.23,
+  1420.09,
+  1425.26,
+  1427.47,
+  1430.47,
+  1434.51,
+  1438.31,
+  1442.16,
+  1448.77,
+  1453.79,
+  1456.26,
+  1462.23,
+  1465.84,
+  1468.27,
+  1474.48,
+  1480.86,
+  1487.4,
+  1494.1,
+  1498.95,
+  1501.9,
+  1506.82,
+  1510.53,
+  1516.34,
+  1519.74,
+  1522.32,
+  1528.03,
+  1530.83,
+  1537.5,
+  1540.17,
+  1543.82,
+  1548.51,
+  1552.36,
+  1556.52,
+  1559.43,
+  1562.46,
+  1565.39,
+  1571.37,
+  1574.88,
+  1577.39,
+  1583.83,
+  1590.78,
+  1597.29,
+  1599.54,
+  1602.91,
+  1609.71,
+  1613.21,
+  1616.29,
+  1620.32,
+  1623.23,
+  1625.61,
+  1630.19,
+  1634.67,
+  1637.74,
+  1640.34,
+  1644.31,
+  1649.19,
+  1651.76,
+  1654.3,
+  1657.49,
+  1661.71,
+  1666.23,
+  1672.04,
+  1677.28,
+  1679.33,
+  1682.62,
+  1686.0,
+  1689.71,
+  1694.41,
+  1698.49,
+  1703.09,
+  1709.32,
+  1711.82,
+  1716.04,
+  1721.27,
+  1726.01,
+  1731.36,
+  1738.13,
+  1742.06,
+  1748.76,
+  1752.69,
+  1759.54,
+  1765.82,
+  1770.53,
+  1775.51,
+  1779.66,
+  1784.13,
+  1787.55,
+  1791.54,
+  1795.11,
+  1799.76,
+  1804.17,
+  1807.52,
+  1814.17,
+  1819.49,
+  1825.23,
+  1827.36,
+  1833.22,
+  1838.15,
+  1843.32,
+  1847.36,
+  1852.78,
+  1855.05,
+  1858.62,
+  1862.61,
+  1867.52,
+  1873.14,
+  1876.73,
+  1882.72,
+  1885.84,
+  1891.43,
+  1894.69,
+  1900.47,
+  1902.69,
+  1905.19,
+  1911.24,
+  1917.78,
+  1920.51,
+  1927.31,
+  1930.53,
+  1936.06,
+  1938.32,
+  1942.4,
+  1944.99,
+  1951.3,
+  1955.08,
+  1957.85,
+  1961.67
+ ],
+ "yudum": [
+  25,
+  203.38,
+  407.52,
+  617.07,
+  832.55,
+  1003.51,
+  1227.65,
+  1461.77,
+  1600.95,
+  1761.56,
+  1899.61
+ ],
+ "yagmur": [
+  [
+   0,
+   1.0
+  ],
+  [
+   481,
+   0.74
+  ],
+  [
+   962,
+   1.06
+  ],
+  [
+   1388,
+   0.92
+  ],
+  [
+   1922,
+   0.97
+  ],
+  [
+   1983,
+   1.0
+  ]
+ ],
+ "pencere": [
+  337.127,
+  1824.452
+ ],
+ "ustSon": 1309
+}
