@@ -63,6 +63,7 @@ for pj in sorted(glob.glob(f'{ISO}/nur_shorts/*.json')):
         shorts[-1]['varsayilan'] = not shorts[-1]['klasorde']
 
 # Henüz üretilmemiş Shorts (her uzun videodan 1, uzundan 1 gün sonra 19:00): Claude'un işi
+shorts = list({s['id']: s for s in shorts}.values())  # aynı Short birden çok partide (yeniden üretim): sonuncusu geçerli
 var = {s['no'] for s in shorts}
 eksik = [{'no': f'S{i:02d}', 'zaman': iso(SHORT_TARIH[i - 1], '19:00'), 'kaynak': next(u[4] for u in UZUN if u[0] == i)}
          for i in range(1, 13) if f'S{i:02d}' not in var]

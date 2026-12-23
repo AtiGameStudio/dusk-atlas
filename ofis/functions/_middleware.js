@@ -58,7 +58,7 @@ export async function onRequest({ request, env, next, waitUntil }) {
     });
   }
   if (P === '/api/ytistat') {  // herkese açık veri: RSS (son 15 video izlenme/beğeni) + kanal sayfası (abone); 30 dk önbellek
-    const ck = new Request('https://ofis.ascdijital.com/_ytistat'), c = caches.default;
+    const ck = new Request('https://ofis.ascdijital.com/_ytistat3'), c = caches.default;
     const eski = await c.match(ck); if (eski) return eski;
     const KANAL = 'UC6__7RNlLk1NIhdbw56D6pg', UA = { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en' };
     const [rss, sayfa] = await Promise.all([fetch('https://www.youtube.com/feeds/videos.xml?channel_id=' + KANAL).then(r => r.text()).catch(() => ''),
@@ -78,7 +78,7 @@ export async function onRequest({ request, env, next, waitUntil }) {
     try { resmi = await ytResmi(env); } catch (e) { resmi = { hata: String(e).slice(0, 200) }; }
     const r = J({ abone: resmi?.abone ?? abone, video: resmi?.video ?? (vs ? +vs.replace(/,/g, '') : null),
       videolar: resmi?.videolar?.length ? resmi.videolar : videolar, resmi, zaman: new Date().toISOString() });
-    r.headers.set('Cache-Control', 'max-age=1800'); waitUntil(c.put(ck, r.clone()));
+    r.headers.set('Cache-Control', 'max-age=900'); waitUntil(c.put(ck, r.clone()));
     return r;
   }
   if (request.method === 'POST' && P.startsWith('/api/')) {

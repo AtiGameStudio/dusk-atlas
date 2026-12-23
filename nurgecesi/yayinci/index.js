@@ -142,6 +142,14 @@ export default {
   async scheduled(ev, env, ctx) { ctx.waitUntil(calis(env, false)); },
   async fetch(req, env, ctx) {
     const u = new URL(req.url);
+    if (u.pathname.startsWith('/gh/')) {  // Studio'ya yükleme için: repo release dosyasını (hazir/shorts) CORS ile aktarır
+      const [, , etiket, ...ad] = u.pathname.split('/');
+      const CORS = { 'Access-Control-Allow-Origin': 'https://studio.youtube.com' };
+      if (!['hazir', 'shorts'].includes(etiket) || !/^[\w.-]+\.(mp4|jpg)$/.test(ad.join('/'))) return new Response('yok', { status: 404, headers: CORS });
+      const r = await fetch(`https://github.com/AtiGameStudio/dusk-atlas/releases/download/${etiket}/${ad.join('/')}`, { redirect: 'follow' });
+      const h = new Headers(CORS); for (const k of ['content-type', 'content-length']) if (r.headers.get(k)) h.set(k, r.headers.get(k));
+      return new Response(r.body, { status: r.status, headers: h });
+    }
     if (u.pathname.startsWith('/m/')) {
       const ad = decodeURIComponent(u.pathname.slice(3));
       const m = await env.KAYIT.getWithMetadata('m:' + ad, 'arrayBuffer');
