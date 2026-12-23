@@ -1,0 +1,544 @@
+{
+ "sahne": "yildiz",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": false,
+ "ortam": "col",
+ "sure": 331.4,
+ "tilavet": {
+  "okuyucu": "Saood_ash-Shuraym_128kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 331.4,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/b9bd72aba788.ogg",
+    5
+   ],
+   [
+    "tts",
+    "iso/dua/ses/a692d850351d.ogg",
+    33.07
+   ],
+   [
+    "tts",
+    "iso/dua/ses/ca729ef3f1b5.ogg",
+    44.04
+   ],
+   [
+    "tts",
+    "iso/dua/ses/72dc7d249a54.ogg",
+    69.57
+   ],
+   [
+    "tts",
+    "iso/dua/ses/25f25a3aea26.ogg",
+    86.98
+   ],
+   [
+    "tts",
+    "iso/dua/ses/ef4c27a038e6.ogg",
+    113.1
+   ],
+   [
+    "tts",
+    "iso/dua/ses/e45b0f7c72aa.ogg",
+    126.04
+   ],
+   [
+    "tts",
+    "iso/dua/ses/6e5466153365.ogg",
+    155.11
+   ],
+   [
+    "tts",
+    "iso/dua/ses/7fe41f1ed824.ogg",
+    165.66
+   ],
+   [
+    "tts",
+    "iso/dua/ses/c84a422eb9ee.ogg",
+    194.1
+   ],
+   [
+    "tts",
+    "iso/dua/ses/0a0190725266.ogg",
+    205.01
+   ],
+   [
+    "tts",
+    "iso/dua/ses/c8c7d59f0cf3.ogg",
+    230.02
+   ],
+   [
+    "tts",
+    "iso/dua/ses/32cfc60083af.ogg",
+    241.06
+   ],
+   [
+    "tts",
+    "iso/dua/ses/8a5e38484bf5.ogg",
+    264.82
+   ],
+   [
+    "tts",
+    "iso/dua/ses/f6c4fe07ee9b.ogg",
+    273.33
+   ],
+   [
+    "tts",
+    "iso/dua/ses/657a17bed13d.ogg",
+    295.74
+   ]
+  ],
+  "altyazi": [
+   [
+    5.0,
+    9.64,
+    "Prophets' prayers",
+    "Tonight we will listen to the prayers of the prophets, as the Quran tells them."
+   ],
+   [
+    9.64,
+    13.84,
+    "Prophets' prayers",
+    "Each one was made in a hard moment."
+   ],
+   [
+    13.84,
+    17.09,
+    "Prophets' prayers",
+    "In distress, in loneliness, or in gratitude."
+   ],
+   [
+    17.09,
+    22.86,
+    "Prophets' prayers",
+    "For each prayer, we will hear its short story, and then its meaning, slowly."
+   ],
+   [
+    22.86,
+    25.87,
+    "Prophets' prayers",
+    "Let your shoulders soften, and breathe out."
+   ],
+   [
+    33.07,
+    36.5,
+    "Adam",
+    "The first prayer is the first prayer of humanity."
+   ],
+   [
+    36.5,
+    40.84,
+    "Adam",
+    "After their mistake, Adam and Eve turned to their Lord and said:"
+   ],
+   [
+    44.04,
+    46.27,
+    "Adam",
+    "Our Lord, we have wronged ourselves."
+   ],
+   [
+    46.27,
+    51.35,
+    "Adam",
+    "If You do not forgive us and have mercy on us, we will surely be among the losers."
+   ],
+   [
+    51.35,
+    53.52,
+    "Adam",
+    "This prayer teaches us something simple."
+   ],
+   [
+    53.52,
+    57.68,
+    "Adam",
+    "Making mistakes is human, and the way back is always to God."
+   ],
+   [
+    57.68,
+    60.37,
+    "Adam",
+    "Quran, chapter seven, verse twenty-three."
+   ],
+   [
+    69.57,
+    74.86,
+    "Jonah",
+    "Jonah left his people, and then he found himself in the belly of a great fish."
+   ],
+   [
+    74.86,
+    80.95,
+    "Jonah",
+    "In the darkness of the night, the darkness of the sea, and the darkness of the fish."
+   ],
+   [
+    80.95,
+    83.78,
+    "Jonah",
+    "From inside those three darknesses, he called out:"
+   ],
+   [
+    86.98,
+    88.75,
+    "Jonah",
+    "There is no god but You."
+   ],
+   [
+    88.75,
+    90.39,
+    "Jonah",
+    "Glory be to You."
+   ],
+   [
+    90.39,
+    93.46,
+    "Jonah",
+    "Truly, I have been among the wrongdoers."
+   ],
+   [
+    93.46,
+    97.83,
+    "Jonah",
+    "And God says: So We answered him, and saved him from his sorrow."
+   ],
+   [
+    97.83,
+    100.47,
+    "Jonah",
+    "And this is how We save the believers."
+   ],
+   [
+    100.47,
+    103.9,
+    "Jonah",
+    "Quran, chapter twenty-one, verses eighty-seven and eighty-eight."
+   ],
+   [
+    113.1,
+    115.67,
+    "Job",
+    "Job was tested for many years."
+   ],
+   [
+    115.67,
+    119.86,
+    "Job",
+    "With illness, with the loss of his wealth and his children."
+   ],
+   [
+    119.86,
+    121.56,
+    "Job",
+    "Yet he never complained."
+   ],
+   [
+    121.56,
+    122.84,
+    "Job",
+    "He only said:"
+   ],
+   [
+    126.04,
+    131.09,
+    "Job",
+    "Harm has touched me, and You are the most merciful of all who show mercy."
+   ],
+   [
+    131.09,
+    135.63,
+    "Job",
+    "He told his pain to his Lord, but he did not lose his patience."
+   ],
+   [
+    135.63,
+    141.81,
+    "Job",
+    "And his Lord removed his hardship, and gave his family back to him, and twice as much."
+   ],
+   [
+    141.81,
+    145.91,
+    "Job",
+    "Quran, chapter twenty-one, verses eighty-three and eighty-four."
+   ],
+   [
+    155.11,
+    160.9,
+    "Moses",
+    "When Moses was sent to Pharaoh, his chest felt tight, and his tongue felt tied."
+   ],
+   [
+    160.9,
+    162.46,
+    "Moses",
+    "He pleaded with his Lord:"
+   ],
+   [
+    165.66,
+    167.82,
+    "Moses",
+    "My Lord, open my chest for me."
+   ],
+   [
+    167.82,
+    170.01,
+    "Moses",
+    "Make my task easy for me."
+   ],
+   [
+    170.01,
+    174.9,
+    "Moses",
+    "And untie the knot from my tongue, so that they may understand my words."
+   ],
+   [
+    174.9,
+    181.51,
+    "Moses",
+    "It is one of the most beautiful prayers to say before a difficult conversation, an exam, or a new beginning."
+   ],
+   [
+    181.51,
+    184.9,
+    "Moses",
+    "Quran, chapter twenty, verses twenty-five to twenty-eight."
+   ],
+   [
+    194.1,
+    199.8,
+    "Abraham",
+    "Abraham and his son Ishmael were raising the foundations of the Kaaba, stone by stone."
+   ],
+   [
+    199.8,
+    201.81,
+    "Abraham",
+    "And while they worked, they prayed:"
+   ],
+   [
+    205.01,
+    207.18,
+    "Abraham",
+    "Our Lord, accept this from us."
+   ],
+   [
+    207.18,
+    209.94,
+    "Abraham",
+    "You are the All-Hearing, the All-Knowing."
+   ],
+   [
+    209.94,
+    216.47,
+    "Abraham",
+    "Our Lord, make us both devoted to You, and from our descendants, a community devoted to You."
+   ],
+   [
+    216.47,
+    220.82,
+    "Abraham",
+    "Quran, chapter two, verses one hundred twenty-seven and one hundred twenty-eight."
+   ],
+   [
+    230.02,
+    235.38,
+    "Solomon",
+    "Solomon was passing through the valley of the ants, when he heard a little ant warning the others to hide."
+   ],
+   [
+    235.38,
+    237.86,
+    "Solomon",
+    "He smiled, and with gratitude he said:"
+   ],
+   [
+    241.06,
+    248.16,
+    "Solomon",
+    "My Lord, help me to be grateful for the blessings You have given me and my parents, and to do good deeds that please You."
+   ],
+   [
+    248.16,
+    252.09,
+    "Solomon",
+    "And by Your mercy, admit me among Your righteous servants."
+   ],
+   [
+    252.09,
+    255.62,
+    "Solomon",
+    "Quran, chapter twenty-seven, verse nineteen."
+   ],
+   [
+    264.82,
+    270.13,
+    "Rabbana atina",
+    "And the prayer the Prophet Muhammad, peace be upon him, made most often, was this prayer from the Quran:"
+   ],
+   [
+    273.33,
+    282.19,
+    "Rabbana atina",
+    "Our Lord, give us good in this world, and good in the hereafter, and protect us from the punishment of the fire."
+   ],
+   [
+    282.19,
+    285.62,
+    "Rabbana atina",
+    "Quran, chapter two, verse two hundred one."
+   ],
+   [
+    285.62,
+    286.54,
+    "Rabbana atina",
+    "Amin."
+   ],
+   [
+    295.74,
+    297.47,
+    "Good night",
+    "Seven prayers."
+   ],
+   [
+    297.47,
+    304.45,
+    "Good night",
+    "A mistake, a darkness, an illness, a heavy task, a hard work, a small blessing, and a whole life."
+   ],
+   [
+    304.45,
+    309.62,
+    "Good night",
+    "For every moment, a prophet left us words to say."
+   ],
+   [
+    309.62,
+    313.77,
+    "Good night",
+    "Tonight, choose one of them, and say it quietly before you sleep."
+   ],
+   [
+    313.77,
+    316.18,
+    "Good night",
+    "Good night, and peace be upon you."
+   ]
+  ]
+ },
+ "bolumler": [
+  [
+   0,
+   "giris"
+  ],
+  [
+   31,
+   "adem"
+  ],
+  [
+   68,
+   "yunus"
+  ],
+  [
+   111,
+   "eyyub"
+  ],
+  [
+   153,
+   "musa"
+  ],
+  [
+   192,
+   "ibrahim"
+  ],
+  [
+   228,
+   "suleyman"
+  ],
+  [
+   263,
+   "kandil"
+  ],
+  [
+   294,
+   "son"
+  ]
+ ],
+ "thumb": {
+  "hazir": true,
+  "t": 150,
+  "yazi": [
+   {
+    "m": "THE PRAYER MADE",
+    "b": 60,
+    "y": 110
+   },
+   {
+    "m": "INSIDE A WHALE…",
+    "b": 64,
+    "y": 185
+   },
+   {
+    "m": "and 7 prophets' prayers from the Quran",
+    "b": 30,
+    "y": 235,
+    "k": 1,
+    "renk": "#e9e2cc"
+   }
+  ]
+ },
+ "yt": {
+  "dil": "en",
+  "title": "The Prayer Made Inside a Whale… | 7 Prophets' Duas from the Quran · Calm Sleep",
+  "description": "Jonah called out from three darknesses with a single sentence, and he was saved. Job, after years of illness, only said: Harm has touched me, and You are the most merciful.\n\nTonight we listen to seven prayers of the prophets from the Quran, each with its short story and English meaning, slowly:\n00:00 Intro\n00:33 Adam and Eve: Our Lord, we have wronged ourselves (7:23)\n01:09 Jonah in the belly of the fish (21:87-88)\n01:53 Job: Harm has touched me (21:83-84)\n02:35 Moses: My Lord, open my chest (20:25-28)\n03:14 Abraham and Ishmael at the Kaaba (2:127-128)\n03:50 Solomon and the ant (27:19)\n04:24 Our Lord, give us good in this world (2:201)\n\nEnglish meanings of the Quran verses, in our own simple words. Narration is voiced with an AI voice.\nThe prophets are never depicted: each story is drawn as a constellation in the night sky.\n\nCalm, no sudden sounds. Good night, and peace be upon you.\n#dua #quran #prophets",
+  "tags": [
+   "prophets duas",
+   "duas from the quran",
+   "dua of yunus",
+   "dua before sleep",
+   "islamic bedtime",
+   "quran duas",
+   "prophet stories",
+   "islamic sleep",
+   "calm islamic",
+   "duas for anxiety",
+   "rabbana atina",
+   "dua of musa"
+  ]
+ },
+ "dil": "en",
+ "tyAd": {
+  "adem": [
+   "ADAM",
+   "The Garden Tree"
+  ],
+  "yunus": [
+   "JONAH",
+   "The Fish"
+  ],
+  "eyyub": [
+   "JOB",
+   "The Healing Spring"
+  ],
+  "musa": [
+   "MOSES",
+   "The Staff and the Sea"
+  ],
+  "ibrahim": [
+   "ABRAHAM",
+   "The Kaaba"
+  ],
+  "suleyman": [
+   "SOLOMON",
+   "The Ant"
+  ],
+  "kandil": [
+   "OUR LORD, GIVE US GOOD",
+   "The Lamp"
+  ]
+ }
+}
