@@ -151,7 +151,9 @@ def main():
             bilgi.append(f'altyazı örneği {len(ornek)} satır, uyumsuz {len(kotu)}')
             if len(kotu) > 2: sorun.append('altyazı sesle uyuşmuyor: ' + ' | '.join(kotu[:5]))
             # kısa satırlar (zikir gibi 1-3 kelime): tek tek dökülüp metinle karşılaştırılır
-            kisa = [l for l in alt if any(b <= l[0] < e for b, e in tts) and 1 <= len(kel(l[3])) < 4]
+            from collections import Counter
+            say_ = Counter(norm(l[3]) for l in alt)  # sadece tekrar eden kısa satırlar (zikir); anlatımdaki kısa cümleler değil
+            kisa = [l for l in alt if any(b <= l[0] < e for b, e in tts) and 1 <= len(kel(l[3])) < 4 and say_[norm(l[3])] >= 3]
             kisa = kisa[:: max(1, len(kisa) // 15)][:15]; kk = []
             for l in kisa:
                 duy = norm(dok(x[int(max(0, l[0] - .3) * SR): int((l[1] + .5) * SR)])).replace(' ', '')
