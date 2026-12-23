@@ -10,7 +10,7 @@ const kisaGun = d => d.toLocaleDateString('tr-TR', { timeZone: TZ, day: 'numeric
 const haftaGunu = d => d.toLocaleDateString('tr-TR', { timeZone: TZ, weekday: 'long' });
 const n = v => v == null ? '–' : v >= 1000 ? (v / 1000).toFixed(1).replace('.0', '') + 'B' : String(v);
 const IG_TUR = { reels: 'Reels', gorsel: 'Görsel', kaydirmali: 'Dua kartı', hikaye: 'Hikâye' };
-const IG_DURUM = { bekliyor: ['Hazır, zamanlandı', 'mavi'], isleniyor: ['Paylaşılıyor…', 'altin'], yayinda: ['Yayında ✓', 'yesil'], hata: ['Hata', 'kirmizi'] };
+const IG_DURUM = { bekliyor: ['Hazır, zamanlandı', 'mavi'], isleniyor: ['Paylaşılıyor…', 'altin'], yayinda: ['Yayında ✓', 'yesil'], hata: ['Hata', 'kirmizi'], harici: ['Planlı (Meta)', 'mavi'] };
 
 // Instagram yayın planı: Reels her gün (saat günden güne değişir), dua kartı Pzt/Çar/Cum 13:00
 const REELS_SAAT = ['18:00', '19:30', '21:00', '20:00', '18:30', '20:30', '19:00'];
@@ -57,7 +57,7 @@ function claudeIsleri() {
   const bosReels = [], bosKart = [];
   for (let i = 0; i < 7; i++) {
     const gk = gunKey(new Date(+bugun + i * 864e5));
-    for (const s of slotlar(gk)) if (!V.sira.some(g => g.tur === s.tur && gunKey(new Date(g.zaman)) === gk)) (s.tur === 'reels' ? bosReels : bosKart).push(gk);
+    for (const s of slotlar(gk)) if (new Date(gk + 'T' + s.saat + ':00+03:00') > bugun && !V.sira.some(g => g.tur === s.tur && gunKey(new Date(g.zaman)) === gk)) (s.tur === 'reels' ? bosReels : bosKart).push(gk);
   }
   const tarihler = a => a.map(g => kisaGun(new Date(g + 'T12:00:00+03:00'))).join(', ');
   if (bosReels.length) l.push({ d: new Date(bosReels[0] + 'T18:00:00+03:00'), b: `Instagram Reels hazırla (${bosReels.length} gün boş)`, s: tarihler(bosReels), p: `Reels hazırla: ${tarihler(bosReels)}` });
@@ -82,7 +82,7 @@ function yakin() {
   for (const v of tumVideolar()) { const d = trT(v.zaman), k = gunKey(d); if (k === bu || k === ya) ol.push({ d, p: 'yt', ad: `${v.tip}: ${v.kisa}`, s: yuklendiMi(v) ? ['Planlandı', 'mavi'] : ['Yüklenmedi!', 'kirmizi'] }); }
   for (const g of V.sira) { const d = new Date(g.zaman), k = gunKey(d); if (k === bu || k === ya) ol.push({ d, p: 'ig', ad: `${IG_TUR[g.tur]}: ${g.baslik}`, s: IG_DURUM[g.durum] }); }
   ol.sort((a, b) => a.d - b.d);
-  $('#yakin').innerHTML = ol.length ? ol.map(o => `<div class="olay"><span class="saat">${gunKey(o.d) === bu ? 'Bugün' : 'Yarın'} ${saat(o.d)}</span><span class="rozet r-${o.p}">${o.p === 'yt' ? 'YouTube' : 'Instagram'}</span><span class="ad">${esc(o.ad)}</span><span class="durum d-${o.s[1]}">${o.s[0]}</span></div>`).join('')
+  $('#yakin').innerHTML = ol.length ? ol.map(o => `<div class="olay"><span class="saat">${gunKey(o.d) === bu ? 'Bugün' : 'Yarın'} ${saat(o.d)}</span><span class="rozet r-${o.p}">${o.p === 'yt' ? 'YouTube' : 'Instagram'}</span><span class="yazi">${esc(o.ad)}</span><span class="durum d-${o.s[1]}">${o.s[0]}</span></div>`).join('')
     : '<div class="bos">Bugün ve yarın planlı paylaşım yok.</div>';
 }
 
@@ -109,7 +109,7 @@ function youtube() {
   const l = ytFiltre === 'bekleyen' ? bek : yuk.reverse();
   let h = l.length ? l.map(kart).join('') : `<div class="bos ok">${ytFiltre === 'bekleyen' ? '✓ Yüklenecek video kalmadı.' : 'Henüz yok.'}</div>`;
   if (ytFiltre === 'bekleyen' && YT.eksik_shorts.length)
-    h += `<div class="alt-bas">Hazırlanıyor (Claude) — hazır olunca buraya gelir</div>` + YT.eksik_shorts.map(e => `<div class="olay"><span class="saat">${kisaGun(trT(e.zaman))} 19:00</span><span class="rozet r-yt">Short ${e.no}</span><span class="ad">${esc(e.kaynak)}</span><span class="durum d-soluk">hazırlanacak</span></div>`).join('');
+    h += `<div class="alt-bas">Hazırlanıyor (Claude) — hazır olunca buraya gelir</div>` + YT.eksik_shorts.map(e => `<div class="olay"><span class="saat">${kisaGun(trT(e.zaman))} 19:00</span><span class="rozet r-yt">Short ${e.no}</span><span class="yazi">${esc(e.kaynak)}</span><span class="durum d-soluk">hazırlanacak</span></div>`).join('');
   $('#yt-liste').innerHTML = h;
 }
 
@@ -125,13 +125,14 @@ function instagram() {
     const gunun = V.sira.filter(g => gunKey(new Date(g.zaman)) === gk), kullanilan = new Set(), satir = [];
     for (const s of slotlar(gk)) {
       const g = gunun.find(x => x.tur === s.tur && !kullanilan.has(x));
-      if (g) kullanilan.add(g); else satir.push({ bos: true, ...s });
+      if (g) kullanilan.add(g); else if (new Date(gk + 'T' + s.saat + ':00+03:00') > new Date()) satir.push({ bos: true, ...s });
     }
     for (const g of gunun) satir.push({ g, saat: saat(new Date(g.zaman)), tur: g.tur });
     satir.sort((a, b) => a.saat.localeCompare(b.saat));
-    html += `<div class="ig-gun ${gk === bu ? 'bugun' : ''}"><div class="gun-ad">${i === 0 ? 'Bugün' : i === 1 ? 'Yarın' : kisaGun(d)}<small>${haftaGunu(d)}</small></div><div class="slotlar">${satir.map(x => x.bos
-      ? `<div class="slot bos-slot"><span class="tur">${IG_TUR[x.tur]}</span><span class="s-saat">${x.saat}</span><span class="s-ad">Boş — Claude hazırlayacak</span></div>`
-      : `<div class="slot" data-id="${esc(x.g.id)}"><span class="tur">${IG_TUR[x.tur]}</span><span class="s-saat">${x.saat}</span><span class="s-ad">${esc(x.g.baslik)}</span>
+    if (!satir.length) satir.push({ yok: true });
+    html += `<div class="ig-gun ${gk === bu ? 'bugun' : ''}"><div class="gun-ad">${i === 0 ? 'Bugün' : i === 1 ? 'Yarın' : kisaGun(d)}<small>${haftaGunu(d)}</small></div><div class="slotlar">${satir.map(x => x.yok ? '<div class="slot bos-slot" style="color:var(--soluk);border-color:var(--cizgi)">Bugün için başka paylaşım yok</div>' : x.bos
+      ? `<div class="slot bos-slot"><span class="tur">${IG_TUR[x.tur]}</span><span class="s-saat">${x.saat}</span><span class="s-yazi">Boş — Claude hazırlayacak</span></div>`
+      : `<div class="slot" data-id="${esc(x.g.id)}"><span class="tur">${IG_TUR[x.tur]}</span><span class="s-saat">${x.saat}</span><span class="s-yazi">${esc(x.g.baslik)}</span>
           <span class="durum d-${IG_DURUM[x.g.durum][1]}">${IG_DURUM[x.g.durum][0]}</span>
           ${x.g.link ? `<a class="btn kucuk" href="${esc(x.g.link)}" target="_blank" rel="noopener">Aç ↗</a>` : ''}
           ${x.g.durum === 'bekliyor' ? '<button class="btn kucuk" data-ig="simdi">Şimdi paylaş</button>' : ''}

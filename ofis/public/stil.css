@@ -57,7 +57,7 @@ h3.ara{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--
 .saat{font:650 14px ui-monospace,Consolas,monospace;color:var(--altin);width:96px;flex:none}
 .rozet{font-size:11px;font-weight:700;padding:2px 9px;border-radius:20px;color:#fff;white-space:nowrap}
 .r-yt{background:var(--yt)}.r-ig{background:var(--ig)}
-.olay .ad{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.olay .yazi{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .durum{font-size:12px;padding:2px 10px;border-radius:20px;white-space:nowrap;border:1px solid;flex:none}
 .d-mavi{color:var(--mavi);border-color:#86a8ff55}.d-yesil{color:var(--yesil);border-color:#5fd38d55}
 .d-altin{color:var(--altin);border-color:#e9c46a66}.d-kirmizi{color:var(--kirmizi);border-color:#ff7b7266}.d-soluk{color:var(--soluk);border-color:var(--cizgi)}
@@ -98,7 +98,7 @@ h3.ara{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--
 .slot.bos-slot{background:none;border:1px dashed #e9c46a55;color:var(--altin)}
 .slot .tur{font-size:11px;font-weight:700;color:var(--soluk);width:74px;text-transform:uppercase;letter-spacing:.05em}
 .slot .s-saat{font:650 13px ui-monospace,Consolas,monospace;width:44px}
-.slot .s-ad{flex:1;min-width:120px}
+.slot .s-yazi{flex:1;min-width:120px}
 .slot .hata{flex-basis:100%;color:var(--kirmizi);font-size:12px}
 .izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
 .medya{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;overflow:hidden;text-decoration:none;color:var(--yazi)}
