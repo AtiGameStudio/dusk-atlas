@@ -76,6 +76,9 @@ function claudeIsleri() {
   if (bosReels.length) l.push({ d: new Date(bosReels[0] + 'T18:00:00+03:00'), b: `Instagram Reels hazırla (${bosReels.length} gün boş)`, s: tarihler(bosReels), p: `Reels hazırla: ${tarihler(bosReels)}` });
   if (bosKart.length) l.push({ d: new Date(bosKart[0] + 'T13:00:00+03:00'), b: `Müzikli dua kartı hazırla (${bosKart.length} adet)`, s: tarihler(bosKart), p: `Kaydırmalı dua kartı hazırla: ${tarihler(bosKart)}` });
   for (const e of YT.eksik_shorts) { const d = trT(e.zaman); if (d - bugun < 12 * 864e5) l.push({ d, b: `YouTube Short ${e.no} hazırla`, s: `${e.kaynak} videosundan · ${gunAd(d)} 19:00`, p: `Short ${e.no} (${e.kaynak}) hazırla` }); }
+  // YouTube plan pisti: son planlı uzun videoya 14 günden az kaldıysa yeni videolar (+ Shorts) hazırlanmalı
+  const sonUzun = YT.uzun.map(v => trT(v.zaman)).sort((a, b) => b - a)[0];
+  if (sonUzun && sonUzun - bugun < 14 * 864e5) l.push({ d: new Date(+sonUzun - 7 * 864e5), b: 'Yeni YouTube videoları + Shorts hazırla', s: `Plan ${gunAd(sonUzun)} tarihinde bitiyor`, p: `YouTube planı ${kisaGun(sonUzun)}'de bitiyor: sonraki 2 haftanın uzun videolarını ve Shorts'larını hazırla, klasöre indir` });
   for (const g of V.nur.claude || []) if (!V.tamamlar[g.id]) l.push({ d: new Date(+bugun + 30 * 864e5), b: g.baslik, s: g.detay || '', p: g.baslik });
   for (const g of V.sira) if (g.durum === 'hata') l.unshift({ d: bugun, b: `Instagram hatası: ${g.baslik}`, s: g.hata, p: `Instagram gönderisi hata verdi: ${g.baslik} (${g.hata})` });
   l.sort((a, b) => a.d - b.d);
