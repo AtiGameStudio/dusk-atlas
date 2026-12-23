@@ -71,7 +71,7 @@ export async function onRequest({ request, env, next, waitUntil }) {
     for (const v of videolar) if (v.id) birikim[v.id] = v;
     if (videolar.length) waitUntil(env.KAYIT.put('yt:videolar', JSON.stringify(birikim)));
     videolar.splice(0, videolar.length, ...Object.values(birikim).sort((a, b) => b.tarih.localeCompare(a.tarih)));
-    const ab = al(sayfa, /([\d.,]+[KMB]?) subscribers/);
+    const ab = al(sayfa, /([\d.,]+[KMB]?) subscribers?\b/);
     const abone = ab ? Math.round(parseFloat(ab.replace(',', '')) * ({ K: 1e3, M: 1e6, B: 1e9 }[ab.slice(-1)] || 1)) : null;
     const vs = al(sayfa, /([\d,]+) videos/);
     const r = J({ abone, video: vs ? +vs.replace(/,/g, '') : null, videolar, zaman: new Date().toISOString() });
