@@ -567,24 +567,14 @@
   "senden": [],
   "claude": [
    {
-    "id": "uzun-duzelt-1",
-    "baslik": "Uzun videolarda TTS talimatını kes + altyazıyı hizala (10 video)",
-    "detay": "Bulut düzeltmesi (uzun_duzelt d2) bitince: duzelt release'inden d2.zip indir → repoya aç → y02,y03,y08,y11,y04,y09 önce push (render) → D:\\NurGecesi'ye indir → Studio'da kullanıcı sürükler, Claude detay+plan+eskiyi siler."
+    "id": "ig-30ara",
+    "baslik": "Instagram: 30 Ara sonrası Reels + dua kartı kuyruğunu doldur",
+    "detay": "Kuyruk 29 Ara'da bitiyor. zikir.hanesi dersleri: soru kancası, \"şu an için dua\", etkileşimli sayaçlı zikir, yorum/paylaş çağrısı, kendi sabit kapak dili."
    },
    {
-    "id": "ses-tara-1",
-    "baslik": "Ses tarama raporunu oku (rapor/ses_tarama_tum1.txt)",
-    "detay": "Tüm y*/t* videolarda fazladan okunan talimat var mı; çıkanları düzeltme listesine ekle."
-   },
-   {
-    "id": "yeni-icerik-30ara",
-    "baslik": "30 Ara sonrası IG Reels + dua kartı slotlarını doldur",
-    "detay": "Kuyruk 29 Ara'da bitiyor. Yeni kart stili (art deco/risograf/tezhip) + müzikli/görsel dönüşümlü; Reels için S06,S08,S10,S11,S12 temiz kesitler hazır."
-   },
-   {
-    "id": "s07-yeni",
-    "baslik": "S07 Yunus Short: bulut dosyası talimatlı, yerel kopya kesildi",
-    "detay": "D:\\NurGecesi'deki S07 temiz (ilk 4 sn kesildi). Release'teki short_s07_yunus.mp4 hâlâ eski."
+    "id": "s07",
+    "baslik": "S07 Yunus Short: buluttaki dosyada okunan talimat var, temiz halini buluttan yeniden üret",
+    "detay": "6 Oca 19:00. Diğer Shorts (S05–S12) otomatik yükleme kuyruğunda."
    }
   ],
   "youtube": [
@@ -1129,13 +1119,13 @@
     {
      "baslik": "Marka: logo, banner, açıklama",
      "detay": "",
-     "durum": "fikir",
+     "durum": "sirada",
      "zaman": ""
     },
     {
      "baslik": "3 deneme videosu",
      "detay": "Mesnevî, Az Bilinen Hikâyeler, Peygamber Duaları uyarlamaları; İngilizce TTS",
-     "durum": "fikir",
+     "durum": "sirada",
      "zaman": ""
     },
     {
@@ -1144,7 +1134,8 @@
      "durum": "fikir",
      "zaman": ""
     }
-   ]
+   ],
+   "oncelik": 1
   },
   {
    "id": "dusk",
@@ -1167,93 +1158,73 @@
      "zaman": ""
     },
     {
-     "baslik": "003 Karlı kış gecesi (1 saat)",
-     "detay": "Noel adı kaldırılıp \"Snowy Winter Night\" olacak; Ocak boyunca izlenir",
+     "baslik": "003 Karlı kış gecesi (1 saat) yükle + planla",
+     "detay": "Noel adı kaldırılıp \"Snowy Winter Night\"",
      "durum": "sirada",
      "zaman": "Ara sonu"
     },
     {
-     "baslik": "Haftada 1 uzun video + 2 Short",
-     "detay": "Tren istasyonu, karlı göl, yağmurlu kulübe…",
-     "durum": "fikir",
-     "zaman": ""
-    }
-   ]
-  },
-  {
-   "id": "kandil",
-   "ad": "Kandil & Cuma Mesajları",
-   "ikon": "🕌",
-   "kisa": "Görsel mesaj sitesi + reklam",
-   "durum": "sirada",
-   "ozet": "\"Kandil mesajları\" ve \"cuma mesajları\" Türkiye'de her hafta çok aranıyor. Kart motorumuzla üretilmiş indirilebilir / WhatsApp'tan paylaşılabilir görseller, her görselde Nur Gecesi imzası. Gelir: AdSense reklamı; ayrıca YouTube/IG'ye trafik.",
-   "adimlar": [
-    {
-     "baslik": "Site iskeleti + ilk 60 görsel",
-     "detay": "Cuma, Miraç Kandili, Regaip, Berat; her biri ayrı sayfa (arama için)",
+     "baslik": "Yeni deneme: farklı stil/format",
+     "detay": "Tren istasyonu (iso), yağmurlu kulübe penceresi, lofi odak; her video ayrı stil",
      "durum": "sirada",
-     "zaman": "Miraç 4 Oca'dan önce"
-    },
-    {
-     "baslik": "Arama motoru kaydı (Google Search Console)",
-     "detay": "",
-     "durum": "fikir",
      "zaman": ""
     },
     {
-     "baslik": "AdSense başvurusu",
-     "detay": "Site birkaç hafta içerik toplayınca; hesap/vergi bilgisi sana kalabilir",
-     "durum": "fikir",
-     "zaman": ""
-    },
-    {
-     "baslik": "Her cuma yeni görseller (otomatik)",
-     "detay": "",
-     "durum": "fikir",
-     "zaman": ""
-    }
-   ]
-  },
-  {
-   "id": "facebook",
-   "ad": "Facebook",
-   "ikon": "📘",
-   "kisa": "Reels'ler Facebook sayfasına da",
-   "durum": "sirada",
-   "ozet": "Dini içerik Türkiye'de en çok 40+ yaş Facebook kitlesinde dönüyor. Araştırma: Türkiye, Facebook İçerik Para Kazanma programının 2026 ülke listesinde görünüyor (resmi Meta sayfasında teyit edilecek); program davetle, sayfa önce izlenme/takipçi toplamalı. Plan: Instagram'a giden her Reels otomatik olarak Nur Gecesi Facebook sayfasına da gider, ek iş yok.",
-   "adimlar": [
-    {
-     "baslik": "Meta resmi ülke listesini teyit et",
+     "baslik": "Her uzun videodan 2 Short",
      "detay": "",
      "durum": "sirada",
      "zaman": ""
     },
     {
-     "baslik": "Reels'leri Facebook sayfasına otomatik paylaş",
-     "detay": "Aynı bulut yayıncıya eklenir",
-     "durum": "fikir",
-     "zaman": ""
-    },
-    {
-     "baslik": "Professional Dashboard'da para kazanma uygunluğunu izle",
+     "baslik": "Haftalık düzen: 1 uzun + 2 Short",
      "detay": "",
      "durum": "fikir",
      "zaman": ""
     }
-   ]
+   ],
+   "oncelik": 2
+  },
+  {
+   "id": "pinterest",
+   "ad": "Pinterest",
+   "ikon": "📌",
+   "kisa": "Dua kartları → trafik",
+   "durum": "sirada",
+   "ozet": "Dua kartları Pinterest'te çok kaydediliyor; YouTube ve Instagram'a bedava trafik. Araştırma: otomatik paylaşım için Pinterest işletme hesabı + geliştirici uygulaması gerekiyor; deneme erişiminde pinler sadece bize görünür, herkese açık pin için \"Standard\" onayı (ekran videosu ile başvuru) şart.",
+   "adimlar": [
+    {
+     "baslik": "Pinterest işletme hesabı (Nur Gecesi)",
+     "detay": "Claude tarayıcıdan açar; doğrulama gerekirse sende",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Geliştirici uygulaması + Standard erişim başvurusu",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Her dua kartı otomatik pin",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ],
+   "oncelik": 3
   },
   {
    "id": "dublaj",
    "ad": "Endonezya & Arapça dublaj",
    "ikon": "🌍",
    "kisa": "Aynı videoya ek ses dilleri",
-   "durum": "fikir",
+   "durum": "sirada",
    "ozet": "Dünyanın en büyük Müslüman kitleleri. Hikâye videolarına Endonezce ve Arapça ses kanalı eklenir (YouTube çok dilli ses). Ekstra izlenme aynı videoya sayılır.",
    "adimlar": [
     {
      "baslik": "Çok dilli ses özelliği kanalda açık mı kontrol",
      "detay": "",
-     "durum": "fikir",
+     "durum": "sirada",
      "zaman": ""
     },
     {
@@ -1268,7 +1239,8 @@
      "durum": "fikir",
      "zaman": ""
     }
-   ]
+   ],
+   "oncelik": 4
   },
   {
    "id": "isim",
@@ -1296,35 +1268,43 @@
      "durum": "fikir",
      "zaman": ""
     }
-   ]
+   ],
+   "oncelik": 5
   },
   {
-   "id": "pinterest",
-   "ad": "Pinterest",
-   "ikon": "📌",
-   "kisa": "Dua kartları → trafik",
+   "id": "kandil",
+   "ad": "Kandil & Cuma Mesajları",
+   "ikon": "🕌",
+   "kisa": "Deneme (düşük öncelik)",
    "durum": "fikir",
-   "ozet": "Dua kartları Pinterest'te çok kaydediliyor; YouTube ve Instagram'a bedava trafik. Araştırma: otomatik paylaşım için Pinterest işletme hesabı + geliştirici uygulaması gerekiyor; deneme erişiminde pinler sadece bize görünür, herkese açık pin için \"Standard\" onayı (ekran videosu ile başvuru) şart.",
+   "ozet": "\"Kandil mesajları\" ve \"cuma mesajları\" Türkiye'de her hafta çok aranıyor. Kart motorumuzla üretilmiş indirilebilir / WhatsApp'tan paylaşılabilir görseller, her görselde Nur Gecesi imzası. Gelir: AdSense reklamı; ayrıca YouTube/IG'ye trafik. Not: Pinterest daha çok tutabilir; site önce küçük bir denemeyle, Pinterest pinlerinin gideceği yer olarak kurulur.",
    "adimlar": [
     {
-     "baslik": "Pinterest işletme hesabı (Nur Gecesi)",
-     "detay": "Claude tarayıcıdan açar; doğrulama gerekirse sende",
+     "baslik": "Site iskeleti + ilk 60 görsel",
+     "detay": "Cuma, Miraç Kandili, Regaip, Berat; her biri ayrı sayfa (arama için)",
      "durum": "fikir",
-     "zaman": ""
+     "zaman": "Miraç 4 Oca'dan önce"
     },
     {
-     "baslik": "Geliştirici uygulaması + Standard erişim başvurusu",
+     "baslik": "Arama motoru kaydı (Google Search Console)",
      "detay": "",
      "durum": "fikir",
      "zaman": ""
     },
     {
-     "baslik": "Her dua kartı otomatik pin",
+     "baslik": "AdSense başvurusu",
+     "detay": "Site birkaç hafta içerik toplayınca; hesap/vergi bilgisi sana kalabilir",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Her cuma yeni görseller (otomatik)",
      "detay": "",
      "durum": "fikir",
      "zaman": ""
     }
-   ]
+   ],
+   "oncelik": 6
   },
   {
    "id": "gelir",
@@ -1346,7 +1326,37 @@
      "durum": "fikir",
      "zaman": ""
     }
-   ]
+   ],
+   "oncelik": 7
+  },
+  {
+   "id": "facebook",
+   "ad": "Facebook",
+   "ikon": "📘",
+   "kisa": "EN SON (her şey bittikten sonra)",
+   "durum": "fikir",
+   "ozet": "Dini içerik Türkiye'de en çok 40+ yaş Facebook kitlesinde dönüyor. Araştırma: Türkiye, Facebook İçerik Para Kazanma programının 2026 ülke listesinde görünüyor (resmi Meta sayfasında teyit edilecek); program davetle, sayfa önce izlenme/takipçi toplamalı. Plan: Instagram'a giden her Reels otomatik olarak Nur Gecesi Facebook sayfasına da gider, ek iş yok.",
+   "adimlar": [
+    {
+     "baslik": "Meta resmi ülke listesini teyit et",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Reels'leri Facebook sayfasına otomatik paylaş",
+     "detay": "Aynı bulut yayıncıya eklenir",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Professional Dashboard'da para kazanma uygunluğunu izle",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ],
+   "oncelik": 8
   }
  ],
  "promptlar": [

@@ -25,6 +25,44 @@ async function boyut(kaynak) {
   return +cr.split('/')[1];
 }
 
+// <ad>.txt: "=== BAŞLIK ===" ya da "BAŞLIK:" bölümleri
+function txtAyir(m) {
+  const b = {}; let c = null;
+  for (const st of m.split(/\r?\n/)) {
+    const h = st.trim().match(/^(?:=== ?(.+?) ?===|([A-ZÇĞİÖŞÜ ]{4,}):)$/);
+    if (h) { c = (h[1] || h[2]).trim(); b[c] = []; continue; }
+    if (c) b[c].push(st);
+  }
+  const al = (...k) => { for (const x of k) if (b[x]) return b[x].join('\n').trim(); return ''; };
+  return { baslik: al('BAŞLIK', 'TITLE'), aciklama: al('AÇIKLAMA', 'DESCRIPTION'),
+    etiketler: al('ETİKETLER', 'TAGS').replace(/\n/g, ',').split(',').map(t => t.trim()).filter(Boolean) };
+}
+function bolum00(a, dil) {
+  const s = a.split('\n'), i = s.findIndex(x => /^\d{1,2}:\d{2}(:\d{2})?\s/.test(x));
+  if (i >= 0 && !/^0?0:00\s/.test(s[i])) s.splice(i, 0, dil === 'tr' ? '00:00 Giriş' : '00:00 Intro');
+  return s.join('\n');
+}
+// Dosyalar hazır mı? (kalite raporu GEÇTİ, metin) — değilse 30 dk sonra tekrar bak
+async function hazirMi(g) {
+  if (g.kalite) {
+    const r = await fetch(GH + g.kalite, { redirect: 'follow' });
+    if (!r.ok) return false;
+    const t = await r.text();
+    if (!/GEÇTİ/.test(t.split('\n')[0])) { g.durum = 'hata'; g.hata = 'Kalite kontrolünden KALDI: ' + t.split('\n').slice(0, 4).join(' | '); return false; }
+  }
+  if (!g.baslik && g.txt) {
+    const r = await fetch(GH + g.txt, { redirect: 'follow' });
+    if (!r.ok) return false;
+    const x = txtAyir(await r.text());
+    if (!x.baslik) throw new Error('metinde başlık yok: ' + g.txt);
+    if (x.baslik.length > 100) throw new Error('başlık 100 karakteri aşıyor');
+    g.baslik = x.baslik; g.aciklama = bolum00(x.aciklama, g.dil || 'tr'); g.etiketler = x.etiketler;
+    while (g.etiketler.join(', ').length > 480) g.etiketler.pop();
+  }
+  const r = await fetch(GH + g.kaynak, { method: 'HEAD', redirect: 'follow' });
+  return r.ok;
+}
+
 async function baslat(env, g, tok) {
   g.boyut = await boyut(g.kaynak);
   const status = { privacyStatus: g.yayin ? 'private' : (g.gizlilik || 'public'), selfDeclaredMadeForKids: !!g.cocuk, embeddable: true };
@@ -74,26 +112,42 @@ async function sonIs(g, tok) {
   g.durum = 'tamam'; g.bitti = Date.now();
 }
 
+// Sadece bu işi güncel kuyruğa yaz (arada eklenen işler kaybolmasın)
+async function kaydet(env, g) {
+  const t = JSON.parse((await env.KAYIT.get('yt:sira')) || '[]'), i = t.findIndex(x => x.id === g.id);
+  if (i >= 0) { t[i] = g; await env.KAYIT.put('yt:sira', JSON.stringify(t)); }
+}
+
 // Bir çalışmada en fazla bir iş, bir adım (parça). Dönüş: değişti mi.
 export async function ytCalis(env, log) {
   const s = JSON.parse((await env.KAYIT.get('yt:sira')) || '[]');
   await env.KAYIT.put('yt:son', JSON.stringify({ t: Date.now(), n: s.length }));
-  const g = s.find(x => ['yukleniyor', 'kapak', 'son'].includes(x.durum)) || s.find(x => x.durum === 'bekliyor' && (!x.bekle || Date.parse(x.bekle) <= Date.now()));
+  const g = s.find(x => ['yukleniyor', 'kapak', 'son'].includes(x.durum)) || s.filter(x => x.durum === 'bekliyor' && (!x.bekle || Date.parse(x.bekle) <= Date.now()))
+    .sort((a, b) => Date.parse(a.yayin || 0) - Date.parse(b.yayin || 0))[0];
   if (!g) return false;
   try {
     const tok = await ytToken(env, g.kanal);
-    if (g.durum === 'bekliyor') await baslat(env, g, tok);
+    if (g.durum === 'bekliyor') {
+      if (!(await hazirMi(g))) { if (g.durum === 'bekliyor') g.bekle = new Date(Date.now() + 30 * 60e3).toISOString(); await kaydet(env, g); return true; }
+      await baslat(env, g, tok);
+    }
     if (g.durum === 'yukleniyor') {
       const t0 = Date.now();
       while (g.durum === 'yukleniyor' && Date.now() - t0 < 4 * 60 * 1000) await parcaGonder(g, tok);
     }
     if (g.durum === 'kapak') await kapakKoy(g, tok);
-    if (g.durum === 'son') { await sonIs(g, tok); await log(env, `YouTube: ${g.baslik.slice(0, 50)} yüklendi (${g.video})`); }
+    if (g.durum === 'son') { await sonIs(g, tok); await log(env, `YouTube: ${(g.baslik || '').slice(0, 50)} yüklendi (${g.video})`); }
     g.hata = null;
   } catch (e) {
-    g.deneme = (g.deneme || 0) + 1; g.hata = String(e.message || e);
-    if (g.deneme >= 5) { g.durum = 'hata'; await log(env, `YouTube HATA: ${g.baslik.slice(0, 40)}: ${g.hata.slice(0, 120)}`); }
+    g.hata = String(e.message || e);
+    if (/quotaExceeded|uploadLimitExceeded|dailyLimitExceeded/.test(g.hata)) {  // günlük kota: ertesi gün 11:15 TR (kota 00:00 PT'de sıfırlanır)
+      const y = new Date(); y.setUTCHours(8, 15, 0, 0); if (y <= new Date()) y.setUTCDate(y.getUTCDate() + 1);
+      g.bekle = y.toISOString(); g.yer = null; g.ofset = 0; if (g.durum === 'yukleniyor') g.durum = 'bekliyor';
+      await kaydet(env, g); return true;
+    }
+    g.deneme = (g.deneme || 0) + 1;
+    if (g.deneme >= 5) { g.durum = 'hata'; await log(env, `YouTube HATA: ${(g.baslik || g.kaynak).slice(0, 40)}: ${g.hata.slice(0, 120)}`); }
   }
-  await env.KAYIT.put('yt:sira', JSON.stringify(s));
+  await kaydet(env, g);
   return true;
 }

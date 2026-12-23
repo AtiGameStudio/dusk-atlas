@@ -102,8 +102,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y06_mirac_isra.mp4",
    "kapak_indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y06_mirac_isra.jpg",
    "kapak": "/veri/k/y06_mirac_isra.jpg",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "y09_peygamber_dualari",
@@ -132,8 +132,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y07_esma.mp4",
    "kapak_indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y07_esma.jpg",
    "kapak": "/veri/k/y07_esma.jpg",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "y12_az_bilinen_2",
@@ -147,8 +147,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y12_az_bilinen_2.mp4",
    "kapak_indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y12_az_bilinen_2.jpg",
    "kapak": "/veri/k/y12_az_bilinen_2.jpg",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "y05_anne_baba_dua",
@@ -162,8 +162,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y05_anne_baba_dua.mp4",
    "kapak_indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y05_anne_baba_dua.jpg",
    "kapak": "/veri/k/y05_anne_baba_dua.jpg",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "y10_yasin_meali",
@@ -177,8 +177,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y10_yasin_meali.mp4",
    "kapak_indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y10_yasin_meali.jpg",
    "kapak": "/veri/k/y10_yasin_meali.jpg",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "y01_mulk_kapadokya",
@@ -192,8 +192,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y01_mulk_kapadokya.mp4",
    "kapak_indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/y01_mulk_kapadokya.jpg",
    "kapak": "/veri/k/y01_mulk_kapadokya.jpg",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   }
  ],
  "shorts": [
@@ -299,8 +299,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_s05_yuz_yil.mp4",
    "kapak": "/veri/k/y04_yuz_yil_uyuyan.jpg",
    "ilgili": "05 · 100 Yıl Uyuyup Uyanan Adam | Kur'an'daki Az Bilinen Kıssa · Üzeyir ve İbrahim'in 4 Kuşu",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "s_s06_mirac",
@@ -314,8 +314,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_s06_mirac.mp4",
    "kapak": "/veri/k/y06_mirac_isra.jpg",
    "ilgili": "06 · Miraç Kandili Gecesi İsrâ Suresi | Yedi Kat Göğe Yolculuk · Minşâvî, Türkçe Meal",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "s_s07_yunus",
@@ -344,8 +344,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_s08_esma.mp4",
    "kapak": "/veri/k/y07_esma.jpg",
    "ilgili": "08 · Allah'ın 99 İsmi ve Anlamları | Ezberleyen Cennete Girer · Esmâ-ül Hüsnâ Dinle",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "s_s09_culeybib",
@@ -359,8 +359,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_s09_culeybib.mp4",
    "kapak": "/veri/k/y12_az_bilinen_2.jpg",
    "ilgili": "09 · Kimsenin İstemediği Sahâbî… Peygamberimiz \"O Bendendir\" Dedi | Az Bilinen Hikâyeler 2",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "s_s10_anne_baba",
@@ -374,8 +374,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_s10_anne_baba.mp4",
    "kapak": "/veri/k/y05_anne_baba_dua.jpg",
    "ilgili": "10 · Anne Babası Hayatta Olan ve Olmayanlar İçin Dualar | Rabbirhamhümâ · Minşâvî",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "s_s11_yasin",
@@ -389,8 +389,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_s11_yasin.mp4",
    "kapak": "/veri/k/y10_yasin_meali.jpg",
    "ilgili": "11 · Yasin Suresi'nin Türkçe Anlamı | Arapça Bilmeyenler İçin Sadece Meal · Uyurken Dinle",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   },
   {
    "id": "s_s12_mulk",
@@ -404,8 +404,8 @@
    "indir": "https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_s12_mulk.mp4",
    "kapak": "/veri/k/y01_mulk_kapadokya.jpg",
    "ilgili": "12 · Kabirde Koruyan Sure: Mülk Suresi | Kapadokya'da Bir Gece, Uyumadan Önce Dinle",
-   "klasorde": true,
-   "varsayilan": false
+   "klasorde": false,
+   "varsayilan": true
   }
  ],
  "eksik_shorts": []

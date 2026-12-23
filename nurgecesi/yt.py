@@ -3,6 +3,10 @@
         [--eski VIDEO_ID] [--kapak-yok] [--cocuk] [--dil tr] [--kategori 22]
      Başlık/açıklama/etiket <ad>.txt'den (=== BAŞLIK/AÇIKLAMA/ETİKETLER ===), video <ad>.mp4, kapak <ad>.jpg.
      Bölüm zamanları 00:00 ile başlamıyorsa "00:00 Giriş" eklenir. --eski: yeni yüklenince eski video SİLİNİR.
+     --dosya: release dosya adı farklıysa (Shorts: short_s05_yuz_yil); --kalite: <ad>_kalite.txt GEÇTİ olmadan yüklenmez.
+     Metin/dosya henüz yoksa bulut 30 dk'da bir bakar, hazır olunca yükler (günlük kota dolarsa ertesi gün).
+  python nurgecesi/yt.py yerel --yol <yerel.mp4> --txt <etiket/ad.txt> --yayin "YYYY-MM-DD HH:MM" [--kapak yerel.jpg] [--kanal]
+     Bilgisayardaki dosyayı doğrudan yükler (≤ ~200 MB).
   python nurgecesi/yt.py liste | sil <id> | tekrar <id>
 """
 import json, os, re, sys, time, urllib.request
@@ -21,8 +25,8 @@ def arg(ad, vars_=None):
 def txt_ayir(metin):
     bol, cur = {}, None
     for satir in metin.splitlines():
-        m = re.match(r'^=== (.+) ===$', satir.strip())
-        if m: cur = m.group(1); bol[cur] = []; continue
+        m = re.match(r'^(?:=== ?(.+?) ?===|([A-ZÇĞİÖŞÜ ]{4,}):)$', satir.strip())
+        if m: cur = (m.group(1) or m.group(2)).strip(); bol[cur] = []; continue
         if cur: bol[cur].append(satir)
     al = lambda *k: next(('\n'.join(bol[x]).strip() for x in k if x in bol), '')
     return al('BAŞLIK', 'TITLE'), al('AÇIKLAMA', 'DESCRIPTION'), [t.strip() for t in al('ETİKETLER', 'TAGS').replace('\n', ',').split(',') if t.strip()]
@@ -42,23 +46,40 @@ def sira(): return ig.al('yt:sira', []) or []
 k = sys.argv[1] if len(sys.argv) > 1 else 'liste'
 if k == 'ekle':
     ad, et = arg('--ad'), arg('--etiket', 'hazir')
-    metin = urllib.request.urlopen(GH + f'{et}/{ad}.txt', timeout=60).read().decode('utf-8')
-    baslik, acik, etiket = txt_ayir(metin)
-    if not baslik: sys.exit('başlık bulunamadı')
-    if len(baslik) > 100: sys.exit(f'başlık 100 karakteri aşıyor ({len(baslik)})')
-    acik = bolum_duzelt(acik)
-    while len(', '.join(etiket)) > 480: etiket.pop()
+    kaynak_ad = arg('--dosya', ad)  # mp4/txt adı (Shorts: short_<ad>)
     yayin = arg('--yayin')
     if yayin: yayin = datetime.strptime(yayin, '%Y-%m-%d %H:%M').replace(tzinfo=TR).isoformat()
-    g = {'id': f'{int(time.time())}-{ad[:20]}', 'kanal': arg('--kanal', 'ng'), 'kaynak': f'{et}/{ad}.mp4',
-         'kapak': None if '--kapak-yok' in sys.argv else f'{et}/{ad}.jpg', 'baslik': baslik, 'aciklama': acik,
-         'etiketler': etiket, 'kategori': arg('--kategori', '22'), 'dil': arg('--dil', 'tr'), 'yayin': yayin,
+    g = {'id': f'{int(time.time())}-{ad[:20]}', 'kanal': arg('--kanal', 'ng'), 'kaynak': f'{et}/{kaynak_ad}.mp4',
+         'kapak': None if '--kapak-yok' in sys.argv else f'{et}/{kaynak_ad}.jpg', 'baslik': None, 'txt': f'{et}/{kaynak_ad}.txt',
+         'kalite': f'{et}/{ad}_kalite.txt' if '--kalite' in sys.argv else None, 'kategori': arg('--kategori', '22'), 'dil': arg('--dil', 'tr'), 'yayin': yayin,
          'cocuk': '--cocuk' in sys.argv, 'eski_sil': arg('--eski'), 'durum': 'bekliyor', 'eklendi': int(time.time() * 1000)}
     s = sira(); s.append(g); ig.koy('yt:sira', s)
-    print('eklendi:', g['id'], '|', baslik, '|', yayin or 'hemen', '| eski sil:', g['eski_sil'])
+    print('eklendi:', g['id'], '|', kaynak_ad, '|', yayin or 'hemen', '| eski sil:', g['eski_sil'])
+elif k == 'yerel':
+    import urllib.parse
+    o = ig.al('yt:oauth' if arg('--kanal', 'ng') == 'ng' else 'yt:oauth:' + arg('--kanal'))
+    tok = json.load(urllib.request.urlopen('https://oauth2.googleapis.com/token', urllib.parse.urlencode({'client_id': o['client_id'],
+        'client_secret': o['client_secret'], 'refresh_token': o['refresh_token'], 'grant_type': 'refresh_token'}).encode(), timeout=60))['access_token']
+    baslik, acik, etiket = txt_ayir(urllib.request.urlopen(GH + arg('--txt'), timeout=60).read().decode('utf-8'))
+    if not baslik or len(baslik) > 100: sys.exit('başlık yok/uzun')
+    acik = bolum_duzelt(acik)
+    ham = open(arg('--yol'), 'rb').read()
+    st = {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}
+    if arg('--yayin'): st['publishAt'] = datetime.strptime(arg('--yayin'), '%Y-%m-%d %H:%M').replace(tzinfo=TR).isoformat()
+    govde = json.dumps({'snippet': {'title': baslik, 'description': acik, 'tags': etiket, 'categoryId': '22', 'defaultLanguage': arg('--dil', 'tr'),
+        'defaultAudioLanguage': arg('--dil', 'tr')}, 'status': st}).encode()
+    r = urllib.request.urlopen(urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
+        govde, {'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json; charset=UTF-8', 'X-Upload-Content-Length': str(len(ham)),
+        'X-Upload-Content-Type': 'video/mp4'}), timeout=60)
+    v = json.load(urllib.request.urlopen(urllib.request.Request(r.headers['Location'], ham, {'Authorization': 'Bearer ' + tok,
+        'Content-Type': 'video/mp4'}, method='PUT'), timeout=600))
+    print('yüklendi:', v['id'], baslik, st.get('publishAt'))
+    if arg('--kapak'):
+        urllib.request.urlopen(urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={v['id']}",
+            open(arg('--kapak'), 'rb').read(), {'Authorization': 'Bearer ' + tok, 'Content-Type': 'image/jpeg'}), timeout=120); print('kapak tamam')
 elif k == 'liste':
     for g in sira():
-        print(g['id'], g['kanal'], g['durum'], (g.get('yayin') or '')[:16], g.get('video') or '', g['baslik'][:60],
+        print(g['id'], g['kanal'], g['durum'], (g.get('yayin') or '')[:16], g.get('video') or '', (g.get('baslik') or g['kaynak'])[:60],
               f"{g.get('ofset', 0) // 1048576}/{(g.get('boyut') or 0) // 1048576}MB", g.get('hata') or '')
 elif k in ('sil', 'tekrar'):
     s = sira(); hedef = sys.argv[2]

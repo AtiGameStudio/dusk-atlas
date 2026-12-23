@@ -80,6 +80,8 @@ function claudeIsleri() {
   const sonUzun = YT.uzun.map(v => trT(v.zaman)).sort((a, b) => b - a)[0];
   if (sonUzun && sonUzun - bugun < 14 * 864e5) l.push({ d: new Date(+sonUzun - 7 * 864e5), b: 'Yeni YouTube videoları + Shorts hazırla', s: `Plan ${gunAd(sonUzun)} tarihinde bitiyor`, p: `YouTube planı ${kisaGun(sonUzun)}'de bitiyor: sonraki 2 haftanın uzun videolarını ve Shorts'larını hazırla, klasöre indir` });
   for (const g of V.nur.claude || []) if (!V.tamamlar[g.id]) l.push({ d: new Date(+bugun + 30 * 864e5), b: g.baslik, s: g.detay || '', p: g.baslik });
+  for (const pr of V.projeler || []) for (const a of pr.adimlar || []) if (['sirada', 'hazirlaniyor'].includes(a.durum))
+    l.push({ d: new Date(+bugun + (31 + (pr.oncelik || 9)) * 864e5), b: `${pr.ikon || ''} ${pr.ad}: ${a.baslik}`, s: a.detay || '', p: `${pr.ad}: ${a.baslik}` });
   for (const g of V.sira) if (g.durum === 'hata') l.unshift({ d: bugun, b: `Instagram hatası: ${g.baslik}`, s: g.hata, p: `Instagram gönderisi hata verdi: ${g.baslik} (${g.hata})` });
   l.sort((a, b) => a.d - b.d);
   return l;
