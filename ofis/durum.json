@@ -1069,16 +1069,16 @@
    },
    {
     "grup": "Para (gelir yolları)",
-    "baslik": "Para 2: Dijital ürünler (Shopier, IG bio linki)",
-    "detay": "Yazdırılabilir dua kartı setleri (kart motorundan), çocuk uyku duaları kitapçığı (PDF, çizimli), Ramazan/kandil takip planlayıcısı, kandil mesajı görsel paketi. Eşik yok, ilk satış haftalar içinde mümkün. Kullanıcı: Shopier hesabı (kimlik/IBAN).",
+    "baslik": "Para 2: Dijital ürünler (SONRA, Shopier)",
+    "detay": "Kullanıcı (23 Ara): şimdilik ertelendi. Zamanı gelince Shopier'den satılır (Dolap'ta değil): dua kartı setleri, çocuk uyku duaları kitapçığı, Ramazan planlayıcısı.",
     "durum": "fikir",
     "kanal": "ig"
    },
    {
     "grup": "Para (gelir yolları)",
-    "baslik": "Para 3: Satış ortaklığı linkleri",
-    "detay": "Tesbih, seccade, çocuk dini kitapları: Trendyol/Hepsiburada/Amazon TR ortaklık linkleri açıklama + IG'de. Küçük ama hemen başlar.",
-    "durum": "fikir",
+    "baslik": "Para 3: Satış ortaklığı linkleri (ŞİMDİ)",
+    "detay": "İlk gelir kolu. Tesbih, seccade, çocuk dini kitapları: Trendyol/Hepsiburada/Amazon TR ortaklık linkleri video açıklamaları + IG bio/hikâye. Tamamı Claude'da; program kimlik isterse sadece o kısım kullanıcıda.",
+    "durum": "sirada",
     "kanal": "ig"
    },
    {
@@ -1090,8 +1090,8 @@
    },
    {
     "grup": "Para (gelir yolları)",
-    "baslik": "Para 5: Fiziksel ürün (Dolap/Trendyol)",
-    "detay": "Basılı dua kartı seti, kehribar tesbih + kart paketi, çocuk odası dua posterleri. Takipçi oluşunca (IG 2–5 bin).",
+    "baslik": "Para 5: Fiziksel ürün (Dolap)",
+    "detay": "Dolap SADECE fiziksel ürün. Tesbih, seccade, basılı dua kartı, çocuk dini kitap: tedarikçi + fiyat + kâr hesabı Claude, alım/paket/kargo kullanıcı.",
     "durum": "fikir",
     "kanal": "ig"
    },
