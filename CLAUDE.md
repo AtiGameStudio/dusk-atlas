@@ -24,8 +24,11 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
 - **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).
 - **2. Instagram @nur_gecesi = Claude'un kontrolünde** ("sen sosyal medya yöneticisisin"): Reels, görsel/kaydırmalı gönderi, hikâye; takipçi + izlenme topla, sonra para kazanma yolu. Ad "Nur Gecesi" bilerek öyle, değiştirme. IG user ID **17841459733142856**; token `../insta secim/imza/ig_token.txt` (app "Ati Secim Hikaye" 2607249023021787, Unified login; nur_gecesi Instagram Tester + işletme portföyü 2166535890063789'a eklendi, token erişimi doğrulandı 23 Ara). API sürümü v27.0, graph.facebook.com.
+  - **IG DURUM 2026-12-23:** 1. Reel (Fatıma tesbihi) YAYINDA; 2. Reel (Birlikte sayalım) 23 Ara 20:00 planlı. Kullanıcı 21:00'de PC başında değil → **Reels her gün 20:00**, önceden zamanla. Token nur_gecesi'yi OKUYOR ama `POST /media` → "(#10) Application does not have permission" (yayın yetkisi yok; Generate token popup'ları token döndürmedi; business settings artık "blocked_ig_user_in_mbs"). Geçici yöntem: Meta Business Suite web Reels composer (asset_id 1570330796157311, business_id 2166535890063789) + "Planla". Dosya yükleme hilesi: HTMLInputElement.prototype.click/showPicker'ı yamala → input DOM'a eklensin (aria-label) → file_upload ile scratchpad'den (<10MB) ver. Saat alanı: saat ve dakika ayrı tıklanıp yazılır. HEDEF: yayın yetkili token al (instagram_content_publish) → bulutta cron ile otomatik paylaşım.
+  - Plan: Reel her gün 20:00, kaydırmalı dua kartı haftada 3 (13:00), hikâye 07:30/22:30. Para Ofisi SİLİNMEYECEK → "Nur Gecesi Paneli"ne dönüştürülecek (yükleme listesi, IG takvimi, istatistik, kullanıcı görevleri). Para: fiziksel ürün (Dolap) şimdilik yok.
+  - aethellily hesabı: Hesaplar Merkezi'nde "Donduruldu"; "Meta Hesabı'nın dışına taşı" için yeni şifreyi KULLANICI girmeli.
 - **3. Dusk Atlas en arkada** (ara sıra).
-- Para Ofisi sitesi (ofis.ascdijital.com) kullanıcı "silebilirsin" dedi → onay bekleniyor (ana ascdijital.com ve diğer alt alan adlarına DOKUNMA).
+- Para Ofisi sitesi (ofis.ascdijital.com) SİLİNMEZ, Nur Gecesi Paneli'ne dönüşecek (yukarı bak) (ana ascdijital.com ve diğer alt alan adlarına DOKUNMA).
 
 ## Kanal
 - Kanal: youtube.com/@uykuvemeditasyonn → yeniden markalanıyor.
