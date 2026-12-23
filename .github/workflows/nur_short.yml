@@ -18,7 +18,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core && pip install -q faster-whisper
       - name: Uret
         run: |
           P=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/nur_shorts/*.json' | head -1)

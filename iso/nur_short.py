@@ -15,6 +15,52 @@ def zt(s):
     return f"{h}:{m:02d}:{s % 60:05.2f}"
 
 
+def norm(t):
+    t = str(t).lower().replace('â', 'a').replace('î', 'i').replace('û', 'u').replace('ı', 'i')
+    return ''.join(c for c in t if c.isalnum())
+
+
+_MODEL = []; _RAPOR = []
+def whisper_hizala(kaynak_mp4, bas, D, satirlar):
+    """Satır başlarını gerçek konuşmaya oturt: faster-whisper kelime zamanları + karakter hizalama.
+    satirlar: [(t0, t1, yazi)] (kesit zamanı). Eşleşmeyen satır (ör. Arapça tilavet meali) eski zamanında kalır."""
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError:
+        print('  (faster-whisper yok, tahmini zaman)'); return satirlar
+    import difflib, tempfile
+    wav = tempfile.mktemp(suffix='.wav')
+    subprocess.run([FF, '-y', '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', kaynak_mp4, '-ac', '1', '-ar', '16000', wav], check=True)
+    if not _MODEL: _MODEL.append(WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8'))
+    segs, _ = _MODEL[0].transcribe(wav, language='tr', word_timestamps=True, vad_filter=False, beam_size=5)
+    kel = [(w.start, w.end, norm(w.word)) for sg in segs for w in (sg.words or []) if norm(w.word)]
+    os.remove(wav)
+    if not kel: return satirlar
+    H, Hz = '', []  # whisper karakterleri ve her karakterin (başlangıç, bitiş) zamanı
+    for a, b, w in kel:
+        H += w; Hz += [(a, b)] * len(w)
+    S, Sb = '', []  # altyazı karakterleri, satır sınırları
+    for _, _, y in satirlar:
+        Sb.append(len(S)); S += norm(y)
+    Sb.append(len(S))
+    es = {}
+    for blk in difflib.SequenceMatcher(None, S, H, autojunk=False).get_matching_blocks():
+        for q in range(blk.size): es[blk.a + q] = blk.b + q
+    out = []
+    for i, (t0, t1, y) in enumerate(satirlar):
+        idx = [es[c] for c in range(Sb[i], Sb[i + 1]) if c in es]
+        if len(idx) >= 0.5 * max(1, Sb[i + 1] - Sb[i]):
+            out.append((Hz[idx[0]][0], Hz[idx[-1]][1], y))
+        else:
+            out.append((t0, t1, y))
+    for i in range(1, len(out)):  # sıra bozulmasın
+        if out[i][0] < out[i - 1][0]: out[i] = (out[i - 1][0] + .3, out[i][1], out[i][2])
+    kay = [round(o[0] - s_[0], 1) for o, s_ in zip(out, satirlar)]
+    print('  whisper kayma (sn):', kay)
+    _RAPOR.append((kay, [round(o[0], 1) for o in out], [o[2][:50] for o in out]))
+    return out
+
+
 def temiz(t):
     return str(t).replace('{', '').replace('}', '').replace('\n', ' ')
 
@@ -34,10 +80,14 @@ for k in json.load(open(parti, encoding='utf8')):
            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ass += f"Dialogue: 0,{zt(0)},{zt(D)},Ust,,0,0,0,,{{\\fad(300,300)}}{'\\N'.join(temiz(x) for x in k['ust'])}\n"
     ass += f"Dialogue: 0,{zt(D - 6)},{zt(D)},Kanal,,0,0,0,,{{\\fad(400,300)}}Tamamı kanalda ▸ Nur Gecesi\n"
+    sat = []
     for i, (t0, t1, _, yazi) in enumerate(ALT if k.get('altyazi', True) else []):
-        e = min(ALT[i + 1][0] - .1, t1 + 1) if i + 1 < len(ALT) else t1 + 1
-        if e < bas or t0 > son: continue
-        ass += f"Dialogue: 0,{zt(t0 - bas)},{zt(min(e, son) - bas)},Alt,,0,0,0,,{{\\fad(200,200)}}{temiz(yazi)}\n"
+        if max(t1, t0 + .5) < bas or t0 > son: continue
+        sat.append((max(0, t0 - bas), t1 - bas, yazi))
+    sat = whisper_hizala(os.path.abspath(f"{KAY}/{k['kaynak']}.mp4"), bas, D, sat)
+    for i, (t0, t1, yazi) in enumerate(sat):
+        e = min(sat[i + 1][0] - .1, t1 + .7) if i + 1 < len(sat) else t1 + .7
+        ass += f"Dialogue: 0,{zt(t0)},{zt(min(e, D))},Alt,,0,0,0,,{{\\fad(150,150)}}{temiz(yazi)}\n"
     af = os.path.join(CIK, f"short_{k['ad']}.ass"); open(af, 'w', encoding='utf8').write(ass)
     fc = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,gblur=sigma=40,eq=brightness=-0.22[bg];"
           f"[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,subtitles={os.path.basename(af)},"
@@ -47,6 +97,9 @@ for k in json.load(open(parti, encoding='utf8')):
                     '-filter_complex', fc, '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium',
                     '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], check=True, cwd=CIK)
     os.remove(af)
+    if _RAPOR:
+        kay, zs, ys = _RAPOR.pop()
+        open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('\n'.join(f'{z:6.1f}  ({q:+.1f})  {y}' for z, q, y in zip(zs, kay, ys)))
     tags = k.get('tags', [])
     txt = (f"BAŞLIK:\n{k['title']}\n\nAÇIKLAMA:\n{k['description']}\n\nTamamı kanalda: {v['yt']['title']}\n\n#shorts\n\n"
            f"ETİKETLER:\n{', '.join(tags)}\n\nİLGİLİ VİDEO: {v['yt']['title']}\n")
