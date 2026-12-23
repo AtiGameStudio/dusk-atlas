@@ -1,0 +1,36 @@
+name: Nur Gecesi TTS ses taramasi
+
+# iso/ses_tara/*.txt YENI eklenince (icerik: taranacak video json yollari, bos = hepsi) -> "rapor" release'ine ses_tarama_<ad>.txt
+on:
+  push:
+    branches: [main]
+    paths:
+      - "iso/ses_tara/*.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  tara:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q faster-whisper numpy
+      - name: Tara
+        run: |
+          F=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/ses_tara/*.txt' | head -1)
+          [ -z "$F" ] && { echo "yok"; exit 0; }
+          mkdir -p cikti
+          python3 iso/ses_tara.py "cikti/ses_tarama_$(basename $F .txt).txt" $(cat "$F")
+      - name: Yayinla
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          [ -d cikti ] || exit 0
+          gh release view rapor >/dev/null 2>&1 || gh release create rapor --title "Raporlar" --notes "Otomatik kontrol raporlari"
+          gh release upload rapor cikti/* --clobber
