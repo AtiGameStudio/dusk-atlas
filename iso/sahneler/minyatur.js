@@ -147,6 +147,7 @@ export async function kur(cfg) {
   // bölümler: etiket değişim zamanları
   const BOL = []; for (const a of ALT) if (!BOL.length || BOL[BOL.length - 1].e !== a[2]) BOL.push({ e: a[2], t0: a[0] }); else BOL[BOL.length - 1].t1 = a[1];
   BOL.forEach((b, i) => { b.t1 = BOL[i + 1] ? BOL[i + 1].t0 : S; });
+  if (BOL.length) BOL[0].t0 = 0; // ilk altyazı 0'dan sonra başlıyorsa negatif kadraj olmasın
 
   function cerceve() {
     c.fillStyle = K.lac; c.fillRect(0, 0, W, IY); c.fillRect(0, H - IY, W, IY); c.fillRect(0, 0, IX, H); c.fillRect(W - IX, 0, IX, H);
