@@ -77,6 +77,7 @@ async function sonIs(g, tok) {
 // Bir çalışmada en fazla bir iş, bir adım (parça). Dönüş: değişti mi.
 export async function ytCalis(env, log) {
   const s = JSON.parse((await env.KAYIT.get('yt:sira')) || '[]');
+  await env.KAYIT.put('yt:son', JSON.stringify({ t: Date.now(), n: s.length }));
   const g = s.find(x => ['yukleniyor', 'kapak', 'son'].includes(x.durum)) || s.find(x => x.durum === 'bekliyor' && (!x.bekle || Date.parse(x.bekle) <= Date.now()));
   if (!g) return false;
   try {

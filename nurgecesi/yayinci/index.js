@@ -4,6 +4,7 @@
 // Medya Instagram'a /m/<ad>?k=<anahtar> adresinden verilir; yayından sonra silinir.
 
 import { ytCalis } from './yt.js';
+import { bekci } from './bekci.js';
 
 const G = 'https://graph.facebook.com/v27.0';
 const IG = '17841459733142856';
@@ -138,7 +139,8 @@ async function calis(env, zorla) {
   let ist = null;
   if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
   const yt = await ytCalis(env, log).catch(e => 'hata: ' + e);
-  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok'), yt };
+  const uy = (zorla || d.getUTCMinutes() < 10) ? await bekci(env).catch(e => 'hata: ' + e) : null;
+  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok'), yt, uy };
 }
 
 export default {

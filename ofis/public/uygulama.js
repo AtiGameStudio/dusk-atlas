@@ -224,6 +224,15 @@ function projeler() {
         return `<div class="olay"><span class="saat">${esc(a.zaman || '')}</span><span class="yazi"><b>${esc(a.baslik)}</b>${a.detay ? `<br><small style="color:var(--soluk)">${esc(a.detay)}</small>` : ''}</span><span class="durum d-${ad[1]}">${ad[0]}</span></div>`; }).join('') || '<div class="bos">Henüz adım yok.</div>'}
     </section>`; }).join('');
 }
+function uyarilar() {
+  const U = V.uyarilar, l = (U?.l || []).filter(u => !V.tamamlar['uy:' + u.id]);
+  if (!U || Date.now() - U.t > 75 * 60e3) l.unshift({ id: 'bekci', kaynak: 'Bulut', baslik: 'Hata bekçisi ' + (U ? Math.round((Date.now() - U.t) / 60e3) + ' dakikadır' : 'hiç') + ' çalışmadı', detay: 'Bulut zamanlayıcısı durmuş olabilir' });
+  $('#uyarilar').innerHTML = l.length ? `<div class="uyari-kutu"><b>⚠ Bekçi ${l.length} sorun buldu</b> — komutu kopyala, Claude'a yapıştır.
+      <button class="btn kucuk ana" data-uyari="1">📋 Düzeltme komutunu kopyala</button>
+      ${l.map(u => `<div class="olay"><span class="rozet r-yt">${esc(u.kaynak)}</span><span class="yazi"><b>${esc(u.baslik)}</b><br><small style="color:var(--soluk)">${esc(u.detay)}</small></span><button class="btn kucuk" data-tamam="uy:${esc(u.id)}">Gizle</button></div>`).join('')}</div>`
+    : `<div class="bos ok">✓ Bekçi sorun bulmadı${U ? ' (son kontrol ' + saat(new Date(U.t)) + ')' : ''}.</div>`;
+  V._uyariMetin = 'Kanka bekçi panelde şu sorunları buldu, hepsini incele ve düzelt:\n' + l.map(u => `- [${u.kaynak}] ${u.baslik}: ${u.detay}`).join('\n');
+}
 function promptlar() {
   const l = (V.promptlar || []).filter(p => !V.tamamlar['pr:' + p.id]);
   $('#promptlar').innerHTML = l.length ? l.map(p => `<div class="prompt"><div class="ust-s"><b>${esc(p.baslik)}</b><span style="display:flex;gap:6px">
@@ -282,7 +291,7 @@ async function yukle() {
   $('#tarih').textContent = gunAd(now);
   const a = senin(), b = benim();
   $('#selam-alt').textContent = a ? `Sende ${a} iş var. Benim listemde ${b} iş var.` : `Senden beklenen bir şey yok. Benim listemde ${b} iş var.`;
-  yakin(); youtube(); instagram(); planlar(); ytSira(); projeler(); promptlar();
+  yakin(); youtube(); instagram(); planlar(); ytSira(); projeler(); promptlar(); uyarilar();
   const hedef = aktif?.startsWith('s-p-') ? aktif.slice(2) : (ilkSekme.startsWith('p-') && !V._ilk ? ilkSekme : null); V._ilk = 1;
   if (hedef) sekme(hedef);
 }
@@ -311,6 +320,7 @@ document.addEventListener('click', async e => {
       if (!window.showDirectoryPicker) return bildir('Bu tarayıcı desteklemiyor (Chrome/Edge kullan)');
       KLASOR = await showDirectoryPicker({ id: 'nurgecesi', mode: 'readwrite' }); await idb(1, KLASOR); klasorDurum(); return bildir('Klasör bağlandı ✓');
     }
+    if (b.dataset.uyari) { await navigator.clipboard.writeText(V._uyariMetin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     if (b.dataset.prompt) { await navigator.clipboard.writeText(V.promptlar.find(p => p.id === b.dataset.prompt).metin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     if (b.id === 'hatirlat') { await navigator.clipboard.writeText(b.dataset.metin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     b.disabled = true;
