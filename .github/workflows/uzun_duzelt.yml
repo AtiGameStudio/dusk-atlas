@@ -28,8 +28,12 @@ jobs:
           while read V P O; do
             [ -z "$V" ] && continue
             echo "== $V ($P)"
-            TALIMAT_KES=1 WHISPER_HIZALA=1 python3 iso/tilavet.py plan --plan iso/dua/$P.json --cikti iso/tilavet/$O.json
-            python3 iso/duzelt.py $V $O | tee -a cikti/$A.txt
+            if TALIMAT_KES=1 WHISPER_HIZALA=1 python3 iso/tilavet.py plan --plan iso/dua/$P.json --cikti iso/tilavet/$O.json > log_$V.txt 2>&1; then
+              python3 iso/duzelt.py $V $O >> cikti/$A.txt 2>&1 || echo "HATA duzelt $V" >> cikti/$A.txt
+            else
+              echo "HATA plan $V" >> cikti/$A.txt; tail -30 log_$V.txt >> cikti/${A}_hata.txt
+            fi
+            grep -h "talimat kesildi" log_$V.txt | sed "s/^/$V /" >> cikti/${A}_kesim.txt || true
           done < "$F"
           git status --porcelain | awk '{print $2}' | grep -E '^iso/' > liste.txt || true
           git ls-files --others --exclude-standard iso >> liste.txt

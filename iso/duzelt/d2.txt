@@ -1,0 +1,10 @@
+y02_az_bilinen_1 s001_az_bilinen_1 s001
+y03_yatmadan_once_hat d001_yatmadan_once d001_yatmadan_once
+y08_mesnevi_papagan h001_mesnevi h001
+y11_cocuklar_icin_dua d003_cocuklar_icin d003_cocuklar_icin
+y04_yuz_yil_uyuyan k001_yuz_yil k001
+y09_peygamber_dualari d004_peygamber_dualari d004_peygamber_dualari
+y07_esma e001_esma e001
+y12_az_bilinen_2 s002_az_bilinen_2 s002
+y05_anne_baba_dua d002_anne_baba d002_anne_baba
+y10_yasin_meali m001_yasin_meal m001
