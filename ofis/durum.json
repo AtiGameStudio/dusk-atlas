@@ -1045,38 +1045,6 @@
     "kanal": "ig"
    },
    {
-    "grup": "Para (sonra)",
-    "baslik": "YouTube para kazanma",
-    "detay": "1000 abone + 4000 saat (uzun videolar)",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Para (sonra)",
-    "baslik": "Kendi ürünlerimiz: tesbih, seccade, dua kartı baskı, ayet tablosu",
-    "detay": "Dolap / Shopier / Etsy benzeri; videolarda ve IG'de tanıtım",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Para (sonra)",
-    "baslik": "Dijital ürün: yazdırılabilir dua kartları, çocuk dua defteri PDF",
-    "detay": "Sıfır stok",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Para (sonra)",
-    "baslik": "IG ortaklıkları",
-    "detay": "Takipçi büyüyünce",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
     "grup": "Yayın sırasındaki videolar",
     "baslik": "12 uzun video + 12 Short (24 Ara – 16 Oca)",
     "detay": "Her biri farklı stil: minyatür, hat, suluboya, kâğıt kesik, tezhip, ebru…",
@@ -1090,6 +1058,55 @@
     "detay": "Yıldız yolu sahnesi, kandilden 1 gün önce",
     "durum": "hazir",
     "zaman": "3 Oca",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Para (gelir yolları)",
+    "baslik": "Para 1: YouTube ortaklığı (YPP)",
+    "detay": "Hedef 1000 abone + 12 ayda 4000 saat. Saat = uzun uyku/dua videoları (gece açık kalıyor). Ara eşik: 500 abone + 3000 saat → Süper Teşekkür/kanal üyeliği. Tilavet videoları azınlıkta (Content ID + 'tekrar kullanılan içerik' riski).",
+    "durum": "sirada",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Para (gelir yolları)",
+    "baslik": "Para 2: Dijital ürünler (Shopier, IG bio linki)",
+    "detay": "Yazdırılabilir dua kartı setleri (kart motorundan), çocuk uyku duaları kitapçığı (PDF, çizimli), Ramazan/kandil takip planlayıcısı, kandil mesajı görsel paketi. Eşik yok, ilk satış haftalar içinde mümkün. Kullanıcı: Shopier hesabı (kimlik/IBAN).",
+    "durum": "fikir",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Para (gelir yolları)",
+    "baslik": "Para 3: Satış ortaklığı linkleri",
+    "detay": "Tesbih, seccade, çocuk dini kitapları: Trendyol/Hepsiburada/Amazon TR ortaklık linkleri açıklama + IG'de. Küçük ama hemen başlar.",
+    "durum": "fikir",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Para (gelir yolları)",
+    "baslik": "Para 4: İngilizce kardeş kanal deneyi",
+    "detay": "Aynı hat, İngilizce anlatım: 'Islamic bedtime stories / duas before sleep'. İngilizce izleyicide reklam geliri TR'nin 3–5 katı. 3 video deneme, tutarsa seri.",
+    "durum": "fikir",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Para (gelir yolları)",
+    "baslik": "Para 5: Fiziksel ürün (Dolap/Trendyol)",
+    "detay": "Basılı dua kartı seti, kehribar tesbih + kart paketi, çocuk odası dua posterleri. Takipçi oluşunca (IG 2–5 bin).",
+    "durum": "fikir",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Para (gelir yolları)",
+    "baslik": "Para 6: Mobil uygulama",
+    "detay": "'Nur Gecesi' uyku öncesi dualar + hikâyeler + tesbih sayacı; AdMob + reklamsız sürüm. GoJump hattı hazır. Kanal büyüyünce.",
+    "durum": "fikir",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Para (gelir yolları)",
+    "baslik": "Para 7: Sponsorluk",
+    "detay": "10 bin aboneden sonra yayınevleri / İslami ürün markaları.",
+    "durum": "fikir",
     "kanal": "yt"
    }
   ]
