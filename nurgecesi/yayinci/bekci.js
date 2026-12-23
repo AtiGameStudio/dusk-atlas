@@ -6,7 +6,7 @@ const gh = p => fetch('https://api.github.com/repos/' + REPO + p, { headers: { '
 
 export async function bekci(env) {
   const l = [], simdi = Date.now(), gun3 = simdi - 3 * 864e5;
-  const runs = await gh('/actions/runs?per_page=60');
+  const runs = await gh('/actions/runs?per_page=25&exclude_pull_requests=true');
   if (runs?.workflow_runs) {
     const son = {};  // aynı iş adı + commit mesajı ilk satırı için en yeni sonuç geçerli (sonradan düzelen hata uyarı değil)
     for (const r of runs.workflow_runs) {

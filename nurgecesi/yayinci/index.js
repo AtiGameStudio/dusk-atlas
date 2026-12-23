@@ -127,6 +127,7 @@ async function istatistik(env) {
 }
 
 async function calis(env, zorla) {
+  const yt = await ytCalis(env, log).catch(e => 'hata: ' + e);  // önce YouTube (CPU süresi istatistikte dolmasın)
   const s = await sira(env);
   let degisti = false;
   for (const g of s) {
@@ -138,8 +139,7 @@ async function calis(env, zorla) {
   const d = new Date();
   let ist = null;
   if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
-  const yt = await ytCalis(env, log).catch(e => 'hata: ' + e);
-  const uy = (zorla || d.getUTCMinutes() < 10) ? await bekci(env).catch(e => 'hata: ' + e) : null;
+  const uy = d.getUTCMinutes() < 10 ? await bekci(env).catch(e => 'hata: ' + e) : null;
   return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok'), yt, uy };
 }
 
