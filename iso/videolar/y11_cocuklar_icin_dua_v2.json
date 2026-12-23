@@ -1,0 +1,1368 @@
+{
+ "sahne": "gecelambasi",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": false,
+ "ortam": "gece",
+ "sure": 1279.4,
+ "tilavet": {
+  "okuyucu": "Abdullah_Basfar_192kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 1279.4,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/44894ca65f31.ogg",
+    8
+   ],
+   [
+    25,
+    74,
+    27.34
+   ],
+   [
+    "tts",
+    "iso/dua/ses/1879a5dbe036.ogg",
+    45.744
+   ],
+   [
+    3,
+    38,
+    62.044
+   ],
+   [
+    "tts",
+    "iso/dua/ses/65589e53e58a.ogg",
+    82.486
+   ],
+   [
+    "tts",
+    "iso/dua/ses/3d2d604f0011.ogg",
+    106.396
+   ],
+   [
+    "tts",
+    "iso/dua/ses/f464198784aa.ogg",
+    134.906
+   ],
+   [
+    "tts",
+    "iso/dua/ses/2f12889ca09c.ogg",
+    172.316
+   ],
+   [
+    "tts",
+    "iso/dua/ses/80e9bfa039f9.ogg",
+    204.406
+   ],
+   [
+    1,
+    1,
+    212.376
+   ],
+   [
+    1,
+    2,
+    218.54
+   ],
+   [
+    1,
+    3,
+    224.887
+   ],
+   [
+    1,
+    4,
+    229.562
+   ],
+   [
+    1,
+    5,
+    234.524
+   ],
+   [
+    1,
+    6,
+    241.133
+   ],
+   [
+    1,
+    7,
+    247.244
+   ],
+   [
+    2,
+    255,
+    263.193
+   ],
+   [
+    1,
+    1,
+    327.755
+   ],
+   [
+    112,
+    1,
+    333.919
+   ],
+   [
+    112,
+    2,
+    338.203
+   ],
+   [
+    112,
+    3,
+    342.303
+   ],
+   [
+    112,
+    4,
+    346.795
+   ],
+   [
+    1,
+    1,
+    354.542
+   ],
+   [
+    112,
+    1,
+    360.706
+   ],
+   [
+    112,
+    2,
+    364.989
+   ],
+   [
+    112,
+    3,
+    369.089
+   ],
+   [
+    112,
+    4,
+    373.582
+   ],
+   [
+    1,
+    1,
+    381.328
+   ],
+   [
+    112,
+    1,
+    387.492
+   ],
+   [
+    112,
+    2,
+    391.775
+   ],
+   [
+    112,
+    3,
+    395.875
+   ],
+   [
+    112,
+    4,
+    400.368
+   ],
+   [
+    1,
+    1,
+    408.114
+   ],
+   [
+    113,
+    1,
+    414.278
+   ],
+   [
+    113,
+    2,
+    419.554
+   ],
+   [
+    113,
+    3,
+    424.412
+   ],
+   [
+    113,
+    4,
+    430.785
+   ],
+   [
+    113,
+    5,
+    438.516
+   ],
+   [
+    1,
+    1,
+    447.281
+   ],
+   [
+    113,
+    1,
+    453.445
+   ],
+   [
+    113,
+    2,
+    458.721
+   ],
+   [
+    113,
+    3,
+    463.579
+   ],
+   [
+    113,
+    4,
+    469.952
+   ],
+   [
+    113,
+    5,
+    477.684
+   ],
+   [
+    1,
+    1,
+    486.449
+   ],
+   [
+    113,
+    1,
+    492.613
+   ],
+   [
+    113,
+    2,
+    497.889
+   ],
+   [
+    113,
+    3,
+    502.747
+   ],
+   [
+    113,
+    4,
+    509.12
+   ],
+   [
+    113,
+    5,
+    516.851
+   ],
+   [
+    1,
+    1,
+    525.616
+   ],
+   [
+    114,
+    1,
+    531.78
+   ],
+   [
+    114,
+    2,
+    538.31
+   ],
+   [
+    114,
+    3,
+    543.769
+   ],
+   [
+    114,
+    4,
+    549.201
+   ],
+   [
+    114,
+    5,
+    557.377
+   ],
+   [
+    114,
+    6,
+    565.526
+   ],
+   [
+    1,
+    1,
+    574.552
+   ],
+   [
+    114,
+    1,
+    580.717
+   ],
+   [
+    114,
+    2,
+    587.246
+   ],
+   [
+    114,
+    3,
+    592.705
+   ],
+   [
+    114,
+    4,
+    598.138
+   ],
+   [
+    114,
+    5,
+    606.313
+   ],
+   [
+    114,
+    6,
+    614.463
+   ],
+   [
+    1,
+    1,
+    623.489
+   ],
+   [
+    114,
+    1,
+    629.653
+   ],
+   [
+    114,
+    2,
+    636.183
+   ],
+   [
+    114,
+    3,
+    641.642
+   ],
+   [
+    114,
+    4,
+    647.074
+   ],
+   [
+    114,
+    5,
+    655.25
+   ],
+   [
+    114,
+    6,
+    663.399
+   ],
+   [
+    19,
+    1,
+    682.425
+   ],
+   [
+    19,
+    2,
+    693.892
+   ],
+   [
+    19,
+    3,
+    701.206
+   ],
+   [
+    19,
+    4,
+    709.251
+   ],
+   [
+    19,
+    5,
+    726.674
+   ],
+   [
+    19,
+    6,
+    747.936
+   ],
+   [
+    19,
+    7,
+    757.705
+   ],
+   [
+    19,
+    8,
+    773.979
+   ],
+   [
+    19,
+    9,
+    790.305
+   ],
+   [
+    19,
+    10,
+    804.462
+   ],
+   [
+    19,
+    11,
+    823.139
+   ],
+   [
+    19,
+    12,
+    838.707
+   ],
+   [
+    19,
+    13,
+    852.238
+   ],
+   [
+    19,
+    14,
+    863.025
+   ],
+   [
+    19,
+    15,
+    873.683
+   ],
+   [
+    19,
+    16,
+    884.105
+   ],
+   [
+    19,
+    17,
+    896.695
+   ],
+   [
+    19,
+    18,
+    913.726
+   ],
+   [
+    19,
+    19,
+    928.275
+   ],
+   [
+    19,
+    20,
+    940.056
+   ],
+   [
+    19,
+    21,
+    952.672
+   ],
+   [
+    19,
+    22,
+    975.972
+   ],
+   [
+    19,
+    23,
+    985.193
+   ],
+   [
+    19,
+    24,
+    1007.266
+   ],
+   [
+    19,
+    25,
+    1020.901
+   ],
+   [
+    19,
+    26,
+    1033.334
+   ],
+   [
+    19,
+    27,
+    1060.553
+   ],
+   [
+    19,
+    28,
+    1075.442
+   ],
+   [
+    19,
+    29,
+    1089.181
+   ],
+   [
+    19,
+    30,
+    1103.208
+   ],
+   [
+    19,
+    31,
+    1117.366
+   ],
+   [
+    19,
+    32,
+    1132.255
+   ],
+   [
+    19,
+    33,
+    1143.853
+   ],
+   [
+    19,
+    34,
+    1155.084
+   ],
+   [
+    19,
+    35,
+    1167.283
+   ],
+   [
+    19,
+    36,
+    1191.08
+   ],
+   [
+    19,
+    37,
+    1206.987
+   ],
+   [
+    19,
+    38,
+    1222.817
+   ],
+   [
+    19,
+    39,
+    1238.881
+   ],
+   [
+    19,
+    40,
+    1253.692
+   ]
+  ],
+  "altyazi": [
+   [
+    8.0,
+    10.39,
+    "Çocuklar için dua",
+    "Bu gece çocuklarımız için dua ediyoruz."
+   ],
+   [
+    10.39,
+    15.07,
+    "Çocuklar için dua",
+    "Uyuyan yavrularımızın başında, onları Rabbimize emanet ederek."
+   ],
+   [
+    15.07,
+    20.14,
+    "Çocuklar için dua",
+    "İsterseniz bu videoyu çocuğunuzun odasında, sesi kısık açabilirsiniz."
+   ],
+   [
+    27.34,
+    43.14,
+    "Furkân Suresi · 74",
+    "Ve onlar ki: \"Ey Rabbimiz! Bize gözümüzü aydınlatacak eşler ve zürriyetler bağışla ve bizi takva sahiplerine önder kıl\" derler"
+   ],
+   [
+    45.74,
+    52.27,
+    "Gözümüzün nuru",
+    "Rabbimiz, bize gözümüzü aydınlatacak eşler ve çocuklar bağışla."
+   ],
+   [
+    52.27,
+    54.84,
+    "Gözümüzün nuru",
+    "Bizi takva sahiplerine önder eyle."
+   ],
+   [
+    62.04,
+    79.89,
+    "Hz. Zekeriyyâ'nın duası",
+    "Orada Zekeriyya, Rabbine dua etti: \"Rabbim! Bana katından hayırlı bir nesil ver. Şüphesiz sen, duayı hakkıyle işitensin\" dedi"
+   ],
+   [
+    82.49,
+    91.6,
+    "Hz. Zekeriyyâ'nın duası",
+    "Hz. Zekeriyyâ yaşlandığında Rabbine el açtı: Rabbim, bana katından tertemiz bir nesil bağışla."
+   ],
+   [
+    91.6,
+    93.62,
+    "Hz. Zekeriyyâ'nın duası",
+    "Şüphesiz sen duayı işitensin."
+   ],
+   [
+    93.62,
+    97.2,
+    "Hz. Zekeriyyâ'nın duası",
+    "Ve Rabbi ona Yahyâ'yı müjdeledi."
+   ],
+   [
+    106.4,
+    119.83,
+    "Koruma duası",
+    "Peygamber Efendimiz torunları Hasan ile Hüseyin'i şu sözlerle Allah'a sığındırırdı: Sizi her türlü şeytandan, zararlı şeyden ve kem gözden, Allah'ın eksiksiz kelimelerine sığındırırım."
+   ],
+   [
+    119.83,
+    127.71,
+    "Koruma duası",
+    "Ve şöyle derdi: Atanız İbrahim de oğulları İsmâil ile İshâk'ı bu sözlerle Allah'a sığındırırdı."
+   ],
+   [
+    134.91,
+    139.22,
+    "Yavrularımız için",
+    "Allah'ım, yavrularımızı sana emanet ediyoruz."
+   ],
+   [
+    139.22,
+    146.64,
+    "Yavrularımız için",
+    "Onları her türlü kötülükten, hastalıktan, kazadan, kem gözden ve kötü arkadaştan koru."
+   ],
+   [
+    146.64,
+    152.54,
+    "Yavrularımız için",
+    "Kalplerine imanı, dillerine güzel sözü, ellerine hayrı yerleştir."
+   ],
+   [
+    152.54,
+    157.68,
+    "Yavrularımız için",
+    "Onları sağlıklı, ahlaklı, merhametli insanlar olarak büyüt."
+   ],
+   [
+    157.68,
+    163.12,
+    "Yavrularımız için",
+    "Bizi de onlara güzel örnek olan, sabırlı ve şefkatli anne babalardan eyle."
+   ],
+   [
+    172.32,
+    178.19,
+    "Güzel bir gece",
+    "Allah'ım, rahatça uyusunlar, güzel rüyalar görsünler."
+   ],
+   [
+    178.19,
+    180.99,
+    "Güzel bir gece",
+    "Sabah neşeyle uyansınlar."
+   ],
+   [
+    180.99,
+    186.41,
+    "Güzel bir gece",
+    "Okulda, yolda, oyunda her an senin korumanda olsunlar."
+   ],
+   [
+    186.41,
+    194.71,
+    "Güzel bir gece",
+    "Çocuğu olmayanlara hayırlı evlatlar, hasta çocuklara şifa, yetimlere sıcak bir yuva nasip et."
+   ],
+   [
+    194.71,
+    195.21,
+    "Güzel bir gece",
+    "Âmin."
+   ],
+   [
+    204.41,
+    211.18,
+    "Koruyucu sureler",
+    "Şimdi çocuklarımız için Peygamber Efendimizin her gece okuduğu sureleri dinleyelim."
+   ],
+   [
+    212.38,
+    217.94,
+    "Fâtiha Suresi · 1",
+    "Rahmân ve Rahîm olan Allah'ın ismiyle"
+   ],
+   [
+    218.54,
+    224.29,
+    "Fâtiha Suresi · 2",
+    "Hamd o âlemlerin Rabbi"
+   ],
+   [
+    224.89,
+    228.96,
+    "Fâtiha Suresi · 3",
+    "O Rahmân ve Rahim"
+   ],
+   [
+    229.56,
+    233.92,
+    "Fâtiha Suresi · 4",
+    "O, din gününün maliki Allah'ın"
+   ],
+   [
+    234.52,
+    240.53,
+    "Fâtiha Suresi · 5",
+    "Ancak sana ederiz kulluğu, ibadeti ve ancak senden dileriz yardımı, inayeti. (Ya Rab)"
+   ],
+   [
+    241.13,
+    246.64,
+    "Fâtiha Suresi · 6",
+    "Hidayet eyle bizi doğru yola"
+   ],
+   [
+    247.24,
+    260.59,
+    "Fâtiha Suresi · 7",
+    "O kendilerine nimet verdiğin mutlu kimselerin yoluna; o gazaba uğramışların ve o sapmışların yoluna değil"
+   ],
+   [
+    263.19,
+    325.16,
+    "Ayetel Kürsi",
+    "Allah'tan başka hiçbir ilâh yoktur. O daima diridir (hayydır), bütün varlığın idaresini yürüten (kayyum)dir. O'nu ne gaflet basar, ne de uyku. Göklerde ve yerde ne varsa hepsi O'nundur. İzni olmadan huzurunda şefaat edecek olan kimdir? O, kullarının önlerinde ve arkalarında ne varsa hepsini bilir. Onlar ise, O'nun dilediği kadarından başka ilminden hiç bir şey kavrayamazlar. O'nun kürsisi, bütün gökleri ve yeri kucaklamıştır. Onların her ikisini de görüp gözetmek O'na bir ağırlık vermez. O çok yücedir, çok büyüktür"
+   ],
+   [
+    327.76,
+    333.32,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    333.92,
+    337.6,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    338.2,
+    341.7,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    342.3,
+    346.2,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    346.8,
+    351.94,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    354.54,
+    360.11,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    360.71,
+    364.39,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    364.99,
+    368.49,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    369.09,
+    372.98,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    373.58,
+    378.73,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    381.33,
+    386.89,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    387.49,
+    391.18,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    391.78,
+    395.28,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    395.88,
+    399.77,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    400.37,
+    405.51,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    408.11,
+    413.68,
+    "Felak Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    414.28,
+    418.95,
+    "Felak Suresi · 1",
+    "De ki: \"Ben, ağaran sabahın Rabbine sığınırım"
+   ],
+   [
+    419.55,
+    423.81,
+    "Felak Suresi · 2",
+    "Yarattığı şeylerin şerrinden"
+   ],
+   [
+    424.41,
+    430.18,
+    "Felak Suresi · 3",
+    "Karanlığı çöktüğü zaman gecenin şerrinden"
+   ],
+   [
+    430.78,
+    437.92,
+    "Felak Suresi · 4",
+    "Ve düğümlere üfleyen büyücülerin şerrinden"
+   ],
+   [
+    438.52,
+    444.68,
+    "Felak Suresi · 5",
+    "Ve hased ettiği zaman hasetçinin şerrinden"
+   ],
+   [
+    447.28,
+    452.85,
+    "Felak Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    453.45,
+    458.12,
+    "Felak Suresi · 1",
+    "De ki: \"Ben, ağaran sabahın Rabbine sığınırım"
+   ],
+   [
+    458.72,
+    462.98,
+    "Felak Suresi · 2",
+    "Yarattığı şeylerin şerrinden"
+   ],
+   [
+    463.58,
+    469.35,
+    "Felak Suresi · 3",
+    "Karanlığı çöktüğü zaman gecenin şerrinden"
+   ],
+   [
+    469.95,
+    477.08,
+    "Felak Suresi · 4",
+    "Ve düğümlere üfleyen büyücülerin şerrinden"
+   ],
+   [
+    477.68,
+    483.85,
+    "Felak Suresi · 5",
+    "Ve hased ettiği zaman hasetçinin şerrinden"
+   ],
+   [
+    486.45,
+    492.01,
+    "Felak Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    492.61,
+    497.29,
+    "Felak Suresi · 1",
+    "De ki: \"Ben, ağaran sabahın Rabbine sığınırım"
+   ],
+   [
+    497.89,
+    502.15,
+    "Felak Suresi · 2",
+    "Yarattığı şeylerin şerrinden"
+   ],
+   [
+    502.75,
+    508.52,
+    "Felak Suresi · 3",
+    "Karanlığı çöktüğü zaman gecenin şerrinden"
+   ],
+   [
+    509.12,
+    516.25,
+    "Felak Suresi · 4",
+    "Ve düğümlere üfleyen büyücülerin şerrinden"
+   ],
+   [
+    516.85,
+    523.02,
+    "Felak Suresi · 5",
+    "Ve hased ettiği zaman hasetçinin şerrinden"
+   ],
+   [
+    525.62,
+    531.18,
+    "Nâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    531.78,
+    537.71,
+    "Nâs Suresi · 1",
+    "De ki: Sığınırım ben insanların Rabbine"
+   ],
+   [
+    538.31,
+    543.17,
+    "Nâs Suresi · 2",
+    "İnsanların hükümdârına"
+   ],
+   [
+    543.77,
+    548.6,
+    "Nâs Suresi · 3",
+    "İnsanların ilâhına"
+   ],
+   [
+    549.2,
+    556.78,
+    "Nâs Suresi · 4",
+    "O sinsi vesvesecinin şerrinden"
+   ],
+   [
+    557.38,
+    564.93,
+    "Nâs Suresi · 5",
+    "O ki, insanların göğüslerine vesveseler fısıldar"
+   ],
+   [
+    565.53,
+    571.95,
+    "Nâs Suresi · 6",
+    "Gerek cinlerden, gerek insanlardan"
+   ],
+   [
+    574.55,
+    580.12,
+    "Nâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    580.72,
+    586.65,
+    "Nâs Suresi · 1",
+    "De ki: Sığınırım ben insanların Rabbine"
+   ],
+   [
+    587.25,
+    592.11,
+    "Nâs Suresi · 2",
+    "İnsanların hükümdârına"
+   ],
+   [
+    592.71,
+    597.54,
+    "Nâs Suresi · 3",
+    "İnsanların ilâhına"
+   ],
+   [
+    598.14,
+    605.71,
+    "Nâs Suresi · 4",
+    "O sinsi vesvesecinin şerrinden"
+   ],
+   [
+    606.31,
+    613.86,
+    "Nâs Suresi · 5",
+    "O ki, insanların göğüslerine vesveseler fısıldar"
+   ],
+   [
+    614.46,
+    620.89,
+    "Nâs Suresi · 6",
+    "Gerek cinlerden, gerek insanlardan"
+   ],
+   [
+    623.49,
+    629.05,
+    "Nâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    629.65,
+    635.58,
+    "Nâs Suresi · 1",
+    "De ki: Sığınırım ben insanların Rabbine"
+   ],
+   [
+    636.18,
+    641.04,
+    "Nâs Suresi · 2",
+    "İnsanların hükümdârına"
+   ],
+   [
+    641.64,
+    646.47,
+    "Nâs Suresi · 3",
+    "İnsanların ilâhına"
+   ],
+   [
+    647.07,
+    654.65,
+    "Nâs Suresi · 4",
+    "O sinsi vesvesecinin şerrinden"
+   ],
+   [
+    655.25,
+    662.8,
+    "Nâs Suresi · 5",
+    "O ki, insanların göğüslerine vesveseler fısıldar"
+   ],
+   [
+    663.4,
+    669.83,
+    "Nâs Suresi · 6",
+    "Gerek cinlerden, gerek insanlardan"
+   ],
+   [
+    682.43,
+    693.29,
+    "Meryem Suresi",
+    "Kâf, Hâ, Yâ, Ayn, Sâd"
+   ],
+   [
+    693.89,
+    700.61,
+    "Meryem Suresi",
+    "Bu, Rabbinin, kulu Zekeriyya'ya olan rahmetini anmadır"
+   ],
+   [
+    701.21,
+    708.65,
+    "Meryem Suresi",
+    "Bir zamanlar o, Rabbine gizlice (içinden) yalvarmıştı"
+   ],
+   [
+    709.25,
+    726.07,
+    "Meryem Suresi",
+    "Şöyle demişti: \"Ey Rabbim! Şüphesiz (artık öyle bir durumdayım ki) benim kemiğim zayıflayıp gevşedi ve başım(ın saçı) bembeyaz alev gibi tutuştu. Sana dua etmekle de ey Rabbim, hiçbir zaman bedbaht olmadım"
+   ],
+   [
+    726.67,
+    747.34,
+    "Meryem Suresi",
+    "Gerçekten ben, arkamdan yerime geçecek varislerden endişedeyim. Karım da kısır bulunuyor. Onun için katından bana bir çocuk ihsan et"
+   ],
+   [
+    747.94,
+    757.11,
+    "Meryem Suresi",
+    "Ki bana da mirasçı olsun, Yakub ailesine de mirascı olsun. Rabbim, onu sen rızana kavuştur"
+   ],
+   [
+    757.71,
+    773.38,
+    "Meryem Suresi",
+    "(Allah şöyle buyurdu): \"Ey Zekeriyya! Şüphesiz biz sana Yahya isminde bir oğlanı müjdeliyoruz. Bundan önce ona hiçbir adaş yapmadık"
+   ],
+   [
+    773.98,
+    789.7,
+    "Meryem Suresi",
+    "Zekeriyya: \"Rabbim! Karım kısır, ben de son derece kocamışken nasıl oğlum olabilir?\" dedi"
+   ],
+   [
+    790.3,
+    803.86,
+    "Meryem Suresi",
+    "(Allah yahut Cebrail ona şöyle) dedi: \"Dediğin gibidir, (fakat) Rabbin buyurdu ki, bu işi yapmak bana kolaydır. Nitekim bundan önce seni yarattım. Halbuki sen hiçbir şey değildin"
+   ],
+   [
+    804.46,
+    822.54,
+    "Meryem Suresi",
+    "Zekeriyya şöyle dedi: \"Rabbim! Bana alâmet ver.\" Allah: \"Senin alâmetin, sapasağlam olduğun halde, üç gün, üç gece insanlarla konuşamaz hale gelmendir.\" buyurdu"
+   ],
+   [
+    823.14,
+    838.11,
+    "Meryem Suresi",
+    "Nihayet (birgün konuşamayınca) mihrabdan kavmine karşı çıktı da onlara \"Sabah ve akşam (Rabbinizi) tesbih edin\" diye işaret etti"
+   ],
+   [
+    838.71,
+    851.64,
+    "Meryem Suresi",
+    "Ey Yahya! Kitaba kuvvetle sarıl\" (dedik) ve daha çocukken ona hikmet verdik"
+   ],
+   [
+    852.24,
+    862.43,
+    "Meryem Suresi",
+    "Hem de katımızdan bir merhamet ve (günahlardan) paklık verdik, o çok takva sahibi idi"
+   ],
+   [
+    863.03,
+    873.08,
+    "Meryem Suresi",
+    "Anne ve babasına karşı iyi davranan bir kimse idi, zorba ve isyankâr değildi"
+   ],
+   [
+    873.68,
+    883.5,
+    "Meryem Suresi",
+    "Doğduğu gün, öleceği gün ve dirileceği gün ona selam olsun"
+   ],
+   [
+    884.1,
+    896.09,
+    "Meryem Suresi",
+    "(Ey Muhammed!) Kur'ân'daki Meryem kıssasını da an (insanlara anlat). Hani o, ailesinden ayrılarak (evinin veya mescidin) doğu tarafında bir yere çekilmişti"
+   ],
+   [
+    896.69,
+    913.13,
+    "Meryem Suresi",
+    "Sonra ailesiyle kendisi arasına bir perde koymuştu. Biz ona meleğimiz (Cebrail)i gönderdik de ona tam bir insan şeklinde göründü"
+   ],
+   [
+    913.73,
+    927.68,
+    "Meryem Suresi",
+    "Meryem: \"Ben senden Rahmân (olan Allah) a sığınırım. Eğer Allah'dan korkuyorsan (dokunma bana)\" dedi"
+   ],
+   [
+    928.28,
+    939.46,
+    "Meryem Suresi",
+    "Melek: \"Ben, sana temiz bir oğlan bağışlamak için, Rabbinin gönderdiği bir elçiyim\" dedi"
+   ],
+   [
+    940.06,
+    952.07,
+    "Meryem Suresi",
+    "Meryem: \"Benim nasıl çocuğum olabilir? Bana hiçbir insan dokunmamıştır. Ben iffetsiz de değilim\" dedi"
+   ],
+   [
+    952.67,
+    975.37,
+    "Meryem Suresi",
+    "Melek: \"Bu, dediğin gibidir. Ancak Rabbin buyurdu ki: Bu (babasız çocuk vermek), bana pek kolaydır. Hem biz onu nezdimizden insanlara bir mucize ve rahmet kılacağız. Hem, bu önceden (ezelde) kararlaştırılmış bir iştir.\" dedi"
+   ],
+   [
+    975.97,
+    984.59,
+    "Meryem Suresi",
+    "Nihayet (Allah'ın emri gerçekleşti) Meryem İsa'ya gebe kaldı ve o haliyle uzak bir yere çekildi"
+   ],
+   [
+    985.19,
+    1006.67,
+    "Meryem Suresi",
+    "Sonra doğum sancısı onu bir hurma dalına tutunup dayanmaya zorladı. \"Keşke bundan önce ölseydim de unutulup gitseydim\" dedi"
+   ],
+   [
+    1007.27,
+    1020.3,
+    "Meryem Suresi",
+    "Melek, Meryem'e, aşağı tarafından şöyle seslendi. \"Sakın üzülme, Rabbin alt tarafında bir ırmak akıttı"
+   ],
+   [
+    1020.9,
+    1032.73,
+    "Meryem Suresi",
+    "Hurma dalını kendine doğru silkele, üzerine devşirilmiş taze hurmalar dökülsün"
+   ],
+   [
+    1033.33,
+    1059.95,
+    "Meryem Suresi",
+    "Ye, iç, gözün aydın olsun. Eğer insanlardan birini görürsen, ben Rahmân (olan Allah)a bir oruç (susmak) adadım. Onun için bugün hiçbir kimseyle konuşmayacağım\" de"
+   ],
+   [
+    1060.55,
+    1074.84,
+    "Meryem Suresi",
+    "Sonra Meryem onu (İsa'yı) yüklenerek kavmine getirdi. Onlar (hayretler içinde şöyle) dediler: \"Ey Meryem! doğrusu sen görülmemiş bir şey yaptın"
+   ],
+   [
+    1075.44,
+    1088.58,
+    "Meryem Suresi",
+    "Ey Harun'un kızkardeşi! Senin baban kötü bir adam değildi, annen de iffetsiz bir kadın değildi"
+   ],
+   [
+    1089.18,
+    1102.61,
+    "Meryem Suresi",
+    "Bunun üzerine Meryem çocuğu gösterdi. Onlar; \"Biz beşikteki bir çocukla nasıl konuşuruz?\" dediler"
+   ],
+   [
+    1103.21,
+    1116.77,
+    "Meryem Suresi",
+    "(Allah'ın bir mucizesi olarak İsa şöyle) dedi: \"Şüphesiz ben Allah'ın kuluyum. O bana kitab verdi ve beni bir peygamber yaptı"
+   ],
+   [
+    1117.37,
+    1131.66,
+    "Meryem Suresi",
+    "Beni, nerede olursam olayım mübarek kıldı. Hayatta bulunduğum müddetçe namaz kılmamı ve zekat vermemi emretti"
+   ],
+   [
+    1132.26,
+    1143.25,
+    "Meryem Suresi",
+    "Beni anneme hürmetkar kıldı. Beni zorba ve isyankar yapmadı"
+   ],
+   [
+    1143.85,
+    1154.48,
+    "Meryem Suresi",
+    "Doğduğum gün, öleceğim gün ve dirileceğim gün selam ve emniyet benim üzerimedir"
+   ],
+   [
+    1155.08,
+    1166.68,
+    "Meryem Suresi",
+    "İşte hakkında (yahudilerle hıristiyanların) ihtilaf edip durdukları Meryemoğlu İsa'ya dair Allah'ın sözü budur"
+   ],
+   [
+    1167.28,
+    1190.48,
+    "Meryem Suresi",
+    "Çocuk edinmek asla Allah'ın şanına yakışmaz. O bundan münezzehtir. O, bir şeyin olmasını dilerse, ona sadece \"ol\" der, o da oluverir"
+   ],
+   [
+    1191.08,
+    1206.39,
+    "Meryem Suresi",
+    "Şüphesiz benim de Rabbim, sizin de Rabbiniz Allah'tır. O halde ona ibadet edin, işte dosdoğru yol budur"
+   ],
+   [
+    1206.99,
+    1222.22,
+    "Meryem Suresi",
+    "Ne var ki, fırkalar (yahudi ve hıristiyanlar) kendi aralarında ihtilafa düştüler. O büyük (dehşetli) günü görecek kâfirlerin vay haline"
+   ],
+   [
+    1222.82,
+    1238.28,
+    "Meryem Suresi",
+    "Bize gelecekleri gün, neler işitecekler, neler görecekler! Fakat o zalimler bugün apaçık bir sapıklık içindedirler"
+   ],
+   [
+    1238.88,
+    1253.09,
+    "Meryem Suresi",
+    "(Ey Muhammed!) İnsanların pişmanlık duyacağı ve işin bitmiş olacağı (kıyamet) günü ile onları uyar. Onlar hâlâ gaflet içindedirler, onlar iman etmezler"
+   ],
+   [
+    1253.69,
+    1264.79,
+    "Meryem Suresi",
+    "Şüphesiz biz bütün yeryüzüne ve üzerindekilere varis olacağız. Ve onlar da mutlaka bize döndürüleceklerdir"
+   ]
+  ]
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 140,
+  "yazi": [
+   {
+    "m": "Çocuğunuz Uyurken",
+    "b": 40,
+    "y": 120,
+    "k": 1,
+    "renk": "#f2e6cc",
+    "x": 560
+   },
+   {
+    "m": "ODASINDA AÇIN",
+    "b": 72,
+    "y": 205,
+    "x": 560
+   },
+   {
+    "m": "Koruma Duaları · Ayetel Kürsi · 3 Kul",
+    "b": 28,
+    "y": 255,
+    "k": 1,
+    "renk": "#f2e6cc",
+    "x": 560
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Çocuğunuz Uyurken Odasında Açın | Çocuklar İçin Koruma Duaları, Ayetel Kürsi, 3 Kul",
+  "description": "Peygamber Efendimiz torunları Hasan ile Hüseyin'i her türlü kötülükten ve kem gözden Allah'a sığındırırdı. Bu videoda o duayı, Kur'an'da geçen evlat dualarını ve çocuklar için okunan koruyucu sureleri, uyuyan bir çocuğun odasında, yumuşak bir sesle dinliyoruz.\n\nİsterseniz çocuğunuzun odasında, sesi kısık açabilirsiniz. Videoda ani ses ya da parlak ışık yoktur.\n\n00:08 Giriş\n00:27 Furkân 74: Gözümüzün nuru eşler ve çocuklar\n01:02 Hz. Zekeriyyâ'nın duası (Âl-i İmrân 38)\n01:46 Peygamber Efendimizin koruma duası (Buhârî, Enbiyâ 10)\n02:14 Yavrularımız için dua\n02:52 Güzel bir gece\n03:32 Fâtiha\n04:23 Ayetel Kürsi\n05:27 İhlâs, Felak, Nâs\n11:22 Meryem Suresi\n\nKâri: Abdullah Basfar (everyayah.com arşivi) · Meal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir.\n\n#çocuklariçindua #korumaduası #uykuduası",
+  "tags": [
+   "çocuklar için dua",
+   "çocuk koruma duası",
+   "nazar duası çocuk",
+   "bebek uyku duası",
+   "çocuğa okunacak dualar",
+   "ayetel kürsi",
+   "ihlas felak nas",
+   "meryem suresi",
+   "evlat duası",
+   "uyku öncesi dua",
+   "dua dinle"
+  ]
+ }
+}
