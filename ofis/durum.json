@@ -564,23 +564,17 @@
   }
  ],
  "nur": {
-  "ozet": "YouTube: 7 video yüklendi/planlandı, 6 video bilgisayarda yüklenmeyi bekliyor. Instagram: otomatik paylaşım altyapısı kuruldu, tek seferlik bağlantı bekleniyor.",
-  "senden": [
+  "senden": [],
+  "claude": [
    {
-    "id": "ig-baglan",
-    "baslik": "Instagram otomatik paylaşımını aç (tek sefer)",
-    "nasil": "1) \"Anahtarı göster\"e bas → Meta sayfasında App secret yanındaki Göster'e bas, Facebook şifreni gir, çıkan anahtarı kopyala. 2) Buradaki kutuya yapıştır → \"Bağla\". Bitti.",
-    "link": "https://developers.facebook.com/apps/2607249023021787/settings/basic/",
-    "linkAd": "Anahtarı göster",
-    "ozel": "ig-baglan"
+    "id": "fon-muzik",
+    "baslik": "Dua/hikâye videolarına çok kısık fon müziği (ney + makam) ekle",
+    "detay": "Tilavet bölümlerinde otomatik sussun. Sonraki videoda başlar."
    },
    {
-    "id": "yt-06-12",
-    "baslik": "YouTube: 6 videoyu yükle ve planla",
-    "nasil": "D:\\NurGecesi\\videolar klasöründeki 06, 08, 09, 10, 11, 12. Her birini dosya adındaki tarihte 21:00'a planla (başlık/açıklama metinler klasöründe). Günlük yükleme sınırı varsa 2–3 tanesini yarın yükle.",
-    "secenekler": [
-     "Yaptım"
-    ]
+    "id": "dua-karti",
+    "baslik": "Müzikli kaydırmalı dua kartı şablonu",
+    "detay": "Her sayfa kısa video + kendi ney müziğimiz; haftada 3 (Pzt/Çar/Cum 13:00)."
    }
   ],
   "youtube": [
@@ -662,10 +656,6 @@
     "ad": "Mülk Suresi",
     "durum": "yuklenecek"
    }
-  ],
-  "notlar": [
-   "Reels her gün 20:00, kaydırmalı dua kartı haftada 3 (13:00), hikâye 07:30 / 22:30.",
-   "Shorts S04–S12 sırada: her uzun videodan 1 gün sonra 19:00."
   ]
  }
 }

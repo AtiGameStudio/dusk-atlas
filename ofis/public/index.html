@@ -4,24 +4,59 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0b1020">
+<meta name="theme-color" content="#0d1326">
 <title>Nur Gecesi Paneli</title>
 <link rel="stylesheet" href="/stil.css">
 </head>
 <body>
 <header class="ust">
   <div class="marka">☾ Nur <b>Gecesi</b></div>
-  <div id="sayilar" class="sayilar"></div>
-  <a class="cikis" href="/cikis" title="Çıkış">Çıkış</a>
+  <nav class="sekmeler" id="sekmeler">
+    <button data-s="bugun" class="aktif">Bugün</button>
+    <button data-s="youtube"><i class="nokta yt"></i>YouTube</button>
+    <button data-s="instagram"><i class="nokta ig"></i>Instagram</button>
+  </nav>
+  <a class="cikis" href="/cikis">Çıkış</a>
 </header>
+
 <main>
-  <p id="ozet" class="ozet"></p>
-  <section id="senden-k"><h2>Senden beklenenler</h2><div id="senden"></div></section>
-  <section><h2>Yaklaşan paylaşımlar <small>7 gün</small></h2><div id="takvim" class="takvim"></div></section>
-  <section><h2>Instagram kuyruğu</h2><div id="sira"></div></section>
-  <section><h2>Son Instagram gönderileri</h2><div id="son" class="izgara"></div></section>
-  <section><h2>YouTube planı</h2><div id="yt"></div></section>
-  <section><h2>Son işlemler</h2><ul id="log" class="log"></ul></section>
+  <!-- BUGÜN -->
+  <section id="s-bugun" class="sayfa aktif">
+    <div class="selam"><h1 id="tarih"></h1><p id="selam-alt"></p></div>
+    <div class="iki">
+      <div class="sutun">
+        <div class="sutun-bas"><span class="ikon sen">🙋</span><div><h2>Senin işlerin</h2><p>Sadece bunlar sende. Bitince "Yaptım"a bas.</p></div></div>
+        <div id="senin"></div>
+      </div>
+      <div class="sutun">
+        <div class="sutun-bas"><span class="ikon ben">☾</span><div><h2>Claude'un işleri</h2><p>Bunları ben hazırlarım. Bana hatırlatmak için:</p></div></div>
+        <button class="btn ana genis" id="hatirlat">📋 Hepsini kopyala → sohbete yapıştır</button>
+        <div id="benim"></div>
+      </div>
+    </div>
+    <h3 class="ara">Bugün ve yarın yayına girenler</h3>
+    <div id="yakin"></div>
+  </section>
+
+  <!-- YOUTUBE -->
+  <section id="s-youtube" class="sayfa">
+    <div class="sayfa-bas"><h1>YouTube</h1>
+      <div class="secici" id="yt-secici"><button data-f="bekleyen" class="aktif">Yüklenecekler <b id="n-bekleyen"></b></button><button data-f="yuklenen">Yüklenenler <b id="n-yuklenen"></b></button></div>
+    </div>
+    <p class="ipucu">Videolar: <code>D:\NurGecesi\videolar</code> · Kapaklar: <code>gorseller</code>. Her kartta yazan tarih ve saate planla, sonra "Yükledim"e bas.</p>
+    <div id="yt-liste"></div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section id="s-instagram" class="sayfa">
+    <div class="sayfa-bas"><h1>Instagram <a class="hesap" href="https://www.instagram.com/nur_gecesi/" target="_blank" rel="noopener">@nur_gecesi ↗</a></h1></div>
+    <div class="istat" id="ig-istat"></div>
+    <p class="ipucu">Hepsi otomatik paylaşılır, senin bir şey yapmana gerek yok. Reels her gün farklı saatte (18:00–21:00 arası), dua kartı Pzt/Çar/Cum 13:00'te.</p>
+    <h3 class="ara">Önümüzdeki 14 gün</h3>
+    <div id="ig-takvim" class="ig-takvim"></div>
+    <h3 class="ara">Son gönderiler</h3>
+    <div id="ig-son" class="izgara"></div>
+  </section>
 </main>
 <div id="bildirim" class="bildirim"></div>
 <script src="/uygulama.js"></script>

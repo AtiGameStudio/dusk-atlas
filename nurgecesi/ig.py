@@ -3,7 +3,7 @@
 python nurgecesi/ig.py ekle --tur reels --dosya x.mp4 [--kapak k.jpg] --zaman "2026-12-24 20:00" --baslik "Kısa ad" (--metin "..." | --metin-dosya f.txt)
 python nurgecesi/ig.py ekle --tur kaydirmali --dosya 1.jpg 2.jpg 3.jpg --zaman ... --baslik ... --metin ...
 python nurgecesi/ig.py ekle --tur gorsel|hikaye --dosya x.jpg|x.mp4 --zaman ... --baslik ...
-python nurgecesi/ig.py liste | sil <id> | istat | log
+python nurgecesi/ig.py liste | sil <id> | tasi <id> "YYYY-MM-DD HH:MM" | istat | log
 Saat Türkiye saatidir. Dosyalar ≤25 MB (KV sınırı). Yayından sonra dosyalar buluttan silinir.
 """
 import argparse, json, os, secrets, sys, time, urllib.request, urllib.parse
@@ -69,6 +69,13 @@ def liste(_):
         print(f"{g['id']:18} {g['zaman'][:16]} {g['tur']:10} {g['durum']:10} {g['baslik']}" + (f"  !! {g.get('hata')}" if g.get('hata') else '') + (f"  {g.get('link')}" if g.get('link') else ''))
 
 
+def tasi(a):
+    s = al('ng:sira', []); g = next((x for x in s if x['id'] == a.id), None)
+    if not g: sys.exit('yok')
+    g['zaman'] = datetime.strptime(a.zaman, '%Y-%m-%d %H:%M').replace(tzinfo=TR).isoformat()
+    s.sort(key=lambda x: x['zaman']); koy('ng:sira', s); print('taşındı', a.id, a.zaman)
+
+
 def sil(a):
     s = al('ng:sira', []); g = next((x for x in s if x['id'] == a.id), None)
     if not g: sys.exit('yok')
@@ -84,10 +91,12 @@ if __name__ == '__main__':
     e = alt.add_parser('ekle'); e.add_argument('--tur', required=True, choices=['reels', 'gorsel', 'kaydirmali', 'hikaye'])
     e.add_argument('--dosya', nargs='+', required=True); e.add_argument('--kapak'); e.add_argument('--zaman', required=True)
     e.add_argument('--baslik', required=True); e.add_argument('--metin'); e.add_argument('--metin-dosya')
+    t = alt.add_parser('tasi'); t.add_argument('id'); t.add_argument('zaman')
     alt.add_parser('liste'); s = alt.add_parser('sil'); s.add_argument('id'); alt.add_parser('istat'); alt.add_parser('log')
     a = p.parse_args()
     if a.k == 'ekle': ekle(a)
     elif a.k == 'liste': liste(a)
     elif a.k == 'sil': sil(a)
+    elif a.k == 'tasi': tasi(a)
     elif a.k == 'istat': print(json.dumps(al('ng:istat'), ensure_ascii=False, indent=1)[:3000])
     elif a.k == 'log': print(json.dumps(al('ng:log', []), ensure_ascii=False, indent=1))

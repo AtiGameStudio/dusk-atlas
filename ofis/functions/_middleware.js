@@ -52,7 +52,7 @@ export async function onRequest({ request, env, next, waitUntil }) {
     const sira = (await kv(env, 'ng:sira', [])).map(({ k, ...g }) => g);
     return J({
       nur: d.nur || {}, guncellendi: d.guncellendi,
-      tamamlar: await kv(env, 'tamamlar', {}),
+      tamamlar: await kv(env, 'tamamlar', {}), yuklendi: await kv(env, 'yt:yuklendi', {}),
       sira, istat: await kv(env, 'ng:istat', null), log: await kv(env, 'ng:log', []),
       ig: { bagli: !!tok?.token, zaman: tok?.zaman || null, sure: tok?.sure || null, anahtar: !!(await env.SECIM.get('ng:fbsecret')) },
     });
@@ -63,6 +63,12 @@ export async function onRequest({ request, env, next, waitUntil }) {
       const t = await kv(env, 'tamamlar', {});
       t[String(b.id).slice(0, 80)] = { zaman: new Date().toISOString(), ne: String(b.ne || '').slice(0, 200), cevap: b.cevap ? String(b.cevap).slice(0, 200) : null };
       await env.KAYIT.put('tamamlar', JSON.stringify(t));
+      return J({ ok: true });
+    }
+    if (P === '/api/yt') {
+      const y = await kv(env, 'yt:yuklendi', {});
+      y[String(b.id).slice(0, 80)] = !!b.yuklendi;
+      await env.KAYIT.put('yt:yuklendi', JSON.stringify(y));
       return J({ ok: true });
     }
     if (P === '/api/anahtar') {

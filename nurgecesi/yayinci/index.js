@@ -82,7 +82,7 @@ async function ilerlet(env, g) {
 
 async function istatistik(env) {
   const h = await api(env, `/${IG}`, { fields: 'username,followers_count,follows_count,media_count,profile_picture_url' });
-  if (h.error) return;
+  if (h.error) return { hata: h.error };
   const m = await api(env, `/${IG}/media`, { fields: 'id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit: '12' });
   const medya = [];
   for (const x of m.data || []) {
@@ -92,7 +92,9 @@ async function istatistik(env) {
     medya.push({ id: x.id, tur: x.media_product_type === 'REELS' ? 'reels' : x.media_type === 'CAROUSEL_ALBUM' ? 'kaydirmali' : 'gorsel', link: x.permalink, zaman: x.timestamp,
       metin: (x.caption || '').split('\n')[0].slice(0, 90), begeni: x.like_count ?? 0, yorum: x.comments_count ?? 0, izlenme, resim: x.thumbnail_url || x.media_url || null });
   }
-  await env.KAYIT.put('ng:istat', JSON.stringify({ t: Date.now(), hesap: h, medya }));
+  const o = { t: Date.now(), hesap: h, medya };
+  await env.KAYIT.put('ng:istat', JSON.stringify(o));
+  return o;
 }
 
 async function calis(env, zorla) {
@@ -105,8 +107,9 @@ async function calis(env, zorla) {
   }
   if (degisti) await env.KAYIT.put('ng:sira', JSON.stringify(s));
   const d = new Date();
-  if (zorla || d.getUTCMinutes() < 5 || degisti) await istatistik(env);
-  return s;
+  let ist = null;
+  if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
+  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok') };
 }
 
 export default {
