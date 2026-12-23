@@ -37,6 +37,35 @@ const SAHNE = {
       <g filter="url(#golge)"><circle cx="${i % 2 ? 120 : 430}" cy="105" r="42" fill="#f3dc9a"/><circle cx="${i % 2 ? 138 : 448}" cy="94" r="38" fill="url(#gok)"/></g>
       ${i === 0 ? cami : ''}${tepe(i === 0 ? 520 : 585, '#1b2a52', 3 + r)}${tepe(i === 0 ? 565 : 615, '#14203f', 9 + r)}${tepe(i === 0 ? 610 : 645, '#0d1630', 17 + r)}`);
   },
+  tezhip(i, r) {
+    // altın çift çerçeve + köşe rumî kıvrımları + ortada hafif şemse; sayfaya göre köşe süsü döner
+    const ros = (x, y, a) => `<g transform="translate(${x},${y}) rotate(${a})" fill="none" stroke="#e0b85a" stroke-width="2"><path d="M0 0 C30 0 40 20 40 40 C20 40 0 30 0 0Z" fill="#e0b85a" fill-opacity=".25"/><path d="M6 6 C24 8 32 20 34 34"/><circle cx="46" cy="46" r="5" fill="#e0b85a"/><path d="M0 0 C-8 18 4 30 18 26" /><path d="M0 0 C18 -8 30 4 26 18"/></g>`;
+    const R = rnd(5 + r); let nok = ''; for (let k = 0; k < 26; k++) nok += `<circle cx="${40 + R() * 460}" cy="${40 + R() * 595}" r="${.8 + R() * 1.4}" fill="#e0b85a" opacity="${.25 + R() * .4}"/>`;
+    return SVG(540, 675, `${nok}<rect x="26" y="26" width="488" height="623" fill="none" stroke="#e0b85a" stroke-width="3"/><rect x="38" y="38" width="464" height="599" fill="none" stroke="#e0b85a" stroke-width="1" opacity=".7"/>
+      <rect x="48" y="48" width="444" height="579" fill="none" stroke="#e0b85a" stroke-width="1" stroke-dasharray="2 6" opacity=".6"/>
+      ${ros(48, 48, 0)}${ros(492, 48, 90)}${ros(492, 627, 180)}${ros(48, 627, 270)}
+      <g transform="translate(270,${i === 0 ? 96 : 76})" opacity=".85"><path d="M-60 0 Q0 -34 60 0 Q0 34 -60 0Z" fill="#e0b85a" fill-opacity=".18" stroke="#e0b85a" stroke-width="1.5"/><circle r="6" fill="#e0b85a"/></g>`);
+  },
+  artdeco(i, r) {
+    // basamaklı kemer + güneş ışınları + ince altın çizgiler (1920'ler), zümrüt gölge
+    let isin = ''; for (let k = -9; k <= 9; k++) { const a = k * 9 * Math.PI / 180; isin += `<line x1="270" y1="${i === 0 ? 150 : 130}" x2="${270 + Math.sin(a) * 700}" y2="${(i === 0 ? 150 : 130) - Math.cos(a) * 700}" stroke="#d4af5f" stroke-width="${k % 3 ? .6 : 1.4}" opacity="${k % 3 ? .25 : .5}"/>`; }
+    const kemer = (w, o) => `<path d="M${270 - w} 675 L${270 - w} ${330 - w * .4} Q${270 - w} ${150 - w * .2} 270 ${130 - w * .15} Q${270 + w} ${150 - w * .2} ${270 + w} ${330 - w * .4} L${270 + w} 675" fill="none" stroke="#d4af5f" stroke-width="${o}"/>`;
+    return SVG(540, 675, `<defs><linearGradient id="zm" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123a30"/><stop offset="1" stop-color="#0d1513"/></linearGradient></defs>
+      <rect width="540" height="675" fill="url(#zm)"/>${isin}<path d="M70 675 L70 330 Q70 120 270 105 Q470 120 470 330 L470 675Z" fill="#0d1513" opacity=".88"/>
+      ${kemer(200, 2.2)}${kemer(188, .8)}${kemer(176, .5)}
+      <g fill="#d4af5f">${[0, 1, 2, 3, 4].map(k => `<rect x="${250 - k * 6}" y="${640 - k * 8}" width="${40 + k * 12}" height="3"/>`).join('')}</g>
+      <polygon points="270,${i === 0 ? 112 : 96} 280,${i === 0 ? 132 : 116} 270,${i === 0 ? 152 : 136} 260,${i === 0 ? 132 : 116}" fill="#d4af5f"/>`);
+  },
+  risograf(i, r) {
+    // iki renk baskı: pembe hilal + turuncu güneş halkası, kayık (misregistration) şekiller, yarım ton noktalar
+    const R = rnd(11 + r); let nk = ''; for (let y = 0; y < 8; y++) for (let x = 0; x < 12; x++) nk += `<circle cx="${350 + x * 16 + (y % 2) * 8}" cy="${520 + y * 16}" r="${1 + (x + y) * .25}" fill="#ff8c42" opacity=".55"/>`;
+    const sol = i % 2 === 0;
+    return SVG(540, 675, `<g style="mix-blend-mode:multiply">
+      <circle cx="${sol ? 110 : 430}" cy="${i === 0 ? 560 : 590}" r="${i === 0 ? 120 : 90}" fill="#ff8c42" opacity=".55"/>
+      <circle cx="${sol ? 430 : 110}" cy="90" r="46" fill="#e8457a" opacity=".75"/><circle cx="${(sol ? 430 : 110) + 18}" cy="80" r="40" fill="#f3ece0"/>
+      <circle cx="${(sol ? 430 : 110) + 4}" cy="94" r="46" fill="none" stroke="#2b2a5c" stroke-width="1.5" opacity=".35"/>
+      ${nk}${[...Array(14)].map(() => `<path d="M${R() * 540} ${R() * 300} l4 -9 l4 9z" fill="#e8457a" opacity=".5"/>`).join('')}</g>`);
+  },
 };
 
 function sigdir(el, maks, min) { let f = maks; el.style.fontSize = f + 'px'; while ((el.scrollHeight > el.clientHeight + 2 || el.scrollWidth > el.clientWidth + 4) && f > min) { f -= 1; el.style.fontSize = f + 'px'; } }

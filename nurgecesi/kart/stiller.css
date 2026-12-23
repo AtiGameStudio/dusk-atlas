@@ -46,3 +46,43 @@ html,body{margin:0;background:#000}
 .s-kagit .marka{color:#f3dc9a}
 .s-kagit .sayfano{color:#f3dc9a;opacity:.8}
 .s-kagit .kapanis{color:#f4ead3;background:#1f2a4d}
+
+/* ---------- TEZHİP: lacivert zemin, altın tezhip çerçeve, köşe rumîleri ---------- */
+.s-tezhip .zemin{background:#0f1f4a;background-image:radial-gradient(ellipse at 50% 40%,#1c3170,#0f1f4a 70%)}
+.s-tezhip{color:#f4e7c4}
+.s-tezhip .icerik{inset:96px 70px 116px}
+.s-tezhip .ust,.s-tezhip .etiket{color:#e0b85a}
+.s-tezhip .baslik{color:#fbf1d6}
+.s-tezhip .ar{color:#f6d98c;text-shadow:0 0 10px #e0b85a55}
+.s-tezhip .tr{color:#f4e7c4}
+.s-tezhip .not{color:#cbbf9f}
+.s-tezhip .marka{color:#e0b85a}
+.s-tezhip .sayfano{color:#e0b85a;opacity:.8}
+.s-tezhip .kapanis{color:#0f1f4a;background:#e0b85a}
+
+/* ---------- ART DECO: siyah-zümrüt, altın ışın, geometrik kemer ---------- */
+.s-artdeco .zemin{background:#0d1513}
+.s-artdeco{color:#efe2bf}
+.s-artdeco .icerik{inset:150px 72px 120px}
+.s-artdeco .ust,.s-artdeco .etiket{color:#d4af5f;letter-spacing:.42em}
+.s-artdeco .baslik{color:#f6ecd0;font-family:'EB Garamond',Georgia,serif;text-transform:uppercase;letter-spacing:.04em}
+.s-artdeco .ar{color:#e8c776}
+.s-artdeco .tr{color:#efe2bf}
+.s-artdeco .not{color:#b9ae90}
+.s-artdeco .marka{color:#d4af5f;letter-spacing:.4em}
+.s-artdeco .sayfano{color:#d4af5f}
+.s-artdeco .kapanis{color:#0d1513;background:#d4af5f;border-radius:0}
+
+/* ---------- RİSOGRAF: sıcak kâğıt, pembe+turuncu baskı, gren, kayık renk ---------- */
+.s-risograf .zemin{background:#f3ece0}
+.s-risograf .zemin::after{content:"";position:absolute;inset:0;opacity:.5;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.4' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .3 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)'/%3E%3C/svg%3E")}
+.s-risograf{color:#2b2a5c}
+.s-risograf .icerik{inset:84px 50px 110px}
+.s-risograf .ust,.s-risograf .etiket{color:#e8457a}
+.s-risograf .baslik{color:#2b2a5c;text-shadow:3px 2px 0 #ff8c4255}
+.s-risograf .ar{color:#2b2a5c;text-shadow:2px 1px 0 #e8457a66}
+.s-risograf .tr{color:#2b2a5c}
+.s-risograf .not{color:#6b5a7a}
+.s-risograf .marka{color:#e8457a}
+.s-risograf .sayfano{color:#e8457a}
+.s-risograf .kapanis{color:#f3ece0;background:#e8457a}

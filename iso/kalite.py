@@ -123,6 +123,12 @@ def main():
             r = 20 * np.log10(np.sqrt(np.mean(sb[: len(sb) // w * w].reshape(-1, w) ** 2, axis=1)) + 1e-9)
             aktif = float((r > np.max(r) - 25).sum()) / 10; kelime = len(duy)
             bilgi.append(f'konuşma bandında aktif {aktif:.0f} sn, tanınan {kelime} kelime')
+            if aktif > 8 and kelime / aktif < .6:  # Arapça tilavet olabilir: Arapça dökümle tekrar dene
+                from faster_whisper import WhisperModel
+                if not _m: _m.append(WhisperModel(os.environ.get('WHISPER', 'base'), compute_type='int8'))
+                ar = sum(len(sg.text.split()) for sg in _m[0].transcribe(x, language='ar', beam_size=1)[0] if sg.avg_logprob > -1.0)
+                bilgi.append(f'Arapça tanınan {ar} kelime')
+                if ar / aktif >= .6: kelime = ar
             if aktif > 8 and kelime / aktif < .6: sorun.append(f'ses var ama konuşma anlaşılmıyor ({aktif:.0f} sn seste {kelime} kelime): bozuk/kalın TTS olabilir')
             o, n = anlasilmaz(x); bilgi.append(f'anlaşılmaz konuşma %{o * 100:.0f} ({n} parça)')
             if n >= 2 and o > .3: sorun.append(f'ses bozuk/anlaşılmaz: konuşmanın %{o * 100:.0f}\'i whisper ile çözülemedi')
