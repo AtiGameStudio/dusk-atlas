@@ -1,0 +1,41 @@
+name: Nur Gecesi dua kartlari
+
+# nurgecesi/kartlar/*.json YENI eklenince: gorsel (jpg) + muzikli (mp4) sayfalar -> "kartlar" release
+on:
+  push:
+    branches: [main]
+    paths:
+      - "nurgecesi/kartlar/*.json"
+  workflow_dispatch:
+    inputs:
+      kart:
+        description: "nurgecesi/kartlar/<ad>.json (bos = son eklenenler)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  kart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-hosny-amiri fonts-ebgaramond fonts-noto-core
+      - run: pip install -q numpy scipy && npm i --no-save puppeteer-core@23
+      - name: Uret
+        run: |
+          if [ -n "${{ github.event.inputs.kart }}" ]; then L="${{ github.event.inputs.kart }}"; else L=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'nurgecesi/kartlar/*.json'); fi
+          [ -z "$L" ] && { echo "yeni kart yok"; exit 0; }
+          for k in $L; do node nurgecesi/kart/kaydet.js "$k" cikti; done
+          ls -la cikti
+      - name: Yayinla ("kartlar")
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          [ -d cikti ] || exit 0
+          gh release view kartlar >/dev/null 2>&1 || gh release create kartlar --title "Dua kartlari" --notes "Instagram kaydirmali dua kartlari"
+          gh release upload kartlar cikti/* --clobber

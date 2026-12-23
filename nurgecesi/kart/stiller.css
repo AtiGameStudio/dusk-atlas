@@ -1,0 +1,48 @@
+html,body{margin:0;background:#000}
+#k{position:relative;width:540px;height:675px;overflow:hidden}
+#k>div{position:absolute}
+.zemin,.sahne{inset:0}
+.icerik{inset:70px 46px 90px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:16px}
+.marka{left:0;right:0;bottom:26px;text-align:center;font:600 13px 'EB Garamond',Georgia,serif;letter-spacing:.22em;text-transform:uppercase}
+.sayfano{right:30px;top:26px;font:12px 'EB Garamond',Georgia,serif;letter-spacing:.1em}
+.ar{font-family:'Amiri','Amiri Quran',serif;line-height:2.05;max-height:330px;width:100%;overflow:hidden}
+.tr{font-family:'EB Garamond',Georgia,serif;line-height:1.45;width:100%;max-height:330px;overflow:hidden}
+.okunus{font-style:italic}
+.baslik{font-family:'EB Garamond',Georgia,serif;font-weight:600;line-height:1.12;max-height:240px;width:100%;overflow:hidden}
+.ust,.etiket{font:600 13px 'EB Garamond',Georgia,serif;letter-spacing:.28em;text-transform:uppercase}
+.alt{font:italic 18px 'EB Garamond',Georgia,serif}
+.not{font:italic 17px/1.45 'EB Garamond',Georgia,serif;max-width:400px}
+.kapanis{margin-top:18px;font:600 14px 'EB Garamond',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;padding:9px 18px;border-radius:30px}
+
+/* ---------- MÜREKKEP: krem kâğıt, sulu mürekkep, kırmızı mühür ---------- */
+.s-murekkep .zemin{background:#efe6d2;background-image:radial-gradient(ellipse at 30% 20%,#f7f0de,transparent 60%),radial-gradient(ellipse at 80% 90%,#e3d6bb,transparent 55%)}
+.s-murekkep .zemin::after{content:"";position:absolute;inset:0;opacity:.35;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)'/%3E%3C/svg%3E")}
+.s-murekkep{color:#1f1c18}
+.s-murekkep .ust,.s-murekkep .etiket{color:#b5321f}
+.s-murekkep .baslik{color:#1a1714}
+.s-murekkep .ar{color:#141210;text-shadow:0 0 1px #0004}
+.s-murekkep .tr{color:#26221d}
+.s-murekkep .not{color:#5a5247}
+.s-murekkep .marka{color:#6b6255}
+.s-murekkep .sayfano{color:#8b8172}
+.s-murekkep .kapanis{color:#efe6d2;background:#b5321f}
+.s-murekkep.t-kapak .icerik{justify-content:flex-start;padding-top:40px}
+.s-murekkep .icerik::before{content:"";width:46px;height:2px;background:#b5321f;order:0;opacity:.8}
+.s-murekkep.t-kapak .icerik::before{display:none}
+
+/* ---------- KÂĞIT KESİK: katmanlı gece, sıcak kâğıt etiket ---------- */
+.s-kagit .zemin{background:#121c3d}
+.s-kagit{color:#2a2116}
+.s-kagit .icerik{inset:120px 44px 150px;background:#f4ead3;border-radius:6px;padding:26px 26px;box-shadow:0 14px 30px #0008,0 2px 0 #fff8 inset;
+  background-image:radial-gradient(ellipse at 20% 10%,#fbf4e2,transparent 60%),repeating-linear-gradient(0deg,#0000 0 3px,#00000006 3px 4px)}
+.s-kagit .icerik::before,.s-kagit .icerik::after{content:"";position:absolute;width:14px;height:14px;border-radius:50%;background:#121c3d;top:12px;box-shadow:0 1px 0 #fff6}
+.s-kagit .icerik::before{left:14px}.s-kagit .icerik::after{right:14px}
+.s-kagit.t-kapak .icerik{inset:150px 50px 220px}
+.s-kagit .ust,.s-kagit .etiket{color:#9b4a1c}
+.s-kagit .baslik{color:#1f2a4d}
+.s-kagit .ar{color:#1f2a4d}
+.s-kagit .tr{color:#2b2418}
+.s-kagit .not{color:#6a5a44}
+.s-kagit .marka{color:#f3dc9a}
+.s-kagit .sayfano{color:#f3dc9a;opacity:.8}
+.s-kagit .kapanis{color:#f4ead3;background:#1f2a4d}

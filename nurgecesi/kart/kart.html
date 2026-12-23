@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8">
+<!-- Nur Gecesi dua kartı motoru. window.ciz(kart, i) → #k (540x675 CSS px, 2x = 1080x1350). Stil: kart.stil (stiller.css'te .s-<stil>) -->
+<link rel="stylesheet" href="stiller.css">
+</head><body>
+<div id="k"><div class="zemin"></div><div class="sahne"></div><div class="icerik"></div><div class="marka">☾ Nur Gecesi</div><div class="sayfano"></div></div>
+<script>
+const SVG = (w, h, ic) => `<svg viewBox="0 0 ${w} ${h}" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">${ic}</svg>`;
+function rnd(t) { let s = t; return () => (s = (s * 16807) % 2147483647) / 2147483647; }
+
+// ---- stil sahneleri (arka plan çizimleri) ----
+const SAHNE = {
+  murekkep(i, r) {
+    // sulu mürekkep dağlar: katmanlı, kenarı türbülansla dağıtılmış gri yıkamalar
+    const dag = (y, g, op, tohum) => { let d = `M0 675 L0 ${y}`; const R = rnd(tohum); for (let x = 0; x <= 540; x += 30) d += ` L${x} ${y - 40 - R() * 110 * (1 - Math.abs(x - 270 + R() * 200) / 600)}`; return `<path d="${d} L540 ${y} L540 675Z" fill="${g}" opacity="${op}" filter="url(#yik)"/>`; };
+    const alt = i === 0 ? 470 : 590;
+    return SVG(540, 675, `<defs>
+      <filter id="yik" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="4" seed="${r}"/><feDisplacementMap in="SourceGraphic" scale="34"/><feGaussianBlur stdDeviation="2.2"/></filter>
+      <linearGradient id="sis" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#efe6d2" stop-opacity="0"/><stop offset="1" stop-color="#efe6d2" stop-opacity=".9"/></linearGradient></defs>
+      ${dag(alt - 40, '#8f8a80', .35, 11 + r)}${dag(alt, '#5d5952', .45, 23 + r)}${dag(alt + 50, '#2c2a26', .55, 37 + r)}
+      <rect y="${alt - 10}" width="540" height="${675 - alt + 10}" fill="url(#sis)" opacity=".55"/>
+      <circle cx="${i % 2 ? 110 : 420}" cy="${i === 0 ? 150 : 110}" r="34" fill="#b5321f" opacity=".85" filter="url(#yik)"/>`);
+  },
+  kagit(i, r) {
+    // kâğıt kesik gece: katmanlar (gölgeli), hilal, yıldız delikleri, cami silueti en arkada
+    const R = rnd(7 + r); let yil = '';
+    for (let k = 0; k < 40; k++) { const x = R() * 540, y = R() * 330, s = 1 + R() * 2.2; yil += `<circle cx="${x}" cy="${y}" r="${s}" fill="#f6e7b8" opacity="${.5 + R() * .5}"/>`; }
+    const tepe = (y, renk, tohum, gol) => { const Q = rnd(tohum); let d = `M-10 675 L-10 ${y}`; for (let x = 0; x <= 560; x += 70) d += ` Q${x + 35} ${y - 30 - Q() * 60} ${x + 70} ${y - Q() * 20}`; return `<path d="${d} L560 675Z" fill="${renk}" filter="url(#golge)"/>`; };
+    const cami = `<g fill="#24355e" filter="url(#golge)" transform="translate(${i % 2 ? 300 : 90},0)">
+      <rect x="40" y="430" width="120" height="80"/><path d="M45 432 Q100 350 155 432Z"/><rect x="96" y="345" width="8" height="18"/>
+      <rect x="10" y="360" width="14" height="150"/><path d="M8 362 L17 330 L26 362Z"/><rect x="176" y="360" width="14" height="150"/><path d="M174 362 L183 330 L192 362Z"/></g>`;
+    return SVG(540, 675, `<defs><filter id="golge" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="-3" stdDeviation="4" flood-color="#000" flood-opacity=".45"/></filter>
+      <linearGradient id="gok" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121c3d"/><stop offset="1" stop-color="#2d3f75"/></linearGradient></defs>
+      <rect width="540" height="675" fill="url(#gok)"/>${yil}
+      <g filter="url(#golge)"><circle cx="${i % 2 ? 120 : 430}" cy="105" r="42" fill="#f3dc9a"/><circle cx="${i % 2 ? 138 : 448}" cy="94" r="38" fill="url(#gok)"/></g>
+      ${i === 0 ? cami : ''}${tepe(i === 0 ? 520 : 585, '#1b2a52', 3 + r)}${tepe(i === 0 ? 565 : 615, '#14203f', 9 + r)}${tepe(i === 0 ? 610 : 645, '#0d1630', 17 + r)}`);
+  },
+};
+
+function sigdir(el, maks, min) { let f = maks; el.style.fontSize = f + 'px'; while ((el.scrollHeight > el.clientHeight || el.scrollWidth > el.clientWidth) && f > min) { f -= 1; el.style.fontSize = f + 'px'; } }
+
+window.ciz = function (kart, i) {
+  const k = document.getElementById('k'), s = kart.sayfalar[i];
+  k.className = 's-' + kart.stil + ' t-' + s.tip;
+  k.querySelector('.sahne').innerHTML = SAHNE[kart.stil](i, kart.tohum || 1);
+  k.querySelector('.sayfano').textContent = `${i + 1} / ${kart.sayfalar.length}`;
+  const h = { kapak: () => `<div class="ust">${s.ust}</div><div class="baslik">${s.baslik}</div><div class="alt">${s.alt || 'Kaydır →'}</div>`,
+    arapca: () => `<div class="etiket">${s.etiket || 'Arapçası'}</div><div class="ar" dir="rtl" lang="ar">${s.metin}</div>`,
+    okunus: () => `<div class="etiket">${s.etiket || 'Okunuşu'}</div><div class="tr okunus">${s.metin}</div>`,
+    anlam: () => `<div class="etiket">${s.etiket || 'Anlamı'}</div><div class="tr anlam">${s.metin}</div>`,
+    kaynak: () => `<div class="etiket">${s.etiket || 'Kaynak'}</div><div class="tr kaynak">${s.metin}</div>${s.not ? `<div class="not">${s.not}</div>` : ''}<div class="kapanis">${s.kapanis || 'Kaydet · Sevdiklerine gönder'}</div>` }[s.tip]();
+  const ic = k.querySelector('.icerik'); ic.innerHTML = h;
+  for (const [sec, mx, mn] of [['.ar', 46, 22], ['.anlam', 30, 17], ['.okunus', 28, 16], ['.baslik', 50, 26], ['.kaynak', 26, 16]]) { const e = ic.querySelector(sec); if (e) sigdir(e, mx, mn); }
+  return document.fonts.ready.then(() => true);
+};
+</script></body></html>
