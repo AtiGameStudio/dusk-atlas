@@ -78,6 +78,10 @@ for k in json.load(open(parti, encoding='utf8')):
     # bitiş: verilmediyse bas+30..58 arasında biten son altyazı satırı
     son = k.get('son') or max([a[1] for a in ALT if bas + 30 <= a[1] <= bas + 58] or [bas + 50])
     son += .8; D = son - bas
+    sg = sorted(v['tilavet']['segment'], key=lambda z: z[2])  # tilavet (everyayah) = Content ID hak talebi: kesitte olmasın
+    til = [z for i, z in enumerate(sg) if z[0] != 'tts' and z[2] < son and (sg[i + 1][2] if i + 1 < len(sg) else 1e9) > bas]
+    if til and not k.get('tilavet_ok'):
+        raise SystemExit(f"{k['ad']}: kesitte tilavet var ({til[0][:2]}) -> Content ID; baska 'bas' sec ya da 'tilavet_ok': true")
     ass = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\n"
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
            "Style: Ust,Noto Serif,76,&H00A8E6FF,&H000000FF,&H00100804,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,70,70,250,1\n"
