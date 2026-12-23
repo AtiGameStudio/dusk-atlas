@@ -173,29 +173,13 @@ def hizala(parcalar, n, x):
     sinir, u = [], 0
     for p in parcalar[:-1]:
         u += n * len(p) / top; sinir.append(u)
-    # Sıralı (monoton) DP: tüm sınırları birlikte duraklara oturt. Gemini virgüllerde de durur → tek tek en yakına
-    # oturtmak kayıyordu (S03 papağan). Uzun durak (cümle sonu) ödüllü, tahminden sapma cezalı, sıra korunur.
-    P = [(c, d) for c, d in sessizlikler(x) if d >= 0.2 and 0.5 < c < n - 0.3]
-    K, M = len(sinir), len(P)
-    if not K: return [0.0, n]
-    if M < K: return [0.0] + sinir + [n]
-    NEG = -1e9
-    sk = lambda k, j: 5 * P[j][1] - 0.45 * abs(P[j][0] - sinir[k]) - (0.08 * (P[j][0] - sinir[k]) ** 2 if abs(P[j][0] - sinir[k]) > 4 else 0)
-    en = [[NEG] * M for _ in range(K)]; geri = [[-1] * M for _ in range(K)]
-    for j in range(M): en[0][j] = sk(0, j)
-    for k in range(1, K):
-        iyi, ij = NEG, -1
-        for j in range(M):
-            # j'den önce, en az 0.8 sn gerideki duraklardan en iyisi
-            while ij + 1 < j and P[ij + 1][0] < P[j][0] - 0.8 and True:
-                ij += 1
-                if en[k - 1][ij] > iyi: iyi, ib = en[k - 1][ij], ij
-            if iyi > NEG / 2: en[k][j] = iyi + sk(k, j); geri[k][j] = ib
-    j = max(range(M), key=lambda q: en[K - 1][q])
-    if en[K - 1][j] < NEG / 2: return [0.0] + sinir + [n]
-    sec = []
-    for k in range(K - 1, -1, -1): sec.append(P[j][0]); j = geri[k][j]
-    return [0.0] + sec[::-1] + [n]
+    bos = sessizlikler(x)
+    out, onceki = [], 0.0
+    for b in sinir:
+        aday = [(abs(c - b) - d * 2, c) for c, d in bos if onceki + 0.4 < c and abs(c - b) < 3.5]
+        k = min(aday)[1] if aday else b
+        out.append(max(k, onceki + 0.4)); onceki = out[-1]
+    return [0.0] + out + [n]
 
 
 def plan_hazirla(plan_yol, cikti):

@@ -41,13 +41,15 @@ async function ilerlet(env, g) {
     } else if (tur === 'gorsel') {
       k = await api(env, `/${IG}/media`, { image_url: medyaUrl(g, g.dosyalar[0]), caption: g.metin || '' }, 'POST');
     } else if (tur === 'kaydirmali') {
-      const cocuk = [];
+      // sayfalar: jpg/png → IMAGE, mp4 → VIDEO (müzikli). Videolar işlenince karusel kurulur (durum 'cocuk').
+      g.cocuklar = [];
       for (const d of g.dosyalar) {
-        const c = await api(env, `/${IG}/media`, { image_url: medyaUrl(g, d), is_carousel_item: 'true' }, 'POST');
+        const v = /\.mp4$/i.test(d);
+        const c = await api(env, `/${IG}/media`, v ? { media_type: 'VIDEO', video_url: medyaUrl(g, d), is_carousel_item: 'true' } : { image_url: medyaUrl(g, d), is_carousel_item: 'true' }, 'POST');
         if (!c.id) { k = c; break; }
-        cocuk.push(c.id);
+        g.cocuklar.push(c.id);
       }
-      if (!k) k = await api(env, `/${IG}/media`, { media_type: 'CAROUSEL', children: cocuk.join(','), caption: g.metin || '' }, 'POST');
+      if (!k) { g.durum = 'cocuk'; g.bas = now; return true; }
     } else if (tur === 'hikaye') {
       const d = g.dosyalar[0], v = /\.mp4$/i.test(d);
       k = await api(env, `/${IG}/media`, { media_type: 'STORIES', [v ? 'video_url' : 'image_url']: medyaUrl(g, d) }, 'POST');
@@ -59,6 +61,18 @@ async function ilerlet(env, g) {
     }
     else { g.durum = 'hata'; g.hata = k?.error?.message || 'bilinmeyen hata'; await log(env, `${g.baslik}: ${g.hata}`); }
     return true;
+  }
+  if (g.durum === 'cocuk') {
+    let hazir = true;
+    for (const c of g.cocuklar) {
+      const st = await api(env, `/${c}`, { fields: 'status_code' });
+      if (st.status_code === 'ERROR') { g.durum = 'hata'; g.hata = 'sayfa işlenemedi'; await log(env, `${g.baslik}: ${g.hata}`); return true; }
+      if (st.status_code && st.status_code !== 'FINISHED') hazir = false;
+    }
+    if (!hazir) { if (now - g.bas > 3600e3) { g.durum = 'hata'; g.hata = 'sayfalar zaman aşımı'; return true; } return false; }
+    const k = await api(env, `/${IG}/media`, { media_type: 'CAROUSEL', children: g.cocuklar.join(','), caption: g.metin || '' }, 'POST');
+    if (!k.id) { g.durum = 'hata'; g.hata = k.error?.message || 'karusel hatası'; await log(env, `${g.baslik}: ${g.hata}`); return true; }
+    g.kap = k.id; g.durum = 'isleniyor'; g.bas = now; return true;
   }
   if (g.durum === 'isleniyor') {
     const s = await api(env, `/${g.kap}`, { fields: 'status_code,status' });
@@ -101,7 +115,7 @@ async function calis(env, zorla) {
   const s = await sira(env);
   let degisti = false;
   for (const g of s) {
-    if (g.durum !== 'bekliyor' && g.durum !== 'isleniyor') continue;
+    if (!['bekliyor', 'isleniyor', 'cocuk'].includes(g.durum)) continue;
     try { if (await ilerlet(env, g)) degisti = true; }
     catch (e) { g.durum = 'hata'; g.hata = String(e.message || e); degisti = true; }
   }
