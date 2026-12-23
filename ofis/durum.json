@@ -567,14 +567,19 @@
   "senden": [],
   "claude": [
    {
-    "id": "t01-duzelt",
-    "baslik": "Tesbihat (t01) bozuk ses: v2 render → YouTube 21:00 + 2 yeni Short + IG Reel",
-    "detay": "Bulutta. Eski uzun video ve Fatıma Short'u gizlendi, IG'deki bozuk Reel silindi."
+    "id": "dusk-yeni",
+    "baslik": "Dusk Atlas: yeni deneme videosu (yeni sahne) + 2 Short",
+    "detay": "24 Ara sabah"
    },
    {
-    "id": "kart-ig",
-    "baslik": "Yeni dua kartları k05–k07 (tezhip, art deco, risograf) → IG 30 Ara, 1 Oca, 4 Oca 13:00",
-    "detay": "Bulutta üretiliyor."
+    "id": "pinterest",
+    "baslik": "Pinterest işletme hesabı + otomatik pin",
+    "detay": "24 Ara"
+   },
+   {
+    "id": "dublaj",
+    "baslik": "Dublaj ID/AR: çok dilli ses kontrolü + deneme",
+    "detay": "24 Ara"
    }
   ],
   "youtube": [
@@ -1168,9 +1173,9 @@
      "zaman": ""
     },
     {
-     "baslik": "003 Snowy Winter Night Café (1 saat): bulutta render, 24 Ara 21:00 otomatik yayın",
+     "baslik": "003 Snowy Winter Night Café (1 saat): kalite GEÇTİ, 24 Ara 21:00 otomatik yayın",
      "detay": "Noel adı kaldırılıp \"Snowy Winter Night\"",
-     "durum": "hazirlaniyor",
+     "durum": "sirada",
      "zaman": "24 Ara 21:00"
     },
     {
