@@ -66,6 +66,11 @@ export async function onRequest({ request, env, next, waitUntil }) {
     const al = (s, re) => (s.match(re) || [])[1];
     const videolar = rss.split('<entry>').slice(1).map(e => ({ id: al(e, /<yt:videoId>([^<]+)/), baslik: al(e, /<title>([^<]*)/)?.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'"),
       tarih: al(e, /<published>([^<]+)/), izlenme: +al(e, /views="(\d+)"/) || 0, begeni: +al(e, /starRating count="(\d+)"/) || 0 }));
+    // RSS en fazla 15 video verir: görülen her videonun son sayısı KV'de birikir, eskiler de toplamda kalır
+    const birikim = await kv(env, 'yt:videolar', {});
+    for (const v of videolar) if (v.id) birikim[v.id] = v;
+    if (videolar.length) waitUntil(env.KAYIT.put('yt:videolar', JSON.stringify(birikim)));
+    videolar.splice(0, videolar.length, ...Object.values(birikim).sort((a, b) => b.tarih.localeCompare(a.tarih)));
     const ab = al(sayfa, /([\d.,]+[KMB]?) subscribers/);
     const abone = ab ? Math.round(parseFloat(ab.replace(',', '')) * ({ K: 1e3, M: 1e6, B: 1e9 }[ab.slice(-1)] || 1)) : null;
     const vs = al(sayfa, /([\d,]+) videos/);
