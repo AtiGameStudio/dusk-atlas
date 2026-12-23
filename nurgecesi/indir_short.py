@@ -7,7 +7,7 @@ for tur in range(48):
     except Exception as e: a = set(); print('api', e, flush=True)
     for n in sorted(kalan):
         if f'short_{n}.mp4' in a:
-            no = int(n[1:3]); hed = f"D:/NurGecesi/S{no:02d} - {T[no-1]} - Short.mp4"
+            no = int(n[1:3]); hed = f"D:/NurGecesi/videolar/S{no:02d} - {T[no-1]} - Short.mp4"
             urllib.request.urlretrieve(f'https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_{n}.mp4', hed + '.part'); os.replace(hed + '.part', hed)
             print(time.strftime('%H:%M'), 'indi', hed, flush=True); kalan.discard(n)
     if not kalan: print('hepsi tamam'); break

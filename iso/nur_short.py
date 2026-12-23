@@ -34,7 +34,7 @@ for k in json.load(open(parti, encoding='utf8')):
            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ass += f"Dialogue: 0,{zt(0)},{zt(D)},Ust,,0,0,0,,{{\\fad(300,300)}}{'\\N'.join(temiz(x) for x in k['ust'])}\n"
     ass += f"Dialogue: 0,{zt(D - 6)},{zt(D)},Kanal,,0,0,0,,{{\\fad(400,300)}}Tamamı kanalda ▸ Nur Gecesi\n"
-    for i, (t0, t1, _, yazi) in enumerate(ALT):
+    for i, (t0, t1, _, yazi) in enumerate(ALT if k.get('altyazi', True) else []):
         e = min(ALT[i + 1][0] - .1, t1 + 1) if i + 1 < len(ALT) else t1 + 1
         if e < bas or t0 > son: continue
         ass += f"Dialogue: 0,{zt(t0 - bas)},{zt(min(e, son) - bas)},Alt,,0,0,0,,{{\\fad(200,200)}}{temiz(yazi)}\n"

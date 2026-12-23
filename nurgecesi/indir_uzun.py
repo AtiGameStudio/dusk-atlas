@@ -16,7 +16,7 @@ for tur in range(60):
         if not r or r[0]['status'] != 'completed': continue
         if r[0]['conclusion'] != 'success': print(time.strftime('%H:%M'), 'HATA', n, flush=True); kalan.discard(n); continue
         for e in ('jpg', 'txt', 'mp4'):
-            hed = f"D:/NurGecesi/{AD[n]}.{e}"
+            hed = f"D:/NurGecesi/{ {'mp4': 'videolar', 'jpg': 'gorseller', 'txt': 'metinler'}[e] }/{AD[n]}.{e}"
             urllib.request.urlretrieve(f"https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/{n}.{e}", hed + '.part')
             os.replace(hed + '.part', hed)
         print(time.strftime('%H:%M'), 'indi', AD[n], flush=True); kalan.discard(n)

@@ -115,7 +115,7 @@ def tts(metin, ses, uslup, yol):
         return yol
     import base64, time, hashlib
     anahtarlar = anahtar_listesi()
-    body = {"contents": [{"parts": [{"text": f"{uslup}:\n{metin}"}]}],
+    body = {"contents": [{"parts": [{"text": f"{uslup}:\n{metin}" if uslup else metin}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": ses}}}}}
     for deneme in range(len(anahtarlar) * 3):
         k = anahtarlar[_anahtar_i[0] % len(anahtarlar)]
@@ -144,7 +144,7 @@ def tts(metin, ses, uslup, yol):
 
 def cumleler(m):
     import re
-    return [c.strip() for c in re.split(r"(?<=[.!?])\s+", m) if c.strip()]
+    return [c.strip() for c in re.split(r"(?<!\bHz\.)(?<!\bb\.)(?<=[.!?])\s+", m) if c.strip()]
 
 
 def sessizlikler(x, w=0.02, esik=0.08, en_az=0.22):

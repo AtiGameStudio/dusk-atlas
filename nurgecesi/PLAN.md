@@ -67,6 +67,15 @@ Kural: siyer = az bilinen hikâyeler, kancalı başlık.
 Sonraki parti: Shorts (kesit + Diyanet hüküm), Az Bilinen 3–4, Mesnevî 2, kâğıt kesik kıssalar, tesbihat (F10), Ramazan (~8 Şub).
 Content ID: tilavetli videolara hak talebi gelebilir (n001 Abdulbasit aldı); itiraz yok. Para kazandıran asıl kol kendi anlatımımız olan videolar.
 
+## F. Kullanıcı fikir havuzu (2026-12-23) — sırayla, karışık yapılacak
+- **Soru-cevap** (hüküm, Diyanet kaynaklı; F5 ile birleşir).
+- **Dini sohbet** (F4; her biri başka mekân/tablo).
+- **Tasavvuf müziği dinletisi** (arka planda açılacak; telifsiz, kendi sentezimiz: ney benzeri + kudüm + tanbur dokusu, makam dizileri).
+- **Lofi tasavvuf**: ders çalışma / odaklanma (deneysel; lofi davul + ney/tanbur motifleri, makam; kitap/masa sahnesi).
+- **Yaşanmış hikâyeler** (kaynaklı, kıssadan hisse; uydurma yok).
+- **Mevlit / meclis / dini ortamda açılacak** Kur'an ve dua videoları (uzun, sade görüntü, akıcı; tilavetli olanlar Content ID alabilir → kendi kayıt ya da dua ağırlıklı).
+- YAPILDI: t001 Yatmadan Önce Tesbihat (F10, 3B kehribar tesbih sayacı, 23 Ara).
+
 ## D. Doğruluk ve hassasiyet
 
 - Ayet metni ve meal: Elmalılı / Diyanet meali, kaynak dosyadan; uydurma yok.

@@ -1,0 +1,1577 @@
+{
+"okuyucu": "Hani_Rifai_192kbps",
+"ses": "Umbriel",
+"giris": 6,
+"cikis": 25,
+"bolum": [
+{
+"tts": "Bu gece yatmadan önce, Peygamber Efendimizin kızı Hz. Fâtıma'ya ve Hz. Ali'ye öğrettiği tesbihi birlikte çekeceğiz. Hz. Fâtıma, el değirmeninde un öğütmekten yorulan ellerini anlatmak ve bir yardımcı istemek için babasına gelmişti. Peygamber Efendimiz o gece, onlar yataklarına girmişken yanlarına geldi ve şöyle buyurdu.",
+"etiket": "giris"
+},
+{
+"tts": "Size, istediğinizden daha hayırlı bir şey öğreteyim mi? Yatağınıza girdiğinizde otuz üç kere Sübhânallah, otuz üç kere Elhamdülillah, otuz dört kere de Allâhu ekber deyin. Bu, sizin için bir hizmetçiden daha hayırlıdır.",
+"etiket": "hadis"
+},
+{
+"tts": "Buhârî ve Müslim'in rivayet ettiği bu hadisi duyduktan sonra Hz. Ali, bu tesbihi hiç bırakmadığını söylerdi. Işığı kısın, rahatça uzanın. Tesbih tanelerini birlikte sayacağız. İsterseniz içinizden siz de tekrar edin.",
+"etiket": "giris"
+},
+{
+"bosluk": 5
+},
+{
+"tts": "Önce otuz üç kere: Sübhânallah. Allah'ı her türlü eksiklikten tenzih ederim.",
+"etiket": "ara"
+},
+{
+"bosluk": 2
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallah.",
+"etiket": "z1",
+"uslup": "v5"
+},
+{
+"bosluk": 4
+},
+{
+"tts": "Şimdi otuz üç kere: Elhamdülillah. Hamd, yalnızca Allah'a mahsustur.",
+"etiket": "ara"
+},
+{
+"bosluk": 2
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v7"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v9"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v3"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v8"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v3"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v4"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v7"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v0"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v1"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v7"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v4"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v6"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v8"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v1"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v4"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v5"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v3"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v8"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v4"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v0"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v1"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v9"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v1"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v6"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v1"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v4"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v6"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v1"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v0"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v3"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v0"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v7"
+},
+{
+"tts": "Elhamdülillah.",
+"etiket": "z2",
+"uslup": "v6"
+},
+{
+"bosluk": 4
+},
+{
+"tts": "Ve otuz dört kere: Allâhu ekber. Allah en büyüktür.",
+"etiket": "ara"
+},
+{
+"bosluk": 2
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v6"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v1"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v9"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v3"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v4"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v5"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v1"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v4"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v5"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v0"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v6"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v1"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v2"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v3"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v1"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v0"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v7"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v2"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v8"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v3"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v7"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v8"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v3"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v2"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v6"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v1"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v6"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v3"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v0"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v4"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v9"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v4"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v0"
+},
+{
+"tts": "Allâhu ekber.",
+"etiket": "z3",
+"uslup": "v3"
+},
+{
+"bosluk": 7
+},
+{
+"tts": "Peygamber Efendimiz şöyle buyurur: Kim günde yüz kere Sübhânallahi ve bihamdihî derse, günahları deniz köpüğü kadar da olsa bağışlanır. Buhârî ve Müslim rivayet etmiştir. Şimdi bu tesbihi yüz kere, yavaşça çekelim.",
+"etiket": "ara"
+},
+{
+"bosluk": 2
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v10"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v5"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v10"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v5"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v10"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v10"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v10"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v10"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v6"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v3"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v5"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v1"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v5"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v5"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v10"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v8"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v2"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v9"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v0"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v7"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v5"
+},
+{
+"tts": "Sübhânallahi ve bihamdihî.",
+"etiket": "z4",
+"uslup": "v4"
+},
+{
+"bosluk": 7
+},
+{
+"tts": "Peygamber Efendimiz, ben günde yüz kere Allah'a tövbe ederim, buyururdu. Müslim rivayet etmiştir. Şimdi yüz kere: Estağfirullah. Allah'ım, beni bağışla.",
+"etiket": "ara"
+},
+{
+"bosluk": 2
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v4"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v3"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v1"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v0"
+},
+{
+"tts": "Estağfirullah.",
+"etiket": "z5",
+"uslup": "v2"
+},
+{
+"bosluk": 7
+},
+{
+"tts": "Ve son olarak, Peygamber Efendimizin yatağına uzanınca okuduğu dua. Bismike Allâhumme emûtü ve ahyâ. Allah'ım, senin adınla ölür, senin adınla dirilirim. Buhârî rivayet etmiştir. Hayırlı geceler. Allah'a emanet olun.",
+"etiket": "son"
+}
+]
+}
