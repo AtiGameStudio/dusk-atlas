@@ -39,7 +39,7 @@ const SAHNE = {
   },
 };
 
-function sigdir(el, maks, min) { let f = maks; el.style.fontSize = f + 'px'; while ((el.scrollHeight > el.clientHeight || el.scrollWidth > el.clientWidth) && f > min) { f -= 1; el.style.fontSize = f + 'px'; } }
+function sigdir(el, maks, min) { let f = maks; el.style.fontSize = f + 'px'; while ((el.scrollHeight > el.clientHeight + 2 || el.scrollWidth > el.clientWidth + 4) && f > min) { f -= 1; el.style.fontSize = f + 'px'; } }
 
 window.ciz = function (kart, i) {
   const k = document.getElementById('k'), s = kart.sayfalar[i];
