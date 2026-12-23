@@ -11,7 +11,22 @@ from datetime import datetime, timezone, timedelta
 
 A = 'a5d202dfc145ffdd3a0aa67cb45135d4'
 NS = '4af95b043f764e7f8fe8b7e7fb68c81c'  # para-ofisi-kayit
-TOK = open(os.path.join(os.path.dirname(__file__), '../../../OYUN/GoJump/imza/cloudflare/token_ofis.txt')).read().strip()
+def _tok():
+    # iş PC'si: token_ofis.txt; ev PC'si: wrangler OAuth girişi (süresi dolduysa wrangler whoami yeniler)
+    for y in ('../../../OYUN/GoJump/imza/cloudflare/token_ofis.txt', '../../GoJump/imza/cloudflare/token_ofis.txt'):
+        f = os.path.join(os.path.dirname(__file__), y)
+        if os.path.exists(f): return open(f).read().strip()
+    import re, subprocess, time
+    cfg = os.path.join(os.environ.get('APPDATA', ''), 'xdg.config/.wrangler/config/default.toml')
+    def oku():
+        t = open(cfg, encoding='utf-8').read()
+        return re.search(r'oauth_token = "([^"]+)"', t).group(1), re.search(r'expiration_time = "([^"]+)"', t).group(1)
+    tok, son = oku()
+    if datetime.fromisoformat(son.replace('Z', '+00:00')) < datetime.now(timezone.utc) + timedelta(minutes=5):
+        subprocess.run('npx -y wrangler@4 whoami', shell=True, capture_output=True, env={k: v for k, v in os.environ.items() if k != 'CLOUDFLARE_API_TOKEN'})
+        tok, son = oku()
+    return tok
+TOK = _tok()
 U = f'https://api.cloudflare.com/client/v4/accounts/{A}/storage/kv/namespaces/{NS}'
 TR = timezone(timedelta(hours=3))
 TIP = {'.mp4': 'video/mp4', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png'}

@@ -210,8 +210,6 @@ function ytSira() {
       ${g.hata ? `<br><small class="hata">${esc(g.hata)}</small>` : ''}</span>
       <span class="durum d-${d[1]}">${d[0]}${g.durum === 'yukleniyor' ? ' %' + yuzdeY : ''}</span></div>`; }).join('')
     : '<div class="bos">Kuyruk boş.</div>';
-  const kb = l.filter(g => g.kapak_bekliyor).length;
-  if (kb) $('#yt-sira').insertAdjacentHTML('afterbegin', `<div class="uyari-kutu"><b>${kb} videonun kapağı konamadı</b> (kanal doğrulanmamıştı). Doğruladıysan bas:<button class="btn kucuk ana" data-kapak-tekrar="1">🖼 Kapakları şimdi koy</button></div>`);
 }
 
 // ---------- PROJELER (sol menü kartları) ----------
@@ -365,7 +363,3 @@ setInterval(() => document.visibilityState === 'visible' && yukle(), 60000);
   document.getElementById('sekmeler')?.addEventListener('click', e => { if (e.target.closest('button')) { kapat(); scrollTo(0, 0); } });
 })();
 
-// Kapağı konamamış YouTube videoları (kanal doğrulandıktan sonra tek tıkla yeniden dene)
-document.addEventListener('click', async e => { const b = e.target.closest('[data-kapak-tekrar]'); if (!b) return;
-  b.disabled = true; const r = await fetch('/api/yt/kapak', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' }).then(r => r.json()).catch(() => ({}));
-  b.textContent = r.ok ? `✓ ${r.n} video kapak sırasına alındı` : 'Hata, tekrar dene'; });
