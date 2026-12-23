@@ -110,9 +110,40 @@ TTS_MODEL = os.environ.get("TTS_MODEL", "gemini-3.8-flash-tts")
 _anahtar_i = [0]
 
 
+_WM = []
+def sizinti(yol, uslup):
+    """Gemini üslup talimatını sesli okudu mu? İlk 25 sn whisper ile dökülür; talimat kelimelerinin
+    %35+'ı duyuluyorsa True (y08/y12'de oldu: "Bir hikâye anlatıcısı gibi oku…" seste kaldı)."""
+    if not uslup: return False
+    try:
+        from faster_whisper import WhisperModel
+    except ImportError:
+        print("  (faster-whisper yok: sızıntı kontrolü atlandı)"); return False
+    import re
+    nr = lambda t: set(w for w in re.findall(r"\w+", t.lower().replace("ı", "i")) if len(w) > 3)
+    x = coz(yol)[: 25 * SR, 0]
+    x16 = x[:: 3].astype(np.float32)  # 48k -> 16k
+    if not _WM: _WM.append(WhisperModel(os.environ.get("WHISPER_KONTROL", "base"), device="cpu", compute_type="int8"))
+    duyulan = nr(" ".join(sg.text for sg in _WM[0].transcribe(x16, language="tr", beam_size=1)[0]))
+    us = nr(uslup) - nr(metin_gecici[0])
+    oran = len(us & duyulan) / max(1, len(us))
+    if oran >= .35: print(f"  !! talimat sesli okunmuş (%{oran * 100:.0f}), yeniden üretiliyor")
+    return oran >= .35
+metin_gecici = [""]
+
+
 def tts(metin, ses, uslup, yol):
     if os.path.exists(yol):
         return yol
+    for _ in range(4):
+        _tts_bir(metin, ses, uslup, yol)
+        metin_gecici[0] = metin
+        if not sizinti(yol, uslup): return yol
+        os.remove(yol)
+    raise SystemExit("TTS: talimat 4 denemede de sesli okundu: " + metin[:60])
+
+
+def _tts_bir(metin, ses, uslup, yol):
     import base64, time, hashlib
     anahtarlar = anahtar_listesi()
     body = {"contents": [{"parts": [{"text": f"{uslup}:\n{metin}" if uslup else metin}]}],
@@ -137,7 +168,7 @@ def tts(metin, ses, uslup, yol):
     else:
         open(ham, "wb").write(d); girdi = ["-f", "s16le", "-ar", "24000", "-ac", "1", "-i", ham]
     os.makedirs(os.path.dirname(yol), exist_ok=True)
-    subprocess.run([ffmpeg(), "-v", "error", "-y", *girdi, "-c:a", "libopus", "-b:a", "40k", yol], check=True)
+    subprocess.run([ffmpeg(), "-v", "error", "-y", *girdi, "-c:a", "libopus", "-b:a", "64k", yol], check=True)
     os.remove(ham)
     return yol
 
