@@ -3,7 +3,7 @@ python iso/nur_short.py <parti.json> <kaynak_klasor> <cikti_klasor>
 parti.json: [{"ad","kaynak" (videolar/x.json adı),"bas","son"?,"ust":[satırlar],"title","description","tags"}]
 Kaynak mp4: <kaynak_klasor>/<kaynak>.mp4. Çıktı: short_<ad>.mp4 + short_<ad>.txt
 Düzen 1080x1920: bulanık arka plan + ortada 16:9 video + üstte kanca yazısı + altta büyük altyazı."""
-import json, sys, os, subprocess
+import json, sys, os, subprocess, glob
 
 parti, KAY, CIK = sys.argv[1:4]
 os.makedirs(CIK, exist_ok=True)
@@ -67,6 +67,48 @@ def whisper_hizala(kaynak_mp4, bas, D, satirlar):
     return out
 
 
+USLUP = set()  # TTS üslup talimatlarının kelimeleri (Gemini bunları bazen sesli okudu)
+for _f in glob.glob('iso/dua/*.json'):
+    _u = json.load(open(_f, encoding='utf8')).get('uslup', '')
+    USLUP |= {norm(w) for w in _u.split() if len(norm(w)) > 1}
+
+
+def temiz_pencere(mp4, bas, ALT, yasak=()):
+    """[bas-5, bas+95] dökümünde sesli okunmuş talimatları bul; talimatsız en uzun pencereyi (≤58 sn, altyazı satır başından) döndür."""
+    try:
+        from faster_whisper import WhisperModel
+        import numpy as np
+        b0 = max(0, bas - 5)
+        ham = subprocess.run([FF, '-loglevel', 'error', '-ss', str(b0), '-t', '100', '-i', mp4, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], check=True, capture_output=True).stdout
+        if not _MODEL: _MODEL.append(WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8'))
+        kel = [(b0 + w.start, b0 + w.end, norm(w.word)) for sg in _MODEL[0].transcribe(np.frombuffer(ham, np.int16).astype(np.float32) / 32768, language='tr', word_timestamps=True, beam_size=5)[0] for w in (sg.words or []) if norm(w.word)]
+    except Exception:
+        import traceback; HATA.append(traceback.format_exc()); return None
+    us = lambda w: w in USLUP or any(len(w) > 4 and u[:5] == w[:5] for u in USLUP)
+    kotu, i = [], 0
+    while i < len(kel):
+        if not us(kel[i][2]): i += 1; continue
+        j, son_iyi, bosluk = i, i - 1, 0
+        while j < len(kel) and bosluk <= 1:  # talimat dizisi: tek kelimelik kaçağa izin
+            if us(kel[j][2]): son_iyi, bosluk = j, 0
+            else: bosluk += 1
+            j += 1
+        if son_iyi - i + 1 >= 4: kotu.append((kel[i][0] - .3, kel[son_iyi][1] + .4))
+        i = max(son_iyi + 1, i + 1)
+    if not kotu and not any(a < bas + 60 and b > bas for a, b in yasak): return None
+    kotu += [(a - .3, b + .3) for a, b in yasak]
+    en = None
+    for t0, t1, _, y in ALT:
+        if not (b0 <= t0 <= bas + 60) or any(a <= t0 < b for a, b in kotu): continue
+        bit = min([a for a, b in kotu if a > t0] + [t0 + 58, b0 + 99])
+        sonlar = [q[1] for q in ALT if t0 < q[1] <= bit - .2]
+        if not sonlar: continue
+        L = max(sonlar) + .6 - t0
+        if not en or L > en[1] - en[0]: en = (t0, max(sonlar) + .6)
+    print('  talimat bölgeleri:', [(round(float(a), 1), round(float(b), 1)) for a, b in kotu], '-> pencere', en)
+    return en if en and en[1] - en[0] >= 20 else None
+
+
 def temiz(t):
     return str(t).replace('{', '').replace('}', '').replace('\n', ' ')
 
@@ -77,11 +119,17 @@ for k in json.load(open(parti, encoding='utf8')):
     bas = k['bas']
     # bitiş: verilmediyse bas+30..58 arasında biten son altyazı satırı
     son = k.get('son') or max([a[1] for a in ALT if bas + 30 <= a[1] <= bas + 58] or [bas + 50])
-    son += .8; D = son - bas
+    son += .8
+    _sg = sorted(v['tilavet']['segment'], key=lambda z: z[2])
+    yasak = [] if k.get('tilavet_ok') else [(z[2], _sg[i + 1][2] if i + 1 < len(_sg) else 1e9) for i, z in enumerate(_sg) if z[0] != 'tts']
+    tp = temiz_pencere(os.path.abspath(f"{KAY}/{k['kaynak']}.mp4"), bas, ALT, yasak)
+    if tp: bas, son = tp
+    D = son - bas
     sg = sorted(v['tilavet']['segment'], key=lambda z: z[2])  # tilavet (everyayah) = Content ID hak talebi: kesitte olmasın
     til = [z for i, z in enumerate(sg) if z[0] != 'tts' and z[2] < son and (sg[i + 1][2] if i + 1 < len(sg) else 1e9) > bas]
     if til and not k.get('tilavet_ok'):
-        raise SystemExit(f"{k['ad']}: kesitte tilavet var ({til[0][:2]}) -> Content ID; baska 'bas' sec ya da 'tilavet_ok': true")
+        print(f"ATLANDI {k['ad']}: kesitte tilavet var ({til[0][:2]}) -> Content ID; baska 'bas' sec ya da 'tilavet_ok': true")
+        open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('ATLANDI: kesitte tilavet var'); continue
     ass = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\n"
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
            "Style: Ust,Noto Serif,76,&H00A8E6FF,&H000000FF,&H00100804,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,70,70,250,1\n"
