@@ -1,0 +1,818 @@
+{
+ "sahne": "suluboya",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": true,
+ "ortam": "sessiz",
+ "tilavet": {
+  "okuyucu": "Ali_Jaber_64kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 480.2,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/f578b82fccaf.ogg",
+    4
+   ],
+   [
+    "tts",
+    "iso/dua/ses/caa6647a526b.ogg",
+    49.42
+   ],
+   [
+    "tts",
+    "iso/dua/ses/00d58bb5ac03.ogg",
+    100.7
+   ],
+   [
+    "tts",
+    "iso/dua/ses/df5b620028c5.ogg",
+    158.36
+   ],
+   [
+    "tts",
+    "iso/dua/ses/0a8a66a4461f.ogg",
+    225.2
+   ],
+   [
+    "tts",
+    "iso/dua/ses/7c8e1b5d7869.ogg",
+    270.99
+   ],
+   [
+    "tts",
+    "iso/dua/ses/881368229061.ogg",
+    333.81
+   ],
+   [
+    "tts",
+    "iso/dua/ses/ffaf68cb12ac.ogg",
+    385.13
+   ],
+   [
+    "tts",
+    "iso/dua/ses/24df960b615f.ogg",
+    432.36
+   ]
+  ],
+  "altyazi": [
+   [
+    4.0,
+    10.1,
+    "giris",
+    "Listen to the reed, how it tells a tale, complaining of separation."
+   ],
+   [
+    10.1,
+    17.24,
+    "giris",
+    "With these words, almost eight hundred years ago in the city of Konya, the poet Rumi began his great book, the Masnavi."
+   ],
+   [
+    17.24,
+    21.56,
+    "giris",
+    "Twenty-six thousand verses, hundreds of stories."
+   ],
+   [
+    21.56,
+    26.3,
+    "giris",
+    "Animals speak, kings learn, shopkeepers make mistakes."
+   ],
+   [
+    26.3,
+    30.48,
+    "giris",
+    "And beneath every story, another story is hiding."
+   ],
+   [
+    30.48,
+    34.49,
+    "giris",
+    "Tonight we will hear three short stories from the Masnavi."
+   ],
+   [
+    34.49,
+    41.21,
+    "giris",
+    "A parrot in a golden cage, a bald parrot in a little shop, and an ant who saw a pen."
+   ],
+   [
+    41.21,
+    44.22,
+    "giris",
+    "Lie back, and let your breath slow down."
+   ],
+   [
+    49.42,
+    53.53,
+    "papagan",
+    "The first story: the parrot who sent greetings to India."
+   ],
+   [
+    53.53,
+    55.82,
+    "papagan",
+    "Once there was a rich merchant."
+   ],
+   [
+    55.82,
+    60.3,
+    "papagan",
+    "In his house, in a golden cage, he kept a parrot with a beautiful voice."
+   ],
+   [
+    60.3,
+    62.48,
+    "papagan",
+    "The parrot had been brought from India."
+   ],
+   [
+    62.48,
+    66.46,
+    "papagan",
+    "It spoke sweetly and kept the whole household entertained."
+   ],
+   [
+    66.46,
+    69.83,
+    "papagan",
+    "One day the merchant prepared to travel to India for trade."
+   ],
+   [
+    69.83,
+    72.56,
+    "papagan",
+    "He asked everyone: What shall I bring you?"
+   ],
+   [
+    72.56,
+    75.76,
+    "papagan",
+    "Some asked for silk, some for spices."
+   ],
+   [
+    75.76,
+    79.12,
+    "papagan",
+    "Then he turned to the parrot: And what is your wish?"
+   ],
+   [
+    79.12,
+    84.83,
+    "papagan",
+    "The parrot said: If you see the parrots flying free in the forests of India, give them my greetings."
+   ],
+   [
+    84.83,
+    88.87,
+    "papagan",
+    "Tell them: one of your brothers lives in my house, in a cage."
+   ],
+   [
+    88.87,
+    90.53,
+    "papagan",
+    "He sends you his salaam."
+   ],
+   [
+    90.53,
+    95.25,
+    "papagan",
+    "While you fly freely among the green branches, he sits in a cage and misses you."
+   ],
+   [
+    95.25,
+    96.42,
+    "papagan",
+    "Is this fair?"
+   ],
+   [
+    96.42,
+    97.5,
+    "papagan",
+    "Show him a way."
+   ],
+   [
+    100.7,
+    102.55,
+    "papagan",
+    "The merchant reached India."
+   ],
+   [
+    102.55,
+    106.03,
+    "papagan",
+    "At the edge of a forest he saw a great flock of parrots."
+   ],
+   [
+    106.03,
+    111.23,
+    "papagan",
+    "He stopped his horse and passed on his parrot's message."
+   ],
+   [
+    111.23,
+    118.3,
+    "papagan",
+    "At that very moment, one of the parrots on the branches began to tremble."
+   ],
+   [
+    118.3,
+    120.85,
+    "papagan",
+    "It trembled, and trembled, and fell lifeless to the ground."
+   ],
+   [
+    120.85,
+    123.76,
+    "papagan",
+    "The merchant was heartbroken."
+   ],
+   [
+    123.76,
+    126.7,
+    "papagan",
+    "What have I done, he said."
+   ],
+   [
+    126.7,
+    129.19,
+    "papagan",
+    "This bird must have been a relative of my parrot."
+   ],
+   [
+    129.19,
+    132.39,
+    "papagan",
+    "My words have killed it."
+   ],
+   [
+    132.39,
+    133.81,
+    "papagan",
+    "When he came home, he handed out his gifts."
+   ],
+   [
+    133.81,
+    136.35,
+    "papagan",
+    "The parrot asked: And my greeting?"
+   ],
+   [
+    136.35,
+    137.44,
+    "papagan",
+    "What happened?"
+   ],
+   [
+    137.44,
+    141.06,
+    "papagan",
+    "At first the merchant did not want to say."
+   ],
+   [
+    141.06,
+    143.08,
+    "papagan",
+    "Then he told it: I gave your message."
+   ],
+   [
+    143.08,
+    146.15,
+    "papagan",
+    "One of them trembled, fell, and died."
+   ],
+   [
+    146.15,
+    154.07,
+    "papagan",
+    "Before he could even finish, the parrot in the cage also trembled, and fell to the bottom of the cage."
+   ],
+   [
+    154.07,
+    155.16,
+    "papagan",
+    "It did not move."
+   ],
+   [
+    158.36,
+    159.9,
+    "papagan",
+    "The merchant cried out."
+   ],
+   [
+    159.9,
+    163.5,
+    "papagan",
+    "Oh my sweet-voiced bird, what have I done!"
+   ],
+   [
+    163.5,
+    168.81,
+    "papagan",
+    "Weeping, he opened the cage door and threw the little body outside."
+   ],
+   [
+    168.81,
+    175.4,
+    "papagan",
+    "The moment it touched the ground, the parrot spread its wings and flew up to a high branch."
+   ],
+   [
+    175.4,
+    178.24,
+    "papagan",
+    "The merchant stared in amazement."
+   ],
+   [
+    178.24,
+    184.54,
+    "papagan",
+    "The parrot said: That parrot in India sent me a message by pretending to die."
+   ],
+   [
+    184.54,
+    190.51,
+    "papagan",
+    "It said: what keeps you in the cage is your beautiful voice, your sweet talk."
+   ],
+   [
+    190.51,
+    194.39,
+    "papagan",
+    "They will never let you go, because you entertain them."
+   ],
+   [
+    194.39,
+    197.09,
+    "papagan",
+    "If you want to be free, die."
+   ],
+   [
+    197.09,
+    199.55,
+    "papagan",
+    "Die before you die."
+   ],
+   [
+    199.55,
+    204.29,
+    "papagan",
+    "And the parrot said farewell to the merchant, and flew far away."
+   ],
+   [
+    204.29,
+    210.53,
+    "papagan",
+    "Rumi says: in this story the cage is the body, and the parrot is the soul."
+   ],
+   [
+    210.53,
+    215.15,
+    "papagan",
+    "What truly imprisons us is living for the praise of others."
+   ],
+   [
+    215.15,
+    219.0,
+    "papagan",
+    "Whoever lets that need for praise die, flies free."
+   ],
+   [
+    225.2,
+    228.47,
+    "bakkal",
+    "The second story: the grocer's bald parrot."
+   ],
+   [
+    228.47,
+    232.3,
+    "bakkal",
+    "A grocer had a talking parrot, playful and clever."
+   ],
+   [
+    232.3,
+    236.92,
+    "bakkal",
+    "It sat on the shelf of the little shop, chatting with customers and making them laugh."
+   ],
+   [
+    236.92,
+    240.93,
+    "bakkal",
+    "When the grocer stepped out, the parrot watched the shop for him."
+   ],
+   [
+    240.93,
+    245.7,
+    "bakkal",
+    "One day, while the grocer was away, a cat dashed into the shop."
+   ],
+   [
+    245.7,
+    251.61,
+    "bakkal",
+    "The frightened parrot flapped its wings, flew from shelf to shelf, and knocked over the bottles of rose oil."
+   ],
+   [
+    251.61,
+    255.06,
+    "bakkal",
+    "The bottles broke, and the oil spilled everywhere."
+   ],
+   [
+    255.06,
+    260.99,
+    "bakkal",
+    "When the grocer came back and found the floor covered in oil, he struck the parrot on the head in anger."
+   ],
+   [
+    260.99,
+    264.52,
+    "bakkal",
+    "The feathers on its head fell out, and it became bald."
+   ],
+   [
+    264.52,
+    267.79,
+    "bakkal",
+    "And from that day on, the parrot never spoke again."
+   ],
+   [
+    270.99,
+    272.65,
+    "bakkal",
+    "The grocer was full of regret."
+   ],
+   [
+    272.65,
+    279.26,
+    "bakkal",
+    "For days he sighed: I wish my hand had broken before it struck that sweet bird."
+   ],
+   [
+    279.26,
+    283.22,
+    "bakkal",
+    "He gave charity to the poor and prayed that the parrot would speak again."
+   ],
+   [
+    283.22,
+    285.2,
+    "bakkal",
+    "But the parrot stayed silent."
+   ],
+   [
+    285.2,
+    290.76,
+    "bakkal",
+    "Three days later, a wandering dervish with a shaved, bald head walked past the shop."
+   ],
+   [
+    290.76,
+    295.58,
+    "bakkal",
+    "The moment the parrot saw him, it suddenly found its voice and shouted: Hey, baldy!"
+   ],
+   [
+    295.58,
+    297.14,
+    "bakkal",
+    "Did you spill the oil too?"
+   ],
+   [
+    297.14,
+    299.83,
+    "bakkal",
+    "Everyone in the shop burst out laughing."
+   ],
+   [
+    299.83,
+    304.81,
+    "bakkal",
+    "The parrot thought the man had been struck bald for spilling oil, just like itself."
+   ],
+   [
+    304.81,
+    308.2,
+    "bakkal",
+    "Rumi says: people are often like this."
+   ],
+   [
+    308.2,
+    310.52,
+    "bakkal",
+    "We measure everyone by ourselves."
+   ],
+   [
+    310.52,
+    314.35,
+    "bakkal",
+    "We judge others from our own state, from our own mistakes."
+   ],
+   [
+    314.35,
+    317.45,
+    "bakkal",
+    "Do not compare the deeds of pure hearts with your own."
+   ],
+   [
+    317.45,
+    322.41,
+    "bakkal",
+    "In Persian, the word shir can mean a lion, and it can also mean milk."
+   ],
+   [
+    322.41,
+    323.95,
+    "bakkal",
+    "They are written the same way."
+   ],
+   [
+    323.95,
+    327.61,
+    "bakkal",
+    "But one devours a man, and the other nourishes him."
+   ],
+   [
+    333.81,
+    337.56,
+    "karinca",
+    "The third story: the ant who saw a pen."
+   ],
+   [
+    337.56,
+    341.31,
+    "karinca",
+    "An ant was walking across a sheet of paper."
+   ],
+   [
+    341.31,
+    346.65,
+    "karinca",
+    "Suddenly it saw a pen moving across the page all by itself."
+   ],
+   [
+    346.65,
+    352.38,
+    "karinca",
+    "The pen moved along, leaving beautiful lines and graceful letters behind it."
+   ],
+   [
+    352.38,
+    354.24,
+    "karinca",
+    "The ant was amazed."
+   ],
+   [
+    354.24,
+    355.82,
+    "karinca",
+    "It ran to tell its friend: Come and see!"
+   ],
+   [
+    355.82,
+    360.12,
+    "karinca",
+    "Look at the lovely patterns this pen is making!"
+   ],
+   [
+    360.12,
+    363.62,
+    "karinca",
+    "The friend looked a little more carefully and said: No."
+   ],
+   [
+    363.62,
+    366.27,
+    "karinca",
+    "It is not the pen doing the work."
+   ],
+   [
+    366.27,
+    368.76,
+    "karinca",
+    "It is these fingers holding the pen."
+   ],
+   [
+    368.76,
+    371.32,
+    "karinca",
+    "Look, the pen is in their hand."
+   ],
+   [
+    371.32,
+    375.46,
+    "karinca",
+    "A third ant came closer: You are both mistaken."
+   ],
+   [
+    375.46,
+    378.13,
+    "karinca",
+    "The fingers do not move by themselves."
+   ],
+   [
+    378.13,
+    379.71,
+    "karinca",
+    "The arm moves them."
+   ],
+   [
+    379.71,
+    381.93,
+    "karinca",
+    "The arm is the true master."
+   ],
+   [
+    385.13,
+    389.17,
+    "karinca",
+    "And so, one by one, the ants looked one step higher."
+   ],
+   [
+    389.17,
+    393.41,
+    "karinca",
+    "Finally the wisest among them, the eldest ant, spoke."
+   ],
+   [
+    393.41,
+    397.65,
+    "karinca",
+    "Do not look at any of these by their outward form, it said."
+   ],
+   [
+    397.65,
+    400.32,
+    "karinca",
+    "The arm, too, is only a tool."
+   ],
+   [
+    400.32,
+    401.87,
+    "karinca",
+    "The mind moves it, the soul moves it."
+   ],
+   [
+    401.87,
+    408.8,
+    "karinca",
+    "And there is One who created the mind and the soul, and who moves them as He wills."
+   ],
+   [
+    408.8,
+    411.83,
+    "karinca",
+    "Rumi says: we are often like that ant."
+   ],
+   [
+    411.83,
+    414.24,
+    "karinca",
+    "We see the pen, but not the hand."
+   ],
+   [
+    414.24,
+    418.15,
+    "karinca",
+    "We see the cause, but not the One behind all causes."
+   ],
+   [
+    418.15,
+    419.79,
+    "karinca",
+    "We see the rain, but not the mercy."
+   ],
+   [
+    419.79,
+    426.16,
+    "karinca",
+    "Whoever lifts their eyes one step higher finds the true Artist behind the pattern."
+   ],
+   [
+    432.36,
+    434.66,
+    "son",
+    "A parrot that flew out of its cage."
+   ],
+   [
+    434.66,
+    438.15,
+    "son",
+    "A bald parrot who thought everyone was just like him."
+   ],
+   [
+    438.15,
+    442.3,
+    "son",
+    "And an ant searching for the hand behind the pen."
+   ],
+   [
+    442.3,
+    449.21,
+    "son",
+    "Let us remember the first words of the Masnavi once more: Listen to the reed, how it tells a tale."
+   ],
+   [
+    449.21,
+    452.24,
+    "son",
+    "The reed longs for the reed bed it was cut from."
+   ],
+   [
+    452.24,
+    457.94,
+    "son",
+    "And the human soul, too, longs for the place it came from, longs to return to its Lord."
+   ],
+   [
+    457.94,
+    462.29,
+    "son",
+    "Tonight, may the door of the cage in your heart be open."
+   ],
+   [
+    462.29,
+    464.99,
+    "son",
+    "Good night, and peace be upon you."
+   ]
+  ]
+ },
+ "sure": 480.2,
+ "basliklar": {
+  "papagan": "The parrot who sent greetings to India",
+  "bakkal": "The grocer's bald parrot",
+  "karinca": "The ant who saw a pen"
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 0,
+  "e": "papagan",
+  "p": 0.5,
+  "yazi": [
+   {
+    "m": "WHY DID THE PARROT",
+    "b": 60,
+    "y": 110,
+    "x": 430
+   },
+   {
+    "m": "PRETEND TO DIE?",
+    "b": 66,
+    "y": 190,
+    "x": 430
+   },
+   {
+    "m": "3 bedtime stories from Rumi",
+    "b": 32,
+    "y": 240,
+    "x": 434,
+    "w": 600,
+    "k": 1,
+    "renk": "#6a3a2a"
+   }
+  ]
+ },
+ "yt": {
+  "dil": "en",
+  "title": "Why Did the Parrot Pretend to Die? | 3 Rumi Masnavi Stories for Sleep · Calm Islamic Bedtime",
+  "description": "Three short stories from the Masnavi of Rumi (Mawlana Jalal al-Din Rumi), told softly before sleep.\n\n00:00 Intro: the song of the reed\n00:49 The parrot who sent greetings to India: why did the caged parrot pretend to die? (Masnavi, Book 1)\n03:45 The grocer's bald parrot: \"Did you spill the oil too?\" (Masnavi, Book 1)\n05:33 The ant who saw a pen: who is the real author of the drawing? (Masnavi, Book 4)\n\nThe stories are shortened and retold in simple English. Watercolor and ink illustrations.\nNarration is voiced with an AI voice.\n\nGood night, and peace be upon you.\n#rumi #masnavi #bedtimestories",
+  "tags": [
+   "rumi stories",
+   "masnavi",
+   "rumi",
+   "islamic bedtime stories",
+   "bedtime stories for adults",
+   "sufi stories",
+   "mawlana rumi",
+   "parrot and the merchant",
+   "stories for sleep",
+   "calm stories",
+   "islamic stories",
+   "sleep stories",
+   "moral stories",
+   "wisdom stories"
+  ]
+ },
+ "altyaziStil": {
+  "boy": 50,
+  "renk": "&H00F4F0EA",
+  "kenar": "&H00302018",
+  "cizgi": 3,
+  "italik": false,
+  "kalin": false,
+  "etiket": false,
+  "marj": 60,
+  "yan": 180
+ },
+ "dil": "en",
+ "kalemSatir": [
+  "Bismillahir-rahmanir-rahim",
+  "Listen to the reed, how it tells a tale",
+  "The Masnavi of Rumi"
+ ]
+}

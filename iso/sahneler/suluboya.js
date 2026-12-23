@@ -73,7 +73,7 @@ export async function kur(cfg) {
       const yz = (t * 18) % 1400, x0 = 300;
       c.save(); c.translate(640, 380); c.rotate(-.04); c.translate(-640, -380);
       c.font = `italic 40px ${SERIF}`; c.fillStyle = MUR; c.textAlign = 'left';
-      const satir = ['Bismillâhirrahmânirrahîm', YAZI, 'Mesnevî-i Şerîf'];
+      const satir = cfg.kalemSatir || ['Bismillâhirrahmânirrahîm', YAZI, 'Mesnevî-i Şerîf'];
       satir.forEach((m, i) => { const bas = i * 420, n = Math.max(0, Math.min(m.length, Math.floor((yz - bas) / 12))); if (n > 0) c.fillText(m.slice(0, n), x0, 260 + i * 90); });
       const ai = Math.min(2, Math.floor(yz / 420)), am = satir[ai], an = Math.max(0, Math.min(am.length, Math.floor((yz - ai * 420) / 12))), px = x0 + c.measureText(am.slice(0, an)).width, py = 260 + ai * 90;
       c.save(); c.translate(px + 4, py - 8); c.rotate(-.7); c.fillStyle = 'rgba(120,80,40,.95)'; c.fillRect(0, -5, 190, 10); c.beginPath(); c.moveTo(0, -5); c.lineTo(-18, 0); c.lineTo(0, 5); c.fill(); c.restore();
