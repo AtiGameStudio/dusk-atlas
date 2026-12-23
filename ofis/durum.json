@@ -648,6 +648,30 @@
   ],
   "planlar": [
    {
+    "grup": "Tilavet çözümü (Content ID)",
+    "baslik": "Kendi hafızımız (lisanslı kayıt)",
+    "detay": "Hafıza yazılı izinle sure okutmak → kayıt bizim, Content ID yok, para kazanır. Bütçe gelince ilk iş",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Tilavet çözümü (Content ID)",
+    "baslik": "Serbest lisanslı tilavet araştırması",
+    "detay": "Ticari kullanıma açık (CC vb.) okuyuşlar; bulunursa o okuyucularla devam",
+    "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Tilavet çözümü (Content ID)",
+    "baslik": "Tilavet arada devam",
+    "detay": "Para beklemeden, kanal kimliği için; Short kesitlerine tilavet girmez",
+    "durum": "hazirlaniyor",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
     "grup": "Sade denemeler (çizgi film yok — tutana ağırlık)",
     "baslik": "Güzel arka plan + dua",
     "detay": "Gece/doğa manzarası, büyük dua metni + anlamı, kısık ney",
