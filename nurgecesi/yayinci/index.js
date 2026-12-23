@@ -115,9 +115,9 @@ export default {
     const u = new URL(req.url);
     if (u.pathname.startsWith('/m/')) {
       const ad = decodeURIComponent(u.pathname.slice(3));
-      const m = await env.KAYIT.getWithMetadata('m:' + ad, 'stream');
+      const m = await env.KAYIT.getWithMetadata('m:' + ad, 'arrayBuffer');
       if (!m.value || u.searchParams.get('k') !== m.metadata?.k) return new Response('yok', { status: 404 });
-      return new Response(m.value, { headers: { 'content-type': m.metadata.tip || 'application/octet-stream' } });
+      return new Response(m.value, { headers: { 'content-type': m.metadata.tip || 'application/octet-stream', 'content-length': String(m.value.byteLength) } });
     }
     // panel "şimdi çalıştır" (ofis Pages Function çağırır)
     if (u.pathname === '/calis' && env.PANEL_ANAHTAR && req.headers.get('x-anahtar') === env.PANEL_ANAHTAR) {
