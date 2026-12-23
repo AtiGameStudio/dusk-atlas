@@ -137,3 +137,24 @@ h3.ara{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--
 .soluk{color:var(--soluk)}
 
 .cubuk{height:6px;background:rgba(255,255,255,.08);border-radius:3px;margin-top:6px;overflow:hidden}.cubuk i{display:block;height:100%;background:var(--altin,#d4a94a)}
+
+/* yan menü düzeni (v15) */
+.duzen{display:grid;grid-template-columns:230px 1fr;min-height:100vh}
+.yan{position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:4px;padding:18px 12px;background:#0b1022;border-right:1px solid var(--cizgi)}
+.yan .marka{padding:0 8px 14px}
+.yan button{border:0;background:none;text-align:left;padding:9px 12px;border-radius:10px;cursor:pointer;color:var(--soluk);font-weight:600;display:flex;align-items:center;gap:8px;width:100%}
+.yan button:hover{background:#ffffff08;color:var(--yazi)}
+.yan button.aktif{background:var(--kart2);color:var(--yazi);box-shadow:0 2px 10px #0005}
+.kg{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:8px 6px;margin:8px 0 2px}
+.kg-bas{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--altin);font-weight:700;padding:4px 10px 6px;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.kg-bas small{color:var(--soluk);letter-spacing:0;font-weight:600;text-transform:none}
+.kg .alt{font-size:12px;color:var(--soluk);padding:0 10px 4px;font-weight:500}
+.yan .cikis{margin:auto 12px 0;padding-top:16px}
+main{max-width:1040px;width:100%}
+.prompt{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:13px 14px;margin-bottom:9px}
+.prompt .ust-s{display:flex;gap:10px;align-items:center;justify-content:space-between}
+.prompt pre{white-space:pre-wrap;margin:8px 0 0;color:var(--soluk);font:13px/1.5 ui-monospace,Consolas,monospace;max-height:120px;overflow:auto}
+.proje-ozet{background:#ffffff05;border:1px solid var(--cizgi);border-radius:16px;padding:14px 16px;margin:10px 0}
+.linkler{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+@media (max-width:820px){.duzen{display:block}.yan{position:sticky;height:auto;flex-direction:row;overflow-x:auto;gap:6px;padding:8px;z-index:10;align-items:center}
+ .yan .marka,.yan .cikis,.kg-bas,.kg .alt{display:none}.kg{display:flex;margin:0;padding:3px;gap:3px}.yan button{width:auto;white-space:nowrap}}

@@ -6,20 +6,21 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0d1326">
 <title>Nur Gecesi Paneli</title>
-<link rel="stylesheet" href="/stil.css?v=14">
+<link rel="stylesheet" href="/stil.css?v=15">
 </head>
 <body>
-<header class="ust">
-  <div class="marka">☾ Nur <b>Gecesi</b></div>
-  <nav class="sekmeler" id="sekmeler">
-    <button data-s="bugun" class="aktif">Bugün</button>
+<div class="duzen">
+<aside class="yan" id="sekmeler">
+  <div class="marka">☾ Para <b>Ofisi</b></div>
+  <button data-s="bugun" class="aktif">🏠 Ana sayfa</button>
+  <div class="kg"><div class="kg-bas">☾ Nur Gecesi <small>TR</small></div>
     <button data-s="youtube"><i class="nokta yt"></i>YouTube</button>
     <button data-s="instagram"><i class="nokta ig"></i>Instagram</button>
-    <button data-s="planlar">Planlar</button>
-  </nav>
+    <button data-s="planlar">📋 Planlar</button>
+  </div>
+  <div id="proje-menu"></div>
   <a class="cikis" href="/cikis">Çıkış</a>
-</header>
-
+</aside>
 <main>
   <!-- BUGÜN -->
   <section id="s-bugun" class="sayfa aktif">
@@ -35,6 +36,9 @@
         <div id="benim"></div>
       </div>
     </div>
+    <h3 class="ara">Claude'a verilecek komutlar</h3>
+    <p class="ipucu">Yeni sohbet açınca sırayla kopyalayıp yapıştır. Gerisini ben yaparım.</p>
+    <div id="promptlar"></div>
     <h3 class="ara">Bugün ve yarın yayına girenler</h3>
     <div id="yakin"></div>
   </section>
@@ -45,6 +49,9 @@
       <div class="secici" id="yt-secici"><button data-f="bekleyen" class="aktif">Yüklenecekler <b id="n-bekleyen"></b></button><button data-f="yuklenen">Yüklenenler <b id="n-yuklenen"></b></button></div>
     </div>
     <div class="istat" id="yt-istat"></div>
+    <h3 class="ara">Buluttan otomatik yükleme</h3>
+    <p class="ipucu">Videoları Claude kuyruğa koyar; bulut YouTube'a kendisi yükler, planlar, kapağı koyar ve gerekiyorsa eskisini siler. Senin yüklemen gerekmez.</p>
+    <div id="yt-sira"></div>
     <details class="analiz"><summary>📊 Detaylı analiz</summary><div id="yt-analiz"></div></details>
     <p class="ipucu" style="margin-top:14px">Kanaldaki tüm herkese açık videoların toplamı (YouTube'un açık verisi, 30 dk'da bir yenilenir). İzlenme <b>saati</b> sadece Studio'da görünür.</p>
     <p class="ipucu">Dosyalar <code>D:\NurGecesi</code> klasöründe. Kartta yazan tarih ve saate planla, sonra <b>sadece burada</b> "Yükledim"e bas → video "Yüklenenler"e geçer. Bilgisayardan silmek istersen Yüklenenler'de "🗑 Klasörden sil" (bunun için klasörü bir kez bağla).</p>
@@ -72,8 +79,10 @@
     <h3 class="ara">Son gönderiler</h3>
     <div id="ig-son" class="izgara"></div>
   </section>
+  <div id="proje-sayfalar"></div>
 </main>
+</div>
 <div id="bildirim" class="bildirim"></div>
-<script src="/uygulama.js?v=14"></script>
+<script src="/uygulama.js?v=15"></script>
 </body>
 </html>

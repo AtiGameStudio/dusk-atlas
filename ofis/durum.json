@@ -1110,5 +1110,250 @@
     "kanal": "yt"
    }
   ]
- }
+ },
+ "projeler": [
+  {
+   "id": "ng-en",
+   "ad": "Nur Gecesi English",
+   "ikon": "🌙",
+   "kisa": "İngilizce kardeş kanal",
+   "durum": "sirada",
+   "ozet": "Türkçe kanalın İngilizce uyarlaması: \"Islamic bedtime stories / duas before sleep\". Birebir çeviri değil, İngilizce izleyiciye uyarlanmış anlatım. İngilizce izleyicide reklam geliri Türkçenin 3–5 katı.",
+   "adimlar": [
+    {
+     "baslik": "Kanalı aç (Claude, tarayıcıdan)",
+     "detay": "Ad adayı \"Noor at Night\"; müsaitlik açarken kontrol edilir. Telefon doğrulaması istenirse sana kalır.",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Marka: logo, banner, açıklama",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "3 deneme videosu",
+     "detay": "Mesnevî, Az Bilinen Hikâyeler, Peygamber Duaları uyarlamaları; İngilizce TTS",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Buluttan otomatik yükleme bağlantısı",
+     "detay": "Kanal açılınca yükleme izni bağlanır",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ]
+  },
+  {
+   "id": "dusk",
+   "ad": "Dusk Atlas",
+   "ikon": "🌆",
+   "kisa": "İngilizce uyku/ambiyans kanalı",
+   "durum": "hazirlaniyor",
+   "ozet": "Piksel izometrik gece sahneleri + 1 saatlik uyku/odak sesleri. 1 saatlik videolar 4000 izlenme saatine en hızlı giden yol. Haftada 1 uzun video + Shorts.",
+   "linkler": [
+    {
+     "ad": "Kanal",
+     "url": "https://www.youtube.com/@uykuvemeditasyonn"
+    }
+   ],
+   "adimlar": [
+    {
+     "baslik": "Buluttan otomatik yükleme bağlantısı",
+     "detay": "\"Uyku ve Meditasyon\" hesabı",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "003 Karlı kış gecesi (1 saat)",
+     "detay": "Noel adı kaldırılıp \"Snowy Winter Night\" olacak; Ocak boyunca izlenir",
+     "durum": "sirada",
+     "zaman": "Ara sonu"
+    },
+    {
+     "baslik": "Haftada 1 uzun video + 2 Short",
+     "detay": "Tren istasyonu, karlı göl, yağmurlu kulübe…",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ]
+  },
+  {
+   "id": "kandil",
+   "ad": "Kandil & Cuma Mesajları",
+   "ikon": "🕌",
+   "kisa": "Görsel mesaj sitesi + reklam",
+   "durum": "sirada",
+   "ozet": "\"Kandil mesajları\" ve \"cuma mesajları\" Türkiye'de her hafta çok aranıyor. Kart motorumuzla üretilmiş indirilebilir / WhatsApp'tan paylaşılabilir görseller, her görselde Nur Gecesi imzası. Gelir: AdSense reklamı; ayrıca YouTube/IG'ye trafik.",
+   "adimlar": [
+    {
+     "baslik": "Site iskeleti + ilk 60 görsel",
+     "detay": "Cuma, Miraç Kandili, Regaip, Berat; her biri ayrı sayfa (arama için)",
+     "durum": "sirada",
+     "zaman": "Miraç 4 Oca'dan önce"
+    },
+    {
+     "baslik": "Arama motoru kaydı (Google Search Console)",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "AdSense başvurusu",
+     "detay": "Site birkaç hafta içerik toplayınca; hesap/vergi bilgisi sana kalabilir",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Her cuma yeni görseller (otomatik)",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ]
+  },
+  {
+   "id": "facebook",
+   "ad": "Facebook",
+   "ikon": "📘",
+   "kisa": "Reels'ler Facebook sayfasına da",
+   "durum": "sirada",
+   "ozet": "Dini içerik Türkiye'de en çok 40+ yaş Facebook kitlesinde dönüyor. Araştırma: Türkiye, Facebook İçerik Para Kazanma programının 2026 ülke listesinde görünüyor (resmi Meta sayfasında teyit edilecek); program davetle, sayfa önce izlenme/takipçi toplamalı. Plan: Instagram'a giden her Reels otomatik olarak Nur Gecesi Facebook sayfasına da gider, ek iş yok.",
+   "adimlar": [
+    {
+     "baslik": "Meta resmi ülke listesini teyit et",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Reels'leri Facebook sayfasına otomatik paylaş",
+     "detay": "Aynı bulut yayıncıya eklenir",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Professional Dashboard'da para kazanma uygunluğunu izle",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ]
+  },
+  {
+   "id": "dublaj",
+   "ad": "Endonezya & Arapça dublaj",
+   "ikon": "🌍",
+   "kisa": "Aynı videoya ek ses dilleri",
+   "durum": "fikir",
+   "ozet": "Dünyanın en büyük Müslüman kitleleri. Hikâye videolarına Endonezce ve Arapça ses kanalı eklenir (YouTube çok dilli ses). Ekstra izlenme aynı videoya sayılır.",
+   "adimlar": [
+    {
+     "baslik": "Çok dilli ses özelliği kanalda açık mı kontrol",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "İlk video: Mesnevî hikâyeleri ID + AR",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Başlık/açıklama çevirileri",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ]
+  },
+  {
+   "id": "isim",
+   "ad": "İsimli uyku duası",
+   "ikon": "👶",
+   "kisa": "Çocuğun adıyla uyku duası videosu",
+   "durum": "fikir",
+   "ozet": "Çocuğun adı söylenir ve ekranda yazar; sakin gece sahnesi + uyku duası. Önce popüler isimlerle örnek Shorts (Elif, Yusuf, Zeynep, Ömer, Asel, Mehmet…) → istek gelirse kişiye özel (Shopier, sonra).",
+   "adimlar": [
+    {
+     "baslik": "Sahne + isim seslendirme testi",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "İlk 6 isim Short",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Kişiye özel sipariş (sonra)",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ]
+  },
+  {
+   "id": "pinterest",
+   "ad": "Pinterest",
+   "ikon": "📌",
+   "kisa": "Dua kartları → trafik",
+   "durum": "fikir",
+   "ozet": "Dua kartları Pinterest'te çok kaydediliyor; YouTube ve Instagram'a bedava trafik. Araştırma: otomatik paylaşım için Pinterest işletme hesabı + geliştirici uygulaması gerekiyor; deneme erişiminde pinler sadece bize görünür, herkese açık pin için \"Standard\" onayı (ekran videosu ile başvuru) şart.",
+   "adimlar": [
+    {
+     "baslik": "Pinterest işletme hesabı (Nur Gecesi)",
+     "detay": "Claude tarayıcıdan açar; doğrulama gerekirse sende",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Geliştirici uygulaması + Standard erişim başvurusu",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Her dua kartı otomatik pin",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ]
+  },
+  {
+   "id": "gelir",
+   "ad": "Gelir araştırması",
+   "ikon": "💰",
+   "kisa": "Affiliate + toptan (sonra)",
+   "durum": "fikir",
+   "ozet": "Sayfalar büyüyene kadar SADECE araştırma: satış ortaklığı programları (Trendyol, Hepsiburada, Amazon TR) ve toptan fiziksel ürünler (tesbih, seccade, basılı kart, çocuk kitabı). Dolap = sadece fiziksel; dijital ürünler sonra Shopier.",
+   "adimlar": [
+    {
+     "baslik": "Satış ortaklığı programları karşılaştırması",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Toptan ürün listesi + kâr hesabı",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ]
+  }
+ ],
+ "promptlar": [
+  {
+   "id": "devam1",
+   "baslik": "Yeni sohbet: kaldığımız yerden",
+   "metin": "Kanka kaldığımız yerden devam. Paneldeki Ana sayfa listesini ve projeleri sırayla yap: uzun video değişimlerini buluttan yükleme kuyruğuyla bitir, Dusk Atlas ve İngilizce kanalın yükleme bağlantısını kur, Kandil & Cuma Mesajları sitesini Miraç Kandili'ne yetiştir."
+  }
+ ]
 }

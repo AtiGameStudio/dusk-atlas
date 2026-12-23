@@ -1,4 +1,4 @@
-// Nur Gecesi Paneli — Bugün / YouTube / Instagram
+// Para Ofisi — Ana sayfa / Nur Gecesi (YouTube, Instagram, Planlar) / projeler
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const TZ = 'Europe/Istanbul';
@@ -195,6 +195,43 @@ async function ytIstat() {
     <div><span>▶ ${n(x.izlenme)}</span><span>👍 ${n(x.begeni)}</span><span>${kisaGun(new Date(x.tarih))}</span></div><small class="m-baslik">${esc(x.baslik)}</small></a>`).join('') || '<div class="bos">Veri alınamadı.</div>';
 }
 
+// ---------- BULUT YÜKLEME (YouTube) ----------
+const YT_DURUM = { bekliyor: ['Sırada', 'mavi'], yukleniyor: ['Yükleniyor…', 'altin'], kapak: ['Kapak konuyor…', 'altin'], son: ['Bitiriliyor…', 'altin'], tamam: ['Yüklendi ✓', 'yesil'], hata: ['Hata', 'kirmizi'] };
+const KANAL_AD = { ng: 'Nur Gecesi', en: 'Nur Gecesi EN', da: 'Dusk Atlas' };
+function ytSira() {
+  const l = [...(V.ytsira || [])].sort((a, b) => (b.eklendi || 0) - (a.eklendi || 0)).slice(0, 25);
+  $('#yt-sira').innerHTML = l.length ? l.map(g => { const d = YT_DURUM[g.durum] || YT_DURUM.bekliyor, z = g.yayin ? new Date(g.yayin) : null;
+    const yuzdeY = g.boyut ? Math.round(100 * (g.ofset || 0) / g.boyut) : 0;
+    return `<div class="olay"><span class="saat">${z ? kisaGun(z) + ' ' + saat(z) : 'hemen'}</span><span class="rozet r-yt">${esc(KANAL_AD[g.kanal] || g.kanal)}</span>
+      <span class="yazi">${g.video ? `<a href="https://www.youtube.com/watch?v=${esc(g.video)}" target="_blank" rel="noopener">${esc(g.baslik)}</a>` : esc(g.baslik)}
+      ${g.eski_sil ? `<br><small style="color:var(--soluk)">Eski video ${g.silindi ? 'silindi ✓' : 'yenisi yüklenince silinecek'}</small>` : ''}
+      ${g.hata ? `<br><small class="hata">${esc(g.hata)}</small>` : ''}</span>
+      <span class="durum d-${d[1]}">${d[0]}${g.durum === 'yukleniyor' ? ' %' + yuzdeY : ''}</span></div>`; }).join('')
+    : '<div class="bos">Kuyruk boş.</div>';
+}
+
+// ---------- PROJELER (sol menü kartları) ----------
+function projeler() {
+  const P = V.projeler || [];
+  $('#proje-menu').innerHTML = P.map(p => `<div class="kg"><div class="kg-bas">${esc(p.ikon || '•')} ${esc(p.ad)}</div>
+    ${p.kisa ? `<div class="alt">${esc(p.kisa)}</div>` : ''}<button data-s="p-${esc(p.id)}">Detay →</button></div>`).join('');
+  $('#proje-sayfalar').innerHTML = P.map(p => { const d = PLAN_DURUM[p.durum] || PLAN_DURUM.fikir;
+    return `<section id="s-p-${esc(p.id)}" class="sayfa ${location.hash === '#p-' + p.id ? 'aktif' : ''}"><div class="sayfa-bas"><h1>${esc(p.ikon || '')} ${esc(p.ad)} <span class="durum d-${d[1]}">${d[0]}</span></h1></div>
+      <div class="proje-ozet">${esc(p.ozet || '')}</div>
+      ${(p.linkler || []).length ? `<div class="linkler">${p.linkler.map(l => `<a class="btn kucuk" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.ad)} ↗</a>`).join('')}</div>` : ''}
+      ${(p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : ''}
+      <h3 class="ara">Adımlar</h3>${(p.adimlar || []).map(a => { const ad = PLAN_DURUM[a.durum] || PLAN_DURUM.fikir;
+        return `<div class="olay"><span class="saat">${esc(a.zaman || '')}</span><span class="yazi"><b>${esc(a.baslik)}</b>${a.detay ? `<br><small style="color:var(--soluk)">${esc(a.detay)}</small>` : ''}</span><span class="durum d-${ad[1]}">${ad[0]}</span></div>`; }).join('') || '<div class="bos">Henüz adım yok.</div>'}
+    </section>`; }).join('');
+}
+function promptlar() {
+  const l = (V.promptlar || []).filter(p => !V.tamamlar['pr:' + p.id]);
+  $('#promptlar').innerHTML = l.length ? l.map(p => `<div class="prompt"><div class="ust-s"><b>${esc(p.baslik)}</b><span style="display:flex;gap:6px">
+      <button class="btn kucuk ana" data-prompt="${esc(p.id)}">📋 Kopyala</button><button class="btn kucuk" data-tamam="pr:${esc(p.id)}">Verdim ✓</button></span></div>
+      <pre>${esc(p.metin)}</pre></div>`).join('') : '<div class="bos ok">✓ Şu an vereceğin bir komut yok.</div>';
+}
+YT_DURUM.planli = YT_DURUM.tamam;
+
 // ---------- PLANLAR ----------
 const PLAN_DURUM = { fikir: ['Fikir', 'soluk'], sirada: ['Sırada', 'mavi'], hazirlaniyor: ['Hazırlanıyor', 'altin'], hazir: ['Hazır', 'yesil'], yayinda: ['Yayında ✓', 'yesil'], deneme: ['Deneme', 'altin'] };
 function planlar() {
@@ -240,15 +277,18 @@ function instagram() {
 async function yukle() {
   const [p, y] = await Promise.all([fetch('/api/panel').then(r => r.json()), YT ? YT : fetch('/veri/yt.json?' + Date.now()).then(r => r.json())]);
   V = p; YT = y; V.tamamlar ||= {}; V.yuklendi ||= {};
+  const aktif = document.querySelector('.sayfa.aktif')?.id;
   const now = new Date();
   $('#tarih').textContent = gunAd(now);
   const a = senin(), b = benim();
   $('#selam-alt').textContent = a ? `Sende ${a} iş var. Benim listemde ${b} iş var.` : `Senden beklenen bir şey yok. Benim listemde ${b} iş var.`;
-  yakin(); youtube(); instagram(); planlar();
+  yakin(); youtube(); instagram(); planlar(); ytSira(); projeler(); promptlar();
+  const hedef = aktif?.startsWith('s-p-') ? aktif.slice(2) : (ilkSekme.startsWith('p-') && !V._ilk ? ilkSekme : null); V._ilk = 1;
+  if (hedef) sekme(hedef);
 }
 
 function sekme(s) {
-  document.querySelectorAll('.sekmeler button').forEach(b => b.classList.toggle('aktif', b.dataset.s === s));
+  document.querySelectorAll('#sekmeler button').forEach(b => b.classList.toggle('aktif', b.dataset.s === s));
   document.querySelectorAll('.sayfa').forEach(x => x.classList.toggle('aktif', x.id === 's-' + s));
   history.replaceState(null, '', '#' + s); scrollTo(0, 0);
 }
@@ -271,6 +311,7 @@ document.addEventListener('click', async e => {
       if (!window.showDirectoryPicker) return bildir('Bu tarayıcı desteklemiyor (Chrome/Edge kullan)');
       KLASOR = await showDirectoryPicker({ id: 'nurgecesi', mode: 'readwrite' }); await idb(1, KLASOR); klasorDurum(); return bildir('Klasör bağlandı ✓');
     }
+    if (b.dataset.prompt) { await navigator.clipboard.writeText(V.promptlar.find(p => p.id === b.dataset.prompt).metin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     if (b.id === 'hatirlat') { await navigator.clipboard.writeText(b.dataset.metin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     b.disabled = true;
     if (b.dataset.yt || b.dataset.ytGeri) {
@@ -289,7 +330,8 @@ document.addEventListener('click', async e => {
 
 const q = new URLSearchParams(location.search);
 if (q.has('baglandi')) { bildir(q.get('baglandi') === '1' ? 'Instagram bağlandı ✓' : 'Bağlandı ama yayın izni doğrulanamadı'); history.replaceState(null, '', '/'); }
-if (['youtube', 'instagram', 'planlar'].includes(location.hash.slice(1))) sekme(location.hash.slice(1));
+const ilkSekme = location.hash.slice(1);
+if (['youtube', 'instagram', 'planlar'].includes(ilkSekme)) sekme(ilkSekme);
 idb().then(h => { KLASOR = h || null; klasorDurum(); }).catch(() => {});
 yukle(); ytIstat();
 setInterval(() => document.visibilityState === 'visible' && yukle(), 60000);
