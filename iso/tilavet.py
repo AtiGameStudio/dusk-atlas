@@ -123,8 +123,7 @@ def sizinti(yol, uslup):
     nr = lambda t: set(w for w in re.findall(r"\w+", t.lower().replace("ı", "i")) if len(w) > 3)
     x = coz(yol)[: 25 * SR, 0]
     x16 = x[:: 3].astype(np.float32)  # 48k -> 16k
-    if not _WM: _WM.append(WhisperModel(os.environ.get("WHISPER_KONTROL", "base"), device="cpu", compute_type="int8"))
-    duyulan = nr(" ".join(sg.text for sg in _WM[0].transcribe(x16, language="tr", beam_size=1)[0]))
+    duyulan = nr(" ".join(sg.text for sg in _wm(os.environ.get("WHISPER_KONTROL", "base")).transcribe(x16, language="tr", beam_size=1)[0]))
     us = nr(uslup) - nr(metin_gecici[0])
     oran = len(us & duyulan) / max(1, len(us))
     if oran >= .35: print(f"  !! talimat sesli okunmuş (%{oran * 100:.0f}), yeniden üretiliyor")
@@ -213,6 +212,66 @@ def hizala(parcalar, n, x):
     return [0.0] + out + [n]
 
 
+def _wm(boy="small"):
+    from faster_whisper import WhisperModel
+    if not _WM or _WM[0][0] != boy: _WM[:] = [(boy, WhisperModel(boy, device="cpu", compute_type="int8"))]
+    return _WM[0][1]
+
+
+def _nr(t):
+    import re
+    return "".join(c for c in t.lower().replace("â", "a").replace("î", "i").replace("û", "u").replace("ı", "i") if c.isalnum())
+
+
+def whisper_kelime(x):
+    """48k stereo -> faster-whisper kelime listesi [(bas, son, kelime)]."""
+    x16 = x[::3, 0].astype(np.float32) if x.ndim == 2 else x[::3].astype(np.float32)
+    segs = _wm(os.environ.get("WHISPER", "small")).transcribe(x16, language="tr", word_timestamps=True, beam_size=5)[0]
+    return [(w.start, w.end, w.word) for sg in segs for w in (sg.words or []) if _nr(w.word)]
+
+
+def talimat_kes(yol, uslup):
+    """Ses başında sesli okunmuş üslup talimatı varsa keser (dosyanın üstüne yazar). Kesilen saniyeyi döner."""
+    if not uslup or not os.path.exists(yol): return 0.0
+    x = coz(yol); kel = whisper_kelime(x[: 45 * SR])
+    us = set(_nr(w) for w in uslup.split())
+    us |= set(u[:5] for u in us if len(u) > 5)
+    son, kac = None, 0
+    for i, (a, b, w) in enumerate(kel[:40]):
+        k = _nr(w)
+        if k in us or k[:5] in us: son, kac = b, kac + 1
+        elif i - (kac) > 3: break  # talimat bitti
+    if son is None or kac < 4: return 0.0
+    kes = son + 0.25
+    subprocess.run([ffmpeg(), "-v", "error", "-y", "-ss", f"{kes:.2f}", "-i", yol, "-c:a", "libopus", "-b:a", "64k", yol + ".tmp.ogg"], check=True)
+    os.replace(yol + ".tmp.ogg", yol)
+    print(f"  talimat kesildi: {yol} ({kes:.1f} sn)")
+    return kes
+
+
+def hizala_whisper(parcalar, n, x):
+    """Altyazı satır sınırlarını gerçek konuşmaya oturt (whisper kelime zamanları + karakter hizalama); olmazsa hizala()."""
+    try:
+        kel = whisper_kelime(x)
+    except Exception as e:
+        print("  (whisper yok:", e, ") tahmini hizalama"); return hizala(parcalar, n, x)
+    import difflib
+    H, Hz = "", []
+    for a, b, w in kel:
+        k = _nr(w); H += k; Hz += [a] * len(k)
+    S, Sb = "", []
+    for p in parcalar: Sb.append(len(S)); S += _nr(p)
+    es = {}
+    for bl in difflib.SequenceMatcher(None, S, H, autojunk=False).get_matching_blocks():
+        for q in range(bl.size): es[bl.a + q] = bl.b + q
+    tahmin = hizala(parcalar, n, x); out = [0.0]
+    for i in range(1, len(parcalar)):
+        ilk = [es[c] for c in range(Sb[i], min(Sb[i] + 12, len(S))) if c in es]
+        t = Hz[ilk[0]] - 0.15 if ilk else tahmin[i]
+        out.append(max(out[-1] + 0.3, t))
+    return out + [n]
+
+
 def plan_hazirla(plan_yol, cikti):
     import hashlib
     P = json.load(open(plan_yol, encoding="utf-8"))
@@ -246,7 +305,8 @@ def plan_hazirla(plan_yol, cikti):
                 C = [l.strip() for l in b["tts"].split("\n") if l.strip()]; E = [b.get("etiket", "")] * len(C)
             else:
                 C = cumleler(b["tts"]); E = [b.get("etiket", "Dua")] * len(C)
-            S_ = hizala(C, n, coz(yol))
+            if os.environ.get("TALIMAT_KES"): talimat_kes(yol, bu); n = len(coz(yol)) / SR
+            S_ = hizala_whisper(C, n, coz(yol)) if os.environ.get("WHISPER_HIZALA") else hizala(C, n, coz(yol))
             for k, c in enumerate(C):  # altyazı: duraklamalara oturtulmuş
                 alt.append([round(t + S_[k], 2), round(t + S_[k + 1], 2), E[k], c])
             t += n + 1.2
