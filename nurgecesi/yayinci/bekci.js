@@ -19,13 +19,21 @@ export async function bekci(env) {
         l.push({ id: 'gh:' + r.id, kaynak: 'GitHub', baslik: `Bulut işi hata verdi: ${r.name}`, detay: (r.head_commit?.message || '').split('\n')[0] + ' · ' + r.html_url, t: Date.parse(r.created_at) });
     }
   }
-  const hata = await gh('/releases/tags/hata');
-  for (const a of hata?.assets || []) if (Date.parse(a.updated_at) > gun3)
-    l.push({ id: 'hr:' + a.name + a.updated_at, kaynak: 'GitHub', baslik: `Hata raporu: ${a.name}`, detay: a.browser_download_url, t: Date.parse(a.updated_at) });
+  // önce hazir/shorts: hata raporundan SONRA aynı ad başarıyla yüklendiyse rapor eskidir (uyarı değil)
+  const basari = {};
   for (const et of ['hazir', 'shorts']) {
     const rel = await gh('/releases/tags/' + et);
-    for (const a of rel?.assets || []) if (/\.kaldi$|_kaldi\.txt$/.test(a.name) && Date.parse(a.updated_at) > gun3)
-      l.push({ id: 'kk:' + a.name, kaynak: 'Kalite', baslik: `Kalite kontrolünden KALDI: ${a.name}`, detay: a.browser_download_url, t: Date.parse(a.updated_at) });
+    for (const a of rel?.assets || []) {
+      if (/\.mp4$/.test(a.name)) { const k = a.name.replace(/^short_/, '').replace(/\.mp4$/, ''); basari[k] = Math.max(basari[k] || 0, Date.parse(a.updated_at)); }
+      if (/\.kaldi$|_kaldi\.txt$/.test(a.name) && Date.parse(a.updated_at) > gun3)
+        l.push({ id: 'kk:' + a.name, kaynak: 'Kalite', baslik: `Kalite kontrolünden KALDI: ${a.name}`, detay: a.browser_download_url, t: Date.parse(a.updated_at) });
+    }
+  }
+  const hata = await gh('/releases/tags/hata');
+  for (const a of hata?.assets || []) {
+    const t = Date.parse(a.updated_at), k = a.name.replace(/_hata\.txt$/, '');
+    if (t > gun3 && !((basari[k] || 0) > t))
+      l.push({ id: 'hr:' + a.name + a.updated_at, kaynak: 'GitHub', baslik: `Hata raporu: ${a.name}`, detay: a.browser_download_url, t });
   }
   const ig = JSON.parse((await env.KAYIT.get('ng:sira')) || '[]');
   for (const g of ig) if (g.durum === 'hata') l.push({ id: 'ig:' + g.id, kaynak: 'Instagram', baslik: `Instagram gönderisi hata: ${g.baslik}`, detay: g.hata || '', t: Date.parse(g.zaman) || simdi });

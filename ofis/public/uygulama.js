@@ -210,6 +210,8 @@ function ytSira() {
       ${g.hata ? `<br><small class="hata">${esc(g.hata)}</small>` : ''}</span>
       <span class="durum d-${d[1]}">${d[0]}${g.durum === 'yukleniyor' ? ' %' + yuzdeY : ''}</span></div>`; }).join('')
     : '<div class="bos">Kuyruk boş.</div>';
+  const kb = l.filter(g => g.kapak_bekliyor).length;
+  if (kb) $('#yt-sira').insertAdjacentHTML('afterbegin', `<div class="uyari-kutu"><b>${kb} videonun kapağı konamadı</b> (kanal doğrulanmamıştı). Doğruladıysan bas:<button class="btn kucuk ana" data-kapak-tekrar="1">🖼 Kapakları şimdi koy</button></div>`);
 }
 
 // ---------- PROJELER (sol menü kartları) ----------
@@ -227,7 +229,15 @@ function projeler() {
     </section>`; }).join('');
 }
 function uyarilar() {
-  const U = V.uyarilar, l = (U?.l || []).filter(u => !V.tamamlar['uy:' + u.id]);
+  const U = V.uyarilar;
+  // eski hata raporu: aynı ad rapordan SONRA hazir/shorts'a başarıyla yüklendiyse gösterme
+  if (!V._basari && (U?.l || []).some(u => u.id.startsWith('hr:'))) {
+    V._basari = {};
+    Promise.all(['hazir', 'shorts'].map(et => fetch('https://api.github.com/repos/AtiGameStudio/dusk-atlas/releases/tags/' + et).then(r => r.ok ? r.json() : null).catch(() => null)))
+      .then(rs => { for (const r of rs) for (const a of r?.assets || []) if (/\.mp4$/.test(a.name)) { const k = a.name.replace(/^short_/, '').replace(/\.mp4$/, ''); V._basari[k] = Math.max(V._basari[k] || 0, Date.parse(a.updated_at)); } uyarilar(); });
+  }
+  const eski = u => { const m = u.id.match(/^hr:(.+)_hata\.txt(.+)$/); return m && (V._basari?.[m[1]] || 0) > Date.parse(m[2]); };
+  const l = (U?.l || []).filter(u => !V.tamamlar['uy:' + u.id] && !eski(u));
   if (!U || Date.now() - U.t > 75 * 60e3) l.unshift({ id: 'bekci', kaynak: 'Bulut', baslik: 'Hata bekçisi ' + (U ? Math.round((Date.now() - U.t) / 60e3) + ' dakikadır' : 'hiç') + ' çalışmadı', detay: 'Bulut zamanlayıcısı durmuş olabilir' });
   $('#uyarilar').innerHTML = l.length ? `<div class="uyari-kutu"><b>⚠ Bekçi ${l.length} sorun buldu</b> — komutu kopyala, Claude'a yapıştır.
       <button class="btn kucuk ana" data-uyari="1">📋 Düzeltme komutunu kopyala</button>
@@ -347,3 +357,15 @@ if (['youtube', 'instagram', 'planlar'].includes(ilkSekme)) sekme(ilkSekme);
 idb().then(h => { KLASOR = h || null; klasorDurum(); }).catch(() => {});
 yukle(); ytIstat();
 setInterval(() => document.visibilityState === 'visible' && yukle(), 60000);
+
+// mobil menü (çekmece)
+(() => { const b = document.body, kapat = () => b.classList.remove('menu-acik');
+  document.getElementById('menu-ac')?.addEventListener('click', () => b.classList.toggle('menu-acik'));
+  document.getElementById('perde')?.addEventListener('click', kapat);
+  document.getElementById('sekmeler')?.addEventListener('click', e => { if (e.target.closest('button')) { kapat(); scrollTo(0, 0); } });
+})();
+
+// Kapağı konamamış YouTube videoları (kanal doğrulandıktan sonra tek tıkla yeniden dene)
+document.addEventListener('click', async e => { const b = e.target.closest('[data-kapak-tekrar]'); if (!b) return;
+  b.disabled = true; const r = await fetch('/api/yt/kapak', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' }).then(r => r.json()).catch(() => ({}));
+  b.textContent = r.ok ? `✓ ${r.n} video kapak sırasına alındı` : 'Hata, tekrar dene'; });

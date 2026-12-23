@@ -103,6 +103,13 @@ export async function onRequest({ request, env, next, waitUntil }) {
       await env.SECIM.put('ng:fbsecret', s);
       return J({ ok: true, git: '/baglan' });
     }
+    if (P === '/api/yt/kapak') {  // kanal doğrulandıktan sonra: kapağı konamamış videolarda kapağı yeniden dene
+      const s = await kv(env, 'yt:sira', []); let n = 0;
+      for (const g of s) if (g.kapak_bekliyor && g.video && g.kapak) { g.durum = 'kapak'; delete g.kapak_bekliyor; delete g.uyari; delete g.hata; n++; }
+      await env.KAYIT.put('yt:sira', JSON.stringify(s));
+      if (n) waitUntil(calistir(env));
+      return J({ ok: true, n });
+    }
     const s = await kv(env, 'ng:sira', []), g = s.find(x => x.id === b.id);
     if (!g) return J({ hata: 'gönderi yok' }, 404);
     if (P === '/api/ig/simdi') { g.zaman = new Date().toISOString(); g.durum = 'bekliyor'; delete g.hata; }
