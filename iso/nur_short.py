@@ -20,21 +20,24 @@ def norm(t):
     return ''.join(c for c in t if c.isalnum())
 
 
-_MODEL = []; _RAPOR = []
+_MODEL = []; _RAPOR = []; HATA = []
 def whisper_hizala(kaynak_mp4, bas, D, satirlar):
     """Satır başlarını gerçek konuşmaya oturt: faster-whisper kelime zamanları + karakter hizalama.
     satirlar: [(t0, t1, yazi)] (kesit zamanı). Eşleşmeyen satır (ör. Arapça tilavet meali) eski zamanında kalır."""
     try:
         from faster_whisper import WhisperModel
     except ImportError:
-        print('  (faster-whisper yok, tahmini zaman)'); return satirlar
+        HATA.append('faster-whisper kurulu degil'); return satirlar
     import difflib, tempfile
     wav = tempfile.mktemp(suffix='.wav')
-    subprocess.run([FF, '-y', '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', kaynak_mp4, '-ac', '1', '-ar', '16000', wav], check=True)
-    if not _MODEL: _MODEL.append(WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8'))
-    segs, _ = _MODEL[0].transcribe(wav, language='tr', word_timestamps=True, vad_filter=False, beam_size=5)
-    kel = [(w.start, w.end, norm(w.word)) for sg in segs for w in (sg.words or []) if norm(w.word)]
-    os.remove(wav)
+    try:
+        subprocess.run([FF, '-y', '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', kaynak_mp4, '-ac', '1', '-ar', '16000', wav], check=True, capture_output=True)
+        if not _MODEL: _MODEL.append(WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8'))
+        segs, _ = _MODEL[0].transcribe(wav, language='tr', word_timestamps=True, vad_filter=False, beam_size=5)
+        kel = [(w.start, w.end, norm(w.word)) for sg in segs for w in (sg.words or []) if norm(w.word)]
+    except Exception:
+        import traceback; HATA.append(traceback.format_exc()); print(HATA[-1]); return satirlar
+    if os.path.exists(wav): os.remove(wav)
     if not kel: return satirlar
     H, Hz = '', []  # whisper karakterleri ve her karakterin (başlangıç, bitiş) zamanı
     for a, b, w in kel:
@@ -97,7 +100,9 @@ for k in json.load(open(parti, encoding='utf8')):
                     '-filter_complex', fc, '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium',
                     '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], check=True, cwd=CIK)
     os.remove(af)
-    if _RAPOR:
+    if HATA:
+        open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('HATA\n' + HATA[-1])
+    elif _RAPOR:
         kay, zs, ys = _RAPOR.pop()
         open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('\n'.join(f'{z:6.1f}  ({q:+.1f})  {y}' for z, q, y in zip(zs, kay, ys)))
     tags = k.get('tags', [])
