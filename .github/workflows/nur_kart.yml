@@ -27,7 +27,7 @@ jobs:
       - run: echo "FFMPEG=$(python -c 'import imageio_ffmpeg as f;print(f.get_ffmpeg_exe())')" >> $GITHUB_ENV
       - name: Uret
         run: |
-          if [ -n "${{ github.event.inputs.kart }}" ]; then L="${{ github.event.inputs.kart }}"; else L=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'nurgecesi/kartlar/*.json'); fi
+          if [ -n "${{ github.event.inputs.kart }}" ]; then L="${{ github.event.inputs.kart }}"; else L=$(git diff --name-only --diff-filter=AM HEAD~1 HEAD -- 'nurgecesi/kartlar/*.json'); fi
           [ -z "$L" ] && { echo "yeni kart yok"; exit 0; }
           for k in $L; do node nurgecesi/kart/kaydet.js "$k" cikti; done
           ls -la cikti
