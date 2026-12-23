@@ -567,9 +567,14 @@
   "senden": [],
   "claude": [
    {
-    "id": "ig-30ara",
-    "baslik": "Instagram: 30 Ara sonrası Reels + dua kartı kuyruğunu doldur",
-    "detay": "Kuyruk 29 Ara'da bitiyor. zikir.hanesi dersleri: soru kancası, \"şu an için dua\", etkileşimli sayaçlı zikir, yorum/paylaş çağrısı, kendi sabit kapak dili."
+    "id": "t01-duzelt",
+    "baslik": "Tesbihat (t01) bozuk ses: v2 render → YouTube 21:00 + 2 yeni Short + IG Reel",
+    "detay": "Bulutta. Eski uzun video ve Fatıma Short'u gizlendi, IG'deki bozuk Reel silindi."
+   },
+   {
+    "id": "kart-ig",
+    "baslik": "Yeni dua kartları k05–k07 (tezhip, art deco, risograf) → IG 30 Ara, 1 Oca, 4 Oca 13:00",
+    "detay": "Bulutta üretiliyor."
    }
   ],
   "youtube": [
@@ -1118,7 +1123,7 @@
      "zaman": ""
     },
     {
-     "baslik": "3 deneme videosu: 1) Mesnevî hikâyeleri (İngilizce ses üretiliyor) 2) Az bilinen sahabe hikâyeleri 3) Peygamber duaları",
+     "baslik": "3 deneme videosu otomatik yüklemede: Rumi papağan (25 Ara), Az bilinen hikâyeler (28 Ara), Peygamber duaları (31 Ara), TR saatiyle 03:00 = ABD akşamı",
      "detay": "Mesnevî, Az Bilinen Hikâyeler, Peygamber Duaları uyarlamaları; İngilizce TTS",
      "durum": "hazirlaniyor",
      "zaman": ""
@@ -1128,6 +1133,10 @@
      "detay": "Kanal açılınca yükleme izni bağlanır",
      "durum": "yayinda",
      "zaman": ""
+    },
+    {
+     "ad": "Profil resmi kondu",
+     "durum": "yayinda"
     }
    ],
    "oncelik": 1,
