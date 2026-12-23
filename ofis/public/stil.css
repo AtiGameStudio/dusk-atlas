@@ -135,3 +135,5 @@ h3.ara{font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:var(--
 .analiz-kutu a{color:var(--yazi);text-decoration:none;display:inline-block;max-width:72%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;vertical-align:bottom}
 .analiz-kutu a:hover{text-decoration:underline}
 .soluk{color:var(--soluk)}
+
+.cubuk{height:6px;background:rgba(255,255,255,.08);border-radius:3px;margin-top:6px;overflow:hidden}.cubuk i{display:block;height:100%;background:var(--altin,#d4a94a)}

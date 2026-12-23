@@ -1,0 +1,754 @@
+{
+ "sahne": "minyatur",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": true,
+ "ortam": "sessiz",
+ "tilavet": {
+  "okuyucu": "Ali_Jaber_64kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 462.4,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/924117325f66.ogg",
+    4
+   ],
+   [
+    33,
+    21,
+    40.81
+   ],
+   [
+    "tts",
+    "iso/dua/ses/1b475334de72.ogg",
+    60.83
+   ],
+   [
+    "tts",
+    "iso/dua/ses/8fa27b611d20.ogg",
+    104.08
+   ],
+   [
+    "tts",
+    "iso/dua/ses/7feba30b8e5d.ogg",
+    162.43
+   ],
+   [
+    "tts",
+    "iso/dua/ses/5ccc3ae8cdad.ogg",
+    191.15
+   ],
+   [
+    "tts",
+    "iso/dua/ses/c844fcea2ce2.ogg",
+    238.04
+   ],
+   [
+    "tts",
+    "iso/dua/ses/1e7a6ccfe19b.ogg",
+    304.8
+   ],
+   [
+    "tts",
+    "iso/dua/ses/2877b98836c3.ogg",
+    340.63
+   ],
+   [
+    "tts",
+    "iso/dua/ses/368dc673c43a.ogg",
+    393.97
+   ],
+   [
+    "tts",
+    "iso/dua/ses/4dc0d1caa975.ogg",
+    420.94
+   ]
+  ],
+  "altyazi": [
+   [
+    4.0,
+    9.73,
+    "giris",
+    "Peygamber Efendimizin hayatını çoğumuz büyük olaylarla biliriz."
+   ],
+   [
+    9.73,
+    13.01,
+    "giris",
+    "Hicret, Bedir, Mekke'nin fethi..."
+   ],
+   [
+    13.01,
+    20.41,
+    "giris",
+    "Ama o mübarek hayatın içinde, kitapların kenarında kalmış, pek anlatılmayan küçük anlar da var."
+   ],
+   [
+    20.41,
+    26.69,
+    "giris",
+    "Bir pazar yerinde, bir çocuğun yanında, bir hurma kütüğünün başında yaşanmış anlar."
+   ],
+   [
+    26.69,
+    32.75,
+    "giris",
+    "Bu gece size, sahih kaynaklarda geçen, ama pek az bilinen üç hikâye anlatacağım."
+   ],
+   [
+    32.75,
+    36.61,
+    "giris",
+    "Işığı kısabilir, rahatça uzanabilirsiniz."
+   ],
+   [
+    40.81,
+    55.23,
+    "giris",
+    "Şanım hakkı için muhakkak ki size Resullulah'da pek güzel bir örnek vardır. Allah'a ve son güne ümit besler olup da Allah'ı çok zikreden kimseler için"
+   ],
+   [
+    60.83,
+    62.58,
+    "Zâhir",
+    "Birinci hikâye: Pazardaki sarılma."
+   ],
+   [
+    62.58,
+    65.18,
+    "Zâhir",
+    "Medine'nin dışında, çölde yaşayan bir adam vardı."
+   ],
+   [
+    65.18,
+    67.86,
+    "Zâhir",
+    "Adı Zâhir'di, Zâhir bin Harâm."
+   ],
+   [
+    67.86,
+    70.46,
+    "Zâhir",
+    "Bir bedeviydi; çölün adamı."
+   ],
+   [
+    70.46,
+    74.22,
+    "Zâhir",
+    "Şehre her inişinde Peygamber Efendimize çölden hediyeler getirirdi."
+   ],
+   [
+    74.22,
+    77.42,
+    "Zâhir",
+    "Biraz yağ, biraz peynir, çölde bulunan ne varsa."
+   ],
+   [
+    77.42,
+    83.06,
+    "Zâhir",
+    "Peygamber Efendimiz de o çölüne dönerken onu eli boş göndermez, ihtiyacı olan her şeyi hazırlardı."
+   ],
+   [
+    83.06,
+    85.46,
+    "Zâhir",
+    "Zâhir'in görünüşü pek dikkat çekmezdi."
+   ],
+   [
+    85.46,
+    87.66,
+    "Zâhir",
+    "Kimse ona dönüp ikinci kez bakmazdı."
+   ],
+   [
+    87.66,
+    90.33,
+    "Zâhir",
+    "Fakir bir adamdı, kalabalıkta kaybolup giden biri."
+   ],
+   [
+    90.33,
+    96.72,
+    "Zâhir",
+    "Ama Peygamber Efendimiz onun için öyle bir söz söylemişti ki, Zâhir bunu duyunca kim bilir ne hissetmişti."
+   ],
+   [
+    96.72,
+    100.88,
+    "Zâhir",
+    "Buyurmuştu ki: Zâhir bizim çölümüzdür, biz de onun şehriyiz."
+   ],
+   [
+    104.08,
+    107.55,
+    "Zâhir",
+    "Bir gün Zâhir pazarda durmuş, getirdiği malları satıyordu."
+   ],
+   [
+    107.55,
+    110.47,
+    "Zâhir",
+    "Güneş yüksekte, pazar kalabalık."
+   ],
+   [
+    110.47,
+    113.75,
+    "Zâhir",
+    "Birden biri arkasından gelip ona sımsıkı sarıldı."
+   ],
+   [
+    113.75,
+    116.01,
+    "Zâhir",
+    "Zâhir kim olduğunu göremiyordu."
+   ],
+   [
+    116.01,
+    118.81,
+    "Zâhir",
+    "Kimsin sen, bırak beni, diye çırpındı."
+   ],
+   [
+    118.81,
+    121.57,
+    "Zâhir",
+    "Sonra başını hafifçe çevirdi ve gördü."
+   ],
+   [
+    121.57,
+    124.79,
+    "Zâhir",
+    "Arkasındaki Peygamber Efendimizdi."
+   ],
+   [
+    124.79,
+    127.11,
+    "Zâhir",
+    "O anda Zâhir çırpınmayı bıraktı."
+   ],
+   [
+    127.11,
+    131.55,
+    "Zâhir",
+    "Tam tersine, sırtını Peygamber Efendimizin göğsüne daha da yasladı."
+   ],
+   [
+    131.55,
+    133.39,
+    "Zâhir",
+    "Bırakmak istemiyordu artık."
+   ],
+   [
+    133.39,
+    138.61,
+    "Zâhir",
+    "Peygamber Efendimiz gülümseyerek pazara seslendi: Bu köleyi kim satın alır?"
+   ],
+   [
+    138.61,
+    140.39,
+    "Zâhir",
+    "Zâhir kendini bilirdi."
+   ],
+   [
+    140.39,
+    142.59,
+    "Zâhir",
+    "Fakirdi, gösterişsizdi."
+   ],
+   [
+    142.59,
+    148.97,
+    "Zâhir",
+    "Boynunu büktü ve dedi ki: Ey Allah'ın Resûlü, vallahi beni değersiz bulursun."
+   ],
+   [
+    148.97,
+    154.95,
+    "Zâhir",
+    "Peygamber Efendimiz cevap verdi: Ama sen Allah katında değersiz değilsin."
+   ],
+   [
+    154.95,
+    159.23,
+    "Zâhir",
+    "Bir başka rivayette: Sen Allah katında çok değerlisin."
+   ],
+   [
+    162.43,
+    166.32,
+    "Zâhir",
+    "Bu hikâyeyi İmam Ahmed Müsned'inde, İmam Tirmizî de Şemâil'inde rivayet eder."
+   ],
+   [
+    166.32,
+    173.39,
+    "Zâhir",
+    "İnsanların bakmadığı birine en güzel sarılış, insanların değer vermediği birine en güzel söz."
+   ],
+   [
+    173.39,
+    177.46,
+    "Zâhir",
+    "Belki bu gece birimiz kendini o pazardaki Zâhir gibi hissediyordur."
+   ],
+   [
+    177.46,
+    179.67,
+    "Zâhir",
+    "Görülmeyen, fark edilmeyen."
+   ],
+   [
+    179.67,
+    184.95,
+    "Zâhir",
+    "O zaman bu sözü bir kere daha hatırlayalım: Sen Allah katında değersiz değilsin."
+   ],
+   [
+    191.15,
+    193.46,
+    "Nugayr",
+    "İkinci hikâye: Küçük kuşun yası."
+   ],
+   [
+    193.46,
+    198.74,
+    "Nugayr",
+    "Enes bin Mâlik, Peygamber Efendimize on yıl hizmet etmiş bir sahâbîdir."
+   ],
+   [
+    198.74,
+    202.32,
+    "Nugayr",
+    "Enes'in Ebû Umeyr adında küçük bir kardeşi vardı."
+   ],
+   [
+    202.32,
+    205.38,
+    "Nugayr",
+    "Henüz yeni sütten kesilmiş, minicik bir çocuk."
+   ],
+   [
+    205.38,
+    207.74,
+    "Nugayr",
+    "Ebû Umeyr'in de bir kuşu vardı."
+   ],
+   [
+    207.74,
+    211.4,
+    "Nugayr",
+    "Serçeye benzeyen, gagası kırmızımsı küçük bir kuş."
+   ],
+   [
+    211.4,
+    214.42,
+    "Nugayr",
+    "Araplar böyle kuşlara nuğayr derdi."
+   ],
+   [
+    214.42,
+    218.62,
+    "Nugayr",
+    "Peygamber Efendimiz Enes'in evine uğradığında, bu küçük çocukla şakalaşırdı."
+   ],
+   [
+    218.62,
+    224.1,
+    "Nugayr",
+    "Ona kocaman bir adam gibi künyesiyle seslenirdi: Ey Ebû Umeyr!"
+   ],
+   [
+    224.1,
+    228.42,
+    "Nugayr",
+    "Sonra da kafiyeli bir soru sorardı: Ma fe'ale'n-nuğayr?"
+   ],
+   [
+    228.42,
+    232.1,
+    "Nugayr",
+    "Yani: Ey Ebû Umeyr, nuğayrcık ne yaptı?"
+   ],
+   [
+    232.1,
+    234.84,
+    "Nugayr",
+    "Küçük çocuk bu soruyla güler, kuşunu anlatırdı."
+   ],
+   [
+    238.04,
+    242.07,
+    "Nugayr",
+    "Bir gün Peygamber Efendimiz geldiğinde Ebû Umeyr'i üzgün buldu."
+   ],
+   [
+    242.07,
+    244.09,
+    "Nugayr",
+    "Ne oldu ona, diye sordu."
+   ],
+   [
+    244.09,
+    248.11,
+    "Nugayr",
+    "Dediler ki: Ya Resûlallah, kuşu öldü."
+   ],
+   [
+    248.11,
+    248.99,
+    "Nugayr",
+    "Düşünün."
+   ],
+   [
+    248.99,
+    254.27,
+    "Nugayr",
+    "O gün Medine'de kim bilir ne kadar büyük işler, ne kadar ağır meseleler vardı."
+   ],
+   [
+    254.27,
+    258.91,
+    "Nugayr",
+    "Ama Allah'ın Resûlü küçük bir çocuğun küçük kuşu için durdu."
+   ],
+   [
+    258.91,
+    267.31,
+    "Nugayr",
+    "Yanına oturdu, onu teselli etti ve yine aynı şefkatle sordu: Ey Ebû Umeyr, nuğayrcık ne yaptı?"
+   ],
+   [
+    267.31,
+    270.59,
+    "Nugayr",
+    "Bu hadisi İmam Buhârî ve İmam Müslim rivayet eder."
+   ],
+   [
+    270.59,
+    275.97,
+    "Nugayr",
+    "Kuşun ölüp çocuğun üzüldüğü kısım da Ebû Dâvûd ve İmam Ahmed'in rivayetlerinde geçer."
+   ],
+   [
+    275.97,
+    287.85,
+    "Nugayr",
+    "Âlimler bu kısacık hadisten öyle çok ders çıkarmışlardır ki, İbnü'l-Kâs adında bir âlim yalnızca bu hadisin içinden altmıştan fazla hüküm ve incelik çıkarıp bir kitap yazmıştır."
+   ],
+   [
+    287.85,
+    298.6,
+    "Nugayr",
+    "Çocukla çocuk gibi konuşmanın, onu künyesiyle onurlandırmanın, küçük bir hayvanı sevmesine izin vermenin, ve bir çocuğun küçük acısını büyük görmenin dersi."
+   ],
+   [
+    304.8,
+    305.41,
+    "Hannâne",
+    "Üçüncü hikâye: Ağlayan kütük."
+   ],
+   [
+    305.41,
+    308.67,
+    "Hannâne",
+    "Mescid-i Nebevî ilk yapıldığında çok sadeydi."
+   ],
+   [
+    308.67,
+    313.75,
+    "Hannâne",
+    "Duvarlar kerpiçten, tavan hurma dallarından, direkler hurma ağacı kütüklerinden."
+   ],
+   [
+    313.75,
+    318.21,
+    "Hannâne",
+    "Peygamber Efendimiz cuma günleri hutbe okurken bu kütüklerden birine yaslanırdı."
+   ],
+   [
+    318.21,
+    324.09,
+    "Hannâne",
+    "Uzun hutbelerde ayakta durmak zordu; o hurma kütüğü Allah'ın Resûlü'ne yıllarca destek oldu."
+   ],
+   [
+    324.09,
+    332.15,
+    "Hannâne",
+    "Cemaat çoğalınca Ensar'dan bir kadın dedi ki: Ya Resûlallah, benim marangoz bir kölem var, sana üzerine çıkıp oturacağın bir minber yapsın mı?"
+   ],
+   [
+    332.15,
+    333.67,
+    "Hannâne",
+    "Peygamber Efendimiz kabul etti."
+   ],
+   [
+    333.67,
+    337.43,
+    "Hannâne",
+    "Üç basamaklı, ılgın ağacından küçük bir minber yapıldı."
+   ],
+   [
+    340.63,
+    342.96,
+    "Hannâne",
+    "Cuma günü geldi."
+   ],
+   [
+    342.96,
+    347.26,
+    "Hannâne",
+    "Peygamber Efendimiz kütüğün yanından geçti ve minbere çıktı."
+   ],
+   [
+    347.26,
+    350.58,
+    "Hannâne",
+    "İşte o anda mescitte bir ses yükseldi."
+   ],
+   [
+    350.58,
+    352.14,
+    "Hannâne",
+    "Bir inilti."
+   ],
+   [
+    352.14,
+    355.4,
+    "Hannâne",
+    "Yavrusunu kaybetmiş bir devenin sızlanması gibi."
+   ],
+   [
+    355.4,
+    359.94,
+    "Hannâne",
+    "Cemaat dönüp baktı: ses o hurma kütüğünden geliyordu."
+   ],
+   [
+    359.94,
+    361.92,
+    "Hannâne",
+    "Kütük ağlıyordu."
+   ],
+   [
+    361.92,
+    364.14,
+    "Hannâne",
+    "Öyle ki, mescitteki herkes duydu."
+   ],
+   [
+    364.14,
+    370.54,
+    "Hannâne",
+    "Câbir bin Abdullah anlatır: Kütük, neredeyse yarılacakmış gibi inledi."
+   ],
+   [
+    370.54,
+    372.9,
+    "Hannâne",
+    "Peygamber Efendimiz minberden indi."
+   ],
+   [
+    372.9,
+    377.76,
+    "Hannâne",
+    "Kütüğün yanına gitti, elini üzerine koydu, onu bağrına bastı."
+   ],
+   [
+    377.76,
+    384.52,
+    "Hannâne",
+    "Kütük, susturulan küçük bir çocuk gibi hıçkıra hıçkıra sakinleşti, sonra sustu."
+   ],
+   [
+    384.52,
+    390.77,
+    "Hannâne",
+    "Peygamber Efendimiz buyurdu ki: Yanında okunan zikri işitirdi; ondan ayrıldığı için ağladı."
+   ],
+   [
+    393.97,
+    399.14,
+    "Hannâne",
+    "Bu hadisi İmam Buhârî, Sahîh'inde birkaç ayrı yoldan rivayet eder."
+   ],
+   [
+    399.14,
+    406.04,
+    "Hannâne",
+    "Büyük tâbiî Hasan-ı Basrî bu hadisi anlattığında ağlar ve şöyle derdi: Ey Müslümanlar!"
+   ],
+   [
+    406.04,
+    409.98,
+    "Hannâne",
+    "Bir kuru odun parçası Allah'ın Resûlü'ne özlem duydu."
+   ],
+   [
+    409.98,
+    414.74,
+    "Hannâne",
+    "Siz ona özlem duymaya, kavuşmayı arzulamaya ondan daha layıksınız."
+   ],
+   [
+    420.94,
+    422.95,
+    "son",
+    "Bir bedevinin sırtına sarılan kollar."
+   ],
+   [
+    422.95,
+    425.93,
+    "son",
+    "Küçük bir kuş için duran adımlar."
+   ],
+   [
+    425.93,
+    428.55,
+    "son",
+    "Ağlayan bir kütüğü bağrına basan eller."
+   ],
+   [
+    428.55,
+    431.29,
+    "son",
+    "Hepsi aynı merhametin parçaları."
+   ],
+   [
+    431.29,
+    437.05,
+    "son",
+    "Allahümme salli alâ seyyidinâ Muhammedin ve alâ âlihî ve sahbihî ve sellim."
+   ],
+   [
+    437.05,
+    439.41,
+    "son",
+    "Bu gece bu hikâyelerle uyuyun."
+   ],
+   [
+    439.41,
+    443.47,
+    "son",
+    "Rabbim hepimizi o merhamet sahibinin şefaatine nail eylesin."
+   ],
+   [
+    443.47,
+    446.35,
+    "son",
+    "Bir sonraki az bilinen hikâyelerde görüşmek üzere."
+   ],
+   [
+    446.35,
+    447.23,
+    "son",
+    "Hayırlı geceler."
+   ]
+  ]
+ },
+ "sure": 462.4,
+ "levhalar": {
+  "giris": {
+   "tur": "medine",
+   "baslik": "Az Bilinen Hikâyeler",
+   "alt": "Peygamber Efendimizin hayatından · 1",
+   "turler": [
+    "medine",
+    "col"
+   ]
+  },
+  "Zâhir": {
+   "tur": "col",
+   "baslik": "I · Pazardaki Sarılma",
+   "alt": "Zâhir bin Harâm",
+   "turler": [
+    "col",
+    "medine"
+   ]
+  },
+  "Nugayr": {
+   "tur": "avlu",
+   "baslik": "II · Küçük Kuşun Yası",
+   "alt": "Ebû Umeyr ve Nuğayr",
+   "turler": [
+    "avlu",
+    "medine"
+   ]
+  },
+  "Hannâne": {
+   "tur": "mescid",
+   "baslik": "III · Ağlayan Kütük",
+   "alt": "Hannâne",
+   "turler": [
+    "mescid",
+    "bahce"
+   ]
+  },
+  "son": {
+   "tur": "gece",
+   "turler": [
+    "gece"
+   ]
+  }
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 0,
+  "levha": "col",
+  "p": 0.75,
+  "yazi": [
+   {
+    "m": "AZ BİLİNEN HİKÂYELER · 1",
+    "b": 30,
+    "y": 112,
+    "renk": "#f0cf78"
+   },
+   {
+    "m": "Peygamberimiz Pazarda",
+    "b": 66,
+    "y": 190
+   },
+   {
+    "m": "Birine Arkadan Sarıldı…",
+    "b": 66,
+    "y": 268
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Peygamberimiz Pazarda Birine Arkadan Sarıldı… | Az Bilinen 3 Hikâye #1",
+  "description": "Peygamber Efendimizin (s.a.v.) hayatından, kitapların kenarında kalmış üç gerçek hikâye. Hepsi sahih kaynaklardan:\n\n01:00 I. Pazardaki Sarılma: Çölden gelen fakir Zâhir'e arkadan sarılan Peygamberimiz: \"Bu köleyi kim satın alır?\" (Ahmed b. Hanbel, Müsned 12648; Tirmizî, Şemâil 229)\n03:11 II. Küçük Kuşun Yası: \"Ey Ebû Umeyr, nuğayrcık ne yaptı?\" (Buhârî, Edeb 81 no. 6129; Müslim, Âdâb 30 no. 2150; Ebû Dâvûd, Edeb 69)\n05:04 III. Ağlayan Kütük: Minber yapılınca inleyen hurma kütüğü (Buhârî, Menâkıb 25 no. 3583-3585)\n\nGirişte okunan ayet: Ahzâb 21. Kâri: Ali Câbir (everyayah.com arşivi). Anlatım yapay zekâ sesiyle seslendirilmiştir.\nGörseller Osmanlı minyatür geleneğinden esinlenmiştir. Peygamber Efendimiz ve sahâbe tasvir edilmemiştir.\n\nYatarken dinleyebilirsiniz; ani ses yoktur. Bir sonraki bölümde yine az bilinen hikâyeler.\n#siyer #peygamberimizinhayatı #hzmuhammed",
+  "tags": [
+   "peygamberimizin hayatı",
+   "az bilinen hikayeler",
+   "siyer",
+   "hz muhammed hikayeleri",
+   "peygamber efendimizin hayatından hikayeler",
+   "zahir bin haram",
+   "ebu umeyr",
+   "hannane",
+   "ağlayan kütük",
+   "sahabe hikayeleri",
+   "dini hikayeler",
+   "uyumadan önce dinle",
+   "peygamber sevgisi",
+   "islami hikayeler",
+   "sesli hikaye"
+  ]
+ },
+ "altyaziStil": {
+  "boy": 46,
+  "renk": "&H00E8F4FA",
+  "kenar": "&H007A3418",
+  "kalin": true,
+  "etiket": false,
+  "marj": 100,
+  "cizgi": 3.2,
+  "yan": 220
+ }
+}

@@ -181,9 +181,15 @@ function igAnaliz(m, h) {
 }
 async function ytIstat() {
   try { YS = await fetch('/api/ytistat').then(r => r.json()); } catch (e) { return; }
-  const v = YS.videolar || [], izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
+  const R = YS.resmi && !YS.resmi.hata ? YS.resmi : null;
+  const v = (YS.videolar || []).filter(x => !x.planli), izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
   $('#yt-istat').innerHTML = `<div class="kutu"><b>${n(YS.abone)}</b><span>abone</span></div><div class="kutu"><b>${n(v.length ? izl : null)}</b><span>toplam izlenme (${v.length} video)</span></div>
-    <div class="kutu"><b>${n(v.length ? beg : null)}</b><span>toplam beğeni</span></div><div class="kutu"><b>${v.length ? n(Math.max(...v.map(x => x.izlenme))) : '–'}</b><span>en çok izlenen</span></div>`;
+    <div class="kutu"><b>${n(v.length ? beg : null)}</b><span>toplam beğeni</span></div><div class="kutu"><b>${v.length ? n(Math.max(...v.map(x => x.izlenme))) : '–'}</b><span>en çok izlenen</span></div>`
+    + (R ? `<div class="kutu"><b>${n(R.yil.saat)} / 4000</b><span>izlenme saati (son 12 ay)</span><div class="cubuk"><i style="width:${Math.min(100, R.yil.saat / 40)}%"></i></div></div>
+    <div class="kutu"><b>${n(R.abone)} / 1000</b><span>abone (para kazanma şartı)</span><div class="cubuk"><i style="width:${Math.min(100, R.abone / 10)}%"></i></div></div>
+    <div class="kutu"><b>+${n(R.yil.aboneKazanc)} / −${n(R.yil.aboneKayip)}</b><span>abone kazanılan / kaybedilen (12 ay)</span></div>
+    <div class="kutu"><b>${n((YS.videolar || []).filter(x => x.planli).length)}</b><span>planlı video (henüz yayında değil)</span></div>`
+    : `<p class="ipucu">${YS.resmi?.hata ? 'Google bağlantı hatası: ' + esc(YS.resmi.hata) : 'Google girişi bekleniyor: bağlanınca gerçek abone ve izlenme saati görünür.'}</p>`);
   $('#yt-analiz').innerHTML = v.length ? ytAnaliz(v) : '<p class="soluk">Veri yok</p>';
   $('#yt-son').innerHTML = v.map(x => `<a class="medya" href="https://www.youtube.com/watch?v=${esc(x.id)}" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(x.id)}/mqdefault.jpg" alt="" style="aspect-ratio:16/9">
     <div><span>▶ ${n(x.izlenme)}</span><span>👍 ${n(x.begeni)}</span><span>${kisaGun(new Date(x.tarih))}</span></div><small class="m-baslik">${esc(x.baslik)}</small></a>`).join('') || '<div class="bos">Veri alınamadı.</div>';

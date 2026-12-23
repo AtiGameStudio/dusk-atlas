@@ -74,7 +74,10 @@ export async function onRequest({ request, env, next, waitUntil }) {
     const ab = al(sayfa, /([\d.,]+[KMB]?) subscribers?\b/);
     const abone = ab ? Math.round(parseFloat(ab.replace(',', '')) * ({ K: 1e3, M: 1e6, B: 1e9 }[ab.slice(-1)] || 1)) : null;
     const vs = al(sayfa, /([\d,]+) videos/);
-    const r = J({ abone, video: vs ? +vs.replace(/,/g, '') : null, videolar, zaman: new Date().toISOString() });
+    let resmi = null;  // Google girişi (yt:oauth) varsa: gerçek abone, tüm videolar, izlenme saati (Analytics)
+    try { resmi = await ytResmi(env); } catch (e) { resmi = { hata: String(e).slice(0, 200) }; }
+    const r = J({ abone: resmi?.abone ?? abone, video: resmi?.video ?? (vs ? +vs.replace(/,/g, '') : null),
+      videolar: resmi?.videolar?.length ? resmi.videolar : videolar, resmi, zaman: new Date().toISOString() });
     r.headers.set('Cache-Control', 'max-age=1800'); waitUntil(c.put(ck, r.clone()));
     return r;
   }
@@ -121,4 +124,35 @@ export async function onRequest({ request, env, next, waitUntil }) {
   h.set('cache-control', 'no-store');
   h.set('x-robots-tag', 'noindex');
   return new Response(res.body, { status: res.status, headers: h });
+}
+
+async function ytResmi(env) {
+  const o = await kv(env, 'yt:oauth', null); if (!o) return null;
+  const t = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: o.client_id, client_secret: o.client_secret, refresh_token: o.refresh_token, grant_type: 'refresh_token' }) }).then(r => r.json());
+  if (!t.access_token) return { hata: 'token: ' + (t.error || '?') };
+  const g = u => fetch(u, { headers: { Authorization: 'Bearer ' + t.access_token } }).then(r => r.json());
+  const ch = (await g('https://www.googleapis.com/youtube/v3/channels?part=statistics,contentDetails&mine=true')).items?.[0];
+  if (!ch) return { hata: 'kanal yok' };
+  const ids = []; let sayfa = '';
+  for (let i = 0; i < 6; i++) {
+    const pl = await g(`https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&maxResults=50&playlistId=${ch.contentDetails.relatedPlaylists.uploads}${sayfa ? '&pageToken=' + sayfa : ''}`);
+    ids.push(...(pl.items || []).map(x => x.contentDetails.videoId)); if (!(sayfa = pl.nextPageToken)) break;
+  }
+  const bug = new Date(Date.now() + 3 * 36e5).toISOString().slice(0, 10), yil = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  const A = q => g(`https://youtubeanalytics.googleapis.com/v2/reports?ids=channel==MINE&startDate=${yil}&endDate=${bug}&${q}`);
+  const [top, vid] = await Promise.all([A('metrics=views,estimatedMinutesWatched,subscribersGained,subscribersLost,likes'),
+    A('dimensions=video&metrics=views,estimatedMinutesWatched,averageViewPercentage,likes&sort=-views&maxResults=200')]);
+  const an = {}; for (const r of vid.rows || []) an[r[0]] = { dakika: r[2], yuzde: r[3] };
+  const videolar = [];
+  for (let i = 0; i < ids.length; i += 50) {
+    const v = await g('https://www.googleapis.com/youtube/v3/videos?part=snippet,statistics,contentDetails,status&id=' + ids.slice(i, i + 50).join(','));
+    for (const x of v.items || []) videolar.push({ id: x.id, baslik: x.snippet.title, tarih: x.status.publishAt || x.snippet.publishedAt, durum: x.status.privacyStatus,
+      planli: x.status.privacyStatus === 'private' && !!x.status.publishAt, sure: x.contentDetails.duration,
+      izlenme: +x.statistics.viewCount || 0, begeni: +x.statistics.likeCount || 0, yorum: +x.statistics.commentCount || 0, ...an[x.id] });
+  }
+  videolar.sort((a, b) => b.tarih.localeCompare(a.tarih));
+  const tr = top.rows?.[0] || [];
+  return { abone: +ch.statistics.subscriberCount, video: +ch.statistics.videoCount, toplamIzlenme: +ch.statistics.viewCount, videolar,
+    yil: { izlenme: tr[0] || 0, saat: Math.round((tr[1] || 0) / 6) / 10, aboneKazanc: tr[2] || 0, aboneKayip: tr[3] || 0, begeni: tr[4] || 0 },
+    hataA: top.error?.message };
 }
