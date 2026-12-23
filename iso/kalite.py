@@ -118,8 +118,8 @@ def main():
             tal = talimat_dizisi(duy, [])
             if tal: sorun.append('sesli okunan talimat: "' + ' '.join(tal) + '"')
             bilgi.append('duyulan: ' + ' '.join(t for _, _, t in d)[:600])
-            from scipy.signal import butter, sosfilt
-            sb = sosfilt(butter(4, [300, 3400], 'bandpass', fs=SR, output='sos'), x); w = SR // 10
+            F = np.fft.rfft(x); fr = np.fft.rfftfreq(len(x), 1 / SR); F[(fr < 300) | (fr > 3400)] = 0
+            sb = np.fft.irfft(F, len(x)); w = SR // 10  # konuşma bandı (scipy'siz: bulut Short makinesinde yok)
             r = 20 * np.log10(np.sqrt(np.mean(sb[: len(sb) // w * w].reshape(-1, w) ** 2, axis=1)) + 1e-9)
             aktif = float((r > np.max(r) - 25).sum()) / 10; kelime = len(duy)
             bilgi.append(f'konuşma bandında aktif {aktif:.0f} sn, tanınan {kelime} kelime')
