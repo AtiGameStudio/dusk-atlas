@@ -240,53 +240,133 @@
    "ilgili": "00 · Yatmadan Önce Tesbihat | 33 Sübhânallah, 33 Elhamdülillah, 34 Allâhu Ekber ve İstiğfar",
    "klasorde": false,
    "varsayilan": true
-  }
- ],
- "eksik_shorts": [
+  },
   {
+   "id": "s_s04_cocuga_dua",
    "no": "S04",
    "zaman": "2026-12-31T19:00",
-   "kaynak": "Çocuklar İçin Dualar"
+   "kisa": "Çocuğun Uyurken Başında Bu Duayı Oku",
+   "baslik": "Çocuğun Uyurken Başında Bu Duayı Oku #shorts",
+   "aciklama": "Allah'ım, yavrularımızı sana emanet ediyoruz… Uyuyan çocuğunun başında içinden geçirebileceğin kısa bir dua. Koruma duaları ve Ayetel Kürsi'nin tamamı kanalımızda.\n\nTamamı kanalda: Çocuğunuz Uyurken Odasında Açın | Çocuklar İçin Koruma Duaları, Ayetel Kürsi, 3 Kul\n\n#shorts",
+   "etiket": "çocuklar için dua, koruma duası, uyku duası, çocuk duası, dua, shorts",
+   "dosya": "S04 - 31 Aralık - Short.mp4",
+   "kapak": "/veri/k/y11_cocuklar_icin_dua.jpg",
+   "ilgili": "04 · Çocuğunuz Uyurken Odasında Açın | Çocuklar İçin Koruma Duaları, Ayetel Kürsi, 3 Kul",
+   "klasorde": true,
+   "varsayilan": false
   },
   {
+   "id": "s_s05_yuz_yil",
    "no": "S05",
    "zaman": "2027-01-02T19:00",
-   "kaynak": "100 Yıl Uyuyan Adam"
+   "kisa": "Yüz Yıl Uyudu, Uyanınca 'Bir Gün Kaldım' Dedi",
+   "baslik": "Yüz Yıl Uyudu, Uyanınca 'Bir Gün Kaldım' Dedi #shorts",
+   "aciklama": "Bakara Suresi 259. ayette anlatılan adam: Allah onu yüz yıl uyuttu, sonra diriltti. Ona sorulduğunda ne cevap verdi? Kıssanın tamamı kanalımızda.\n\nTamamı kanalda: 100 Yıl Uyuyup Uyanan Adam | Kur'an'daki Az Bilinen Kıssa · Üzeyir ve İbrahim'in 4 Kuşu\n\n#shorts",
+   "etiket": "kuran kıssaları, üzeyir, bakara 259, dini hikayeler, az bilinen kıssalar, shorts",
+   "dosya": "S05 - 2 Ocak - Short.mp4",
+   "kapak": "/veri/k/y04_yuz_yil_uyuyan.jpg",
+   "ilgili": "05 · 100 Yıl Uyuyup Uyanan Adam | Kur'an'daki Az Bilinen Kıssa · Üzeyir ve İbrahim'in 4 Kuşu",
+   "klasorde": true,
+   "varsayilan": false
   },
   {
+   "id": "s_s06_mirac",
    "no": "S06",
    "zaman": "2027-01-04T19:00",
-   "kaynak": "Miraç Kandili"
+   "kisa": "Miraç Gecesini Anlatan Ayet: İsrâ Suresi 1",
+   "baslik": "Miraç Gecesini Anlatan Ayet: İsrâ Suresi 1 #shorts",
+   "aciklama": "Kulunu bir gece Mescid-i Harâm'dan Mescid-i Aksâ'ya götüren Allah… Miraç Kandili için İsrâ Suresi ve Türkçe meali kanalımızda.\n\nTamamı kanalda: Miraç Kandili Gecesi İsrâ Suresi | Yedi Kat Göğe Yolculuk · Minşâvî, Türkçe Meal\n\n#shorts",
+   "etiket": "miraç kandili, isra suresi, miraç, kandil, kuran, shorts",
+   "dosya": "S06 - 4 Ocak - Short.mp4",
+   "kapak": "/veri/k/y06_mirac_isra.jpg",
+   "ilgili": "06 · Miraç Kandili Gecesi İsrâ Suresi | Yedi Kat Göğe Yolculuk · Minşâvî, Türkçe Meal",
+   "klasorde": true,
+   "varsayilan": false
   },
   {
+   "id": "s_s07_yunus",
    "no": "S07",
    "zaman": "2027-01-06T19:00",
-   "kaynak": "Peygamber Duaları"
+   "kisa": "Balığın Karnında Edilen Dua: Hz. Yunus",
+   "baslik": "Balığın Karnında Edilen Dua: Hz. Yunus #shorts",
+   "aciklama": "Gecenin, denizin ve balığın karnının karanlığında Hz. Yûnus'un ettiği dua… Kur'an'daki 7 peygamber duası ve hikâyeleri kanalımızda.\n\nTamamı kanalda: Balığın Karnında Edilen Dua… | Kur'an'daki 7 Peygamber Duası ve Hikâyeleri · Uyku Öncesi\n\n#shorts",
+   "etiket": "yunus duası, peygamber duaları, la ilahe illa ente, dua, kuran, shorts",
+   "dosya": "S07 - 6 Ocak - Short.mp4",
+   "kapak": "/veri/k/y09_peygamber_dualari.jpg",
+   "ilgili": "07 · Balığın Karnında Edilen Dua… | Kur'an'daki 7 Peygamber Duası ve Hikâyeleri · Uyku Öncesi",
+   "klasorde": true,
+   "varsayilan": false
   },
   {
+   "id": "s_s08_esma",
    "no": "S08",
    "zaman": "2027-01-08T19:00",
-   "kaynak": "Esmâ-ül Hüsnâ"
+   "kisa": "Allah'ın 99 İsmini Ezberleyen Cennete Girer",
+   "baslik": "Allah'ın 99 İsmini Ezberleyen Cennete Girer #shorts",
+   "aciklama": "Peygamber Efendimiz buyurdu: Allah'ın doksan dokuz ismi vardır, kim onları ezberlerse cennete girer. (Buhârî, Müslim) Esmâ-ül Hüsnâ ve anlamları kanalımızda.\n\nTamamı kanalda: Allah'ın 99 İsmi ve Anlamları | Ezberleyen Cennete Girer · Esmâ-ül Hüsnâ Dinle\n\n#shorts",
+   "etiket": "esmaül hüsna, allahın 99 ismi, esma, hadis, zikir, shorts",
+   "dosya": "S08 - 8 Ocak - Short.mp4",
+   "kapak": "/veri/k/y07_esma.jpg",
+   "ilgili": "08 · Allah'ın 99 İsmi ve Anlamları | Ezberleyen Cennete Girer · Esmâ-ül Hüsnâ Dinle",
+   "klasorde": true,
+   "varsayilan": false
   },
   {
+   "id": "s_s09_culeybib",
    "no": "S09",
    "zaman": "2027-01-10T19:00",
-   "kaynak": "Az Bilinen Hikâyeler 2"
+   "kisa": "Peygamberimiz Kimsenin İstemediği Genç İçin Kız İstedi",
+   "baslik": "Peygamberimiz Kimsenin İstemediği Genç İçin Kız İstedi #shorts",
+   "aciklama": "Medine'de kimsenin pek bakmadığı Cüleybib… Peygamber Efendimiz onun için bir kapıyı çaldı. Hikâyenin tamamı ve az bilinen iki hikâye daha kanalımızda. (Müslim, Fezâilü's-Sahâbe)\n\nTamamı kanalda: Kimsenin İstemediği Sahâbî… Peygamberimiz \"O Bendendir\" Dedi | Az Bilinen Hikâyeler 2\n\n#shorts",
+   "etiket": "cüleybib, az bilinen hikayeler, sahabe hikayeleri, siyer, dini hikayeler, shorts",
+   "dosya": "S09 - 10 Ocak - Short.mp4",
+   "kapak": "/veri/k/y12_az_bilinen_2.jpg",
+   "ilgili": "09 · Kimsenin İstemediği Sahâbî… Peygamberimiz \"O Bendendir\" Dedi | Az Bilinen Hikâyeler 2",
+   "klasorde": true,
+   "varsayilan": false
   },
   {
+   "id": "s_s10_anne_baba",
    "no": "S10",
    "zaman": "2027-01-12T19:00",
-   "kaynak": "Anne Baba Duaları"
+   "kisa": "Anne Baban İçin Bu Gece Bu Duayı Oku",
+   "baslik": "Anne Baban İçin Bu Gece Bu Duayı Oku #shorts",
+   "aciklama": "Rabbim, onlar beni küçükken nasıl şefkatle büyüttülerse sen de onlara öyle merhamet et… Hayatta olan ve olmayan anne babalar için dualar kanalımızda.\n\nTamamı kanalda: Anne Babası Hayatta Olan ve Olmayanlar İçin Dualar | Rabbirhamhümâ · Minşâvî\n\n#shorts",
+   "etiket": "anne baba duası, rabbirhamhuma, anne için dua, baba için dua, dua, shorts",
+   "dosya": "S10 - 12 Ocak - Short.mp4",
+   "kapak": "/veri/k/y05_anne_baba_dua.jpg",
+   "ilgili": "10 · Anne Babası Hayatta Olan ve Olmayanlar İçin Dualar | Rabbirhamhümâ · Minşâvî",
+   "klasorde": true,
+   "varsayilan": false
   },
   {
+   "id": "s_s11_yasin",
    "no": "S11",
    "zaman": "2027-01-14T19:00",
-   "kaynak": "Yasin Meali"
+   "kisa": "Yasin Suresi'ndeki Şehrin Ucundan Koşarak Gelen Adam",
+   "baslik": "Yasin Suresi'ndeki Şehrin Ucundan Koşarak Gelen Adam #shorts",
+   "aciklama": "Yâsîn Suresi'nde anlatılan, şehrin ta ucundan koşarak gelip kavmini uyaran adam… Yasin Suresi'nin Türkçe anlamı kanalımızda.\n\nTamamı kanalda: Yasin Suresi'nin Türkçe Anlamı | Arapça Bilmeyenler İçin Sadece Meal · Uyurken Dinle\n\n#shorts",
+   "etiket": "yasin suresi, yasin meali, yasin türkçe, kuran meali, kıssa, shorts",
+   "dosya": "S11 - 14 Ocak - Short.mp4",
+   "kapak": "/veri/k/y10_yasin_meali.jpg",
+   "ilgili": "11 · Yasin Suresi'nin Türkçe Anlamı | Arapça Bilmeyenler İçin Sadece Meal · Uyurken Dinle",
+   "klasorde": true,
+   "varsayilan": false
   },
   {
+   "id": "s_s12_mulk",
    "no": "S12",
    "zaman": "2027-01-16T19:00",
-   "kaynak": "Mülk Suresi"
+   "kisa": "Kabirde Koruyan Sure: Mülk Suresi",
+   "baslik": "Kabirde Koruyan Sure: Mülk Suresi #shorts",
+   "aciklama": "O, hanginizin daha güzel iş yapacağını denemek için ölümü ve hayatı yarattı… Mülk Suresi ve Türkçe meali, Kapadokya'da bir gece, kanalımızda.\n\nTamamı kanalda: Kabirde Koruyan Sure: Mülk Suresi | Kapadokya'da Bir Gece, Uyumadan Önce Dinle\n\n#shorts",
+   "etiket": "mülk suresi, tebareke, kabir, kuran, uyumadan önce, shorts",
+   "dosya": "S12 - 16 Ocak - Short.mp4",
+   "kapak": "/veri/k/y01_mulk_kapadokya.jpg",
+   "ilgili": "12 · Kabirde Koruyan Sure: Mülk Suresi | Kapadokya'da Bir Gece, Uyumadan Önce Dinle",
+   "klasorde": true,
+   "varsayilan": false
   }
- ]
+ ],
+ "eksik_shorts": []
 }
