@@ -21,6 +21,12 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - İyi senaryoda 9–12. ayda $300–1000.
   - Garanti yok; dürüst ol.
 
+## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
+- **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).
+- **2. Instagram @nur_gecesi = Claude'un kontrolünde** ("sen sosyal medya yöneticisisin"): Reels, görsel/kaydırmalı gönderi, hikâye; takipçi + izlenme topla, sonra para kazanma yolu. Ad "Nur Gecesi" bilerek öyle, değiştirme. IG user ID **17841459733142856**; token `../insta secim/imza/ig_token.txt` (app "Ati Secim Hikaye" 2607249023021787, Unified login; nur_gecesi Instagram Tester + işletme portföyü 2166535890063789'a eklendi, token erişimi doğrulandı 23 Ara). API sürümü v27.0, graph.facebook.com.
+- **3. Dusk Atlas en arkada** (ara sıra).
+- Para Ofisi sitesi (ofis.ascdijital.com) kullanıcı "silebilirsin" dedi → onay bekleniyor (ana ascdijital.com ve diğer alt alan adlarına DOKUNMA).
+
 ## Kanal
 - Kanal: youtube.com/@uykuvemeditasyonn → yeniden markalanıyor.
   - 251 abone, 1 video: 45 dk delta dalgaları, 84B izlenme, 7 yıllık.
