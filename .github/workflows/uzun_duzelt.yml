@@ -1,0 +1,46 @@
+name: Nur Gecesi uzun video duzeltme (TTS talimat + altyazi)
+
+# iso/duzelt/*.txt YENI eklenince. Satirlar: "<video_ad> <plan_ad>". Cikti "duzelt" release'ine <txt_ad>.zip:
+# kesilmis TTS seslari + yeni tilavet planlari + iso/videolar/<video>_v2.json (yerelde acilip push edilince render olur)
+on:
+  push:
+    branches: [main]
+    paths:
+      - "iso/duzelt/*.txt"
+
+permissions:
+  contents: write
+
+jobs:
+  duzelt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q faster-whisper numpy scipy
+      - name: Duzelt
+        run: |
+          F=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/duzelt/*.txt' | head -1)
+          [ -z "$F" ] && { echo "yok"; exit 0; }
+          A=$(basename $F .txt); mkdir -p cikti
+          while read V P O; do
+            [ -z "$V" ] && continue
+            echo "== $V ($P)"
+            TALIMAT_KES=1 WHISPER_HIZALA=1 python3 iso/tilavet.py plan --plan iso/dua/$P.json --cikti iso/tilavet/$O.json
+            python3 iso/duzelt.py $V $O | tee -a cikti/$A.txt
+          done < "$F"
+          git status --porcelain | awk '{print $2}' | grep -E '^iso/' > liste.txt || true
+          git ls-files --others --exclude-standard iso >> liste.txt
+          sort -u liste.txt | zip -q cikti/$A.zip -@
+          cat liste.txt >> cikti/$A.txt
+      - name: Yayinla
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          [ -d cikti ] || exit 0
+          gh release view duzelt >/dev/null 2>&1 || gh release create duzelt --title "Duzeltmeler" --notes "Uzun video duzeltme paketleri"
+          gh release upload duzelt cikti/* --clobber
