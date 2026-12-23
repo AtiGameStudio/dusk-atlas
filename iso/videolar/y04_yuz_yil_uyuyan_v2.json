@@ -1,0 +1,632 @@
+{
+ "sahne": "kagit",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": true,
+ "ortam": "col",
+ "tilavet": {
+  "okuyucu": "Abdullah_Matroud_128kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 514.1,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/b9dcc31613cf.ogg",
+    4
+   ],
+   [
+    2,
+    259,
+    47.38
+   ],
+   [
+    "tts",
+    "iso/dua/ses/4b282a244ff4.ogg",
+    123.563
+   ],
+   [
+    "tts",
+    "iso/dua/ses/17e1712c9086.ogg",
+    177.013
+   ],
+   [
+    "tts",
+    "iso/dua/ses/98e6f5e18c7d.ogg",
+    214.483
+   ],
+   [
+    "tts",
+    "iso/dua/ses/4a003af25fc4.ogg",
+    286.393
+   ],
+   [
+    "tts",
+    "iso/dua/ses/b2c66101708e.ogg",
+    342.323
+   ],
+   [
+    2,
+    260,
+    405.653
+   ],
+   [
+    "tts",
+    "iso/dua/ses/02510b23f359.ogg",
+    457.803
+   ]
+  ],
+  "altyazi": [
+   [
+    4.0,
+    4.81,
+    "giris",
+    "Bir adam düşünün."
+   ],
+   [
+    4.81,
+    8.61,
+    "giris",
+    "Yıkılmış, ıssız bir şehrin yanından geçiyor."
+   ],
+   [
+    8.61,
+    15.33,
+    "giris",
+    "Evlerin çatıları çökmüş, duvarlar yerle bir olmuş, içinde tek bir canlı kalmamış."
+   ],
+   [
+    15.33,
+    22.57,
+    "giris",
+    "Adam durup bakıyor ve içinden bir soru geçiyor: Allah bu ölmüş şehri nasıl diriltecek?"
+   ],
+   [
+    22.57,
+    23.79,
+    "giris",
+    "O gece adam uyuyor."
+   ],
+   [
+    23.79,
+    27.69,
+    "giris",
+    "Ve tam yüz yıl sonra uyanıyor."
+   ],
+   [
+    27.69,
+    29.39,
+    "giris",
+    "Bu bir masal değil."
+   ],
+   [
+    29.39,
+    34.69,
+    "giris",
+    "Kur'an-ı Kerim'de, Bakara Suresinin iki yüz elli dokuzuncu ayetinde anlatılan gerçek bir kıssa."
+   ],
+   [
+    34.69,
+    41.17,
+    "giris",
+    "Ve hemen ardından gelen ayette, İbrahim Peygamberin dört kuşla yaşadığı başka bir sır."
+   ],
+   [
+    41.17,
+    43.18,
+    "giris",
+    "Bu gece ikisini de dinleyeceğiz."
+   ],
+   [
+    47.38,
+    117.96,
+    "ayet",
+    "Yahut o kimse gibisini (görmedin mi) ki, bir şehre uğramıştı, altı üstüne gelmiş, ıpıssız yatıyordu. \"Bunu bu ölümünden sonra Allah, nerden diriltecek?\" dedi. Bunun üzerine Allah onu yüz sene öldürdü, sonra diriltti, \"Ne kadar kaldın?\" diye sordu. Oda: \"Bir gün, yahut bir günden eksik kaldım.\" dedi. Allah buyurdu ki: \"Hayır, yüz sene kaldın, öyle iken bak yiyeceğine, içeceğine henüz bozulmamış, hele eşeğine bak, hem bunlar, seni insanlara karşı kudretimizin bir işareti kılalım diyedir. Hele o kemiklere bak, onları nasıl birbirinin üzerine kaldırıyoruz? Sonra onlara nasıl et giydiriyoruz?\" Böylece gerçek ona açıkça belli olunca: \"Şimdi biliyorum ki, Allah her şeye kadirdir.\" dedi"
+   ],
+   [
+    123.56,
+    127.73,
+    "sehir",
+    "Kur'an bu adamın adını vermez."
+   ],
+   [
+    127.73,
+    135.47,
+    "sehir",
+    "Müfessirlerin çoğuna göre o, İsrailoğullarından Üzeyir'dir; bazılarına göre ise Ermiya Peygamber."
+   ],
+   [
+    135.47,
+    143.47,
+    "sehir",
+    "Yıkık şehrin de Beytü'l-Makdis, yani Kudüs olduğu söylenir; Babil hükümdarı Buhtunnasr şehri yakıp yıktıktan sonra."
+   ],
+   [
+    143.47,
+    148.65,
+    "sehir",
+    "Adam eşeğine binmiş, yanında bir sepet incir, bir kap da üzüm suyu varmış."
+   ],
+   [
+    148.65,
+    152.63,
+    "sehir",
+    "Harabelerin arasından geçerken eşeğinden indi."
+   ],
+   [
+    152.63,
+    154.69,
+    "sehir",
+    "Bir ağacın gölgesine oturdu."
+   ],
+   [
+    154.69,
+    155.93,
+    "sehir",
+    "Etrafına baktı."
+   ],
+   [
+    155.93,
+    158.89,
+    "sehir",
+    "Kemikler, yıkıntılar, sessizlik."
+   ],
+   [
+    158.89,
+    165.01,
+    "sehir",
+    "Ve o soruyu sordu: Allah burayı, ölümünden sonra nasıl diriltir?"
+   ],
+   [
+    165.01,
+    166.91,
+    "sehir",
+    "Bu soru bir inkâr değildi."
+   ],
+   [
+    166.91,
+    169.41,
+    "sehir",
+    "Bir hayret, bir merakın sorusuydu."
+   ],
+   [
+    169.41,
+    173.81,
+    "sehir",
+    "Ama Allah ona cevabı sözle değil, kendi hayatıyla verecekti."
+   ],
+   [
+    177.01,
+    177.31,
+    "uyku",
+    "Allah onu öldürdü."
+   ],
+   [
+    177.31,
+    179.5,
+    "uyku",
+    "Ve yüz yıl öylece bıraktı."
+   ],
+   [
+    179.5,
+    181.04,
+    "uyku",
+    "Yüz yıl."
+   ],
+   [
+    181.04,
+    185.2,
+    "uyku",
+    "Ağacın gölgesi yüz kere yaz, yüz kere kış gördü."
+   ],
+   [
+    185.2,
+    187.16,
+    "uyku",
+    "Kar yağdı, eridi."
+   ],
+   [
+    187.16,
+    189.84,
+    "uyku",
+    "Çiçekler açtı, soldu."
+   ],
+   [
+    189.84,
+    197.0,
+    "uyku",
+    "Eşeği yanında öldü, eti çürüdü, kemikleri güneşte ağardı ve kumların altında dağıldı."
+   ],
+   [
+    197.0,
+    204.62,
+    "uyku",
+    "Şehirde bu arada yeniden hayat başladı; harabelerin yerine yeni evler yükseldi, sokaklara yeniden insanlar doldu."
+   ],
+   [
+    204.62,
+    208.78,
+    "uyku",
+    "Kimse ağacın altındaki adamı hatırlamadı."
+   ],
+   [
+    208.78,
+    211.28,
+    "uyku",
+    "Sonra bir gün, Allah onu diriltti."
+   ],
+   [
+    214.48,
+    217.61,
+    "uyanis",
+    "Adam gözlerini açtı."
+   ],
+   [
+    217.61,
+    219.53,
+    "uyanis",
+    "Güneş batmak üzereydi."
+   ],
+   [
+    219.53,
+    223.05,
+    "uyanis",
+    "Ona soruldu: Ne kadar kaldın burada?"
+   ],
+   [
+    223.05,
+    228.43,
+    "uyanis",
+    "O da güneşe baktı ve dedi ki: Bir gün kaldım, ya da bir günden de az."
+   ],
+   [
+    228.43,
+    232.47,
+    "uyanis",
+    "Rivayete göre sabah uyumuştu, akşamüstü uyanmıştı."
+   ],
+   [
+    232.47,
+    235.85,
+    "uyanis",
+    "Ona göre birkaç saat geçmişti, o kadar."
+   ],
+   [
+    235.85,
+    238.65,
+    "uyanis",
+    "Cevap geldi: Hayır."
+   ],
+   [
+    238.65,
+    241.37,
+    "uyanis",
+    "Sen yüz yıl kaldın."
+   ],
+   [
+    241.37,
+    245.45,
+    "uyanis",
+    "Şimdi yiyeceğine ve içeceğine bak: hiç bozulmamış."
+   ],
+   [
+    245.45,
+    250.45,
+    "uyanis",
+    "Sepetteki incirler taptaze, kaptaki üzüm suyu ekşimemiş bile."
+   ],
+   [
+    250.45,
+    253.53,
+    "uyanis",
+    "Yüz yıl, onlara dokunmamış."
+   ],
+   [
+    253.53,
+    255.63,
+    "uyanis",
+    "Şimdi de eşeğine bak."
+   ],
+   [
+    255.63,
+    258.55,
+    "uyanis",
+    "Seni insanlara bir ibret kılalım diye."
+   ],
+   [
+    258.55,
+    266.38,
+    "uyanis",
+    "Kemiklere bak, onları nasıl yerli yerine koyup birleştiriyoruz, sonra da onlara nasıl et giydiriyoruz."
+   ],
+   [
+    266.38,
+    278.55,
+    "uyanis",
+    "Ve adam, gözlerinin önünde, dağılmış kemiklerin bir bir birleştiğini, üzerlerine etin, derinin geldiğini, eşeğinin yeniden ayağa kalktığını gördü."
+   ],
+   [
+    278.55,
+    283.19,
+    "uyanis",
+    "İşte o zaman dedi ki: Biliyorum ki Allah her şeye kadirdir."
+   ],
+   [
+    286.39,
+    286.69,
+    "ders",
+    "Bir düşünün."
+   ],
+   [
+    286.69,
+    292.4,
+    "ders",
+    "Aynı yüz yıl, aynı ağacın altında, iki farklı şekilde geçti."
+   ],
+   [
+    292.4,
+    296.7,
+    "ders",
+    "Eşek için zaman işledi; çürüdü, dağıldı."
+   ],
+   [
+    296.7,
+    301.04,
+    "ders",
+    "Yiyecek için zaman durdu; tek bir incir bile bozulmadı."
+   ],
+   [
+    301.04,
+    303.3,
+    "ders",
+    "Zamanın da sahibi Allah'tır."
+   ],
+   [
+    303.3,
+    307.52,
+    "ders",
+    "Dilediğine dokundurur, dilediğinden uzak tutar."
+   ],
+   [
+    307.52,
+    313.9,
+    "ders",
+    "Tefsirlerde aktarılan ve doğrusunu Allah'ın bildiği rivayetlere göre, adam şehre döndüğünde kimse onu tanımamış."
+   ],
+   [
+    313.9,
+    321.82,
+    "ders",
+    "Evinde yaşlı, gözleri görmeyen bir hizmetçi kadın kalmış; yüz yıl önce genç bir kızken onu tanıyan tek kişi."
+   ],
+   [
+    321.82,
+    327.52,
+    "ders",
+    "Ve oğlu, babasından çok daha yaşlı bir ihtiyar olarak karşısına çıkmış."
+   ],
+   [
+    327.52,
+    332.4,
+    "ders",
+    "İnsan bir uykuya dalıyor, uyandığında bir gün geçti sanıyor."
+   ],
+   [
+    332.4,
+    337.12,
+    "ders",
+    "Kıyamet gününde de insanlar böyle diyecek: Bir gün ya da günün bir kısmı kaldık."
+   ],
+   [
+    342.32,
+    346.33,
+    "kuslar",
+    "Aynı surede, hemen bir sonraki ayette, benzer bir merak başka bir peygamberden gelir."
+   ],
+   [
+    346.33,
+    352.81,
+    "kuslar",
+    "İbrahim Aleyhisselam Rabbine dedi ki: Rabbim, ölüleri nasıl dirilttiğini bana göster."
+   ],
+   [
+    352.81,
+    355.99,
+    "kuslar",
+    "Allah buyurdu: İnanmadın mı?"
+   ],
+   [
+    355.99,
+    358.21,
+    "kuslar",
+    "İbrahim dedi: İnandım."
+   ],
+   [
+    358.21,
+    361.99,
+    "kuslar",
+    "Fakat kalbim tam mutmain olsun istiyorum."
+   ],
+   [
+    361.99,
+    365.29,
+    "kuslar",
+    "Allah buyurdu: Öyleyse dört kuş al."
+   ],
+   [
+    365.29,
+    367.11,
+    "kuslar",
+    "Onları kendine alıştır."
+   ],
+   [
+    367.11,
+    371.19,
+    "kuslar",
+    "Sonra onları parçalayıp her bir parçasını bir dağın başına koy."
+   ],
+   [
+    371.19,
+    373.17,
+    "kuslar",
+    "Sonra onları çağır."
+   ],
+   [
+    373.17,
+    375.19,
+    "kuslar",
+    "Koşarak sana gelecekler."
+   ],
+   [
+    375.19,
+    380.71,
+    "kuslar",
+    "Ve bil ki Allah mutlak güç sahibidir, hikmet sahibidir."
+   ],
+   [
+    380.71,
+    388.19,
+    "kuslar",
+    "Müfessirler bu dört kuşun bir horoz, bir tavus, bir güvercin ve bir karga olduğunu nakleder."
+   ],
+   [
+    388.19,
+    393.85,
+    "kuslar",
+    "İbrahim Aleyhisselam dağların ortasında durdu ve onları adlarıyla çağırdı."
+   ],
+   [
+    393.85,
+    401.45,
+    "kuslar",
+    "Ve her parça, her tüy, kendi yerini bularak havada birleşti; dört kuş kanat çırparak gelip önüne kondu."
+   ],
+   [
+    405.65,
+    452.2,
+    "kuslar",
+    "Bir zamanlar İbrahim de: \"Ey Rabbim! Ölüleri nasıl dirilttiğini bana göster!\" demişti. Allah: \"İnanmadın mı ki?\" buyurdu. İbrahim: \"İnandım, fakat kalbim iyice yatışsın diye istiyorum.\" dedi. Allah buyurdu ki: \"Öyle ise kuşlardan dördünü tut da onları kendine çevir, iyice tanıdıktan sonra (kesip) her dağın başına onlardan birer parça dağıt, sonra da onları çağır, koşa koşa sana gelecekler ve bil ki, Allah gerçekten çok güçlüdür, hüküm ve hikmet sahibidir"
+   ],
+   [
+    457.8,
+    460.87,
+    "son",
+    "İki soru, iki cevap."
+   ],
+   [
+    460.87,
+    465.11,
+    "son",
+    "Biri yıkık bir şehrin önünde, biri dağların arasında."
+   ],
+   [
+    465.11,
+    471.95,
+    "son",
+    "İkisi de aynı yere çıkıyor: Allah, toprağa karışmış olanı yeniden diriltmeye kadirdir."
+   ],
+   [
+    471.95,
+    475.93,
+    "son",
+    "Bir şehri de, bir kuşu da, bir insanı da."
+   ],
+   [
+    475.93,
+    480.81,
+    "son",
+    "Bu gece uyurken, uykunun da küçük bir ölüm olduğunu hatırlayalım."
+   ],
+   [
+    480.81,
+    488.67,
+    "son",
+    "Peygamber Efendimiz uyurken şöyle dua ederdi: Allah'ım, senin adınla ölür, senin adınla dirilirim."
+   ],
+   [
+    488.67,
+    496.05,
+    "son",
+    "Uyandığında da: Bizi öldürdükten sonra dirilten Allah'a hamdolsun, dönüş O'nadır."
+   ],
+   [
+    496.05,
+    497.67,
+    "son",
+    "Hayırlı geceler."
+   ],
+   [
+    497.67,
+    498.87,
+    "son",
+    "Allah'a emanet olun."
+   ]
+  ]
+ },
+ "sure": 514.1,
+ "basliklar": {
+  "uyku": "Yüz yıl…",
+  "kuslar": "İbrahim'in dört kuşu",
+  "ayet": "Bakara Suresi · 259"
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 0,
+  "e": "uyanis",
+  "p": 0.9,
+  "yazi": [
+   {
+    "m": "100 YIL UYUYUP",
+    "b": 80,
+    "y": 130,
+    "x": 560
+   },
+   {
+    "m": "UYANAN ADAM",
+    "b": 80,
+    "y": 220,
+    "x": 560
+   },
+   {
+    "m": "Kur'an'daki az bilinen kıssa",
+    "b": 34,
+    "y": 275,
+    "x": 564,
+    "w": 600,
+    "renk": "#ffe0a8"
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "100 Yıl Uyuyup Uyanan Adam | Kur'an'daki Az Bilinen Kıssa · Üzeyir ve İbrahim'in 4 Kuşu",
+  "description": "Yıkık bir şehrin önünde durup \"Allah bu ölü şehri nasıl diriltir?\" diye soran bir adam. Allah onu yüz yıl öldürür, sonra diriltir. Uyandığında \"bir gün kaldım\" der... Kur'an-ı Kerim'de anlatılan gerçek bir kıssa: Bakara Suresi 259. ayet. Ardından İbrahim Aleyhisselam'ın dört kuşla yaşadığı mucize: Bakara 260.\n\n00:04 Giriş\n00:47 Bakara 259 (tilavet)\n02:03 Yıkık şehir ve soru\n02:57 Yüz yıl\n03:34 Uyanış: \"Bir gün kaldım\"\n04:46 Zamanın sahibi\n05:42 İbrahim'in dört kuşu (Bakara 260)\n07:37 Uyku duası\n\nKur'an bu kişinin adını vermez; müfessirlerin çoğuna göre Üzeyir, bazılarına göre Ermiya peygamberdir. Ayrıntıların bir kısmı tefsir rivayetlerindendir (Taberî, İbn Kesîr); doğrusunu Allah bilir.\nKâri: Abdullah el-Matrûd (everyayah.com arşivi). Anlatım yapay zekâ sesiyle seslendirilmiştir. Kişiler tasvir edilmemiştir.\n\n#kuranıkerim #kıssa #peygamberkıssaları",
+  "tags": [
+   "kuran kıssaları",
+   "peygamber kıssaları",
+   "üzeyir",
+   "hz üzeyir kıssası",
+   "100 yıl uyuyan adam",
+   "bakara 259",
+   "ibrahim peygamber dört kuş",
+   "bakara 260",
+   "dini hikayeler",
+   "kuranda geçen hikayeler",
+   "az bilinen kıssalar",
+   "uyumadan önce dinle",
+   "sesli hikaye",
+   "islami hikayeler",
+   "ibretlik hikayeler"
+  ]
+ },
+ "altyaziStil": {
+  "font": "Noto Sans",
+  "boy": 52,
+  "renk": "&H00FFFFFF",
+  "kenar": "&H00203040",
+  "cizgi": 4,
+  "kalin": true,
+  "etiket": false,
+  "marj": 60,
+  "yan": 200
+ }
+}

@@ -54,7 +54,13 @@ def sayac():
 def meal(s, cache={}):
     if s not in cache:
         url = f"https://cdn.jsdelivr.net/gh/fawazahmed0/quran-api@1/editions/{MEAL}/{s}.json"
-        cache[s] = {v["verse"]: v["text"].strip() for v in json.load(urllib.request.urlopen(url, timeout=60))["chapter"]}
+        for den in range(4):
+            try:
+                ham = urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=60).read(); break
+            except Exception:
+                if den == 3: raise
+                import time; time.sleep(10 * (den + 1))
+        cache[s] = {v["verse"]: v["text"].strip() for v in json.loads(ham)["chapter"]}
     return cache[s]
 
 

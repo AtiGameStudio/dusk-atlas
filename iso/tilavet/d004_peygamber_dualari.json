@@ -1,1185 +1,1143 @@
 {
- "okuyucu": "Saood_ash-Shuraym_128kbps",
- "meal": "tur-elmalilihamdiya",
- "sure": 1159.1,
- "segment": [
-  [
-   "tts",
-   "iso/dua/ses/648128f80b85.ogg",
-   8
-  ],
-  [
-   "tts",
-   "iso/dua/ses/8ec9f275701b.ogg",
-   42.39
-  ],
-  [
-   7,
-   23,
-   63.15
-  ],
-  [
-   "tts",
-   "iso/dua/ses/e9644ffd1b8c.ogg",
-   75.677
-  ],
-  [
-   "tts",
-   "iso/dua/ses/80de8c8529a7.ogg",
-   112.377
-  ],
-  [
-   21,
-   87,
-   134.947
-  ],
-  [
-   21,
-   88,
-   150.645
-  ],
-  [
-   "tts",
-   "iso/dua/ses/9491583d2b2e.ogg",
-   160.586
-  ],
-  [
-   "tts",
-   "iso/dua/ses/a016004b967b.ogg",
-   198.586
-  ],
-  [
-   21,
-   83,
-   218.966
-  ],
-  [
-   21,
-   84,
-   227.402
-  ],
-  [
-   "tts",
-   "iso/dua/ses/6fc024a3f7a7.ogg",
-   246.225
-  ],
-  [
-   "tts",
-   "iso/dua/ses/b3d763f77ea9.ogg",
-   283.415
-  ],
-  [
-   20,
-   25,
-   306.495
-  ],
-  [
-   20,
-   26,
-   309.184
-  ],
-  [
-   20,
-   27,
-   311.299
-  ],
-  [
-   20,
-   28,
-   314.172
-  ],
-  [
-   "tts",
-   "iso/dua/ses/7af09e260520.ogg",
-   318.784
-  ],
-  [
-   "tts",
-   "iso/dua/ses/a7cdcc7b7e67.ogg",
-   352.234
-  ],
-  [
-   2,
-   127,
-   369.514
-  ],
-  [
-   2,
-   128,
-   381.947
-  ],
-  [
-   "tts",
-   "iso/dua/ses/94566c59e642.ogg",
-   400.09
-  ],
-  [
-   "tts",
-   "iso/dua/ses/763344ab9ee0.ogg",
-   434.47
-  ],
-  [
-   27,
-   19,
-   456.93
-  ],
-  [
-   "tts",
-   "iso/dua/ses/8242767b2421.ogg",
-   478.991
-  ],
-  [
-   "tts",
-   "iso/dua/ses/ffb83cd21a7d.ogg",
-   509.281
-  ],
-  [
-   2,
-   201,
-   527.081
-  ],
-  [
-   "tts",
-   "iso/dua/ses/a91aa152d52f.ogg",
-   540.287
-  ],
-  [
-   21,
-   51,
-   570.667
-  ],
-  [
-   21,
-   52,
-   578.503
-  ],
-  [
-   21,
-   53,
-   586.887
-  ],
-  [
-   21,
-   54,
-   592.66
-  ],
-  [
-   21,
-   55,
-   600.652
-  ],
-  [
-   21,
-   56,
-   606.242
-  ],
-  [
-   21,
-   57,
-   616.272
-  ],
-  [
-   21,
-   58,
-   623.925
-  ],
-  [
-   21,
-   59,
-   630.977
-  ],
-  [
-   21,
-   60,
-   637.951
-  ],
-  [
-   21,
-   61,
-   644.167
-  ],
-  [
-   21,
-   62,
-   651.089
-  ],
-  [
-   21,
-   63,
-   657.567
-  ],
-  [
-   21,
-   64,
-   665.638
-  ],
-  [
-   21,
-   65,
-   672.899
-  ],
-  [
-   21,
-   66,
-   681.309
-  ],
-  [
-   21,
-   67,
-   689.589
-  ],
-  [
-   21,
-   68,
-   697.713
-  ],
-  [
-   21,
-   69,
-   704.687
-  ],
-  [
-   21,
-   70,
-   711.661
-  ],
-  [
-   21,
-   71,
-   717.145
-  ],
-  [
-   21,
-   72,
-   724.172
-  ],
-  [
-   21,
-   73,
-   732.425
-  ],
-  [
-   21,
-   74,
-   747.105
-  ],
-  [
-   21,
-   75,
-   761.89
-  ],
-  [
-   21,
-   76,
-   767.897
-  ],
-  [
-   21,
-   77,
-   776.804
-  ],
-  [
-   21,
-   78,
-   789.394
-  ],
-  [
-   21,
-   79,
-   799.921
-  ],
-  [
-   21,
-   80,
-   813.765
-  ],
-  [
-   21,
-   81,
-   822.385
-  ],
-  [
-   21,
-   82,
-   834.087
-  ],
-  [
-   21,
-   83,
-   844.117
-  ],
-  [
-   21,
-   84,
-   852.554
-  ],
-  [
-   21,
-   85,
-   869.376
-  ],
-  [
-   21,
-   86,
-   875.383
-  ],
-  [
-   21,
-   87,
-   882.801
-  ],
-  [
-   21,
-   88,
-   898.5
-  ],
-  [
-   21,
-   89,
-   906.44
-  ],
-  [
-   21,
-   90,
-   914.929
-  ],
-  [
-   21,
-   91,
-   930.497
-  ],
-  [
-   21,
-   92,
-   940.946
-  ],
-  [
-   21,
-   93,
-   949.069
-  ],
-  [
-   21,
-   94,
-   955.991
-  ],
-  [
-   21,
-   95,
-   968.215
-  ],
-  [
-   21,
-   96,
-   975.163
-  ],
-  [
-   21,
-   97,
-   983.286
-  ],
-  [
-   21,
-   98,
-   1002.276
-  ],
-  [
-   21,
-   99,
-   1011.235
-  ],
-  [
-   21,
-   100,
-   1020.09
-  ],
-  [
-   21,
-   101,
-   1025.889
-  ],
-  [
-   21,
-   102,
-   1034.769
-  ],
-  [
-   21,
-   103,
-   1042.161
-  ],
-  [
-   21,
-   104,
-   1053.315
-  ],
-  [
-   21,
-   105,
-   1083.067
-  ],
-  [
-   21,
-   106,
-   1092.105
-  ],
-  [
-   21,
-   107,
-   1097.094
-  ],
-  [
-   21,
-   108,
-   1102.239
-  ],
-  [
-   21,
-   109,
-   1112.504
-  ],
-  [
-   21,
-   110,
-   1123.632
-  ],
-  [
-   21,
-   111,
-   1129.743
-  ],
-  [
-   21,
-   112,
-   1135.96
-  ]
- ],
- "altyazi": [
-  [
-   8,
-   16.62,
-   "Peygamber duaları",
-   "Bu gece Kur'an-ı Kerim'de geçen peygamber dualarını dinleyeceğiz."
-  ],
-  [
-   16.62,
-   27.1,
-   "Peygamber duaları",
-   "Her biri zor bir anda, darlıkta, yalnızlıkta ya da şükür anında edilmiş dualar."
-  ],
-  [
-   27.1,
-   35.19,
-   "Peygamber duaları",
-   "Önce ayeti dinleyeceğiz, sonra kısaca hikâyesini anlatacağız."
-  ],
-  [
-   42.39,
-   48.26,
-   "Hz. Âdem",
-   "İlk dua, insanlığın ilk duası."
-  ],
-  [
-   48.26,
-   48.84,
-   "Hz. Âdem",
-   "Hz."
-  ],
-  [
-   48.84,
-   51.19,
-   "Hz. Âdem",
-   "Âdem ile Hz."
-  ],
-  [
-   51.19,
-   61.95,
-   "Hz. Âdem",
-   "Havva, hatalarının ardından Rabbimize şöyle yöneldiler."
-  ],
-  [
-   63.15,
-   73.08,
-   "A'râf Suresi · 23",
-   "Dediler ki: \"Ey Rabbimiz! Biz kendimize zulmettik, eğer bizi bağışlamaz ve bize rahmetinle muamele etmezsen muhakkak ziyana uğrayacaklardan oluruz"
-  ],
-  [
-   75.68,
-   80.93,
-   "Hz. Âdem",
-   "Rabbimiz, biz kendimize zulmettik."
-  ],
-  [
-   80.93,
-   92.98,
-   "Hz. Âdem",
-   "Eğer bizi bağışlamaz ve bize merhamet etmezsen, mutlaka kaybedenlerden oluruz."
-  ],
-  [
-   92.98,
-   103.18,
-   "Hz. Âdem",
-   "Bu dua bize şunu öğretir: hata insan içindir, dönüş de Allah'adır."
-  ],
-  [
-   112.38,
-   112.8,
-   "Hz. Yûnus",
-   "Hz."
-  ],
-  [
-   112.8,
-   128.19,
-   "Hz. Yûnus",
-   "Yûnus, kavmini bırakıp gittikten sonra bir balığın karnında, gecenin, denizin ve balığın karanlığında kaldı."
-  ],
-  [
-   128.19,
-   133.75,
-   "Hz. Yûnus",
-   "O üç karanlığın içinden şöyle seslendi."
-  ],
-  [
-   134.95,
-   150.05,
-   "Enbiyâ Suresi · 87",
-   "Zünnun'u (balık sahibi Yunus'u) da hatırla. Hani o, öfkelenerek gitmişti de, bizim kendisini hiçbir zaman sıkıştırmayacağımızı sanmıştı. Fakat sonunda karanlıklar içinde: \"Senden başka ilâh yoktur, sen münezzehsin, Şüphesiz ben haksızlık edenlerden oldum\" diye seslenmişti"
-  ],
-  [
-   150.65,
-   157.99,
-   "Enbiyâ Suresi · 88",
-   "Biz de duasını kabul ile icabet ettik, kendisini üzüntüden kurtardık. İşte biz iman edenleri böyle kurtarırız"
-  ],
-  [
-   160.59,
-   164.19,
-   "Hz. Yûnus",
-   "Senden başka ilah yoktur."
-  ],
-  [
-   164.19,
-   166.92,
-   "Hz. Yûnus",
-   "Seni tenzih ederim."
-  ],
-  [
-   166.92,
-   173.4,
-   "Hz. Yûnus",
-   "Ben gerçekten kendine yazık edenlerden oldum."
-  ],
-  [
-   173.4,
-   184.35,
-   "Hz. Yûnus",
-   "Ve Rabbimiz buyurur: Biz onun duasını kabul ettik ve onu kederden kurtardık."
-  ],
-  [
-   184.35,
-   189.39,
-   "Hz. Yûnus",
-   "Müminleri de işte böyle kurtarırız."
-  ],
-  [
-   198.59,
-   199.06,
-   "Hz. Eyyûb",
-   "Hz."
-  ],
-  [
-   199.06,
-   209.91,
-   "Hz. Eyyûb",
-   "Eyyûb yıllarca hastalıkla, malını ve evlatlarını kaybetmekle sınandı."
-  ],
-  [
-   209.91,
-   214.94,
-   "Hz. Eyyûb",
-   "Ama hiçbir zaman şikâyet etmedi."
-  ],
-  [
-   214.94,
-   217.77,
-   "Hz. Eyyûb",
-   "Sadece şöyle dedi."
-  ],
-  [
-   218.97,
-   226.8,
-   "Enbiyâ Suresi · 83",
-   "Eyyûb da: \"Başıma bir bela geldi, (sana sığındım), sen merhametlilerin en merhametlisisin\" diye Rabbine nida etti"
-  ],
-  [
-   227.4,
-   243.62,
-   "Enbiyâ Suresi · 84",
-   "Biz de onun duasını kabul ettik de başına gelenleri kaldırdık. Katımızdan bir rahmet ve kulluk edenlere bir hatıra olmak üzere, ona tekrar ailesini ve kaybettikleriyle bir mislini daha verdik"
-  ],
-  [
-   246.22,
-   249.6,
-   "Hz. Eyyûb",
-   "Başıma bu dert geldi."
-  ],
-  [
-   249.6,
-   256.52,
-   "Hz. Eyyûb",
-   "Sen ise merhametlilerin en merhametlisisin."
-  ],
-  [
-   256.52,
-   262.79,
-   "Hz. Eyyûb",
-   "O, derdini anlattı ama sabrını bozmadı."
-  ],
-  [
-   262.79,
-   274.21,
-   "Hz. Eyyûb",
-   "Ve Rabbi onun sıkıntısını giderdi, ailesini ona iki katıyla geri verdi."
-  ],
-  [
-   283.41,
-   284.05,
-   "Hz. Mûsâ",
-   "Hz."
-  ],
-  [
-   284.05,
-   300.41,
-   "Hz. Mûsâ",
-   "Mûsâ, Firavun'a gitmekle görevlendirildiğinde kalbi sıkıştı, dili düğümlendi."
-  ],
-  [
-   300.41,
-   305.29,
-   "Hz. Mûsâ",
-   "Rabbine şöyle yalvardı."
-  ],
-  [
-   306.49,
-   308.58,
-   "Tâhâ Suresi · 25",
-   "Musa dedi ki: \"Ey Rabbim! Benim göğsüme genişlik ver"
-  ],
-  [
-   309.18,
-   310.7,
-   "Tâhâ Suresi · 26",
-   "İşimi kolaylaştır"
-  ],
-  [
-   311.3,
-   313.57,
-   "Tâhâ Suresi · 27",
-   "Dilimden düğümü çöz"
-  ],
-  [
-   314.17,
-   316.18,
-   "Tâhâ Suresi · 28",
-   "Ki, sözümü iyi anlasınlar"
-  ],
-  [
-   318.78,
-   321.51,
-   "Hz. Mûsâ",
-   "Rabbim, göğsümü aç."
-  ],
-  [
-   321.51,
-   324.09,
-   "Hz. Mûsâ",
-   "İşimi kolaylaştır."
-  ],
-  [
-   324.09,
-   330.12,
-   "Hz. Mûsâ",
-   "Dilimdeki düğümü çöz ki sözümü anlasınlar."
-  ],
-  [
-   330.12,
-   343.03,
-   "Hz. Mûsâ",
-   "Zor bir konuşmadan, bir sınavdan, yeni bir işten önce okunacak en güzel dualardan biridir."
-  ],
-  [
-   352.23,
-   352.84,
-   "Hz. İbrâhim",
-   "Hz."
-  ],
-  [
-   352.84,
-   368.31,
-   "Hz. İbrâhim",
-   "İbrahim ile oğlu İsmâil, Kâbe'nin temellerini yükseltirken şöyle dua ettiler."
-  ],
-  [
-   369.51,
-   381.35,
-   "Bakara Suresi · 127",
-   "Ve ne vakit ki İbrahim, Beyt'in temellerini yükseltmeye başladı, İsmail ile birlikte şöyle dua ettiler: Ey Rabbimiz, bizden kabul buyur, hiç şüphesiz işiten sensin, bilen sensin"
-  ],
-  [
-   381.95,
-   397.49,
-   "Bakara Suresi · 128",
-   "Ey bizim Rabbimiz, hem bizim ikimizi yalnız senin için boyun eğen müslümanlar kıl, hem de soyumuzdan yalnız senin için boyun eğen müslüman bir ümmet meydana getir ve bize ibadetimizin yollarını göster, tevbemize rahmetle bakıver. Hiç şüphesiz Tevvâb sensin, Rahîm sensin"
-  ],
-  [
-   400.09,
-   404.54,
-   "Hz. İbrâhim",
-   "Rabbimiz, bizden kabul buyur."
-  ],
-  [
-   404.54,
-   410.99,
-   "Hz. İbrâhim",
-   "Şüphesiz sen hakkıyla işitensin, bilensin."
-  ],
-  [
-   410.99,
-   425.27,
-   "Hz. İbrâhim",
-   "Rabbimiz, ikimizi sana teslim olanlardan kıl, soyumuzdan da sana teslim olan bir ümmet çıkar."
-  ],
-  [
-   434.47,
-   434.96,
-   "Hz. Süleymân",
-   "Hz."
-  ],
-  [
-   434.96,
-   455.73,
-   "Hz. Süleymân",
-   "Süleymân, karıncaların vadisinden geçerken bir karıncanın arkadaşlarını uyardığını işitti, tebessüm etti ve şükürle şöyle dedi."
-  ],
-  [
-   456.93,
-   476.39,
-   "Neml Suresi · 19",
-   "(Süleyman) onun sözüne gülümseyerek dedi ki: \"Ey Rabbim! Bana ve ana babama verdiğin nimete şükretmemi ve hoşnut olacağın iyi iş yapmamı gönlüme getir. Rahmetinle, beni iyi kulların arasına kat"
-  ],
-  [
-   478.99,
-   493.56,
-   "Hz. Süleymân",
-   "Rabbim, bana ve anne babama verdiğin nimete şükretmemi ve razı olacağın iyi işler yapmamı sağla."
-  ],
-  [
-   493.56,
-   500.08,
-   "Hz. Süleymân",
-   "Rahmetinle beni iyi kullarının arasına kat."
-  ],
-  [
-   509.28,
-   525.88,
-   "Rabbenâ âtinâ",
-   "Ve Peygamber Efendimizin en çok yaptığı dua, Kur'an'daki şu dua idi."
-  ],
-  [
-   527.08,
-   537.69,
-   "Bakara Suresi · 201",
-   "Yine onlardan: \"Ey Rabbimiz! Bize dünyada bir güzellik ve ahirette de bir güzellik ver ve bizi ateş azabından koru!\" diyenler vardır"
-  ],
-  [
-   540.29,
-   553.14,
-   "Rabbenâ âtinâ",
-   "Rabbimiz, bize dünyada da iyilik ver, ahirette de iyilik ver."
-  ],
-  [
-   553.14,
-   558.41,
-   "Rabbenâ âtinâ",
-   "Bizi ateş azabından koru."
-  ],
-  [
-   558.41,
-   559.47,
-   "Rabbenâ âtinâ",
-   "Âmin."
-  ],
-  [
-   570.67,
-   577.9,
-   "Enbiyâ Suresi",
-   "And olsun ki biz daha önce İbrahim'e de rüşdünü vermiştik (akla uygun olanı göstermiştik). Biz onu biliyorduk"
-  ],
-  [
-   578.5,
-   586.29,
-   "Enbiyâ Suresi",
-   "O zaman o, babasına ve kavmine: \"Bu tapınıp durduğunuz heykeller nedir?\" demişti"
-  ],
-  [
-   586.89,
-   592.06,
-   "Enbiyâ Suresi",
-   "Onlar: \"Biz atalarımızı bunlara tapar bulduk\" dediler"
-  ],
-  [
-   592.66,
-   600.05,
-   "Enbiyâ Suresi",
-   "İbrahim: \"And olsun ki sizler de, atalarınız da apaçık bir sapıklık içindesiniz\" dedi"
-  ],
-  [
-   600.65,
-   605.64,
-   "Enbiyâ Suresi",
-   "Onlar: \"Sen bize gerçeği mi getirdin (Sen ciddi mi söylüyorsun), yoksa şaka mı ediyorsun?\" dediler"
-  ],
-  [
-   606.24,
-   615.67,
-   "Enbiyâ Suresi",
-   "O şöyle dedi: \"Hayır Rabbiniz göklerin ve yerin Rabbidir ki onları O yaratmıştır. Ben de buna şahidlik edenlerdenim"
-  ],
-  [
-   616.27,
-   623.32,
-   "Enbiyâ Suresi",
-   "Allah'a yemin ederim ki, siz arkanızı dönüp gittikten sonra, ben putlarınıza elbette bir tuzak kuracağım"
-  ],
-  [
-   623.92,
-   630.38,
-   "Enbiyâ Suresi",
-   "Derken o, bunları parça parça etti. Yalnız kendisine başvursunlar diye onların büyüğünü sağlam bıraktı"
-  ],
-  [
-   630.98,
-   637.35,
-   "Enbiyâ Suresi",
-   "(Kavmi) \"Tanrılarımıza bunu kim yaptı? Doğrusu o zalimlerden biridir.\" dediler"
-  ],
-  [
-   637.95,
-   643.57,
-   "Enbiyâ Suresi",
-   "(Bazıları) \"İbrahim denen bir gencin, onları diline doladığını duymuştuk\" dediler"
-  ],
-  [
-   644.17,
-   650.49,
-   "Enbiyâ Suresi",
-   "O halde onu insanların gözleri önüne getirin, olur ki (aleyhinde) şahidlik ederler\" dediler"
-  ],
-  [
-   651.09,
-   656.97,
-   "Enbiyâ Suresi",
-   "(İbrahim gelince ona) \"Ey İbrahim! bunu tanrılarımıza sen mi yaptın?\" dediler"
-  ],
-  [
-   657.57,
-   665.04,
-   "Enbiyâ Suresi",
-   "İbrahim: \"Belki onu şu büyükleri yapmıştır, konuşabiliyorlarsa onlara sorun\" dedi"
-  ],
-  [
-   665.64,
-   672.3,
-   "Enbiyâ Suresi",
-   "Bunun üzerine vicdanlarına dönüp (kendi kendilerine) dediler ki: \"Doğrusu siz haksızsınız"
-  ],
-  [
-   672.9,
-   680.71,
-   "Enbiyâ Suresi",
-   "Sonra yine (eski) kafalarına döndüler: \"And olsun ki (ey İbrahim!) bunların konuşmayacağını (sen de) bilirsin.\" dediler"
-  ],
-  [
-   681.31,
-   688.99,
-   "Enbiyâ Suresi",
-   "(İbrahim) dedi: \"O halde, Allah'ı bırakıp da size hiçbir fayda ve zarar veremeyecek olan putlara mı tapıyorsunuz"
-  ],
-  [
-   689.59,
-   697.11,
-   "Enbiyâ Suresi",
-   "Size de, Allah'ı bırakıp taptıklarınıza da yazıklar olsun, siz hâlâ akıllanmayacak mısınız"
-  ],
-  [
-   697.71,
-   704.09,
-   "Enbiyâ Suresi",
-   "Onlar: \"Bir şey yapacaksanız, şunu yakın da tanrılarınıza yardım edin\" dediler"
-  ],
-  [
-   704.69,
-   711.06,
-   "Enbiyâ Suresi",
-   "Biz: \"Ey ateş! İbrahim'e karşı serin ve zararsız ol\" dedik"
-  ],
-  [
-   711.66,
-   716.55,
-   "Enbiyâ Suresi",
-   "Ona düzen kurmak istediler, fakat biz kendilerini daha fazla hüsrana uğrattık"
-  ],
-  [
-   717.15,
-   723.57,
-   "Enbiyâ Suresi",
-   "Onu da, Lût'u da, âlemler için bereketli ve kutsal kıldığımız yere ulaştırıp kurtardık"
-  ],
-  [
-   724.17,
-   731.83,
-   "Enbiyâ Suresi",
-   "Ona (İbrahim'e) İshak'ı, üstelik bir de Yakub'u ihsan ettik ve herbirini salih kimseler kıldık"
-  ],
-  [
-   732.43,
-   746.51,
-   "Enbiyâ Suresi",
-   "Onları buyruğumuz altında (insanlara) doğru yolu gösterecek önderler kıldık. Kendilerine hayırlı işler yapmayı, namaz kılmayı, zekat vermeyi vahyettik. Onlar bize kulluk eden kimselerdir"
-  ],
-  [
-   747.11,
-   761.29,
-   "Enbiyâ Suresi",
-   "Biz Lût'a da bir hüküm, bir ilim verdik. Onu çirkin işler işleyen kasabadan kurtardık. Doğrusu onlar kötü, fasık bir kavimdi"
-  ],
-  [
-   761.89,
-   767.3,
-   "Enbiyâ Suresi",
-   "Onu ise rahmetimizin içine aldık. Çünkü o salihlerdendi"
-  ],
-  [
-   767.9,
-   776.2,
-   "Enbiyâ Suresi",
-   "Nuh da daha önceleri bize yalvarmıştı; biz de onun duasını kabul ettik, kendisini ve ailesini büyük sıkıntıdan kurtardık"
-  ],
-  [
-   776.8,
-   788.79,
-   "Enbiyâ Suresi",
-   "Âyetlerimizi yalanlayan kavminden onun öcünü aldık. Şüphesiz onlar kötü bir kavimdiler. Biz de hepsini (suda) boğduk"
-  ],
-  [
-   789.39,
-   799.32,
-   "Enbiyâ Suresi",
-   "Davud ve Süleyman'ı da (hatırla). Hani onlar ekin hakkında hüküm veriyorlardı. Hani milletin koyunları (geceleyin) içinde yayılmıştı, biz onların hükmüne şahittik"
-  ],
-  [
-   799.92,
-   813.17,
-   "Enbiyâ Suresi",
-   "Biz onu(n hükmünü) hemen Süleyman'a bildirmiştik; (zaten) herbirine hüküm ve ilim vermiştik. Davud'la beraber tesbih etsinler diye, dağları ve kuşları buyruk altına aldık. (Bütün bunları) yapan bizdik"
-  ],
-  [
-   813.77,
-   821.78,
-   "Enbiyâ Suresi",
-   "Ona, sizi savaşta korumak için zırh yapma sanatını öğrettik, artık şükreder misiniz"
-  ],
-  [
-   822.38,
-   833.49,
-   "Enbiyâ Suresi",
-   "Bereketli kıldığımız yere doğru, Süleyman'ın emriyle yürüyen şiddetli rüzgarı, onun buyruğuna verdik. Biz her şeyi biliyorduk"
-  ],
-  [
-   834.09,
-   843.52,
-   "Enbiyâ Suresi",
-   "Onun için dalgıçlık yapan ve bundan başka işler de gören şeytanlardan da onun buyruğu altına verdik. Onların hepsini biz gözetiyorduk"
-  ],
-  [
-   844.12,
-   851.95,
-   "Enbiyâ Suresi",
-   "Eyyûb da: \"Başıma bir bela geldi, (sana sığındım), sen merhametlilerin en merhametlisisin\" diye Rabbine nida etti"
-  ],
-  [
-   852.55,
-   868.78,
-   "Enbiyâ Suresi",
-   "Biz de onun duasını kabul ettik de başına gelenleri kaldırdık. Katımızdan bir rahmet ve kulluk edenlere bir hatıra olmak üzere, ona tekrar ailesini ve kaybettikleriyle bir mislini daha verdik"
-  ],
-  [
-   869.38,
-   874.78,
-   "Enbiyâ Suresi",
-   "İsmail, İdris ve Zülkifl'i de (hatırla). Onların hepsi de sabredenlerdendi"
-  ],
-  [
-   875.38,
-   882.2,
-   "Enbiyâ Suresi",
-   "Onları da rahmetimizin içine aldık. Onlar gerçekten salih olanlardandı"
-  ],
-  [
-   882.8,
-   897.9,
-   "Enbiyâ Suresi",
-   "Zünnun'u (balık sahibi Yunus'u) da hatırla. Hani o, öfkelenerek gitmişti de, bizim kendisini hiçbir zaman sıkıştırmayacağımızı sanmıştı. Fakat sonunda karanlıklar içinde: \"Senden başka ilâh yoktur, sen münezzehsin, Şüphesiz ben haksızlık edenlerden oldum\" diye seslenmişti"
-  ],
-  [
-   898.5,
-   905.84,
-   "Enbiyâ Suresi",
-   "Biz de duasını kabul ile icabet ettik, kendisini üzüntüden kurtardık. İşte biz iman edenleri böyle kurtarırız"
-  ],
-  [
-   906.44,
-   914.33,
-   "Enbiyâ Suresi",
-   "Zekeriya da hani Rabbine: \"Rabbim! Beni tek başıma bırakma, sen varislerin en hayırlısısın\" diye nida etmişti"
-  ],
-  [
-   914.93,
-   929.9,
-   "Enbiyâ Suresi",
-   "Biz de duasını kabul ile icabet ettik de kendisine Yahya'yı ihsan ettik. Ve eşini (doğum yapmaya) elverişli hale getirdik. Doğrusu onlar iyiliklerde yarışıyorlar, umarak ve korkarak bize yalvarıyorlardı. Bize karşı derin saygı duyuyorlardı"
-  ],
-  [
-   930.5,
-   940.35,
-   "Enbiyâ Suresi",
-   "Irzını koruyan Meryem'e ruhumuzdan üflemiş, onu ve oğlunu, âlemler için bir mucize kılmıştık"
-  ],
-  [
-   940.95,
-   948.47,
-   "Enbiyâ Suresi",
-   "Doğrusu bu sizin ümmetiniz (tevhid dini olan müslümanlık), bir tek ümmettir (bir tek din olarak sizin dininizdir). Ben de sizin Rabbinizim. O halde bana kulluk edin"
-  ],
-  [
-   949.07,
-   955.39,
-   "Enbiyâ Suresi",
-   "Ama insanlar din konusunda aralarında bölüklere ayrıldılar ama, hepsi bize döneceklerdir"
-  ],
-  [
-   955.99,
-   967.62,
-   "Enbiyâ Suresi",
-   "İnanmış olarak yararlı iş işleyenin emeği inkâr edilmeyecektir. Biz şüphesiz onu yazmaktayız"
-  ],
-  [
-   968.22,
-   974.56,
-   "Enbiyâ Suresi",
-   "Yok ettiğimiz bir memleket (ahalisinin ahiretteki cezasını da çekmek üzere) bize dönmemesi gerçekten imkansızdır"
-  ],
-  [
-   975.16,
-   982.69,
-   "Enbiyâ Suresi",
-   "Nihayet Ye'cûc ve Me'cûc(un seddi) açıldığı zaman, ki onlar her dere ve tepeden akın edip çıkarlar"
-  ],
-  [
-   983.29,
-   1001.68,
-   "Enbiyâ Suresi",
-   "Ve gerçek vaad yaklaştığında, işte o zaman kâfir olanların gözleri beleriverir. \"Eyvah bizlere! Doğrusu biz bundan gaflet içindeydik, hayır biz zalim kimselerdik.\" derler"
-  ],
-  [
-   1002.28,
-   1010.64,
-   "Enbiyâ Suresi",
-   "Siz ve Allah'dan başka taptıklarınız, cehennemin yakıtısınız; oraya gireceksiniz"
-  ],
-  [
-   1011.24,
-   1019.49,
-   "Enbiyâ Suresi",
-   "Eğer onlar ilâh olsalardı, oraya girmeyeceklerdi. Hepsi orada temelli kalacaktır"
-  ],
-  [
-   1020.09,
-   1025.29,
-   "Enbiyâ Suresi",
-   "Orada onların bir inlemeleri vardır. Bunlar orada (sağır olup) bir şey de işitemezler"
-  ],
-  [
-   1025.89,
-   1034.17,
-   "Enbiyâ Suresi",
-   "Şüphesiz katımızdan kendileri için güzel şeyler takdir edilmiş olanlar, işte oradan (cehennemden) uzak tutulanlardır"
-  ],
-  [
-   1034.77,
-   1041.56,
-   "Enbiyâ Suresi",
-   "Bunlar onun (cehennemin) uğultusunu bile duymazlar. Canlarının istediği şeyler içinde temelli kalırlar"
-  ],
-  [
-   1042.16,
-   1052.71,
-   "Enbiyâ Suresi",
-   "O en büyük korku bunları üzmez; kendilerini melekler: \"Size söz verilen gün işte bugündür\" diye karşılarlar"
-  ],
-  [
-   1053.31,
-   1082.47,
-   "Enbiyâ Suresi",
-   "Göğü, kitab dürer gibi dürdüğümüz zaman, yaratmaya ilk başladığımız gibi, katımızdan verilmiş bir söz olarak onu tekrar var edeceğiz. Doğrusu biz bunları yaparız"
-  ],
-  [
-   1083.07,
-   1091.5,
-   "Enbiyâ Suresi",
-   "And olsun ki, Tevrat'tan sonra Zebûr'da da yeryüzüne ancak iyi kullarımın mirasçı olduğunu yazmıştık"
-  ],
-  [
-   1092.1,
-   1096.49,
-   "Enbiyâ Suresi",
-   "Şüphesiz bu Kur'ân'da kulluk eden kimseler için kâfi bir öğüt vardır"
-  ],
-  [
-   1097.09,
-   1101.64,
-   "Enbiyâ Suresi",
-   "(Ey Muhammed!) biz seni ancak âlemlere rahmet olarak gönderdik"
-  ],
-  [
-   1102.24,
-   1111.9,
-   "Enbiyâ Suresi",
-   "De ki, bana ancak şöyle vahyolunuyor: \"İlâhınız ancak tek bir ilâhtır. Şimdi siz artık müslüman oluyor musunuz"
-  ],
-  [
-   1112.5,
-   1123.03,
-   "Enbiyâ Suresi",
-   "Eğer (yine de) yüz çevirirlerse, de ki: \"Size düpedüz açıkladım; tehdit olunduğunuz şeyin yakın mı, uzak mı olduğunu bilmem"
-  ],
-  [
-   1123.63,
-   1129.14,
-   "Enbiyâ Suresi",
-   "Şüphesiz Allah açığa vurulan sözü de bilir, gizlediklerinizi de bilir"
-  ],
-  [
-   1129.74,
-   1135.36,
-   "Enbiyâ Suresi",
-   "Bilmem belki bu gecikme sizi denemek ve bir süreye kadar geçindirmek içindir"
-  ],
-  [
-   1135.96,
-   1144.48,
-   "Enbiyâ Suresi",
-   "(Hz. Peygamber şöyle) dedi: \"Ey Rabbim! Aramızda gerçekle hükmet ve Rabbimiz O Rahmân'dır ki, isnad ettiğiniz (yalan) vasıflarınıza karşı yardımına sığınılacak olan ancak O'dur"
-  ]
- ]
+"okuyucu": "Saood_ash-Shuraym_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 1018.1,
+"segment": [
+[
+"tts",
+"iso/dua/ses/648128f80b85.ogg",
+8
+],
+[
+"tts",
+"iso/dua/ses/8ec9f275701b.ogg",
+31.58
+],
+[
+7,
+23,
+42.67
+],
+[
+"tts",
+"iso/dua/ses/e9644ffd1b8c.ogg",
+55.197
+],
+[
+"tts",
+"iso/dua/ses/80de8c8529a7.ogg",
+82.287
+],
+[
+21,
+87,
+96.467
+],
+[
+21,
+88,
+112.165
+],
+[
+"tts",
+"iso/dua/ses/9491583d2b2e.ogg",
+122.106
+],
+[
+"tts",
+"iso/dua/ses/a016004b967b.ogg",
+151.476
+],
+[
+21,
+83,
+163.886
+],
+[
+21,
+84,
+172.322
+],
+[
+"tts",
+"iso/dua/ses/6fc024a3f7a7.ogg",
+191.145
+],
+[
+"tts",
+"iso/dua/ses/b3d763f77ea9.ogg",
+218.765
+],
+[
+20,
+25,
+232.375
+],
+[
+20,
+26,
+235.064
+],
+[
+20,
+27,
+237.179
+],
+[
+20,
+28,
+240.052
+],
+[
+"tts",
+"iso/dua/ses/7af09e260520.ogg",
+244.664
+],
+[
+"tts",
+"iso/dua/ses/a7cdcc7b7e67.ogg",
+269.484
+],
+[
+2,
+127,
+278.234
+],
+[
+2,
+128,
+290.667
+],
+[
+"tts",
+"iso/dua/ses/94566c59e642.ogg",
+308.81
+],
+[
+"tts",
+"iso/dua/ses/763344ab9ee0.ogg",
+334.34
+],
+[
+27,
+19,
+347.73
+],
+[
+"tts",
+"iso/dua/ses/8242767b2421.ogg",
+369.791
+],
+[
+"tts",
+"iso/dua/ses/ffb83cd21a7d.ogg",
+388.551
+],
+[
+2,
+201,
+394.681
+],
+[
+"tts",
+"iso/dua/ses/a91aa152d52f.ogg",
+407.887
+],
+[
+21,
+51,
+429.717
+],
+[
+21,
+52,
+437.553
+],
+[
+21,
+53,
+445.937
+],
+[
+21,
+54,
+451.71
+],
+[
+21,
+55,
+459.702
+],
+[
+21,
+56,
+465.292
+],
+[
+21,
+57,
+475.322
+],
+[
+21,
+58,
+482.975
+],
+[
+21,
+59,
+490.027
+],
+[
+21,
+60,
+497.001
+],
+[
+21,
+61,
+503.217
+],
+[
+21,
+62,
+510.139
+],
+[
+21,
+63,
+516.617
+],
+[
+21,
+64,
+524.688
+],
+[
+21,
+65,
+531.949
+],
+[
+21,
+66,
+540.359
+],
+[
+21,
+67,
+548.639
+],
+[
+21,
+68,
+556.763
+],
+[
+21,
+69,
+563.737
+],
+[
+21,
+70,
+570.711
+],
+[
+21,
+71,
+576.195
+],
+[
+21,
+72,
+583.222
+],
+[
+21,
+73,
+591.475
+],
+[
+21,
+74,
+606.155
+],
+[
+21,
+75,
+620.94
+],
+[
+21,
+76,
+626.947
+],
+[
+21,
+77,
+635.854
+],
+[
+21,
+78,
+648.444
+],
+[
+21,
+79,
+658.971
+],
+[
+21,
+80,
+672.815
+],
+[
+21,
+81,
+681.435
+],
+[
+21,
+82,
+693.137
+],
+[
+21,
+83,
+703.167
+],
+[
+21,
+84,
+711.604
+],
+[
+21,
+85,
+728.426
+],
+[
+21,
+86,
+734.433
+],
+[
+21,
+87,
+741.851
+],
+[
+21,
+88,
+757.55
+],
+[
+21,
+89,
+765.49
+],
+[
+21,
+90,
+773.979
+],
+[
+21,
+91,
+789.547
+],
+[
+21,
+92,
+799.996
+],
+[
+21,
+93,
+808.119
+],
+[
+21,
+94,
+815.041
+],
+[
+21,
+95,
+827.265
+],
+[
+21,
+96,
+834.213
+],
+[
+21,
+97,
+842.336
+],
+[
+21,
+98,
+861.326
+],
+[
+21,
+99,
+870.285
+],
+[
+21,
+100,
+879.14
+],
+[
+21,
+101,
+884.939
+],
+[
+21,
+102,
+893.819
+],
+[
+21,
+103,
+901.211
+],
+[
+21,
+104,
+912.365
+],
+[
+21,
+105,
+942.117
+],
+[
+21,
+106,
+951.155
+],
+[
+21,
+107,
+956.144
+],
+[
+21,
+108,
+961.289
+],
+[
+21,
+109,
+971.554
+],
+[
+21,
+110,
+982.682
+],
+[
+21,
+111,
+988.793
+],
+[
+21,
+112,
+995.01
+]
+],
+"altyazi": [
+[
+8.0,
+12.19,
+"Peygamber duaları",
+"Bu gece Kur'an-ı Kerim'de geçen peygamber dualarını dinleyeceğiz."
+],
+[
+12.19,
+19.67,
+"Peygamber duaları",
+"Her biri zor bir anda, darlıkta, yalnızlıkta ya da şükür anında edilmiş dualar."
+],
+[
+19.67,
+24.38,
+"Peygamber duaları",
+"Önce ayeti dinleyeceğiz, sonra kısaca hikâyesini anlatacağız."
+],
+[
+31.58,
+35.23,
+"Hz. Âdem",
+"İlk dua, insanlığın ilk duası."
+],
+[
+35.23,
+41.47,
+"Hz. Âdem",
+"Hz. Âdem ile Hz. Havva, hatalarının ardından Rabbimize şöyle yöneldiler."
+],
+[
+42.67,
+52.6,
+"A'râf Suresi · 23",
+"Dediler ki: \"Ey Rabbimiz! Biz kendimize zulmettik, eğer bizi bağışlamaz ve bize rahmetinle muamele etmezsen muhakkak ziyana uğrayacaklardan oluruz"
+],
+[
+55.2,
+59.73,
+"Hz. Âdem",
+"Rabbimiz, biz kendimize zulmettik."
+],
+[
+59.73,
+66.37,
+"Hz. Âdem",
+"Eğer bizi bağışlamaz ve bize merhamet etmezsen, mutlaka kaybedenlerden oluruz."
+],
+[
+66.37,
+73.09,
+"Hz. Âdem",
+"Bu dua bize şunu öğretir: hata insan içindir, dönüş de Allah'adır."
+],
+[
+82.29,
+92.02,
+"Hz. Yûnus",
+"Hz. Yûnus, kavmini bırakıp gittikten sonra bir balığın karnında, gecenin, denizin ve balığın karanlığında kaldı."
+],
+[
+92.02,
+95.27,
+"Hz. Yûnus",
+"O üç karanlığın içinden şöyle seslendi."
+],
+[
+96.47,
+111.57,
+"Enbiyâ Suresi · 87",
+"Zünnun'u (balık sahibi Yunus'u) da hatırla. Hani o, öfkelenerek gitmişti de, bizim kendisini hiçbir zaman sıkıştırmayacağımızı sanmıştı. Fakat sonunda karanlıklar içinde: \"Senden başka ilâh yoktur, sen münezzehsin, Şüphesiz ben haksızlık edenlerden oldum\" diye seslenmişti"
+],
+[
+112.17,
+119.51,
+"Enbiyâ Suresi · 88",
+"Biz de duasını kabul ile icabet ettik, kendisini üzüntüden kurtardık. İşte biz iman edenleri böyle kurtarırız"
+],
+[
+122.11,
+126.32,
+"Hz. Yûnus",
+"Senden başka ilah yoktur."
+],
+[
+126.32,
+128.26,
+"Hz. Yûnus",
+"Seni tenzih ederim."
+],
+[
+128.26,
+132.28,
+"Hz. Yûnus",
+"Ben gerçekten kendine yazık edenlerden oldum."
+],
+[
+132.28,
+139.44,
+"Hz. Yûnus",
+"Ve Rabbimiz buyurur: Biz onun duasını kabul ettik ve onu kederden kurtardık."
+],
+[
+139.44,
+142.28,
+"Hz. Yûnus",
+"Müminleri de işte böyle kurtarırız."
+],
+[
+151.48,
+158.35,
+"Hz. Eyyûb",
+"Hz. Eyyûb yıllarca hastalıkla, malını ve evlatlarını kaybetmekle sınandı."
+],
+[
+158.35,
+161.27,
+"Hz. Eyyûb",
+"Ama hiçbir zaman şikâyet etmedi."
+],
+[
+161.27,
+162.69,
+"Hz. Eyyûb",
+"Sadece şöyle dedi."
+],
+[
+163.89,
+171.72,
+"Enbiyâ Suresi · 83",
+"Eyyûb da: \"Başıma bir bela geldi, (sana sığındım), sen merhametlilerin en merhametlisisin\" diye Rabbine nida etti"
+],
+[
+172.32,
+188.54,
+"Enbiyâ Suresi · 84",
+"Biz de onun duasını kabul ettik de başına gelenleri kaldırdık. Katımızdan bir rahmet ve kulluk edenlere bir hatıra olmak üzere, ona tekrar ailesini ve kaybettikleriyle bir mislini daha verdik"
+],
+[
+191.14,
+194.57,
+"Hz. Eyyûb",
+"Başıma bu dert geldi."
+],
+[
+194.57,
+199.09,
+"Hz. Eyyûb",
+"Sen ise merhametlilerin en merhametlisisin."
+],
+[
+199.09,
+203.19,
+"Hz. Eyyûb",
+"O, derdini anlattı ama sabrını bozmadı."
+],
+[
+203.19,
+209.56,
+"Hz. Eyyûb",
+"Ve Rabbi onun sıkıntısını giderdi, ailesini ona iki katıyla geri verdi."
+],
+[
+218.76,
+229.03,
+"Hz. Mûsâ",
+"Hz. Mûsâ, Firavun'a gitmekle görevlendirildiğinde kalbi sıkıştı, dili düğümlendi."
+],
+[
+229.03,
+231.17,
+"Hz. Mûsâ",
+"Rabbine şöyle yalvardı."
+],
+[
+232.37,
+234.46,
+"Tâhâ Suresi · 25",
+"Musa dedi ki: \"Ey Rabbim! Benim göğsüme genişlik ver"
+],
+[
+235.06,
+236.58,
+"Tâhâ Suresi · 26",
+"İşimi kolaylaştır"
+],
+[
+237.18,
+239.45,
+"Tâhâ Suresi · 27",
+"Dilimden düğümü çöz"
+],
+[
+240.05,
+242.06,
+"Tâhâ Suresi · 28",
+"Ki, sözümü iyi anlasınlar"
+],
+[
+244.66,
+247.83,
+"Hz. Mûsâ",
+"Rabbim, göğsümü aç."
+],
+[
+247.83,
+249.95,
+"Hz. Mûsâ",
+"İşimi kolaylaştır."
+],
+[
+249.95,
+253.93,
+"Hz. Mûsâ",
+"Dilimdeki düğümü çöz ki sözümü anlasınlar."
+],
+[
+253.93,
+260.28,
+"Hz. Mûsâ",
+"Zor bir konuşmadan, bir sınavdan, yeni bir işten önce okunacak en güzel dualardan biridir."
+],
+[
+269.48,
+277.03,
+"Hz. İbrâhim",
+"Hz. İbrahim ile oğlu İsmâil, Kâbe'nin temellerini yükseltirken şöyle dua ettiler."
+],
+[
+278.23,
+290.07,
+"Bakara Suresi · 127",
+"Ve ne vakit ki İbrahim, Beyt'in temellerini yükseltmeye başladı, İsmail ile birlikte şöyle dua ettiler: Ey Rabbimiz, bizden kabul buyur, hiç şüphesiz işiten sensin, bilen sensin"
+],
+[
+290.67,
+306.21,
+"Bakara Suresi · 128",
+"Ey bizim Rabbimiz, hem bizim ikimizi yalnız senin için boyun eğen müslümanlar kıl, hem de soyumuzdan yalnız senin için boyun eğen müslüman bir ümmet meydana getir ve bize ibadetimizin yollarını göster, tevbemize rahmetle bakıver. Hiç şüphesiz Tevvâb sensin, Rahîm sensin"
+],
+[
+308.81,
+312.58,
+"Hz. İbrâhim",
+"Rabbimiz, bizden kabul buyur."
+],
+[
+312.58,
+316.94,
+"Hz. İbrâhim",
+"Şüphesiz sen hakkıyla işitensin, bilensin."
+],
+[
+316.94,
+325.14,
+"Hz. İbrâhim",
+"Rabbimiz, ikimizi sana teslim olanlardan kıl, soyumuzdan da sana teslim olan bir ümmet çıkar."
+],
+[
+334.34,
+346.53,
+"Hz. Süleymân",
+"Hz. Süleymân, karıncaların vadisinden geçerken bir karıncanın arkadaşlarını uyardığını işitti, tebessüm etti ve şükürle şöyle dedi."
+],
+[
+347.73,
+367.19,
+"Neml Suresi · 19",
+"(Süleyman) onun sözüne gülümseyerek dedi ki: \"Ey Rabbim! Bana ve ana babama verdiğin nimete şükretmemi ve hoşnut olacağın iyi iş yapmamı gönlüme getir. Rahmetinle, beni iyi kulların arasına kat"
+],
+[
+369.79,
+375.88,
+"Hz. Süleymân",
+"Rabbim, bana ve anne babama verdiğin nimete şükretmemi ve razı olacağın iyi işler yapmamı sağla."
+],
+[
+375.88,
+379.35,
+"Hz. Süleymân",
+"Rahmetinle beni iyi kullarının arasına kat."
+],
+[
+388.55,
+393.48,
+"Rabbenâ âtinâ",
+"Ve Peygamber Efendimizin en çok yaptığı dua, Kur'an'daki şu dua idi."
+],
+[
+394.68,
+405.29,
+"Bakara Suresi · 201",
+"Yine onlardan: \"Ey Rabbimiz! Bize dünyada bir güzellik ve ahirette de bir güzellik ver ve bizi ateş azabından koru!\" diyenler vardır"
+],
+[
+407.89,
+414.96,
+"Rabbenâ âtinâ",
+"Rabbimiz, bize dünyada da iyilik ver, ahirette de iyilik ver."
+],
+[
+414.96,
+417.9,
+"Rabbenâ âtinâ",
+"Bizi ateş azabından koru."
+],
+[
+417.9,
+418.52,
+"Rabbenâ âtinâ",
+"Âmin."
+],
+[
+429.72,
+436.95,
+"Enbiyâ Suresi",
+"And olsun ki biz daha önce İbrahim'e de rüşdünü vermiştik (akla uygun olanı göstermiştik). Biz onu biliyorduk"
+],
+[
+437.55,
+445.34,
+"Enbiyâ Suresi",
+"O zaman o, babasına ve kavmine: \"Bu tapınıp durduğunuz heykeller nedir?\" demişti"
+],
+[
+445.94,
+451.11,
+"Enbiyâ Suresi",
+"Onlar: \"Biz atalarımızı bunlara tapar bulduk\" dediler"
+],
+[
+451.71,
+459.1,
+"Enbiyâ Suresi",
+"İbrahim: \"And olsun ki sizler de, atalarınız da apaçık bir sapıklık içindesiniz\" dedi"
+],
+[
+459.7,
+464.69,
+"Enbiyâ Suresi",
+"Onlar: \"Sen bize gerçeği mi getirdin (Sen ciddi mi söylüyorsun), yoksa şaka mı ediyorsun?\" dediler"
+],
+[
+465.29,
+474.72,
+"Enbiyâ Suresi",
+"O şöyle dedi: \"Hayır Rabbiniz göklerin ve yerin Rabbidir ki onları O yaratmıştır. Ben de buna şahidlik edenlerdenim"
+],
+[
+475.32,
+482.37,
+"Enbiyâ Suresi",
+"Allah'a yemin ederim ki, siz arkanızı dönüp gittikten sonra, ben putlarınıza elbette bir tuzak kuracağım"
+],
+[
+482.97,
+489.43,
+"Enbiyâ Suresi",
+"Derken o, bunları parça parça etti. Yalnız kendisine başvursunlar diye onların büyüğünü sağlam bıraktı"
+],
+[
+490.03,
+496.4,
+"Enbiyâ Suresi",
+"(Kavmi) \"Tanrılarımıza bunu kim yaptı? Doğrusu o zalimlerden biridir.\" dediler"
+],
+[
+497.0,
+502.62,
+"Enbiyâ Suresi",
+"(Bazıları) \"İbrahim denen bir gencin, onları diline doladığını duymuştuk\" dediler"
+],
+[
+503.22,
+509.54,
+"Enbiyâ Suresi",
+"O halde onu insanların gözleri önüne getirin, olur ki (aleyhinde) şahidlik ederler\" dediler"
+],
+[
+510.14,
+516.02,
+"Enbiyâ Suresi",
+"(İbrahim gelince ona) \"Ey İbrahim! bunu tanrılarımıza sen mi yaptın?\" dediler"
+],
+[
+516.62,
+524.09,
+"Enbiyâ Suresi",
+"İbrahim: \"Belki onu şu büyükleri yapmıştır, konuşabiliyorlarsa onlara sorun\" dedi"
+],
+[
+524.69,
+531.35,
+"Enbiyâ Suresi",
+"Bunun üzerine vicdanlarına dönüp (kendi kendilerine) dediler ki: \"Doğrusu siz haksızsınız"
+],
+[
+531.95,
+539.76,
+"Enbiyâ Suresi",
+"Sonra yine (eski) kafalarına döndüler: \"And olsun ki (ey İbrahim!) bunların konuşmayacağını (sen de) bilirsin.\" dediler"
+],
+[
+540.36,
+548.04,
+"Enbiyâ Suresi",
+"(İbrahim) dedi: \"O halde, Allah'ı bırakıp da size hiçbir fayda ve zarar veremeyecek olan putlara mı tapıyorsunuz"
+],
+[
+548.64,
+556.16,
+"Enbiyâ Suresi",
+"Size de, Allah'ı bırakıp taptıklarınıza da yazıklar olsun, siz hâlâ akıllanmayacak mısınız"
+],
+[
+556.76,
+563.14,
+"Enbiyâ Suresi",
+"Onlar: \"Bir şey yapacaksanız, şunu yakın da tanrılarınıza yardım edin\" dediler"
+],
+[
+563.74,
+570.11,
+"Enbiyâ Suresi",
+"Biz: \"Ey ateş! İbrahim'e karşı serin ve zararsız ol\" dedik"
+],
+[
+570.71,
+575.6,
+"Enbiyâ Suresi",
+"Ona düzen kurmak istediler, fakat biz kendilerini daha fazla hüsrana uğrattık"
+],
+[
+576.2,
+582.62,
+"Enbiyâ Suresi",
+"Onu da, Lût'u da, âlemler için bereketli ve kutsal kıldığımız yere ulaştırıp kurtardık"
+],
+[
+583.22,
+590.88,
+"Enbiyâ Suresi",
+"Ona (İbrahim'e) İshak'ı, üstelik bir de Yakub'u ihsan ettik ve herbirini salih kimseler kıldık"
+],
+[
+591.48,
+605.56,
+"Enbiyâ Suresi",
+"Onları buyruğumuz altında (insanlara) doğru yolu gösterecek önderler kıldık. Kendilerine hayırlı işler yapmayı, namaz kılmayı, zekat vermeyi vahyettik. Onlar bize kulluk eden kimselerdir"
+],
+[
+606.16,
+620.34,
+"Enbiyâ Suresi",
+"Biz Lût'a da bir hüküm, bir ilim verdik. Onu çirkin işler işleyen kasabadan kurtardık. Doğrusu onlar kötü, fasık bir kavimdi"
+],
+[
+620.94,
+626.35,
+"Enbiyâ Suresi",
+"Onu ise rahmetimizin içine aldık. Çünkü o salihlerdendi"
+],
+[
+626.95,
+635.25,
+"Enbiyâ Suresi",
+"Nuh da daha önceleri bize yalvarmıştı; biz de onun duasını kabul ettik, kendisini ve ailesini büyük sıkıntıdan kurtardık"
+],
+[
+635.85,
+647.84,
+"Enbiyâ Suresi",
+"Âyetlerimizi yalanlayan kavminden onun öcünü aldık. Şüphesiz onlar kötü bir kavimdiler. Biz de hepsini (suda) boğduk"
+],
+[
+648.44,
+658.37,
+"Enbiyâ Suresi",
+"Davud ve Süleyman'ı da (hatırla). Hani onlar ekin hakkında hüküm veriyorlardı. Hani milletin koyunları (geceleyin) içinde yayılmıştı, biz onların hükmüne şahittik"
+],
+[
+658.97,
+672.22,
+"Enbiyâ Suresi",
+"Biz onu(n hükmünü) hemen Süleyman'a bildirmiştik; (zaten) herbirine hüküm ve ilim vermiştik. Davud'la beraber tesbih etsinler diye, dağları ve kuşları buyruk altına aldık. (Bütün bunları) yapan bizdik"
+],
+[
+672.82,
+680.83,
+"Enbiyâ Suresi",
+"Ona, sizi savaşta korumak için zırh yapma sanatını öğrettik, artık şükreder misiniz"
+],
+[
+681.43,
+692.54,
+"Enbiyâ Suresi",
+"Bereketli kıldığımız yere doğru, Süleyman'ın emriyle yürüyen şiddetli rüzgarı, onun buyruğuna verdik. Biz her şeyi biliyorduk"
+],
+[
+693.14,
+702.57,
+"Enbiyâ Suresi",
+"Onun için dalgıçlık yapan ve bundan başka işler de gören şeytanlardan da onun buyruğu altına verdik. Onların hepsini biz gözetiyorduk"
+],
+[
+703.17,
+711.0,
+"Enbiyâ Suresi",
+"Eyyûb da: \"Başıma bir bela geldi, (sana sığındım), sen merhametlilerin en merhametlisisin\" diye Rabbine nida etti"
+],
+[
+711.6,
+727.83,
+"Enbiyâ Suresi",
+"Biz de onun duasını kabul ettik de başına gelenleri kaldırdık. Katımızdan bir rahmet ve kulluk edenlere bir hatıra olmak üzere, ona tekrar ailesini ve kaybettikleriyle bir mislini daha verdik"
+],
+[
+728.43,
+733.83,
+"Enbiyâ Suresi",
+"İsmail, İdris ve Zülkifl'i de (hatırla). Onların hepsi de sabredenlerdendi"
+],
+[
+734.43,
+741.25,
+"Enbiyâ Suresi",
+"Onları da rahmetimizin içine aldık. Onlar gerçekten salih olanlardandı"
+],
+[
+741.85,
+756.95,
+"Enbiyâ Suresi",
+"Zünnun'u (balık sahibi Yunus'u) da hatırla. Hani o, öfkelenerek gitmişti de, bizim kendisini hiçbir zaman sıkıştırmayacağımızı sanmıştı. Fakat sonunda karanlıklar içinde: \"Senden başka ilâh yoktur, sen münezzehsin, Şüphesiz ben haksızlık edenlerden oldum\" diye seslenmişti"
+],
+[
+757.55,
+764.89,
+"Enbiyâ Suresi",
+"Biz de duasını kabul ile icabet ettik, kendisini üzüntüden kurtardık. İşte biz iman edenleri böyle kurtarırız"
+],
+[
+765.49,
+773.38,
+"Enbiyâ Suresi",
+"Zekeriya da hani Rabbine: \"Rabbim! Beni tek başıma bırakma, sen varislerin en hayırlısısın\" diye nida etmişti"
+],
+[
+773.98,
+788.95,
+"Enbiyâ Suresi",
+"Biz de duasını kabul ile icabet ettik de kendisine Yahya'yı ihsan ettik. Ve eşini (doğum yapmaya) elverişli hale getirdik. Doğrusu onlar iyiliklerde yarışıyorlar, umarak ve korkarak bize yalvarıyorlardı. Bize karşı derin saygı duyuyorlardı"
+],
+[
+789.55,
+799.4,
+"Enbiyâ Suresi",
+"Irzını koruyan Meryem'e ruhumuzdan üflemiş, onu ve oğlunu, âlemler için bir mucize kılmıştık"
+],
+[
+800.0,
+807.52,
+"Enbiyâ Suresi",
+"Doğrusu bu sizin ümmetiniz (tevhid dini olan müslümanlık), bir tek ümmettir (bir tek din olarak sizin dininizdir). Ben de sizin Rabbinizim. O halde bana kulluk edin"
+],
+[
+808.12,
+814.44,
+"Enbiyâ Suresi",
+"Ama insanlar din konusunda aralarında bölüklere ayrıldılar ama, hepsi bize döneceklerdir"
+],
+[
+815.04,
+826.67,
+"Enbiyâ Suresi",
+"İnanmış olarak yararlı iş işleyenin emeği inkâr edilmeyecektir. Biz şüphesiz onu yazmaktayız"
+],
+[
+827.27,
+833.61,
+"Enbiyâ Suresi",
+"Yok ettiğimiz bir memleket (ahalisinin ahiretteki cezasını da çekmek üzere) bize dönmemesi gerçekten imkansızdır"
+],
+[
+834.21,
+841.74,
+"Enbiyâ Suresi",
+"Nihayet Ye'cûc ve Me'cûc(un seddi) açıldığı zaman, ki onlar her dere ve tepeden akın edip çıkarlar"
+],
+[
+842.34,
+860.73,
+"Enbiyâ Suresi",
+"Ve gerçek vaad yaklaştığında, işte o zaman kâfir olanların gözleri beleriverir. \"Eyvah bizlere! Doğrusu biz bundan gaflet içindeydik, hayır biz zalim kimselerdik.\" derler"
+],
+[
+861.33,
+869.69,
+"Enbiyâ Suresi",
+"Siz ve Allah'dan başka taptıklarınız, cehennemin yakıtısınız; oraya gireceksiniz"
+],
+[
+870.29,
+878.54,
+"Enbiyâ Suresi",
+"Eğer onlar ilâh olsalardı, oraya girmeyeceklerdi. Hepsi orada temelli kalacaktır"
+],
+[
+879.14,
+884.34,
+"Enbiyâ Suresi",
+"Orada onların bir inlemeleri vardır. Bunlar orada (sağır olup) bir şey de işitemezler"
+],
+[
+884.94,
+893.22,
+"Enbiyâ Suresi",
+"Şüphesiz katımızdan kendileri için güzel şeyler takdir edilmiş olanlar, işte oradan (cehennemden) uzak tutulanlardır"
+],
+[
+893.82,
+900.61,
+"Enbiyâ Suresi",
+"Bunlar onun (cehennemin) uğultusunu bile duymazlar. Canlarının istediği şeyler içinde temelli kalırlar"
+],
+[
+901.21,
+911.76,
+"Enbiyâ Suresi",
+"O en büyük korku bunları üzmez; kendilerini melekler: \"Size söz verilen gün işte bugündür\" diye karşılarlar"
+],
+[
+912.36,
+941.52,
+"Enbiyâ Suresi",
+"Göğü, kitab dürer gibi dürdüğümüz zaman, yaratmaya ilk başladığımız gibi, katımızdan verilmiş bir söz olarak onu tekrar var edeceğiz. Doğrusu biz bunları yaparız"
+],
+[
+942.12,
+950.55,
+"Enbiyâ Suresi",
+"And olsun ki, Tevrat'tan sonra Zebûr'da da yeryüzüne ancak iyi kullarımın mirasçı olduğunu yazmıştık"
+],
+[
+951.15,
+955.54,
+"Enbiyâ Suresi",
+"Şüphesiz bu Kur'ân'da kulluk eden kimseler için kâfi bir öğüt vardır"
+],
+[
+956.14,
+960.69,
+"Enbiyâ Suresi",
+"(Ey Muhammed!) biz seni ancak âlemlere rahmet olarak gönderdik"
+],
+[
+961.29,
+970.95,
+"Enbiyâ Suresi",
+"De ki, bana ancak şöyle vahyolunuyor: \"İlâhınız ancak tek bir ilâhtır. Şimdi siz artık müslüman oluyor musunuz"
+],
+[
+971.55,
+982.08,
+"Enbiyâ Suresi",
+"Eğer (yine de) yüz çevirirlerse, de ki: \"Size düpedüz açıkladım; tehdit olunduğunuz şeyin yakın mı, uzak mı olduğunu bilmem"
+],
+[
+982.68,
+988.19,
+"Enbiyâ Suresi",
+"Şüphesiz Allah açığa vurulan sözü de bilir, gizlediklerinizi de bilir"
+],
+[
+988.79,
+994.41,
+"Enbiyâ Suresi",
+"Bilmem belki bu gecikme sizi denemek ve bir süreye kadar geçindirmek içindir"
+],
+[
+995.01,
+1003.53,
+"Enbiyâ Suresi",
+"(Hz. Peygamber şöyle) dedi: \"Ey Rabbim! Aramızda gerçekle hükmet ve Rabbimiz O Rahmân'dır ki, isnad ettiğiniz (yalan) vasıflarınıza karşı yardımına sığınılacak olan ancak O'dur"
+]
+]
 }

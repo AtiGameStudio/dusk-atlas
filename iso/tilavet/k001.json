@@ -1,7 +1,7 @@
 {
 "okuyucu": "Abdullah_Matroud_128kbps",
 "meal": "tur-elmalilihamdiya",
-"sure": 581.4,
+"sure": 514.1,
 "segment": [
 [
 "tts",
@@ -11,546 +11,546 @@
 [
 2,
 259,
-57.09
+47.38
 ],
 [
 "tts",
 "iso/dua/ses/4b282a244ff4.ogg",
-133.273
+123.563
 ],
 [
 "tts",
 "iso/dua/ses/17e1712c9086.ogg",
-194.693
+177.013
 ],
 [
 "tts",
 "iso/dua/ses/98e6f5e18c7d.ogg",
-244.553
+214.483
 ],
 [
 "tts",
 "iso/dua/ses/4a003af25fc4.ogg",
-324.353
+286.393
 ],
 [
 "tts",
 "iso/dua/ses/b2c66101708e.ogg",
-389.973
+342.323
 ],
 [
 2,
 260,
-465.193
+405.653
 ],
 [
 "tts",
 "iso/dua/ses/02510b23f359.ogg",
-517.343
+457.803
 ]
 ],
 "altyazi": [
 [
-4,
-5.63,
+4.0,
+4.81,
 "giris",
 "Bir adam düşünün."
 ],
 [
-5.63,
-9.86,
+4.81,
+8.61,
 "giris",
 "Yıkılmış, ıssız bir şehrin yanından geçiyor."
 ],
 [
-9.86,
-17.64,
+8.61,
+15.33,
 "giris",
 "Evlerin çatıları çökmüş, duvarlar yerle bir olmuş, içinde tek bir canlı kalmamış."
 ],
 [
-17.64,
-25.9,
+15.33,
+22.57,
 "giris",
 "Adam durup bakıyor ve içinden bir soru geçiyor: Allah bu ölmüş şehri nasıl diriltecek?"
 ],
 [
-25.9,
-27.72,
+22.57,
+23.79,
 "giris",
 "O gece adam uyuyor."
 ],
 [
-27.72,
-30.61,
+23.79,
+27.69,
 "giris",
 "Ve tam yüz yıl sonra uyanıyor."
 ],
 [
-30.61,
-32.43,
+27.69,
+29.39,
 "giris",
 "Bu bir masal değil."
 ],
 [
-32.43,
-41.56,
+29.39,
+34.69,
 "giris",
 "Kur'an-ı Kerim'de, Bakara Suresinin iki yüz elli dokuzuncu ayetinde anlatılan gerçek bir kıssa."
 ],
 [
-41.56,
-49.82,
+34.69,
+41.17,
 "giris",
 "Ve hemen ardından gelen ayette, İbrahim Peygamberin dört kuşla yaşadığı başka bir sır."
 ],
 [
-49.82,
-52.89,
+41.17,
+43.18,
 "giris",
 "Bu gece ikisini de dinleyeceğiz."
 ],
 [
-57.09,
-127.67,
+47.38,
+117.96,
 "ayet",
 "Yahut o kimse gibisini (görmedin mi) ki, bir şehre uğramıştı, altı üstüne gelmiş, ıpıssız yatıyordu. \"Bunu bu ölümünden sonra Allah, nerden diriltecek?\" dedi. Bunun üzerine Allah onu yüz sene öldürdü, sonra diriltti, \"Ne kadar kaldın?\" diye sordu. Oda: \"Bir gün, yahut bir günden eksik kaldım.\" dedi. Allah buyurdu ki: \"Hayır, yüz sene kaldın, öyle iken bak yiyeceğine, içeceğine henüz bozulmamış, hele eşeğine bak, hem bunlar, seni insanlara karşı kudretimizin bir işareti kılalım diyedir. Hele o kemiklere bak, onları nasıl birbirinin üzerine kaldırıyoruz? Sonra onlara nasıl et giydiriyoruz?\" Böylece gerçek ona açıkça belli olunca: \"Şimdi biliyorum ki, Allah her şeye kadirdir.\" dedi"
 ],
 [
-133.27,
-136.09,
+123.56,
+127.73,
 "sehir",
 "Kur'an bu adamın adını vermez."
 ],
 [
-136.09,
-145.18,
+127.73,
+135.47,
 "sehir",
 "Müfessirlerin çoğuna göre o, İsrailoğullarından Üzeyir'dir; bazılarına göre ise Ermiya Peygamber."
 ],
 [
-145.18,
-155.96,
+135.47,
+143.47,
 "sehir",
 "Yıkık şehrin de Beytü'l-Makdis, yani Kudüs olduğu söylenir; Babil hükümdarı Buhtunnasr şehri yakıp yıktıktan sonra."
 ],
 [
-155.96,
-162.9,
+143.47,
+148.65,
 "sehir",
 "Adam eşeğine binmiş, yanında bir sepet incir, bir kap da üzüm suyu varmış."
 ],
 [
-162.9,
-167.21,
+148.65,
+152.63,
 "sehir",
 "Harabelerin arasından geçerken eşeğinden indi."
 ],
 [
-167.21,
-169.84,
+152.63,
+154.69,
 "sehir",
 "Bir ağacın gölgesine oturdu."
 ],
 [
-169.84,
-171.24,
+154.69,
+155.93,
 "sehir",
 "Etrafına baktı."
 ],
 [
-171.24,
-174.24,
+155.93,
+158.89,
 "sehir",
 "Kemikler, yıkıntılar, sessizlik."
 ],
 [
-174.24,
-180.24,
+158.89,
+165.01,
 "sehir",
 "Ve o soruyu sordu: Allah burayı, ölümünden sonra nasıl diriltir?"
 ],
 [
-180.24,
-182.68,
+165.01,
+166.91,
 "sehir",
 "Bu soru bir inkâr değildi."
 ],
 [
-182.68,
-185.87,
+166.91,
+169.41,
 "sehir",
 "Bir hayret, bir merakın sorusuydu."
 ],
 [
-185.87,
-191.49,
+169.41,
+173.81,
 "sehir",
 "Ama Allah ona cevabı sözle değil, kendi hayatıyla verecekti."
 ],
 [
-194.69,
-196.74,
+177.01,
+177.31,
 "uyku",
 "Allah onu öldürdü."
 ],
 [
-196.74,
-199.69,
+177.31,
+179.5,
 "uyku",
 "Ve yüz yıl öylece bıraktı."
 ],
 [
-199.69,
-200.6,
+179.5,
+181.04,
 "uyku",
 "Yüz yıl."
 ],
 [
-200.6,
-206.05,
+181.04,
+185.2,
 "uyku",
 "Ağacın gölgesi yüz kere yaz, yüz kere kış gördü."
 ],
 [
-206.05,
-207.98,
+185.2,
+187.16,
 "uyku",
 "Kar yağdı, eridi."
 ],
 [
-207.98,
-210.36,
+187.16,
+189.84,
 "uyku",
 "Çiçekler açtı, soldu."
 ],
 [
-210.36,
-220.01,
+189.84,
+197.0,
 "uyku",
 "Eşeği yanında öldü, eti çürüdü, kemikleri güneşte ağardı ve kumların altında dağıldı."
 ],
 [
-220.01,
-232.84,
+197.0,
+204.62,
 "uyku",
 "Şehirde bu arada yeniden hayat başladı; harabelerin yerine yeni evler yükseldi, sokaklara yeniden insanlar doldu."
 ],
 [
-232.84,
-237.49,
+204.62,
+208.78,
 "uyku",
 "Kimse ağacın altındaki adamı hatırlamadı."
 ],
 [
-237.49,
-241.35,
+208.78,
+211.28,
 "uyku",
 "Sonra bir gün, Allah onu diriltti."
 ],
 [
-244.55,
-246.52,
+214.48,
+217.61,
 "uyanis",
 "Adam gözlerini açtı."
 ],
 [
-246.52,
-248.69,
+217.61,
+219.53,
 "uyanis",
 "Güneş batmak üzereydi."
 ],
 [
-248.69,
-252.23,
+219.53,
+223.05,
 "uyanis",
 "Ona soruldu: Ne kadar kaldın burada?"
 ],
 [
-252.23,
-259.03,
+223.05,
+228.43,
 "uyanis",
 "O da güneşe baktı ve dedi ki: Bir gün kaldım, ya da bir günden de az."
 ],
 [
-259.03,
-263.95,
+228.43,
+232.47,
 "uyanis",
 "Rivayete göre sabah uyumuştu, akşamüstü uyanmıştı."
 ],
 [
-263.95,
-267.79,
+232.47,
+235.85,
 "uyanis",
 "Ona göre birkaç saat geçmişti, o kadar."
 ],
 [
-267.79,
-269.66,
+235.85,
+238.65,
 "uyanis",
 "Cevap geldi: Hayır."
 ],
 [
-269.66,
-271.53,
+238.65,
+241.37,
 "uyanis",
 "Sen yüz yıl kaldın."
 ],
 [
-271.53,
-276.45,
+241.37,
+245.45,
 "uyanis",
 "Şimdi yiyeceğine ve içeceğine bak: hiç bozulmamış."
 ],
 [
-276.45,
-282.46,
+245.45,
+250.45,
 "uyanis",
 "Sepetteki incirler taptaze, kaptaki üzüm suyu ekşimemiş bile."
 ],
 [
-282.46,
-285.12,
+250.45,
+253.53,
 "uyanis",
 "Yüz yıl, onlara dokunmamış."
 ],
 [
-285.12,
-287.19,
+253.53,
+255.63,
 "uyanis",
 "Şimdi de eşeğine bak."
 ],
 [
-287.19,
-290.93,
+255.63,
+258.55,
 "uyanis",
 "Seni insanlara bir ibret kılalım diye."
 ],
 [
-290.93,
-300.97,
+258.55,
+266.38,
 "uyanis",
 "Kemiklere bak, onları nasıl yerli yerine koyup birleştiriyoruz, sonra da onlara nasıl et giydiriyoruz."
 ],
 [
-300.97,
-315.34,
+266.38,
+278.55,
 "uyanis",
 "Ve adam, gözlerinin önünde, dağılmış kemiklerin bir bir birleştiğini, üzerlerine etin, derinin geldiğini, eşeğinin yeniden ayağa kalktığını gördü."
 ],
 [
-315.34,
-321.15,
+278.55,
+283.19,
 "uyanis",
 "İşte o zaman dedi ki: Biliyorum ki Allah her şeye kadirdir."
 ],
 [
-324.35,
-325.43,
+286.39,
+286.69,
 "ders",
 "Bir düşünün."
 ],
 [
-325.43,
-330.82,
+286.69,
+292.4,
 "ders",
 "Aynı yüz yıl, aynı ağacın altında, iki farklı şekilde geçti."
 ],
 [
-330.82,
-334.41,
+292.4,
+296.7,
 "ders",
 "Eşek için zaman işledi; çürüdü, dağıldı."
 ],
 [
-334.41,
-339.35,
+296.7,
+301.04,
 "ders",
 "Yiyecek için zaman durdu; tek bir incir bile bozulmadı."
 ],
 [
-339.35,
-341.86,
+301.04,
+303.3,
 "ders",
 "Zamanın da sahibi Allah'tır."
 ],
 [
-341.86,
-346.08,
+303.3,
+307.52,
 "ders",
 "Dilediğine dokundurur, dilediğinden uzak tutar."
 ],
 [
-346.08,
-356.13,
+307.52,
+313.9,
 "ders",
 "Tefsirlerde aktarılan ve doğrusunu Allah'ın bildiği rivayetlere göre, adam şehre döndüğünde kimse onu tanımamış."
 ],
 [
-356.13,
-365.83,
+313.9,
+321.82,
 "ders",
 "Evinde yaşlı, gözleri görmeyen bir hizmetçi kadın kalmış; yüz yıl önce genç bir kızken onu tanıyan tek kişi."
 ],
 [
-365.83,
-372.2,
+321.82,
+327.52,
 "ders",
 "Ve oğlu, babasından çok daha yaşlı bir ihtiyar olarak karşısına çıkmış."
 ],
 [
-372.2,
-377.59,
+327.52,
+332.4,
 "ders",
 "İnsan bir uykuya dalıyor, uyandığında bir gün geçti sanıyor."
 ],
 [
-377.59,
-384.77,
+332.4,
+337.12,
 "ders",
 "Kıyamet gününde de insanlar böyle diyecek: Bir gün ya da günün bir kısmı kaldık."
 ],
 [
-389.97,
-398.03,
+342.32,
+346.33,
 "kuslar",
 "Aynı surede, hemen bir sonraki ayette, benzer bir merak başka bir peygamberden gelir."
 ],
 [
-398.03,
-406.09,
+346.33,
+352.81,
 "kuslar",
 "İbrahim Aleyhisselam Rabbine dedi ki: Rabbim, ölüleri nasıl dirilttiğini bana göster."
 ],
 [
-406.09,
-408.75,
+352.81,
+355.99,
 "kuslar",
 "Allah buyurdu: İnanmadın mı?"
 ],
 [
-408.75,
-410.83,
+355.99,
+358.21,
 "kuslar",
 "İbrahim dedi: İnandım."
 ],
 [
-410.83,
-414.72,
+358.21,
+361.99,
 "kuslar",
 "Fakat kalbim tam mutmain olsun istiyorum."
 ],
 [
-414.72,
-418.04,
+361.99,
+365.29,
 "kuslar",
 "Allah buyurdu: Öyleyse dört kuş al."
 ],
 [
-418.04,
-420.22,
+365.29,
+367.11,
 "kuslar",
 "Onları kendine alıştır."
 ],
 [
-420.22,
-426.19,
+367.11,
+371.19,
 "kuslar",
 "Sonra onları parçalayıp her bir parçasını bir dağın başına koy."
 ],
 [
-426.19,
-428.0,
+371.19,
+373.17,
 "kuslar",
 "Sonra onları çağır."
 ],
 [
-428.0,
-430.27,
+373.17,
+375.19,
 "kuslar",
 "Koşarak sana gelecekler."
 ],
 [
-430.27,
-435.49,
+375.19,
+380.71,
 "kuslar",
 "Ve bil ki Allah mutlak güç sahibidir, hikmet sahibidir."
 ],
 [
-435.49,
-444.21,
+380.71,
+388.19,
 "kuslar",
 "Müfessirler bu dört kuşun bir horoz, bir tavus, bir güvercin ve bir karga olduğunu nakleder."
 ],
 [
-444.21,
-451.23,
+388.19,
+393.85,
 "kuslar",
 "İbrahim Aleyhisselam dağların ortasında durdu ve onları adlarıyla çağırdı."
 ],
 [
-451.23,
-460.99,
+393.85,
+401.45,
 "kuslar",
 "Ve her parça, her tüy, kendi yerini bularak havada birleşti; dört kuş kanat çırparak gelip önüne kondu."
 ],
 [
-465.19,
-511.74,
+405.65,
+452.2,
 "kuslar",
 "Bir zamanlar İbrahim de: \"Ey Rabbim! Ölüleri nasıl dirilttiğini bana göster!\" demişti. Allah: \"İnanmadın mı ki?\" buyurdu. İbrahim: \"İnandım, fakat kalbim iyice yatışsın diye istiyorum.\" dedi. Allah buyurdu ki: \"Öyle ise kuşlardan dördünü tut da onları kendine çevir, iyice tanıdıktan sonra (kesip) her dağın başına onlardan birer parça dağıt, sonra da onları çağır, koşa koşa sana gelecekler ve bil ki, Allah gerçekten çok güçlüdür, hüküm ve hikmet sahibidir"
 ],
 [
-517.34,
-519.38,
+457.8,
+460.87,
 "son",
 "İki soru, iki cevap."
 ],
 [
-519.38,
-524.77,
+460.87,
+465.11,
 "son",
 "Biri yıkık bir şehrin önünde, biri dağların arasında."
 ],
 [
-524.77,
-533.53,
+465.11,
+471.95,
 "son",
 "İkisi de aynı yere çıkıyor: Allah, toprağa karışmış olanı yeniden diriltmeye kadirdir."
 ],
 [
-533.53,
-537.7,
+471.95,
+475.93,
 "son",
 "Bir şehri de, bir kuşu da, bir insanı da."
 ],
 [
-537.7,
-544.32,
+475.93,
+480.81,
 "son",
 "Bu gece uyurken, uykunun da küçük bir ölüm olduğunu hatırlayalım."
 ],
 [
-544.32,
-554.29,
+480.81,
+488.67,
 "son",
 "Peygamber Efendimiz uyurken şöyle dua ederdi: Allah'ım, senin adınla ölür, senin adınla dirilirim."
 ],
 [
-554.29,
-562.54,
+488.67,
+496.05,
 "son",
 "Uyandığında da: Bizi öldürdükten sonra dirilten Allah'a hamdolsun, dönüş O'nadır."
 ],
 [
-562.54,
-564.17,
+496.05,
+497.67,
 "son",
 "Hayırlı geceler."
 ],
 [
-564.17,
-566.2,
+497.67,
+498.87,
 "son",
 "Allah'a emanet olun."
 ]

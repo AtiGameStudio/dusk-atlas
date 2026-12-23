@@ -1,7 +1,7 @@
 {
 "okuyucu": "Ali_Jaber_64kbps",
 "meal": "tur-elmalilihamdiya",
-"sure": 570.5,
+"sure": 453.3,
 "segment": [
 [
 "tts",
@@ -11,690 +11,690 @@
 [
 "tts",
 "iso/dua/ses/829f52675b41.ogg",
-53.39
+42.04
 ],
 [
 "tts",
 "iso/dua/ses/df828357a846.ogg",
-120.82
+96.66
 ],
 [
 "tts",
 "iso/dua/ses/f4e65cfba08c.ogg",
-188.64
+152.01
 ],
 [
 "tts",
 "iso/dua/ses/01ef3f197129.ogg",
-259.29
+210.71
 ],
 [
 "tts",
 "iso/dua/ses/f933f7b32128.ogg",
-314.43
+249.86
 ],
 [
 "tts",
 "iso/dua/ses/7261cab65efb.ogg",
-390.58
+314.78
 ],
 [
 "tts",
 "iso/dua/ses/2acd9e35758b.ogg",
-452.02
+358.95
 ],
 [
 "tts",
 "iso/dua/ses/fd312f1b41ff.ogg",
-515.23
+410.49
 ]
 ],
 "altyazi": [
 [
 4.0,
-12.57,
+11.77,
 "giris",
 "Dinle, bu ney nasıl şikâyet ediyor, ayrılıkları nasıl anlatıyor."
 ],
 [
-12.57,
-22.2,
+11.77,
+15.85,
 "giris",
 "Yedi yüz elli yıl önce Konya'da, Mevlânâ Celâleddîn-i Rûmî böyle başladı Mesnevî'ye."
 ],
 [
-22.2,
-24.34,
+15.85,
+20.67,
 "giris",
 "Yirmi altı bin beyit, yüzlerce hikâye."
 ],
 [
-24.34,
-31.88,
+20.67,
+24.97,
 "giris",
 "Hayvanlar konuşur, padişahlar ders alır, bakkallar yanılır."
 ],
 [
-31.88,
-36.47,
+24.97,
+28.65,
 "giris",
 "Ama her hikâyenin altında başka bir hikâye saklıdır."
 ],
 [
-36.47,
-39.8,
+28.65,
+31.59,
 "giris",
 "Bu gece Mesnevî'den üç kısa hikâye dinleyeceğiz."
 ],
 [
-39.8,
-46.99,
+31.59,
+35.65,
 "giris",
 "Bir papağan, bir kel papağan ve bir karınca."
 ],
 [
-46.99,
-48.19,
+35.65,
+36.84,
 "giris",
 "Rahatça uzanın."
 ],
 [
-53.39,
-58.64,
+42.04,
+44.43,
 "papagan",
 "Birinci hikâye: Hindistan'a selam gönderen papağan."
 ],
 [
-58.64,
-61.63,
+44.43,
+48.13,
 "papagan",
 "Bir zamanlar zengin bir tüccar vardı."
 ],
 [
-61.63,
-68.52,
+48.13,
+52.95,
 "papagan",
 "Evinde, altın bir kafeste güzel sesli bir papağan beslerdi."
 ],
 [
-68.52,
-74.49,
+52.95,
+59.29,
 "papagan",
 "Papağan Hindistan'dan getirilmişti; tatlı tatlı konuşur, evdekileri eğlendirirdi."
 ],
 [
-74.49,
-81.24,
+59.29,
+63.25,
 "papagan",
 "Bir gün tüccar ticaret için Hindistan'a gitmeye hazırlandı."
 ],
 [
-81.24,
-84.15,
+63.25,
+65.81,
 "papagan",
 "Herkese sordu: Size ne getireyim?"
 ],
 [
-84.15,
-87.32,
+65.81,
+68.53,
 "papagan",
 "Kimi ipek istedi, kimi baharat."
 ],
 [
-87.32,
-91.51,
+68.53,
+72.33,
 "papagan",
 "Sonra papağana döndü: Senin dileğin nedir?"
 ],
 [
-91.51,
-98.7,
+72.33,
+78.55,
 "papagan",
 "Papağan dedi ki: Hindistan'da ormanda uçan papağanları görürsen, benden selam söyle."
 ],
 [
-98.7,
-105.16,
+78.55,
+83.43,
 "papagan",
 "De ki: Sizin bir kardeşiniz benim evimde, bir kafeste yaşıyor."
 ],
 [
-105.16,
-107.39,
+83.43,
+85.31,
 "papagan",
 "Size selam gönderdi."
 ],
 [
-107.39,
-115.23,
+85.31,
+91.13,
 "papagan",
 "Siz yeşil ağaçların dallarında özgürce uçarken, o kafeste sizi özlüyor."
 ],
 [
-115.23,
-116.46,
+91.13,
+92.39,
 "papagan",
 "Bu reva mıdır?"
 ],
 [
-116.46,
-117.62,
+92.39,
+93.46,
 "papagan",
 "Bana bir yol gösterin."
 ],
 [
-120.82,
-125.38,
+96.66,
+100.55,
 "papagan",
 "Tüccar Hindistan'a vardı."
 ],
 [
-125.38,
-128.52,
+100.55,
+104.77,
 "papagan",
 "Bir ormanın kıyısında bir sürü papağan gördü."
 ],
 [
-128.52,
-134.06,
+104.77,
+109.65,
 "papagan",
 "Atını durdurdu ve papağanının selamını iletti."
 ],
 [
-134.06,
-142.8,
+109.65,
+116.73,
 "papagan",
 "O anda dallardaki papağanlardan biri titredi, titredi ve cansız yere düştü."
 ],
 [
-142.8,
-145.8,
+116.73,
+119.01,
 "papagan",
 "Tüccar çok üzüldü."
 ],
 [
-145.8,
-150.28,
+119.01,
+120.47,
 "papagan",
 "Ne yaptım ben, dedi."
 ],
 [
-150.28,
-151.78,
+120.47,
+123.27,
 "papagan",
 "Bu kuş benim papağanımın akrabası olmalı."
 ],
 [
-151.78,
-153.88,
+123.27,
+124.67,
 "papagan",
 "Sözüm onu öldürdü."
 ],
 [
-153.88,
-159.89,
+124.67,
+128.91,
 "papagan",
 "Evine döndüğünde herkese hediyelerini dağıttı."
 ],
 [
-159.89,
-161.89,
+128.91,
+132.79,
 "papagan",
 "Papağan sordu: Benim selamım ne oldu?"
 ],
 [
-161.89,
-172.94,
+132.79,
+137.99,
 "papagan",
 "Tüccar önce söylemek istemedi, sonra anlattı: Selamını söyledim."
 ],
 [
-172.94,
-174.54,
+137.99,
+141.11,
 "papagan",
 "Biri titreyip düştü, öldü."
 ],
 [
-174.54,
-184.62,
+141.11,
+148.09,
 "papagan",
 "Tüccar daha sözünü bitirmeden, kafesteki papağan da titredi ve kafesin dibine düştü."
 ],
 [
-184.62,
-185.44,
+148.09,
+148.81,
 "papagan",
 "Kımıldamadı."
 ],
 [
-188.64,
-189.36,
+152.01,
+154.4,
 "papagan",
 "Tüccar feryat etti."
 ],
 [
-189.36,
-195.01,
+154.4,
+158.14,
 "papagan",
 "Ah benim tatlı dilli kuşum, ne yaptım ben!"
 ],
 [
-195.01,
-199.34,
+158.14,
+162.22,
 "papagan",
 "Ağlayarak kafesin kapısını açtı ve kuşu dışarı attı."
 ],
 [
-199.34,
-206.51,
+162.22,
+167.5,
 "papagan",
 "Papağan yere düşer düşmez kanatlarını açtı ve uçup yüksek bir dala kondu."
 ],
 [
-206.51,
-209.14,
+167.5,
+169.78,
 "papagan",
 "Tüccar şaşkınlıkla baktı."
 ],
 [
-209.14,
-218.25,
+169.78,
+175.76,
 "papagan",
 "Papağan dedi ki: O Hindistan'daki papağan bana ölü taklidi yaparak bir mesaj gönderdi."
 ],
 [
-218.25,
-224.26,
+175.76,
+180.16,
 "papagan",
 "Dedi ki: Seni kafese koyan, o güzel sesin, o tatlı dilindir."
 ],
 [
-224.26,
-229.2,
+180.16,
+183.66,
 "papagan",
 "İnsanları eğlendirdiğin için seni bırakmıyorlar."
 ],
 [
-229.2,
-232.1,
+183.66,
+185.98,
 "papagan",
 "Kurtulmak istiyorsan, öl."
 ],
 [
-232.1,
-233.69,
+185.98,
+187.6,
 "papagan",
 "Ölmeden önce öl."
 ],
 [
-233.69,
-236.12,
+187.6,
+191.48,
 "papagan",
 "Ve papağan, tüccara veda edip uzaklara uçtu."
 ],
 [
-236.12,
-241.51,
+191.48,
+196.62,
 "papagan",
 "Mevlânâ der ki: Bu hikâyede kafes bedendir, papağan ruhtur."
 ],
 [
-241.51,
-250.25,
+196.62,
+201.82,
 "papagan",
 "İnsanı asıl esir eden, başkalarının beğenisi için yaşadığı gösterişidir."
 ],
 [
-250.25,
-253.09,
+201.82,
+204.51,
 "papagan",
 "O gösterişten ölen, özgürlüğe uçar."
 ],
 [
-259.29,
-263.13,
+210.71,
+211.01,
 "bakkal",
 "İkinci hikâye: Bakkalın kel papağanı."
 ],
 [
-263.13,
-267.64,
+211.01,
+213.64,
 "bakkal",
 "Bir bakkalın konuşan, şakacı bir papağanı vardı."
 ],
 [
-267.64,
-274.5,
+213.64,
+218.18,
 "bakkal",
 "Dükkânın rafında durur, müşterilere laf atar, onları güldürürdü."
 ],
 [
-274.5,
-278.29,
+218.18,
+222.54,
 "bakkal",
 "Bakkal dükkândan çıktığında da dükkânı o beklerdi."
 ],
 [
-278.29,
-282.51,
+222.54,
+225.62,
 "bakkal",
 "Bir gün bakkal yokken bir kedi dükkâna daldı."
 ],
 [
-282.51,
-290.04,
+225.62,
+231.42,
 "bakkal",
 "Papağan korkuyla kanat çırptı, raftan rafa uçtu ve gül yağı dolu şişeleri devirdi."
 ],
 [
-290.04,
-295.88,
+231.42,
+234.68,
 "bakkal",
 "Şişeler kırıldı, yağlar yerlere döküldü."
 ],
 [
-295.88,
-299.12,
+234.68,
+237.44,
 "bakkal",
 "Bakkal döndüğünde yerleri yağ içinde buldu."
 ],
 [
-299.12,
-301.96,
+237.44,
+239.48,
 "bakkal",
 "Öfkeyle papağanın başına bir tane vurdu."
 ],
 [
-301.96,
-308.13,
+239.48,
+243.9,
 "bakkal",
 "Papağanın başındaki tüyler döküldü; kel kaldı."
 ],
 [
-308.13,
-311.23,
+243.9,
+246.66,
 "bakkal",
 "Ve o günden sonra papağan bir daha konuşmadı."
 ],
 [
-314.43,
-318.7,
+249.86,
+252.65,
 "bakkal",
 "Bakkal pişman oldu."
 ],
 [
-318.7,
-326.22,
+252.65,
+260.39,
 "bakkal",
 "Günlerce sakalını yoldu, ah keşke elim kırılsaydı da o tatlı dilli kuşa vurmasaydım, dedi."
 ],
 [
-326.22,
-330.54,
+260.39,
+264.93,
 "bakkal",
 "Fakirlere sadaka dağıttı, papağan yine konuşsun diye dua etti."
 ],
 [
-330.54,
-335.99,
+264.93,
+267.89,
 "bakkal",
 "Papağan sustu da sustu."
 ],
 [
-335.99,
-340.67,
+267.89,
+272.65,
 "bakkal",
 "Üç gün sonra dükkânın önünden başı kazınmış, kel bir derviş geçti."
 ],
 [
-340.67,
-343.48,
+272.65,
+276.37,
 "bakkal",
 "Papağan onu görünce birden dile geldi ve bağırdı: Hey kel!"
 ],
 [
-343.48,
-348.19,
+276.37,
+279.85,
 "bakkal",
 "Sen de mi şişeden yağ döktün?"
 ],
 [
-348.19,
-351.24,
+279.85,
+282.15,
 "bakkal",
 "Dükkândakiler kahkahalarla güldü."
 ],
 [
-351.24,
-357.91,
+282.15,
+287.53,
 "bakkal",
 "Papağan, o adamın da kendisi gibi yağ döktüğü için dayak yiyip kel kaldığını sanmıştı."
 ],
 [
-357.91,
-363.26,
+287.53,
+290.41,
 "bakkal",
 "Mevlânâ der ki: İnsanlar da böyledir."
 ],
 [
-363.26,
-364.68,
+290.41,
+292.49,
 "bakkal",
 "Herkesi kendileriyle ölçerler."
 ],
 [
-364.68,
-372.89,
+292.49,
+297.31,
 "bakkal",
 "Kendi hâlinden, kendi suçundan yola çıkıp başkası hakkında hüküm verirler."
 ],
 [
-372.89,
-376.04,
+297.31,
+300.27,
 "bakkal",
 "Temiz insanların işini kendinle kıyaslama."
 ],
 [
-376.04,
-384.38,
+300.27,
+308.58,
 "bakkal",
 "Yazıda şîr, yani aslan ile şîr, yani süt aynı yazılır; ama biri insanı yer, öteki insanı besler."
 ],
 [
-390.58,
-394.87,
+314.78,
+315.08,
 "karinca",
 "Üçüncü hikâye: Kalemi gören karınca."
 ],
 [
-394.87,
-397.23,
+315.08,
+316.93,
 "karinca",
 "Bir karınca, bir kâğıdın üzerinde yürüyordu."
 ],
 [
-397.23,
-406.69,
+316.93,
+321.39,
 "karinca",
 "Birden kâğıdın üstünde kendi kendine yürüyen bir kalem gördü."
 ],
 [
-406.69,
-410.16,
+321.39,
+326.81,
 "karinca",
 "Kalem gidiyor, arkasında güzel çizgiler, süslü harfler bırakıyordu."
 ],
 [
-410.16,
-414.32,
+326.81,
+328.99,
 "karinca",
 "Karınca hayran kaldı."
 ],
 [
-414.32,
-421.97,
+328.99,
+335.25,
 "karinca",
 "Koştu, arkadaşına anlattı: Gel bak, bu kalem ne güzel nakışlar yapıyor!"
 ],
 [
-421.97,
-428.1,
+335.25,
+340.13,
 "karinca",
 "Arkadaşı biraz daha dikkatle baktı ve dedi ki: Hayır."
 ],
 [
-428.1,
-430.97,
+340.13,
+341.87,
 "karinca",
 "Asıl işi yapan kalem değil."
 ],
 [
-430.97,
-432.14,
+341.87,
+343.73,
 "karinca",
 "Kalemi tutan şu parmaklar."
 ],
 [
-432.14,
-434.99,
+343.73,
+346.27,
 "karinca",
 "Bak, kalem onların elinde."
 ],
 [
-434.99,
-439.05,
+346.27,
+350.05,
 "karinca",
 "Üçüncü bir karınca yaklaştı: Siz yanılıyorsunuz."
 ],
 [
-439.05,
-445.39,
+350.05,
+352.41,
 "karinca",
 "Parmaklar da kendiliğinden oynamıyor."
 ],
 [
-445.39,
-447.41,
+352.41,
+354.37,
 "karinca",
 "Onları kol hareket ettiriyor."
 ],
 [
-447.41,
-448.82,
+354.37,
+355.75,
 "karinca",
 "Asıl usta koldur."
 ],
 [
-452.02,
-459.06,
+358.95,
+365.44,
 "karinca",
 "Böylece karıncalar birer birer, birer basamak daha yukarı baktılar."
 ],
 [
-459.06,
-464.2,
+365.44,
+370.62,
 "karinca",
 "Sonunda içlerinden en bilgesi, karıncaların büyüğü söz aldı."
 ],
 [
-464.2,
-469.97,
+370.62,
+374.88,
 "karinca",
 "Dedi ki: Bunların hiçbirine suret gözüyle bakmayın."
 ],
 [
-469.97,
-473.0,
+374.88,
+376.42,
 "karinca",
 "Kol da bir alettir."
 ],
 [
-473.0,
-476.26,
+376.42,
+379.04,
 "karinca",
 "Onu akıl yönetir, can yönetir."
 ],
 [
-476.26,
-485.16,
+379.04,
+386.8,
 "karinca",
 "Ve aklı da, canı da yaratan, onlara dileyen, onları hareket ettiren bir başkası vardır."
 ],
 [
-485.16,
-491.52,
+386.8,
+391.1,
 "karinca",
 "Mevlânâ der ki: Biz çoğu zaman o karınca gibiyiz."
 ],
 [
-491.52,
-493.34,
+391.1,
+393.74,
 "karinca",
 "Kalemi görürüz, eli görmeyiz."
 ],
 [
-493.34,
-498.43,
+393.74,
+397.28,
 "karinca",
 "Sebebi görürüz, sebeplerin sahibini görmeyiz."
 ],
 [
-498.43,
-501.92,
+397.28,
+400.1,
 "karinca",
 "Yağmuru görürüz, rahmeti görmeyiz."
 ],
 [
-501.92,
-509.03,
+400.1,
+404.29,
 "karinca",
 "Gözünü bir basamak yukarı kaldıran, nakışın asıl sahibini bulur."
 ],
 [
-515.23,
-519.33,
+410.49,
+412.02,
 "son",
 "Bir kafesten uçan papağan."
 ],
 [
-519.33,
-523.59,
+412.02,
+415.54,
 "son",
 "Herkesi kendi gibi sanan bir kel papağan."
 ],
 [
-523.59,
-529.31,
+415.54,
+419.76,
 "son",
 "Ve kalemin arkasındaki eli arayan bir karınca."
 ],
 [
-529.31,
-539.8,
+419.76,
+426.5,
 "son",
 "Mesnevî'nin ilk sözünü bir kez daha hatırlayalım: Dinle bu ney nasıl şikâyet ediyor."
 ],
 [
-539.8,
-543.0,
+426.5,
+429.34,
 "son",
 "Ney, koparıldığı sazlığı özler."
 ],
 [
-543.0,
-548.52,
+429.34,
+433.62,
 "son",
 "İnsanın ruhu da geldiği yeri, Rabbine dönüşü özler."
 ],
 [
-548.52,
-554.16,
+433.62,
+436.52,
 "son",
 "Bu gece kalbinizdeki kafesin kapısı açık olsun."
 ],
 [
-554.16,
-555.25,
+436.52,
+438.12,
 "son",
 "Hayırlı geceler."
 ]

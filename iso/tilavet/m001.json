@@ -1,7 +1,7 @@
 {
 "okuyucu": "Ali_Jaber_64kbps",
 "meal": "tur-elmalilihamdiya",
-"sure": 652.6,
+"sure": 598.9,
 "segment": [
 [
 "tts",
@@ -11,566 +11,566 @@
 [
 "tts",
 "iso/dua/ses/5ac23889df59.ogg",
-37.15
+28.74
 ],
 [
 "tts",
 "iso/dua/ses/e00a98948184.ogg",
-154.93
+138.11
 ],
 [
 "tts",
 "iso/dua/ses/0aebcbbac5c8.ogg",
-254.44
+230.29
 ],
 [
 "tts",
 "iso/dua/ses/265482fae7b1.ogg",
-388.5
+357.82
 ],
 [
 "tts",
 "iso/dua/ses/ab7b496f9f3d.ogg",
-494.67
+456.44
 ],
 [
 "tts",
 "iso/dua/ses/234498bc8455.ogg",
-614.66
+569.72
 ]
 ],
 "altyazi": [
 [
 4.0,
-5.93,
+6.39,
 "giris",
 "Yâsîn Suresi."
 ],
 [
-5.93,
-14.77,
+6.39,
+12.57,
 "giris",
 "Kur'an'ın kalbi olarak bilinen bu sureyi bu gece Arapçasıyla değil, Türkçe anlamıyla dinleyeceğiz."
 ],
 [
-14.77,
-24.04,
+12.57,
+16.87,
 "giris",
 "Arapça bilmeyen, okuduğunu anlamak isteyen herkes için."
 ],
 [
-24.04,
-29.08,
+16.87,
+21.09,
 "giris",
 "Gözlerinizi kapatın ve sadece anlamı dinleyin."
 ],
 [
-29.08,
-32.95,
+21.09,
+24.54,
 "giris",
 "Rahmân ve Rahîm olan Allah'ın adıyla."
 ],
 [
-37.15,
-39.1,
+28.74,
+30.37,
 "Yâsîn · 1",
 "Yâsîn."
 ],
 [
-39.1,
-45.8,
+30.37,
+37.61,
 "Yâsîn · 2-3",
 "Ey Muhammed! Hikmetli Kur'ân'a andolsun ki, sen risâlet görevi ile gönderilen peygamberlerdensin."
 ],
 [
-45.8,
-47.11,
+37.61,
+39.83,
 "Yâsîn · 4",
 "Dosdoğru bir yol üzerindesin."
 ],
 [
-47.11,
-56.51,
+39.83,
+48.05,
 "Yâsîn · 5-6",
 "Babaları korkutulmamış ve kendileri de gafil olan bir kavmi, çok güçlü ve çok merhametli olan Allah'ın indirdiği Kur'ân ile korkutasın."
 ],
 [
-56.51,
-60.25,
+48.05,
+53.23,
 "Yâsîn · 7",
 "Andolsun ki onların çoğunun üzerine azab sözü hak olmuştur. Onlar imana gelmezler."
 ],
 [
-60.25,
-73.74,
+53.23,
+62.53,
 "Yâsîn · 8",
 "Çünkü biz onların boyunlarına kelepçeler geçirmişiz. O kelepçeler çenelerine dayanmıştır da burunları yukarı, gözleri aşağı somurtmaktadırlar."
 ],
 [
-73.74,
-79.31,
+62.53,
+69.51,
 "Yâsîn · 9",
 "Hem önlerinden bir sed, arkalarından bir sed çekmişiz, kendilerini sarmışızdır. Baksalar da görmezler."
 ],
 [
-79.31,
-84.4,
+69.51,
+74.15,
 "Yâsîn · 10",
 "Onları korkutsan da korkutmasan da onlara göre birdir, inanmazlar."
 ],
 [
-84.4,
-97.6,
+74.15,
+85.21,
 "Yâsîn · 11",
 "Sen ancak Kur'ân'a tabi olan ve görünmediği halde Rahman olan Allah'tan korkan kimseyi sakındırırsın. İşte onu bir bağışlanma ve çok şerefli bir mükafatla müjdele."
 ],
 [
-97.6,
-112.9,
+85.21,
+100.35,
 "Yâsîn · 12",
 "Gerçekten biz ölüleri diriltiriz, onların önceden yapıp gönderdiklerini ve bıraktıkları eserlerini yazarız. Zaten biz her şeyi açık bir kütükte, bir \"imamı mübin\"de ana kitapta, yani Levhi mahfuzda sayıp tesbit etmişizdir."
 ],
 [
-112.9,
-117.04,
+100.35,
+104.99,
 "Yâsîn · 13",
 "Sen onlara, o şehir halkını örnek ver. Hani oraya peygamberler gelmişti."
 ],
 [
-117.04,
-130.57,
+104.99,
+117.41,
 "Yâsîn · 14",
 "Hani biz onlara iki peygamber göndermiştik, fakat onlar ikisini de yalanlamışlardı. Biz de onları üçüncü bir peygamberle destekledik. Onlara: \"Şüphesiz ki biz size gönderilmiş elçileriz.\" dediler."
 ],
 [
-130.57,
-142.25,
+117.41,
+126.23,
 "Yâsîn · 15",
 "Onlar da: \"Siz bizim gibi insandan başka birşey değilsiniz, hem Rahman olan Allah, hiçbir şey indirmedi. Siz sadece yalan söylüyorsunuz.\" dediler."
 ],
 [
-142.25,
-148.32,
+126.23,
+131.53,
 "Yâsîn · 16",
 "Peygamberler dediler ki: \"Rabbimiz biliyor ki biz gerçekten size gönderilmiş elçileriz."
 ],
 [
-148.32,
-151.23,
+131.53,
+134.41,
 "Yâsîn · 17",
 "Bize düşen de sadece apaçık tebliğdir."
 ],
 [
-154.93,
-167.08,
+138.11,
+150.16,
 "Yâsîn · 18",
 "Onlar dediler ki: \"Herhalde biz sizin yüzünüzden uğursuzluğa uğradık. Eğer bu işten vazgeçmezseniz, andolsun ki, sizi hiç tınmadan taşlarız ve mutlaka bizden size pek acıklı bir azab dokunur."
 ],
 [
-167.08,
-178.92,
+150.16,
+160.46,
 "Yâsîn · 19",
 "Peygamberler de şöyle cevap verdiler: \"Sizin uğursuzluğunuz beraberinizdedir. Size öğüt verildi diye mi uğursuzluğa uğradınız? Doğrusu siz israfı âdet etmiş bir kavimsiniz."
 ],
 [
-178.92,
-184.58,
+160.46,
+166.36,
 "Yâsîn · 20",
 "O sırada şehrin ta ucundan bir adam koşarak geldi ve: \"Ey kavmim! Uyun o elçilere."
 ],
 [
-184.58,
-189.28,
+166.36,
+171.3,
 "Yâsîn · 21",
 "Uyun sizden hiçbir ücret istemeyen o zatlara ki, onlar hidayete ermişlerdir."
 ],
 [
-189.28,
-195.31,
+171.3,
+176.5,
 "Yâsîn · 22",
 "Bana ne oluyor da kulluk etmeyecekmişim beni yaratana? Hep döndürülüp O'na götürüleceksiniz."
 ],
 [
-195.31,
-203.01,
+176.5,
+185.86,
 "Yâsîn · 23",
 "Hiç ben O'ndan başka ilâhlar edinir miyim? Eğer O Rahman, bana bir zarar dileyecek olsa, onların şefaati benden yana hiçbir şeye yaramaz ve onlar beni kurtaramazlar."
 ],
 [
-203.01,
-210.01,
+185.86,
+189.3,
 "Yâsîn · 24",
 "Şüphesiz ki ben, o zaman apaçık bir sapıklık içinde olurum."
 ],
 [
-210.01,
-213.46,
+189.3,
+192.76,
 "Yâsîn · 25",
 "Şüphesiz ki ben, Rabbinize iman getirdim, gelin dinleyin beni."
 ],
 [
-213.46,
-220.04,
+192.76,
+198.62,
 "Yâsîn · 26",
 "Sonra ona \"haydi gir cennete!\" denildi. O da dedi ki: \"Ne olurdu kavmim bilseydi."
 ],
 [
-220.04,
-224.3,
+198.62,
+203.22,
 "Yâsîn · 27",
 "Rabbimin beni bağışladığını ve beni kendilerine ikram edilen kullarından kıldığını."
 ],
 [
-224.3,
-230.34,
+203.22,
+207.54,
 "Yâsîn · 28",
 "Biz arkasından kavminin üzerine bir ordu indirmedik, indirecek de değildik."
 ],
 [
-230.34,
-233.52,
+207.54,
+211.36,
 "Yâsîn · 29",
 "Sadece bir gürültü oldu, onlar da hemen sönüverdiler."
 ],
 [
-233.52,
-240.89,
+211.36,
+216.78,
 "Yâsîn · 30",
 "Yazıklar olsun o kullara ki, kendilerine glen her bir peygamberle mutlaka alay ediyorlardı."
 ],
 [
-240.89,
-246.87,
+216.78,
+222.26,
 "Yâsîn · 31",
 "Görmediler mi ki, kendilerinden önce nice kuşakları helak etmişiz. Onlar artık kendilerine dönüp gelmiyorlar."
 ],
 [
-246.87,
-250.74,
+222.26,
+226.59,
 "Yâsîn · 32",
 "Onların hepsi toplanıp, sadece bizim huzurumuza getirilmişlerdir."
 ],
 [
-254.44,
-262.17,
+230.29,
+238.52,
 "Yâsîn · 33",
 "Hem bir delildir onlara ölü toprak. Biz ona hayat verdik ve ondan taneler çıkardık da ondan yiyip duruyorlar."
 ],
 [
-262.17,
-269.18,
+238.52,
+245.0,
 "Yâsîn · 34",
 "Biz orada hurmalıklardan, üzüm bağlarından bahçeler yaptık. İçlerinde pınarlardan sular fışkırttık."
 ],
 [
-269.18,
-275.49,
+245.0,
+252.84,
 "Yâsîn · 35",
 "Bunu, Onun ürününden ve kendi elleriyle yaptıklarından yesinler diye yaptık. Hâlâ şükretmeyecekler mi."
 ],
 [
-275.49,
-282.89,
+252.84,
+260.54,
 "Yâsîn · 36",
 "Yerin bitkilerinden, kendi nefislerinden ve daha bilemeyecekleri şeylerden bütün çiftleri yaratan Allah'ın şanı ne yücedir."
 ],
 [
-282.89,
-291.71,
+260.54,
+267.84,
 "Yâsîn · 37",
 "Gece de onlara bir delildir. Biz ondan gündüzü soyar çıkarırız, bir de bakarlar ki karanlığa dalmışlar."
 ],
 [
-291.71,
-298.35,
+267.84,
+275.14,
 "Yâsîn · 38",
 "Güneş de bir delildir ki kendi yolunda akıp gidiyor. İşte bu çok güçlü ve her şeyi bilen Allah'ın takdiridir."
 ],
 [
-298.35,
-308.59,
+275.14,
+282.38,
 "Yâsîn · 39",
 "Ay'a gelince, ona menziller tayin ettik. Nihayet o eski hurma salkımının çöpü gibi yay haline dönmüştür."
 ],
 [
-308.59,
-315.21,
+282.38,
+289.64,
 "Yâsîn · 40",
 "Ne güneşin aya çatması yaraşır, ne de gece gündüzü geçebilir; onların her biri kendi yörüngesinde yüzerler."
 ],
 [
-315.21,
-320.08,
+289.64,
+294.68,
 "Yâsîn · 41",
 "Onlar için bir delil de bizim, onların neslini dolu bir gemide taşımamızdır."
 ],
 [
-320.08,
-325.07,
+294.68,
+298.34,
 "Yâsîn · 42",
 "Yine kendileri için onun gibi binecek şeyler yaratmamızdır."
 ],
 [
-325.07,
-331.18,
+298.34,
+305.12,
 "Yâsîn · 43",
 "Eğer dilesek onları boğarız da o zaman ne onların feryadına yetişen bulunur, ne de onlar kurtarılır."
 ],
 [
-331.18,
-335.64,
+305.12,
+310.26,
 "Yâsîn · 44",
 "Ancak tarafımızdan bir rahmet ve bir zamana kadar yaşatmak başka."
 ],
 [
-335.64,
-342.68,
+310.26,
+316.26,
 "Yâsîn · 45",
 "Durum böyle iken onlara: \"Önünüzdekinden ve arkanızdakinden korkun ki size rahmet edilsin\" denildiği zaman."
 ],
 [
-342.68,
-351.94,
+316.26,
+323.4,
 "Yâsîn · 46",
 "Ve kendilerine Rablerinin âyetlerinden herhangi bir âyet geldiği zaman mutlaka ondan yüz çevirirler."
 ],
 [
-351.94,
-368.43,
+323.4,
+337.98,
 "Yâsîn · 47",
 "Onlara: \"Allah'ın size rızık olarak verdiği şeylerden hayra harcayın\" dendiği zaman, o kâfirler, müminler için: \"Allah'ın dileyince doyurabileceği kimseyi biz mi doyuracağız? Siz apaçık bir sapıklık içinde değil de nesiniz?\" dediler."
 ],
 [
-368.43,
-372.71,
+337.98,
+342.42,
 "Yâsîn · 48",
 "Yine onlar: \"Eğer doğru söylüyorsanız bu kıyamet vaadi ne zaman?\" diyorlar."
 ],
 [
-372.71,
-380.74,
+342.42,
+349.96,
 "Yâsîn · 49",
 "Onlar sadece bir tek çığlığa bakıyorlar, bir çığlık ki, onlar çekişip dururken kendilerini yakalayıverir."
 ],
 [
-380.74,
-384.8,
+349.96,
+354.12,
 "Yâsîn · 50",
 "O zaman bir vasiyette bile bulunamazlar. Ailelerine de dönemezler."
 ],
 [
-388.5,
-394.91,
+357.82,
+364.77,
 "Yâsîn · 51",
 "Sûr'a üfürülmüştür, bir de ne baksınlar kabirlerinden Rablerine doğru akın ediyorlar."
 ],
 [
-394.91,
-407.98,
+364.77,
+376.91,
 "Yâsîn · 52",
 "Onlar: \"Eyvah başımıza gelenlere! Mezarımızdan bizi kim kaldırdı? O Rahmân'ın vaad buyurduğu işte bu imiş. Gönderilen peygamberler de doğru söylemişler\" derler."
 ],
 [
-407.98,
-414.99,
+376.91,
+383.85,
 "Yâsîn · 53",
 "Başka değil, sadece bir tek çığlık olmuş, derhal hepsi toplanmış huzurumuza getirilmişlerdir."
 ],
 [
-414.99,
-422.04,
+383.85,
+390.13,
 "Yâsîn · 54",
 "Artık bugün hiç kimseye zerre kadar zulmedilmez. Ancak yaptıklarınızın cezasını çekeceksiniz."
 ],
 [
-422.04,
-425.49,
+390.13,
+395.19,
 "Yâsîn · 55",
 "Gerçekten cennetlik olanlar bugün bir meşguliyet içinde zevk etmektedirler."
 ],
 [
-425.49,
-433.29,
+395.19,
+399.49,
 "Yâsîn · 56",
 "Kendileri ve eşleri gölgelerde koltuklar üzerine kurulmuşlardır."
 ],
 [
-433.29,
-437.56,
+399.49,
+403.65,
 "Yâsîn · 57",
 "Onlara orada bir meyve vardır. İsteyecekleri her şey onlarındır."
 ],
 [
-437.56,
-439.53,
+403.65,
+407.21,
 "Yâsîn · 58",
 "Onlara Rahîm olan Rab'den \"selâm\" sözü vardır."
 ],
 [
-439.53,
-442.61,
+407.21,
+410.53,
 "Yâsîn · 59",
 "Ey günahkârlar! Bugün siz bir tarafa ayrılın."
 ],
 [
-442.61,
-452.97,
+410.53,
+419.95,
 "Yâsîn · 60-61",
 "Ey Âdemoğulları! Şeytana tapmayın, o size apaçık bir düşmandır ve bana kulluk edin, doğru yol budur, diye size and vermedim mi?\" buyurulacak."
 ],
 [
-452.97,
-457.93,
+419.95,
+425.49,
 "Yâsîn · 62",
 "Böyle iken o sizden birçok nesilleri yoldan çıkardı. Ya o zaman düşünmüyor muydunuz."
 ],
 [
-457.93,
-463.61,
+425.49,
+428.09,
 "Yâsîn · 63",
 "İşte bu size vaad edilen cehennemdir."
 ],
 [
-463.61,
-466.28,
+428.09,
+432.11,
 "Yâsîn · 64",
 "Bugün yaslanın ona bakalım inkâr ettiğiniz için."
 ],
 [
-466.28,
-475.11,
+432.11,
+438.13,
 "Yâsîn · 65",
 "Bugün biz onların ağızlarını mühürleriz de neler kazandıklarını bize elleri söyler, ayakları da şahitlik eder."
 ],
 [
-475.11,
-482.12,
+438.13,
+445.93,
 "Yâsîn · 66",
 "Hem dileseydik gözlerini üzerinden silme kör ediverirdik de yola dökülürlerdi. Fakat nereden görecekler."
 ],
 [
-482.12,
-490.97,
+445.93,
+452.74,
 "Yâsîn · 67",
 "Yine dileseydik oldukları yerde kılıklarını değiştirirdik de ne ileri gidebilirlerdi, ne de geri dönebilirlerdi."
 ],
 [
-494.67,
-502.28,
+456.44,
+466.49,
 "Yâsîn · 68",
 "Bununla beraber kimin ömrünü uzatıyorsak, yaratılışta onu güç ve kuvvetini alarak tersine çeviriyoruz. Hâlâ akıllanmayacaklar mı."
 ],
 [
-502.28,
-511.26,
+466.49,
+472.69,
 "Yâsîn · 69",
 "Biz ona şiir öğretmedik. Bu ona yaraşmaz da... O sadece bir öğüt ve apaçık bir Kur'ân'dır."
 ],
 [
-511.26,
-517.49,
+472.69,
+478.07,
 "Yâsîn · 70",
 "Bu, diri olanları uyarmak ve kâfirlere de azab sözünün hak olması içindir."
 ],
 [
-517.49,
-529.5,
+478.07,
+486.67,
 "Yâsîn · 71",
 "Şunu da görmediler mi: Biz onlar için kudretimizin meydana getirdiklerinden birtakım hayvanlar yaratmışız da onlara sahip bulunuyorlar."
 ],
 [
-529.5,
-534.49,
+486.67,
+493.15,
 "Yâsîn · 72",
 "Onları, kendilerinin hizmetine vermişiz de, hem onlardan binekleri var, hem de onlardan yiyorlar."
 ],
 [
-534.49,
-542.12,
+493.15,
+499.51,
 "Yâsîn · 73",
 "Onlarda daha birçok menfaatleri ve türlü içecekleri de var. Hâlâ şükretmeyecekler mi."
 ],
 [
-542.12,
-547.91,
+499.51,
+505.09,
 "Yâsîn · 74",
 "Onlar, Allah'tan başka birtakım ilâhlar edindiler. Güya yardım olunacaklar."
 ],
 [
-547.91,
-552.82,
+505.09,
+511.25,
 "Yâsîn · 75",
 "Onların, onlara yardıma güçleri yetmez. Kendileri ise onlar için bazı askerlerdir."
 ],
 [
-552.82,
-559.11,
+511.25,
+517.45,
 "Yâsîn · 76",
 "O halde onların sözleri seni üzmesin. Biz onların içlerini de biliriz, dışlarını da."
 ],
 [
-559.11,
-566.28,
+517.45,
+523.79,
 "Yâsîn · 77",
 "İnsan, kendisini bir damla sudan yarattığımızı görmedi mi de, şimdi apaçık bir hasım kesildi."
 ],
 [
-566.28,
-575.16,
+523.79,
+530.15,
 "Yâsîn · 78",
 "Yaratılışını unutarak bize bir de mesel fırlattı: \"Kim diriltecekmiş o çürümüş kemikleri?\" dedi."
 ],
 [
-575.16,
-580.38,
+530.15,
+535.59,
 "Yâsîn · 79",
 "De ki: \"Onları ilk defa yaratan diriltecek ve o her yaratmayı bilir."
 ],
 [
-580.38,
-586.01,
+535.59,
+541.25,
 "Yâsîn · 80",
 "Size o yeşil ağaçtan bir ateş yapan O'dur. Şimdi siz ondan tutuşturmaktasınız."
 ],
 [
-586.01,
-595.51,
+541.25,
+550.77,
 "Yâsîn · 81",
 "Gökleri ve yeri yaratan, onlar gibisini yaratmaya kâdir değil midir? Elbette kâdirdir. Çünkü o her şeyi yaratandır, her şeyi bilendir."
 ],
 [
-595.51,
-601.71,
+550.77,
+556.85,
 "Yâsîn · 82",
 "O'nun emri, bir şeyi dileyince ona sadece \"Ol!\" demektir. O da hemen oluverir."
 ],
 [
-601.71,
-610.96,
+556.85,
+566.02,
 "Yâsîn · 83",
 "O halde her şeyin mülkü ve tasarrufu hükümranlığı elinde bulunan Allah'ın şanı ne yücedir. Siz de yalnız O'na döndürüleceksiniz."
 ],
 [
-614.66,
-616.93,
+569.72,
+573.41,
 "son",
 "Sadakallâhül azîm."
 ],
 [
-616.93,
-622.11,
+573.41,
+576.07,
 "son",
 "Yüce Allah doğru söylemiştir."
 ],
 [
-622.11,
-636.01,
+576.07,
+582.29,
 "son",
 "Rabbimiz, bize anladığımızla amel etmeyi, Kur'an'ı kalbimizin baharı kılmayı nasip eyle."
 ],
 [
-636.01,
-637.36,
+582.29,
+583.65,
 "son",
 "Hayırlı geceler."
 ]

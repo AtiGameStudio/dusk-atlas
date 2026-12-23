@@ -1,0 +1,708 @@
+{
+ "sahne": "minyatur",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": true,
+ "ortam": "col",
+ "tilavet": {
+  "okuyucu": "Hudhaify_128kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 404.7,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/c6002f594eec.ogg",
+    4
+   ],
+   [
+    49,
+    13,
+    37.78
+   ],
+   [
+    "tts",
+    "iso/dua/ses/1e4339fed6b0.ogg",
+    77.705
+   ],
+   [
+    "tts",
+    "iso/dua/ses/e85c07475eca.ogg",
+    118.465
+   ],
+   [
+    "tts",
+    "iso/dua/ses/a8c38d628be0.ogg",
+    154.955
+   ],
+   [
+    "tts",
+    "iso/dua/ses/d540d57dac0d.ogg",
+    218.435
+   ],
+   [
+    "tts",
+    "iso/dua/ses/8560c89254a4.ogg",
+    252.525
+   ],
+   [
+    "tts",
+    "iso/dua/ses/5f5bb5739c64.ogg",
+    299.325
+   ],
+   [
+    "tts",
+    "iso/dua/ses/4b514ac577ed.ogg",
+    329.915
+   ],
+   [
+    "tts",
+    "iso/dua/ses/e93c5dc9e44a.ogg",
+    364.005
+   ]
+  ],
+  "altyazi": [
+   [
+    4.0,
+    8.87,
+    "giris",
+    "Medine'de herkesin tanıdığı insanlar vardı."
+   ],
+   [
+    8.87,
+    12.53,
+    "giris",
+    "Ebû Bekir'ler, Ömer'ler, Osman'lar."
+   ],
+   [
+    12.53,
+    18.21,
+    "giris",
+    "Bir de kimsenin pek bakmadığı, adı tarih kitaplarının kenarında kalmış insanlar."
+   ],
+   [
+    18.21,
+    22.39,
+    "giris",
+    "Bir fakir, bir kadın, hatta bir hayvan."
+   ],
+   [
+    22.39,
+    29.17,
+    "giris",
+    "Bu gece size, Peygamber Efendimizin, kimsenin fark etmediği bu üç canı nasıl fark ettiğini anlatacağım."
+   ],
+   [
+    29.17,
+    33.58,
+    "giris",
+    "Hepsi sahih kaynaklarda geçen, ama pek az bilinen hikâyeler."
+   ],
+   [
+    37.78,
+    72.1,
+    "giris",
+    "Ey insanlar! Doğrusu biz sizi bir erkekle bir dişiden yarattık. Ve birbirinizle tanışmanız için sizi milletlere ve kabilelere ayırdık. Muhakkak ki Allah yanında en değerli ve en üstününüz O'ndan en çok korkanınızdır. Şüphesiz Allah bilendir, herşeyden haberdar olandır"
+   ],
+   [
+    77.7,
+    79.59,
+    "Culeybib",
+    "Birinci hikâye: Cüleybib."
+   ],
+   [
+    79.59,
+    82.43,
+    "Culeybib",
+    "Medine'de Cüleybib adında bir genç vardı."
+   ],
+   [
+    82.43,
+    85.61,
+    "Culeybib",
+    "Kısa boyluydu, yüzü pek güzel sayılmazdı."
+   ],
+   [
+    85.61,
+    89.55,
+    "Culeybib",
+    "Kimsesi yoktu; ne bilinen bir kabilesi, ne malı mülkü."
+   ],
+   [
+    89.55,
+    94.71,
+    "Culeybib",
+    "Adı bile küçültme ekiyle söylenirdi: Cüleybib, yani küçük Celbab."
+   ],
+   [
+    94.71,
+    98.59,
+    "Culeybib",
+    "Evlere girdiğinde bazıları onu içeri almak istemezdi."
+   ],
+   [
+    98.59,
+    105.69,
+    "Culeybib",
+    "Bir gün Peygamber Efendimiz Ensar'dan bir adamın kapısını çaldı ve dedi ki: Kızını evlendirmek istiyorum."
+   ],
+   [
+    105.69,
+    110.47,
+    "Culeybib",
+    "Adam sevinçten havalara uçtu: Başım gözüm üstüne, ya Resûlallah!"
+   ],
+   [
+    110.47,
+    114.33,
+    "Culeybib",
+    "Peygamber Efendimiz buyurdu: Kendim için değil."
+   ],
+   [
+    114.33,
+    115.26,
+    "Culeybib",
+    "Cüleybib için."
+   ],
+   [
+    118.46,
+    118.76,
+    "Culeybib",
+    "Adam bir an durdu."
+   ],
+   [
+    118.76,
+    120.87,
+    "Culeybib",
+    "Annesine danışayım, dedi."
+   ],
+   [
+    120.87,
+    124.15,
+    "Culeybib",
+    "Annesi duyunca itiraz etti: Cüleybib mi?"
+   ],
+   [
+    124.15,
+    125.49,
+    "Culeybib",
+    "Hayır, olmaz!"
+   ],
+   [
+    125.49,
+    129.31,
+    "Culeybib",
+    "Bunca kişiyi geri çevirdik, kızımızı Cüleybib'e mi vereceğiz?"
+   ],
+   [
+    129.31,
+    132.41,
+    "Culeybib",
+    "Perdenin arkasında kızları her şeyi duyuyordu."
+   ],
+   [
+    132.41,
+    136.79,
+    "Culeybib",
+    "Çıktı ve dedi ki: Allah'ın Resûlü'nün isteğini mi geri çevireceksiniz?"
+   ],
+   [
+    136.79,
+    137.89,
+    "Culeybib",
+    "Beni ona verin."
+   ],
+   [
+    137.89,
+    140.23,
+    "Culeybib",
+    "O beni asla zayi etmez."
+   ],
+   [
+    140.23,
+    143.93,
+    "Culeybib",
+    "Ve kız, kimsenin istemediği Cüleybib'le evlendi."
+   ],
+   [
+    143.93,
+    151.75,
+    "Culeybib",
+    "Peygamber Efendimiz onlar için dua etti: Allah'ım, onların üzerine hayrı bol bol yağdır, hayatlarını sıkıntılı kılma."
+   ],
+   [
+    154.95,
+    155.25,
+    "Culeybib",
+    "Bir süre sonra bir sefer oldu."
+   ],
+   [
+    155.25,
+    160.74,
+    "Culeybib",
+    "Savaş bitince Peygamber Efendimiz ashabına sordu: Kimi kaybettiniz?"
+   ],
+   [
+    160.74,
+    163.7,
+    "Culeybib",
+    "Şu şehit oldu, bu şehit oldu, dediler."
+   ],
+   [
+    163.7,
+    166.62,
+    "Culeybib",
+    "Tekrar sordu: Kimi kaybettiniz?"
+   ],
+   [
+    166.62,
+    168.8,
+    "Culeybib",
+    "Yine birkaç isim saydılar."
+   ],
+   [
+    168.8,
+    172.64,
+    "Culeybib",
+    "Peygamber Efendimiz buyurdu ki: Ama ben Cüleybib'i kaybettim."
+   ],
+   [
+    172.64,
+    174.06,
+    "Culeybib",
+    "Onu arayın."
+   ],
+   [
+    174.06,
+    175.84,
+    "Culeybib",
+    "Kimsenin aklına gelmemişti."
+   ],
+   [
+    175.84,
+    177.58,
+    "Culeybib",
+    "Aradılar ve buldular."
+   ],
+   [
+    177.58,
+    181.86,
+    "Culeybib",
+    "Cüleybib, karşısında savaştığı yedi düşmanın yanında şehit düşmüştü."
+   ],
+   [
+    181.86,
+    188.9,
+    "Culeybib",
+    "Peygamber Efendimiz geldi, başında durdu ve buyurdu: Yedi kişiyi öldürdü, sonra onu öldürdüler."
+   ],
+   [
+    188.9,
+    190.96,
+    "Culeybib",
+    "O bendendir, ben de ondanım."
+   ],
+   [
+    190.96,
+    193.5,
+    "Culeybib",
+    "O bendendir, ben de ondanım."
+   ],
+   [
+    193.5,
+    195.96,
+    "Culeybib",
+    "Sonra onu iki kolunun üzerine aldı."
+   ],
+   [
+    195.96,
+    202.54,
+    "Culeybib",
+    "Mezarı kazılırken onu kucağında tuttu; ona Peygamber Efendimizin kollarından başka bir taşıyıcı yoktu."
+   ],
+   [
+    202.54,
+    205.52,
+    "Culeybib",
+    "Kabrine kendi elleriyle koydu."
+   ],
+   [
+    205.52,
+    209.3,
+    "Culeybib",
+    "Bu hadisi İmam Müslim, Sahîh'inde rivayet eder."
+   ],
+   [
+    209.3,
+    212.23,
+    "Culeybib",
+    "Kızın sözleri ise İmam Ahmed'in Müsned'indedir."
+   ],
+   [
+    218.43,
+    220.66,
+    "Mihcen",
+    "İkinci hikâye: Mescidi süpüren kadın."
+   ],
+   [
+    220.66,
+    224.18,
+    "Mihcen",
+    "Mescid-i Nebevî'yi her gün süpüren bir kadın vardı."
+   ],
+   [
+    224.18,
+    227.32,
+    "Mihcen",
+    "Rivayetlerde adı Ümmü Mihcen olarak geçer."
+   ],
+   [
+    227.32,
+    230.2,
+    "Mihcen",
+    "Siyahi, yaşlı, fakir bir kadındı."
+   ],
+   [
+    230.2,
+    236.28,
+    "Mihcen",
+    "Sessizce gelir, mescidin tozunu, yere düşen hurma çöplerini toplar, sessizce giderdi."
+   ],
+   [
+    236.28,
+    238.72,
+    "Mihcen",
+    "Kimse ona pek dikkat etmezdi."
+   ],
+   [
+    238.72,
+    240.44,
+    "Mihcen",
+    "Bir gece vefat etti."
+   ],
+   [
+    240.44,
+    244.9,
+    "Mihcen",
+    "Ashap, Peygamber Efendimizi gece vakti uyandırıp rahatsız etmek istemediler."
+   ],
+   [
+    244.9,
+    246.34,
+    "Mihcen",
+    "Önemsiz bir iş saydılar belki."
+   ],
+   [
+    246.34,
+    249.32,
+    "Mihcen",
+    "Cenaze namazını kılıp gece onu defnettiler."
+   ],
+   [
+    252.52,
+    258.79,
+    "Mihcen",
+    "Birkaç gün sonra Peygamber Efendimiz onu sordu: Mescidi süpüren kadın nerede?"
+   ],
+   [
+    258.79,
+    260.63,
+    "Mihcen",
+    "Göremiyorum onu."
+   ],
+   [
+    260.63,
+    263.41,
+    "Mihcen",
+    "Vefat etti, ya Resûlallah, dediler."
+   ],
+   [
+    263.41,
+    267.51,
+    "Mihcen",
+    "Peygamber Efendimiz buyurdu: Neden bana haber vermediniz?"
+   ],
+   [
+    267.51,
+    270.49,
+    "Mihcen",
+    "Sonra: Bana kabrini gösterin, dedi."
+   ],
+   [
+    270.49,
+    275.81,
+    "Mihcen",
+    "Gitti, o fakir kadının kabrinin başında durdu ve onun için cenaze namazı kıldı."
+   ],
+   [
+    275.81,
+    281.39,
+    "Mihcen",
+    "Ardından buyurdu ki: Bu kabirler, sahipleri için karanlıklarla doludur."
+   ],
+   [
+    281.39,
+    285.19,
+    "Mihcen",
+    "Allah, benim kıldığım namaz sayesinde onları aydınlatır."
+   ],
+   [
+    285.19,
+    288.97,
+    "Mihcen",
+    "Bu hadisi İmam Buhârî ve İmam Müslim rivayet eder."
+   ],
+   [
+    288.97,
+    293.12,
+    "Mihcen",
+    "Mescidin tozunu süpüren bir el, Allah'ın Resûlü'nün gözünden kaçmamıştı."
+   ],
+   [
+    299.32,
+    299.62,
+    "deve",
+    "Üçüncü hikâye: Şikâyet eden deve."
+   ],
+   [
+    299.62,
+    303.21,
+    "deve",
+    "Bir gün Peygamber Efendimiz, Ensar'dan birine ait bir hurma bahçesine girdi."
+   ],
+   [
+    303.21,
+    305.33,
+    "deve",
+    "Bahçede bağlı bir deve vardı."
+   ],
+   [
+    305.33,
+    308.81,
+    "deve",
+    "Deve Peygamber Efendimizi görünce inledi, inledi."
+   ],
+   [
+    308.81,
+    310.51,
+    "deve",
+    "Gözlerinden yaşlar aktı."
+   ],
+   [
+    310.51,
+    312.71,
+    "deve",
+    "Peygamber Efendimiz yanına gitti."
+   ],
+   [
+    312.71,
+    316.95,
+    "deve",
+    "Elini devenin başına, kulaklarının arkasına koydu, okşadı."
+   ],
+   [
+    316.95,
+    319.07,
+    "deve",
+    "Deve sakinleşti, sustu."
+   ],
+   [
+    319.07,
+    321.93,
+    "deve",
+    "Sonra sordu: Bu devenin sahibi kim?"
+   ],
+   [
+    321.93,
+    323.15,
+    "deve",
+    "Bu deve kimin?"
+   ],
+   [
+    323.15,
+    326.71,
+    "deve",
+    "Ensar'dan bir genç koşarak geldi: Benim, ya Resûlallah."
+   ],
+   [
+    329.91,
+    338.88,
+    "deve",
+    "Peygamber Efendimiz ona şöyle buyurdu: Allah'ın sana mülk olarak verdiği bu hayvan hakkında Allah'tan korkmuyor musun?"
+   ],
+   [
+    338.88,
+    343.36,
+    "deve",
+    "O bana şikâyet etti ki, sen onu aç bırakıyor ve çok yoruyorsun."
+   ],
+   [
+    343.36,
+    351.32,
+    "deve",
+    "Bu hadisi Ebû Dâvûd Sünen'inde, İmam Ahmed de Müsned'inde rivayet eder; hadis âlimleri senedini sahih kabul etmiştir."
+   ],
+   [
+    351.32,
+    353.42,
+    "deve",
+    "Bir hayvanın gözyaşı."
+   ],
+   [
+    353.42,
+    355.92,
+    "deve",
+    "Kimse için bir şey ifade etmezdi belki."
+   ],
+   [
+    355.92,
+    357.8,
+    "deve",
+    "Ama o, onu da duydu."
+   ],
+   [
+    364.0,
+    367.11,
+    "son",
+    "Kimsenin istemediği bir genç: O bendendir, ben de ondanım."
+   ],
+   [
+    367.11,
+    371.61,
+    "son",
+    "Kimsenin haber vermediği bir kadın: Neden bana haber vermediniz?"
+   ],
+   [
+    371.61,
+    375.81,
+    "son",
+    "Kimsenin dinlemediği bir deve: Allah'tan korkmuyor musun?"
+   ],
+   [
+    375.81,
+    377.29,
+    "son",
+    "O, görünmeyeni gördü."
+   ],
+   [
+    377.29,
+    386.07,
+    "son",
+    "Ve bize de öğretti: Allah sizin suretlerinize ve mallarınıza bakmaz; kalplerinize ve amellerinize bakar."
+   ],
+   [
+    386.07,
+    388.57,
+    "son",
+    "Allahümme salli alâ seyyidinâ Muhammed."
+   ],
+   [
+    388.57,
+    389.53,
+    "son",
+    "Hayırlı geceler."
+   ]
+  ]
+ },
+ "sure": 404.7,
+ "levhalar": {
+  "giris": {
+   "tur": "medine",
+   "baslik": "Az Bilinen Hikâyeler",
+   "alt": "Peygamber Efendimizin hayatından · 2",
+   "turler": [
+    "medine",
+    "gece"
+   ]
+  },
+  "Culeybib": {
+   "tur": "kum",
+   "baslik": "I · Cüleybib",
+   "alt": "\"O bendendir, ben de ondanım\"",
+   "turler": [
+    "medine",
+    "kum"
+   ]
+  },
+  "Mihcen": {
+   "tur": "kabristan",
+   "baslik": "II · Mescidi Süpüren Kadın",
+   "alt": "\"Neden bana haber vermediniz?\"",
+   "turler": [
+    "mescid",
+    "kabristan"
+   ]
+  },
+  "deve": {
+   "tur": "bahce",
+   "baslik": "III · Şikâyet Eden Deve",
+   "alt": "Ensar'ın hurma bahçesi",
+   "turler": [
+    "bahce",
+    "kum"
+   ]
+  },
+  "son": {
+   "tur": "gece",
+   "turler": [
+    "gece"
+   ]
+  }
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 0,
+  "levha": "gece",
+  "p": 0.4,
+  "yazi": [
+   {
+    "m": "AZ BİLİNEN HİKÂYELER · 2",
+    "b": 30,
+    "y": 112,
+    "renk": "#f0cf78"
+   },
+   {
+    "m": "Kimsenin İstemediği Sahâbî",
+    "b": 62,
+    "y": 190
+   },
+   {
+    "m": "\"O bendendir\"",
+    "b": 62,
+    "y": 265,
+    "renk": "#f0cf78"
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Kimsenin İstemediği Sahâbî… Peygamberimiz \"O Bendendir\" Dedi | Az Bilinen Hikâyeler 2",
+  "description": "Medine'de kimsenin fark etmediği üç can ve onları fark eden Peygamber Efendimiz (s.a.v.). Hepsi sahih kaynaklardan:\n\n01:17 I. Cüleybib: Kimsenin kızını vermek istemediği fakir genç. Şehit düştüğünde Peygamberimiz: \"O bendendir, ben de ondanım.\" (Müslim, Fedâilü's-Sahâbe 131 no. 2472; Ahmed, Müsned 19784)\n03:38 II. Mescidi Süpüren Kadın: \"Neden bana haber vermediniz?\" (Buhârî, Salât 72 no. 458; Müslim, Cenâiz 71 no. 956)\n04:59 III. Şikâyet Eden Deve: \"Allah'ın sana verdiği bu hayvan hakkında Allah'tan korkmuyor musun?\" (Ebû Dâvûd, Cihâd 44 no. 2549)\n\nGirişte okunan ayet: Hucurât 13. Kâri: Ali el-Huzeyfî (everyayah.com arşivi). Anlatım yapay zekâ sesiyle seslendirilmiştir.\nGörseller Osmanlı minyatür geleneğinden esinlenmiştir; Peygamber Efendimiz ve sahâbe tasvir edilmemiştir.\n\nBölüm 1: Pazardaki Sarılma, Küçük Kuşun Yası, Ağlayan Kütük\n#siyer #peygamberimizinhayatı #sahabe",
+  "tags": [
+   "peygamberimizin hayatı",
+   "az bilinen hikayeler",
+   "siyer",
+   "sahabe hikayeleri",
+   "cüleybib",
+   "ümmü mihcen",
+   "mescidi süpüren kadın",
+   "şikayet eden deve",
+   "hz muhammed hikayeleri",
+   "peygamber efendimizin merhameti",
+   "dini hikayeler",
+   "islami hikayeler",
+   "sesli hikaye",
+   "uyumadan önce dinle",
+   "peygamber sevgisi"
+  ]
+ },
+ "altyaziStil": {
+  "boy": 58,
+  "renk": "&H00A8E8FF",
+  "kenar": "&H00501E10",
+  "cizgi": 4.5,
+  "kalin": true,
+  "etiket": false,
+  "marj": 100,
+  "yan": 200
+ }
+}
