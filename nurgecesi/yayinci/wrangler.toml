@@ -1,0 +1,16 @@
+name = "nur-gecesi"
+main = "index.js"
+compatibility_date = "2025-09-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "KAYIT"
+id = "4af95b043f764e7f8fe8b7e7fb68c81c"
+
+[[kv_namespaces]]
+binding = "SECIM"
+id = "3d332d906ea746d6b5ce0096a5a605e5"
+
+# Zamanlayici yok (hesapta cron siniri dolu): insta-secim-bot cron */10 -> service binding NUR -> /calis
+# Gizli: PANEL_ANAHTAR (secim'de NUR_ANAHTAR, ofis Pages'te NUR_ANAHTAR ayni deger)
+

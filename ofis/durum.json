@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-22T17:45:00+03:00",
+ "guncellendi": "2026-12-23T13:00:00+03:00",
  "ozet": "Nur Gecesi: 12 uzun video + Shorts. 01-04 ve 07 yüklendi. 05,06,09,10,11,12 altyazılı/hareketli yeniden çiziliyor (bulutta). Plan: D:\\NurGecesi\\YAYIN_PLANI.html (kopyala düğmeleri, Yükledim işareti).",
  "senden": [
   {
@@ -562,5 +562,110 @@
    "kim": "Shorts Ustası",
    "ne": "2 Short hazırlandı."
   }
- ]
+ ],
+ "nur": {
+  "ozet": "YouTube: 7 video yüklendi/planlandı, 6 video bilgisayarda yüklenmeyi bekliyor. Instagram: otomatik paylaşım altyapısı kuruldu, tek seferlik bağlantı bekleniyor.",
+  "senden": [
+   {
+    "id": "ig-baglan",
+    "baslik": "Instagram otomatik paylaşımını aç (tek sefer)",
+    "nasil": "1) \"Anahtarı göster\"e bas → Meta sayfasında App secret yanındaki Göster'e bas, Facebook şifreni gir, çıkan anahtarı kopyala. 2) Buradaki kutuya yapıştır → \"Bağla\". Bitti.",
+    "link": "https://developers.facebook.com/apps/2607249023021787/settings/basic/",
+    "linkAd": "Anahtarı göster",
+    "ozel": "ig-baglan"
+   },
+   {
+    "id": "yt-06-12",
+    "baslik": "YouTube: 6 videoyu yükle ve planla",
+    "nasil": "D:\\NurGecesi\\videolar klasöründeki 06, 08, 09, 10, 11, 12. Her birini dosya adındaki tarihte 21:00'a planla (başlık/açıklama metinler klasöründe). Günlük yükleme sınırı varsa 2–3 tanesini yarın yükle.",
+    "secenekler": [
+     "Yaptım"
+    ]
+   }
+  ],
+  "youtube": [
+   {
+    "kod": "T1",
+    "zaman": "2026-12-23T20:00",
+    "ad": "Yatmadan Önce Tesbihat",
+    "durum": "planli"
+   },
+   {
+    "kod": "01",
+    "zaman": "2026-12-24T21:00",
+    "ad": "Az Bilinen Hikâyeler 1",
+    "durum": "planli"
+   },
+   {
+    "kod": "02",
+    "zaman": "2026-12-26T21:00",
+    "ad": "Yatmadan Önce Okudukları",
+    "durum": "planli"
+   },
+   {
+    "kod": "03",
+    "zaman": "2026-12-28T21:00",
+    "ad": "Mesnevî: Papağan",
+    "durum": "planli"
+   },
+   {
+    "kod": "04",
+    "zaman": "2026-12-30T21:00",
+    "ad": "Çocuklar İçin Dualar",
+    "durum": "planli"
+   },
+   {
+    "kod": "05",
+    "zaman": "2027-01-01T21:00",
+    "ad": "100 Yıl Uyuyan Adam",
+    "durum": "planli"
+   },
+   {
+    "kod": "06",
+    "zaman": "2027-01-03T21:00",
+    "ad": "Miraç Kandili",
+    "durum": "yuklenecek"
+   },
+   {
+    "kod": "07",
+    "zaman": "2027-01-05T21:00",
+    "ad": "Peygamber Duaları",
+    "durum": "planli"
+   },
+   {
+    "kod": "08",
+    "zaman": "2027-01-07T21:00",
+    "ad": "Esmâ-ül Hüsnâ",
+    "durum": "yuklenecek"
+   },
+   {
+    "kod": "09",
+    "zaman": "2027-01-09T21:00",
+    "ad": "Az Bilinen Hikâyeler 2",
+    "durum": "yuklenecek"
+   },
+   {
+    "kod": "10",
+    "zaman": "2027-01-11T21:00",
+    "ad": "Anne Baba Duaları",
+    "durum": "yuklenecek"
+   },
+   {
+    "kod": "11",
+    "zaman": "2027-01-13T21:00",
+    "ad": "Yasin Meali",
+    "durum": "yuklenecek"
+   },
+   {
+    "kod": "12",
+    "zaman": "2027-01-15T21:00",
+    "ad": "Mülk Suresi",
+    "durum": "yuklenecek"
+   }
+  ],
+  "notlar": [
+   "Reels her gün 20:00, kaydırmalı dua kartı haftada 3 (13:00), hikâye 07:30 / 22:30.",
+   "Shorts S04–S12 sırada: her uzun videodan 1 gün sonra 19:00."
+  ]
+ }
 }

@@ -1,0 +1,128 @@
+// Nur Gecesi Instagram yayıncısı (Cloudflare Worker, cron 5 dk).
+// KV KAYIT (para-ofisi-kayit): ng:sira (gönderi kuyruğu), ng:istat (hesap istatistiği), ng:log, m:<ad> (geçici medya dosyası, metadata {k,tip}).
+// KV SECIM (insta secim DURUM): ng:token (secim.ascdijital.com/ig-giris yazar).
+// Medya Instagram'a /m/<ad>?k=<anahtar> adresinden verilir; yayından sonra silinir.
+
+const G = 'https://graph.facebook.com/v27.0';
+const IG = '17841459733142856';
+const KOK = 'https://nur-gecesi.asckoala.workers.dev';
+
+async function token(env) {
+  const t = JSON.parse((await env.SECIM.get('ng:token')) || 'null');
+  return t?.token || null;
+}
+
+async function api(env, yol, params = {}, method = 'GET') {
+  const tok = await token(env);
+  if (!tok) return { error: { message: 'Instagram bağlı değil (token yok)' } };
+  const q = new URLSearchParams({ ...params, access_token: tok });
+  const r = method === 'GET' ? await fetch(`${G}${yol}?${q}`) : await fetch(`${G}${yol}`, { method, body: q });
+  return r.json().catch(() => ({ error: { message: 'HTTP ' + r.status } }));
+}
+
+const sira = async env => JSON.parse((await env.KAYIT.get('ng:sira')) || '[]');
+const medyaUrl = (g, ad) => `${KOK}/m/${encodeURIComponent(ad)}?k=${g.k}`;
+
+async function log(env, s) {
+  const l = JSON.parse((await env.KAYIT.get('ng:log')) || '[]');
+  l.unshift({ t: Date.now(), s }); await env.KAYIT.put('ng:log', JSON.stringify(l.slice(0, 40)));
+}
+
+// Bir gönderiyi bir adım ilerlet. Dönüş: değişti mi.
+async function ilerlet(env, g) {
+  const now = Date.now();
+  if (g.durum === 'bekliyor' && Date.parse(g.zaman) <= now) {
+    let k;
+    const tur = g.tur;
+    if (tur === 'reels') {
+      const p = { media_type: 'REELS', video_url: medyaUrl(g, g.dosyalar[0]), caption: g.metin || '', share_to_feed: 'true' };
+      if (g.kapak) p.cover_url = medyaUrl(g, g.kapak);
+      k = await api(env, `/${IG}/media`, p, 'POST');
+    } else if (tur === 'gorsel') {
+      k = await api(env, `/${IG}/media`, { image_url: medyaUrl(g, g.dosyalar[0]), caption: g.metin || '' }, 'POST');
+    } else if (tur === 'kaydirmali') {
+      const cocuk = [];
+      for (const d of g.dosyalar) {
+        const c = await api(env, `/${IG}/media`, { image_url: medyaUrl(g, d), is_carousel_item: 'true' }, 'POST');
+        if (!c.id) { k = c; break; }
+        cocuk.push(c.id);
+      }
+      if (!k) k = await api(env, `/${IG}/media`, { media_type: 'CAROUSEL', children: cocuk.join(','), caption: g.metin || '' }, 'POST');
+    } else if (tur === 'hikaye') {
+      const d = g.dosyalar[0], v = /\.mp4$/i.test(d);
+      k = await api(env, `/${IG}/media`, { media_type: 'STORIES', [v ? 'video_url' : 'image_url']: medyaUrl(g, d) }, 'POST');
+    }
+    if (k?.id) {
+      g.kap = k.id; g.durum = 'isleniyor'; g.bas = now;
+      for (let i = 0; i < 8; i++) { await new Promise(r => setTimeout(r, 5000)); const s = await api(env, `/${g.kap}`, { fields: 'status_code' }); if (s.status_code !== 'IN_PROGRESS') break; }
+      await ilerlet(env, g);
+    }
+    else { g.durum = 'hata'; g.hata = k?.error?.message || 'bilinmeyen hata'; await log(env, `${g.baslik}: ${g.hata}`); }
+    return true;
+  }
+  if (g.durum === 'isleniyor') {
+    const s = await api(env, `/${g.kap}`, { fields: 'status_code,status' });
+    if (s.status_code === 'FINISHED') {
+      const y = await api(env, `/${IG}/media_publish`, { creation_id: g.kap }, 'POST');
+      if (y.id) {
+        const p = await api(env, `/${y.id}`, { fields: 'permalink' });
+        Object.assign(g, { durum: 'yayinda', medya: y.id, link: p.permalink || null, yayin: Date.now() });
+        await log(env, `${g.baslik}: yayında`);
+        for (const d of [...g.dosyalar, g.kapak].filter(Boolean)) await env.KAYIT.delete('m:' + d);
+      } else { g.durum = 'hata'; g.hata = y.error?.message || 'yayın hatası'; await log(env, `${g.baslik}: ${g.hata}`); }
+      return true;
+    }
+    if (s.status_code === 'ERROR' || now - g.bas > 3600e3) {
+      g.durum = 'hata'; g.hata = s.status || s.error?.message || 'işleme zaman aşımı'; await log(env, `${g.baslik}: ${g.hata}`);
+      return true;
+    }
+  }
+  return false;
+}
+
+async function istatistik(env) {
+  const h = await api(env, `/${IG}`, { fields: 'username,followers_count,follows_count,media_count,profile_picture_url' });
+  if (h.error) return;
+  const m = await api(env, `/${IG}/media`, { fields: 'id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit: '12' });
+  const medya = [];
+  for (const x of m.data || []) {
+    let izlenme = null;
+    const i = await api(env, `/${x.id}/insights`, { metric: 'views' });
+    if (i.data?.[0]) izlenme = i.data[0].values?.[0]?.value ?? i.data[0].total_value?.value ?? null;
+    medya.push({ id: x.id, tur: x.media_product_type === 'REELS' ? 'reels' : x.media_type === 'CAROUSEL_ALBUM' ? 'kaydirmali' : 'gorsel', link: x.permalink, zaman: x.timestamp,
+      metin: (x.caption || '').split('\n')[0].slice(0, 90), begeni: x.like_count ?? 0, yorum: x.comments_count ?? 0, izlenme, resim: x.thumbnail_url || x.media_url || null });
+  }
+  await env.KAYIT.put('ng:istat', JSON.stringify({ t: Date.now(), hesap: h, medya }));
+}
+
+async function calis(env, zorla) {
+  const s = await sira(env);
+  let degisti = false;
+  for (const g of s) {
+    if (g.durum !== 'bekliyor' && g.durum !== 'isleniyor') continue;
+    try { if (await ilerlet(env, g)) degisti = true; }
+    catch (e) { g.durum = 'hata'; g.hata = String(e.message || e); degisti = true; }
+  }
+  if (degisti) await env.KAYIT.put('ng:sira', JSON.stringify(s));
+  const d = new Date();
+  if (zorla || d.getUTCMinutes() < 5 || degisti) await istatistik(env);
+  return s;
+}
+
+export default {
+  async scheduled(ev, env, ctx) { ctx.waitUntil(calis(env, false)); },
+  async fetch(req, env, ctx) {
+    const u = new URL(req.url);
+    if (u.pathname.startsWith('/m/')) {
+      const ad = decodeURIComponent(u.pathname.slice(3));
+      const m = await env.KAYIT.getWithMetadata('m:' + ad, 'stream');
+      if (!m.value || u.searchParams.get('k') !== m.metadata?.k) return new Response('yok', { status: 404 });
+      return new Response(m.value, { headers: { 'content-type': m.metadata.tip || 'application/octet-stream' } });
+    }
+    // panel "şimdi çalıştır" (ofis Pages Function çağırır)
+    if (u.pathname === '/calis' && env.PANEL_ANAHTAR && req.headers.get('x-anahtar') === env.PANEL_ANAHTAR) {
+      return Response.json(await calis(env, true));
+    }
+    return new Response('Nur Gecesi', { status: 200 });
+  },
+};

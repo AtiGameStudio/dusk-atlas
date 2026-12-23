@@ -1,5 +1,7 @@
-// Para Ofisi: şifre kapısı + küçük vekil uçlar (Cloudflare Pages Functions)
+// Nur Gecesi Paneli: şifre kapısı + API (Cloudflare Pages Functions)
+// Bağlamalar: KAYIT (para-ofisi-kayit KV), SECIM (insta secim DURUM KV, ng:token / ng:fbsecret), NUR (nur-gecesi worker), gizli OFIS_SIFRE, NUR_ANAHTAR
 const DURUM = 'https://raw.githubusercontent.com/AtiGameStudio/dusk-atlas/main/ofis/durum.json';
+const GIRIS_URL = 'https://www.facebook.com/dialog/oauth?client_id=2607249023021787&config_id=1452237706495846&redirect_uri=https%3A%2F%2Fsecim.ascdijital.com%2Fig-giris&response_type=code';
 
 async function ozet(s) {
   const b = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('ofis:' + s));
@@ -9,59 +11,82 @@ async function ozet(s) {
 function giris(hata) {
   const html = `<!doctype html><html lang="tr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Para Ofisi</title><style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0e1220;color:#e8e6f0;font:16px system-ui,sans-serif}
-form{background:#161b2e;padding:32px;border-radius:14px;width:min(320px,86vw);box-shadow:0 10px 40px #0008}
-h1{margin:0 0 18px;font-size:20px;letter-spacing:.04em}h1 span{color:#ffb347}
-input{width:100%;box-sizing:border-box;padding:12px;border-radius:8px;border:1px solid #2a3150;background:#0e1220;color:#fff;font-size:16px}
-button{margin-top:12px;width:100%;padding:12px;border:0;border-radius:8px;background:#ffb347;color:#1a1300;font-weight:700;font-size:16px;cursor:pointer}
-p{color:#ff6b6b;margin:10px 0 0;font-size:14px}</style></head><body>
-<form method="post" action="/giris"><h1>PARA <span>OFİSİ</span></h1>
+<title>Nur Gecesi Paneli</title><style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;background:#0b1020 radial-gradient(circle at 50% 0,#1b2547,#0b1020 70%);color:#ece7da;font:16px system-ui,"Segoe UI",sans-serif}
+form{background:#121a33;padding:34px 30px;border-radius:18px;width:min(320px,86vw);box-shadow:0 20px 60px #0009;border:1px solid #232d52}
+h1{margin:0 0 4px;font-size:22px;font-weight:600}h1 span{color:#e9c46a}small{display:block;color:#8a93b5;margin-bottom:20px}
+input{width:100%;box-sizing:border-box;padding:13px;border-radius:10px;border:1px solid #2a3560;background:#0b1020;color:#fff;font-size:16px}
+button{margin-top:12px;width:100%;padding:13px;border:0;border-radius:10px;background:#e9c46a;color:#1d1603;font-weight:700;font-size:16px;cursor:pointer}
+p{color:#ff8a80;margin:10px 0 0;font-size:14px}</style></head><body>
+<form method="post" action="/giris"><h1>☾ Nur <span>Gecesi</span></h1><small>Yönetim paneli</small>
 <input type="password" name="sifre" placeholder="Şifre" autofocus required>
 <button>Gir</button>${hata ? '<p>Şifre yanlış.</p>' : ''}</form></body></html>`;
   return new Response(html, { status: hata ? 401 : 200, headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'no-store' } });
 }
 
-export async function onRequest({ request, env, next }) {
-  const url = new URL(request.url);
-  if (!env.OFIS_SIFRE) return new Response('Ofis şifresi ayarlı değil.', { status: 503 });
+const J = (o, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+const kv = async (env, k, v) => JSON.parse((await env.KAYIT.get(k)) || 'null') ?? v;
+const calistir = env => env.NUR?.fetch('https://nur/calis', { headers: { 'x-anahtar': env.NUR_ANAHTAR } }).then(r => r.json()).catch(() => null);
+
+export async function onRequest({ request, env, next, waitUntil }) {
+  const url = new URL(request.url), P = url.pathname;
+  if (!env.OFIS_SIFRE) return new Response('Panel şifresi ayarlı değil.', { status: 503 });
   const hedef = await ozet(env.OFIS_SIFRE);
 
-  if (url.pathname === '/giris' && request.method === 'POST') {
+  if (P === '/giris' && request.method === 'POST') {
     const f = await request.formData();
-    if ((await ozet(f.get('sifre') || '')) === hedef) {
-      return new Response(null, { status: 303, headers: {
-        Location: '/', 'Set-Cookie': `ofis=${hedef}; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax` } });
-    }
+    if ((await ozet(f.get('sifre') || '')) === hedef)
+      return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': `ofis=${hedef}; Path=/; Max-Age=31536000; HttpOnly; Secure; SameSite=Lax` } });
     return giris(true);
   }
-
   const cerez = (request.headers.get('Cookie') || '').split(/;\s*/);
   if (!cerez.includes('ofis=' + hedef)) return giris(false);
 
-  if (url.pathname === '/cikis') {
-    return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': 'ofis=; Path=/; Max-Age=0' } });
+  if (P === '/cikis') return new Response(null, { status: 303, headers: { Location: '/', 'Set-Cookie': 'ofis=; Path=/; Max-Age=0' } });
+  if (P === '/baglan') return Response.redirect(GIRIS_URL, 302);
+
+  if (P === '/api/panel') {
+    let d = {};
+    try { d = await (await fetch(DURUM + '?t=' + Date.now(), { cf: { cacheTtl: 20 } })).json(); } catch (e) {}
+    const tok = JSON.parse((await env.SECIM.get('ng:token')) || 'null');
+    const sira = (await kv(env, 'ng:sira', [])).map(({ k, ...g }) => g);
+    return J({
+      nur: d.nur || {}, guncellendi: d.guncellendi,
+      tamamlar: await kv(env, 'tamamlar', {}),
+      sira, istat: await kv(env, 'ng:istat', null), log: await kv(env, 'ng:log', []),
+      ig: { bagli: !!tok?.token, zaman: tok?.zaman || null, sure: tok?.sure || null, anahtar: !!(await env.SECIM.get('ng:fbsecret')) },
+    });
   }
-  if (url.pathname === '/api/durum') {
-    let d;
-    try { d = await (await fetch(DURUM + '?t=' + Date.now(), { cf: { cacheTtl: 20 } })).json(); }
-    catch (e) { d = await (await env.ASSETS.fetch(new Request(url.origin + '/durum-yerel.json'))).json(); } // yalnız yerel test
-    d._tamamlar = env.KAYIT ? JSON.parse((await env.KAYIT.get('tamamlar')) || '{}') : {};
-    return new Response(JSON.stringify(d), { headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } });
+  if (request.method === 'POST' && P.startsWith('/api/')) {
+    const b = await request.json().catch(() => ({}));
+    if (P === '/api/tamam') {
+      const t = await kv(env, 'tamamlar', {});
+      t[String(b.id).slice(0, 80)] = { zaman: new Date().toISOString(), ne: String(b.ne || '').slice(0, 200), cevap: b.cevap ? String(b.cevap).slice(0, 200) : null };
+      await env.KAYIT.put('tamamlar', JSON.stringify(t));
+      return J({ ok: true });
+    }
+    if (P === '/api/anahtar') {
+      const s = String(b.anahtar || '').trim();
+      if (!/^[0-9a-f]{32}$/i.test(s)) return J({ hata: 'Anahtar 32 karakterlik harf/rakam olmalı. Tekrar kopyala.' }, 400);
+      await env.SECIM.put('ng:fbsecret', s);
+      return J({ ok: true, git: '/baglan' });
+    }
+    const s = await kv(env, 'ng:sira', []), g = s.find(x => x.id === b.id);
+    if (!g) return J({ hata: 'gönderi yok' }, 404);
+    if (P === '/api/ig/simdi') { g.zaman = new Date().toISOString(); g.durum = 'bekliyor'; delete g.hata; }
+    else if (P === '/api/ig/tekrar') { g.durum = 'bekliyor'; delete g.hata; delete g.kap; }
+    else if (P === '/api/ig/sil') {
+      for (const d of [...(g.dosyalar || []), g.kapak].filter(Boolean)) await env.KAYIT.delete('m:' + d);
+      s.splice(s.indexOf(g), 1);
+    } else return J({ hata: 'bilinmeyen' }, 400);
+    await env.KAYIT.put('ng:sira', JSON.stringify(s));
+    if (P !== '/api/ig/sil') waitUntil(calistir(env));
+    return J({ ok: true });
   }
-  if (url.pathname === '/api/tamam' && request.method === 'POST') {
-    if (!env.KAYIT) return new Response('kayit yok', { status: 501 });
-    const { id, ne, cevap } = await request.json();
-    const t = JSON.parse((await env.KAYIT.get('tamamlar')) || '{}');
-    t[String(id).slice(0, 80)] = { zaman: new Date().toISOString(), ne: String(ne || '').slice(0, 200), cevap: cevap ? String(cevap).slice(0, 200) : null };
-    await env.KAYIT.put('tamamlar', JSON.stringify(t));
-    return new Response('ok');
-  }
-  if (url.pathname === '/api/txt') {
-    const u = url.searchParams.get('u') || '';
-    if (!u.startsWith('https://github.com/AtiGameStudio/')) return new Response('izin yok', { status: 400 });
-    const r = await fetch(u, { cf: { cacheTtl: 300 } });
-    return new Response(await r.text(), { status: r.status, headers: { 'content-type': 'text/plain; charset=utf-8' } });
+  if (P.startsWith('/api/medya/')) {
+    const m = await env.KAYIT.getWithMetadata('m:' + decodeURIComponent(P.slice(11)), 'stream');
+    if (!m.value) return new Response('yok', { status: 404 });
+    return new Response(m.value, { headers: { 'content-type': m.metadata?.tip || 'application/octet-stream', 'cache-control': 'private, max-age=3600' } });
   }
 
   const res = await next();

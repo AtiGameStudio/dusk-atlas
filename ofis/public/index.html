@@ -4,23 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Para Ofisi</title>
+<meta name="theme-color" content="#0b1020">
+<title>Nur Gecesi Paneli</title>
 <link rel="stylesheet" href="/stil.css">
 </head>
 <body>
 <header class="ust">
-  <a class="logo" href="#/">PARA <span>OFİSİ</span></a>
-  <nav id="menu">
-    <a href="#/">Ofis</a>
-    <a href="#/deneyler">Deneyler</a>
-    <a href="#/videolar">Videolar</a>
-    <a href="#/takvim">Takvim</a>
-    <a href="#/gunluk">Günlük</a>
-  </nav>
+  <div class="marka">☾ Nur <b>Gecesi</b></div>
+  <div id="sayilar" class="sayilar"></div>
+  <a class="cikis" href="/cikis" title="Çıkış">Çıkış</a>
 </header>
-<main id="sayfa"></main>
-<div class="bildirim" id="bildirim"></div>
-<script src="/sahne.js"></script>
+<main>
+  <p id="ozet" class="ozet"></p>
+  <section id="senden-k"><h2>Senden beklenenler</h2><div id="senden"></div></section>
+  <section><h2>Yaklaşan paylaşımlar <small>7 gün</small></h2><div id="takvim" class="takvim"></div></section>
+  <section><h2>Instagram kuyruğu</h2><div id="sira"></div></section>
+  <section><h2>Son Instagram gönderileri</h2><div id="son" class="izgara"></div></section>
+  <section><h2>YouTube planı</h2><div id="yt"></div></section>
+  <section><h2>Son işlemler</h2><ul id="log" class="log"></ul></section>
+</main>
+<div id="bildirim" class="bildirim"></div>
 <script src="/uygulama.js"></script>
 </body>
 </html>
