@@ -1,6 +1,7 @@
 """YouTube Analytics girişi (bir kez): yerel sunucu açar, tarayıcıda Google izin sayfasını açar,
 kullanıcı Nur Gecesi kanalını seçip izin verir → refresh token KV 'yt:oauth'a yazılır (panel /api/ytanaliz kullanır).
-python nurgecesi/yt_giris.py
+python nurgecesi/yt_giris.py [--kanal ng|en|da] [--tarayici-yok]
+Kanal ng → KV 'yt:oauth' (panel), diğerleri 'yt:oauth:<kanal>'. Kapsam: yükleme + yönetim + analitik.
 """
 import json, os, glob, http.server, urllib.parse, urllib.request, webbrowser, sys
 sys.path.insert(0, os.path.dirname(__file__))
@@ -10,7 +11,10 @@ IMZA = os.path.join(os.path.dirname(__file__), '../../../OYUN/GoJump/imza/google
 c = json.load(open(glob.glob(os.path.join(IMZA, 'client_secret_*.json'))[0]))['installed']
 PORT = 8765
 RED = f'http://localhost:{PORT}'
-SC = 'https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly'
+SC = ('https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly '
+      'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube')
+KANAL = sys.argv[sys.argv.index('--kanal') + 1] if '--kanal' in sys.argv else 'ng'
+ANAHTAR = 'yt:oauth' if KANAL == 'ng' else 'yt:oauth:' + KANAL
 url = 'https://accounts.google.com/o/oauth2/v2/auth?' + urllib.parse.urlencode({
     'client_id': c['client_id'], 'redirect_uri': RED, 'response_type': 'code', 'scope': SC,
     'access_type': 'offline', 'prompt': 'consent select_account'})
@@ -27,7 +31,7 @@ class H(http.server.BaseHTTPRequestHandler):
         t = json.load(urllib.request.urlopen('https://oauth2.googleapis.com/token', veri, timeout=60))
         if 'refresh_token' not in t: msg = 'Hata: refresh token gelmedi'
         else:
-            ig.koy('yt:oauth', {'client_id': c['client_id'], 'client_secret': c['client_secret'], 'refresh_token': t['refresh_token']})
+            ig.koy(ANAHTAR, {'client_id': c['client_id'], 'client_secret': c['client_secret'], 'refresh_token': t['refresh_token']})
             k = json.load(urllib.request.urlopen(urllib.request.Request(
                 'https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true',
                 headers={'Authorization': 'Bearer ' + t['access_token']}), timeout=60))
@@ -41,6 +45,6 @@ class H(http.server.BaseHTTPRequestHandler):
 
 
 print('Giriş adresi:', url, flush=True)
-webbrowser.open(url)
+if '--tarayici-yok' not in sys.argv: webbrowser.open(url)
 s = http.server.HTTPServer(('localhost', PORT), H)
 while 'm' not in sonuc: s.handle_request()

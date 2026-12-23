@@ -3,6 +3,8 @@
 // KV SECIM (insta secim DURUM): ng:token (secim.ascdijital.com/ig-giris yazar).
 // Medya Instagram'a /m/<ad>?k=<anahtar> adresinden verilir; yayından sonra silinir.
 
+import { ytCalis } from './yt.js';
+
 const G = 'https://graph.facebook.com/v27.0';
 const IG = '17841459733142856';
 const KOK = 'https://nur-gecesi.asckoala.workers.dev';
@@ -135,7 +137,8 @@ async function calis(env, zorla) {
   const d = new Date();
   let ist = null;
   if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
-  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok') };
+  const yt = await ytCalis(env, log).catch(e => 'hata: ' + e);
+  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok'), yt };
 }
 
 export default {
