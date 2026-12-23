@@ -648,34 +648,386 @@
   ],
   "planlar": [
    {
-    "grup": "Sade denemeler (çizgi film yok, hangisi tutarsa ona ağırlık)",
+    "grup": "Sade denemeler (çizgi film yok — tutana ağırlık)",
     "baslik": "Güzel arka plan + dua",
-    "detay": "Sakin gece/doğa manzarası, ekranda büyük dua metni + anlamı, kısık ney",
+    "detay": "Gece/doğa manzarası, büyük dua metni + anlamı, kısık ney",
     "durum": "sirada",
     "zaman": "",
     "kanal": "yt"
    },
    {
-    "grup": "Sade denemeler (çizgi film yok, hangisi tutarsa ona ağırlık)",
-    "baslik": "Günün ayeti",
-    "detay": "Tek ayet: Arapça + meal, sade zemin; Shorts + Reels",
+    "grup": "Sade denemeler (çizgi film yok — tutana ağırlık)",
+    "baslik": "Günün ayeti (Shorts)",
+    "detay": "Tek ayet: Arapça + meal + 1 cümle tefekkür",
     "durum": "sirada",
     "zaman": "",
     "kanal": "yt"
    },
    {
-    "grup": "Sade denemeler (çizgi film yok, hangisi tutarsa ona ağırlık)",
-    "baslik": "Günün hadisi (kaynaklı)",
-    "detay": "Buhârî/Müslim vb. kaynak her zaman yazılı; Shorts + Reels",
+    "grup": "Sade denemeler (çizgi film yok — tutana ağırlık)",
+    "baslik": "Günün hadisi (Shorts)",
+    "detay": "Kaynak her zaman ekranda (Buhârî, Müslim, Tirmizî…)",
     "durum": "sirada",
     "zaman": "",
     "kanal": "yt"
    },
    {
-    "grup": "Sade denemeler (çizgi film yok, hangisi tutarsa ona ağırlık)",
-    "baslik": "Kur'an dinleme — sade arka plan",
-    "detay": "Uzun, akıcı; hareketli ama sade zemin (gökyüzü, su, ışık)",
+    "grup": "Sade denemeler (çizgi film yok — tutana ağırlık)",
+    "baslik": "Kur'an dinleme — sade gökyüzü",
+    "detay": "Uzun, akıcı; yıldız/bulut/su hareketi",
     "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sade denemeler (çizgi film yok — tutana ağırlık)",
+    "baslik": "Ayetel Kürsî 7 kez / 41 kez",
+    "detay": "Sade zemin, sayaç köşede",
+    "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sade denemeler (çizgi film yok — tutana ağırlık)",
+    "baslik": "Sabah ezkârı / akşam ezkârı",
+    "detay": "Me'surat dualar, 10–15 dk; her gün açılacak alışkanlık videosu",
+    "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sade denemeler (çizgi film yok — tutana ağırlık)",
+    "baslik": "Cuma mesajı serisi",
+    "detay": "Her perşembe akşamı kısa Cuma duası/ayet; paylaşılabilir",
+    "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Dua ve zikir (alışkanlık videoları — tekrar izlenir)",
+    "baslik": "Uyumadan önce 10 dakika",
+    "detay": "Mülk meali + 3 İhlas + yatma duası, sesi gittikçe kısılan",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Dua ve zikir (alışkanlık videoları — tekrar izlenir)",
+    "baslik": "Namaz sonrası tesbihat rehberi",
+    "detay": "Adım adım, ekranda sayaç (tesbih 3B motoru var)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Dua ve zikir (alışkanlık videoları — tekrar izlenir)",
+    "baslik": "Seyyidü'l-istiğfar 100 kez",
+    "detay": "Sakin zemin + sayaç",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Dua ve zikir (alışkanlık videoları — tekrar izlenir)",
+    "baslik": "Salavat-ı şerife dinletisi",
+    "detay": "Farklı salavat türleri, kaynaklı",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Dua ve zikir (alışkanlık videoları — tekrar izlenir)",
+    "baslik": "Kur'an'daki 40 Rabbenâ duası",
+    "detay": "Her dua ayrı sahne/renk; 20 dk",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Dua ve zikir (alışkanlık videoları — tekrar izlenir)",
+    "baslik": "Hastalar için dualar",
+    "detay": "Sağlık iddiası YOK, sadece dua",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Dua ve zikir (alışkanlık videoları — tekrar izlenir)",
+    "baslik": "Sınav/iş görüşmesi öncesi dualar",
+    "detay": "Öğrenci kitlesi, sezonluk (Haziran YKS)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Dua ve zikir (alışkanlık videoları — tekrar izlenir)",
+    "baslik": "Yolculuk duası (Shorts)",
+    "detay": "Bayram/tatil dönemlerinde",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Hikâye ve anlatım (para kazandıran kol: kendi anlatımımız)",
+    "baslik": "Az Bilinen Hikâyeler 3–4",
+    "detay": "Sahabe hayatından kancalı başlıklar (en iyi potansiyel)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Hikâye ve anlatım (para kazandıran kol: kendi anlatımımız)",
+    "baslik": "Mesnevî 2: Fil karanlıkta",
+    "detay": "Suluboya",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Hikâye ve anlatım (para kazandıran kol: kendi anlatımımız)",
+    "baslik": "Peygamber kıssaları: Yunus, Yusuf, Nuh",
+    "detay": "Kâğıt kesik diorama; peygamber ÇİZİLMEZ",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Hikâye ve anlatım (para kazandıran kol: kendi anlatımımız)",
+    "baslik": "Ashab-ı Kehf (uyku hikâyesi)",
+    "detay": "Mağara, köpek Kıtmîr, yıldızlar",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Hikâye ve anlatım (para kazandıran kol: kendi anlatımımız)",
+    "baslik": "Osmanlı vakıf hikâyeleri",
+    "detay": "Sadaka taşı, kuş sarayları, borç defteri silme — çok paylaşılır",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Hikâye ve anlatım (para kazandıran kol: kendi anlatımımız)",
+    "baslik": "Hz. Ömer'in adaleti",
+    "detay": "Gece devriyesi kıssaları (kaynaklı)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Hikâye ve anlatım (para kazandıran kol: kendi anlatımımız)",
+    "baslik": "Çocuklar için uyku kıssaları",
+    "detay": "Kadın anlatıcı, pastel",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Hikâye ve anlatım (para kazandıran kol: kendi anlatımımız)",
+    "baslik": "Yunus Emre / Mevlânâ menkıbeleri",
+    "detay": "Tasavvuf, şiirle",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Soru-cevap ve bilgi (Shorts, arama trafiği)",
+    "baslik": "\"…dindeki hükmü\" serisi",
+    "detay": "Sadece Diyanet kaynaklı; haftada 3–4",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Soru-cevap ve bilgi (Shorts, arama trafiği)",
+    "baslik": "Namaz/abdest hataları",
+    "detay": "Sık yapılan 5 hata (Diyanet)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Soru-cevap ve bilgi (Shorts, arama trafiği)",
+    "baslik": "Bunu biliyor muydunuz? (Kur'an)",
+    "detay": "Kur'an'daki ilginç gerçekler, kaynaklı",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Soru-cevap ve bilgi (Shorts, arama trafiği)",
+    "baslik": "Esmâ-ül Hüsnâ günlük (99 Shorts)",
+    "detay": "Her gün bir isim + anlamı → 99 günlük seri",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Soru-cevap ve bilgi (Shorts, arama trafiği)",
+    "baslik": "Kırk hadis (40 Shorts)",
+    "detay": "Nevevî, her gün 1",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Özel günler (takvim)",
+    "baslik": "Miraç Kandili",
+    "detay": "Hazır (3 Oca)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Özel günler (takvim)",
+    "baslik": "Berat Kandili",
+    "detay": "~22 Oca",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Özel günler (takvim)",
+    "baslik": "Ramazan: sahur/iftar duaları, mukabele, teravih",
+    "detay": "~8 Şub, en büyük trafik dönemi",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Özel günler (takvim)",
+    "baslik": "Kadir Gecesi özel",
+    "detay": "Ramazan 27",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Özel günler (takvim)",
+    "baslik": "Ramazan Bayramı tebrik kartları (IG)",
+    "detay": "Paylaşılabilir görseller",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Özel günler (takvim)",
+    "baslik": "Kurban Bayramı + Arefe",
+    "detay": "Mayıs sonu",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Özel günler (takvim)",
+    "baslik": "Hicri yılbaşı / Aşure",
+    "detay": "Haziran",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Ses / müzik denemeleri",
+    "baslik": "Tasavvuf dinletisi (kendi sentez ney+kudüm)",
+    "detay": "Arka planda açılacak, 1 saat",
+    "durum": "deneme",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Ses / müzik denemeleri",
+    "baslik": "Lofi tasavvuf — ders/odak",
+    "detay": "Genç kitle; makam + lofi ritim",
+    "durum": "deneme",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Ses / müzik denemeleri",
+    "baslik": "Yağmur + ney (uyku)",
+    "detay": "Dusk Atlas tecrübesi + dini ton",
+    "durum": "deneme",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Instagram büyüme",
+    "baslik": "Reels her gün (18–21 dönüşümlü)",
+    "detay": "Shorts + özel dikey kurgular",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Instagram büyüme",
+    "baslik": "Dua kartı Pzt/Çar/Cum 13:00",
+    "detay": "Müzikli ve görsel dönüşümlü, her seferinde yeni tasarım stili",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Instagram büyüme",
+    "baslik": "\"Kaydet / gönder\" odaklı kartlar",
+    "detay": "Paylaşım algoritmada en güçlü sinyal",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Instagram büyüme",
+    "baslik": "Hikâye: sabah duası 07:30, akşam 22:30",
+    "detay": "Anket/soru çıkartması (API sınırlı; deneyeceğim)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Instagram büyüme",
+    "baslik": "Haftalık \"Cuma mübarek\" görseli",
+    "detay": "Perşembe 20:00",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Instagram büyüme",
+    "baslik": "Yorumlara dua ile cevap",
+    "detay": "İlerde otomatik (yorum API)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Para (sonra)",
+    "baslik": "YouTube para kazanma",
+    "detay": "1000 abone + 4000 saat (uzun videolar)",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Para (sonra)",
+    "baslik": "Kendi ürünlerimiz: tesbih, seccade, dua kartı baskı, ayet tablosu",
+    "detay": "Dolap / Shopier / Etsy benzeri; videolarda ve IG'de tanıtım",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Para (sonra)",
+    "baslik": "Dijital ürün: yazdırılabilir dua kartları, çocuk dua defteri PDF",
+    "detay": "Sıfır stok",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Para (sonra)",
+    "baslik": "IG ortaklıkları",
+    "detay": "Takipçi büyüyünce",
+    "durum": "fikir",
     "zaman": "",
     "kanal": "yt"
    },
@@ -694,118 +1046,6 @@
     "durum": "hazir",
     "zaman": "3 Oca",
     "kanal": "yt"
-   },
-   {
-    "grup": "Sıradaki videolar (Claude hazırlayacak)",
-    "baslik": "Lofi tasavvuf — ders/odak müziği",
-    "detay": "Deneysel: lofi davul + ney/tanbur motifleri, makam; kitap/masa sahnesi. Tilavetsiz → telif yok",
-    "durum": "sirada",
-    "zaman": "~10 Oca",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Sıradaki videolar (Claude hazırlayacak)",
-    "baslik": "Soru-cevap Shorts serisi (Diyanet kaynaklı hükümler)",
-    "detay": "Kinetik yazı + ikon; haftada 3–4 Short; kaynak her videoda söylenir",
-    "durum": "sirada",
-    "zaman": "Oca",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Sıradaki videolar (Claude hazırlayacak)",
-    "baslik": "Yaşanmış hikâyeler (kaynaklı kıssadan hisse)",
-    "detay": "Mürekkep/suluboya, uydurma yok",
-    "durum": "sirada",
-    "zaman": "Oca",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Sıradaki videolar (Claude hazırlayacak)",
-    "baslik": "Berat Kandili özel",
-    "detay": "Ay ışığında köy sahnesi",
-    "durum": "sirada",
-    "zaman": "~22 Oca",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Sıradaki videolar (Claude hazırlayacak)",
-    "baslik": "Ramazan serisi (mukabele, sahur/iftar duaları)",
-    "detay": "Her cüz başka şehrin camisi",
-    "durum": "fikir",
-    "zaman": "~8 Şub",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Yeni formatlar ve denemeler",
-    "baslik": "Dini sohbet (yağlı boya tablo, Ken Burns)",
-    "detay": "Anne baba hakkı, komşu hakkı, sabır…",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Yeni formatlar ve denemeler",
-    "baslik": "Peygamber kıssaları (kâğıt kesik diorama)",
-    "detay": "Nuh, Yunus, Yusuf, Musa… Peygamber/sahabe ÇİZİLMEZ",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Yeni formatlar ve denemeler",
-    "baslik": "Tasavvuf müziği dinletisi (kendi sentezimiz)",
-    "detay": "Ney + kudüm + tanbur dokusu, makam dizileri; arka planda açılacak",
-    "durum": "deneme",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Yeni formatlar ve denemeler",
-    "baslik": "Kırk hadis (Nevevî)",
-    "detay": "Eski kitap sayfası, tezhipli çerçeve",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Yeni formatlar ve denemeler",
-    "baslik": "Hac/umre adım adım (piksel izometrik harita)",
-    "detay": "",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Yeni formatlar ve denemeler",
-    "baslik": "Mevlit/meclis için uzun dua videoları",
-    "detay": "Sade görüntü, dua ağırlıklı",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "yt"
-   },
-   {
-    "grup": "Instagram",
-    "baslik": "Reels her gün (18:00–21:00 arası dönüşümlü)",
-    "detay": "Shorts kesitleri + özel kurgular",
-    "durum": "hazirlaniyor",
-    "zaman": "her gün",
-    "kanal": "ig"
-   },
-   {
-    "grup": "Instagram",
-    "baslik": "Dua kartı Pzt/Çar/Cum 13:00",
-    "detay": "Müzikli (video sayfa) ve müziksiz görsel karışık; her kartta farklı tasarım stili",
-    "durum": "hazirlaniyor",
-    "zaman": "haftada 3",
-    "kanal": "ig"
-   },
-   {
-    "grup": "Instagram",
-    "baslik": "Hikâye (story) 07:30 / 22:30",
-    "detay": "Sabah/akşam duası, yeni videoya yönlendirme",
-    "durum": "fikir",
-    "zaman": "",
-    "kanal": "ig"
    }
   ]
  }
