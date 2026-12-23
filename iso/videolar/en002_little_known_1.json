@@ -1,0 +1,811 @@
+{
+ "sahne": "minyatur",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": true,
+ "ortam": "sessiz",
+ "tilavet": {
+  "okuyucu": "Ali_Jaber_64kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 462.9,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/12525b8528bb.ogg",
+    4
+   ],
+   [
+    "tts",
+    "iso/dua/ses/e52b443b2004.ogg",
+    37.62
+   ],
+   [
+    "tts",
+    "iso/dua/ses/5babf33fba9e.ogg",
+    52.08
+   ],
+   [
+    "tts",
+    "iso/dua/ses/4133d9d6f433.ogg",
+    98.05
+   ],
+   [
+    "tts",
+    "iso/dua/ses/981b5a5adf6b.ogg",
+    158.8
+   ],
+   [
+    "tts",
+    "iso/dua/ses/7c9b1ad660ee.ogg",
+    188.47
+   ],
+   [
+    "tts",
+    "iso/dua/ses/34951be5355a.ogg",
+    232.09
+   ],
+   [
+    "tts",
+    "iso/dua/ses/de6e7e5be89c.ogg",
+    303.98
+   ],
+   [
+    "tts",
+    "iso/dua/ses/b8ebbc7bfaff.ogg",
+    344.29
+   ],
+   [
+    "tts",
+    "iso/dua/ses/a71caf4a97da.ogg",
+    397.93
+   ],
+   [
+    "tts",
+    "iso/dua/ses/4397c5711d51.ogg",
+    424.06
+   ]
+  ],
+  "altyazi": [
+   [
+    4.0,
+    9.73,
+    "giris",
+    "Most of us know the life of the Prophet, peace be upon him, through its great events."
+   ],
+   [
+    9.73,
+    12.6,
+    "giris",
+    "The migration to Medina, the battle of Badr, the opening of Mecca."
+   ],
+   [
+    12.6,
+    19.38,
+    "giris",
+    "But inside that blessed life there are also small moments, left in the margins of the books, rarely told."
+   ],
+   [
+    19.38,
+    24.65,
+    "giris",
+    "Moments in a marketplace, beside a little child, next to an old palm trunk."
+   ],
+   [
+    24.65,
+    27.36,
+    "giris",
+    "Tonight I will tell you three such stories."
+   ],
+   [
+    27.36,
+    30.91,
+    "giris",
+    "They come from authentic sources, yet very few people know them."
+   ],
+   [
+    30.91,
+    33.42,
+    "giris",
+    "You can dim the light, and lie back comfortably."
+   ],
+   [
+    37.62,
+    47.88,
+    "giris",
+    "God says in the Quran, in Surah al-Ahzab: In the Messenger of God you have a beautiful example to follow, for whoever hopes for God and the Last Day, and remembers God often."
+   ],
+   [
+    52.08,
+    55.07,
+    "Zâhir",
+    "The first story: the embrace in the market."
+   ],
+   [
+    55.07,
+    59.32,
+    "Zâhir",
+    "Outside Medina, in the desert, there lived a man named Zahir, Zahir ibn Haram."
+   ],
+   [
+    59.32,
+    61.04,
+    "Zâhir",
+    "He was a Bedouin, a man of the desert."
+   ],
+   [
+    61.04,
+    67.85,
+    "Zâhir",
+    "Every time he came into the city, he brought the Prophet little gifts from the desert."
+   ],
+   [
+    67.85,
+    71.48,
+    "Zâhir",
+    "Some butter, some cheese, whatever the desert could give."
+   ],
+   [
+    71.48,
+    75.67,
+    "Zâhir",
+    "And when Zahir went back home, the Prophet never let him leave empty-handed."
+   ],
+   [
+    75.67,
+    77.79,
+    "Zâhir",
+    "He prepared everything Zahir needed."
+   ],
+   [
+    77.79,
+    79.97,
+    "Zâhir",
+    "Zahir was not much to look at."
+   ],
+   [
+    79.97,
+    82.13,
+    "Zâhir",
+    "No one turned to look at him twice."
+   ],
+   [
+    82.13,
+    85.63,
+    "Zâhir",
+    "He was a poor man, the kind who disappears in a crowd."
+   ],
+   [
+    85.63,
+    90.68,
+    "Zâhir",
+    "But the Prophet had said something about him, and who knows what Zahir felt when he heard it."
+   ],
+   [
+    90.68,
+    94.85,
+    "Zâhir",
+    "He said: Zahir is our desert, and we are his city."
+   ],
+   [
+    98.05,
+    102.09,
+    "Zâhir",
+    "One day Zahir was standing in the market, selling the things he had brought."
+   ],
+   [
+    102.09,
+    106.09,
+    "Zâhir",
+    "The sun was high, the market was crowded."
+   ],
+   [
+    106.09,
+    111.48,
+    "Zâhir",
+    "Suddenly someone came from behind and held him tightly."
+   ],
+   [
+    111.48,
+    113.07,
+    "Zâhir",
+    "Zahir could not see who it was."
+   ],
+   [
+    113.07,
+    114.54,
+    "Zâhir",
+    "Who are you?"
+   ],
+   [
+    114.54,
+    116.88,
+    "Zâhir",
+    "Let me go!"
+   ],
+   [
+    116.88,
+    118.09,
+    "Zâhir",
+    "he said, struggling."
+   ],
+   [
+    118.09,
+    119.73,
+    "Zâhir",
+    "Then he turned his head a little, and he saw."
+   ],
+   [
+    119.73,
+    120.94,
+    "Zâhir",
+    "It was the Prophet."
+   ],
+   [
+    120.94,
+    123.42,
+    "Zâhir",
+    "In that moment Zahir stopped struggling."
+   ],
+   [
+    123.42,
+    126.89,
+    "Zâhir",
+    "Instead, he pressed his back even closer to the Prophet's chest."
+   ],
+   [
+    126.89,
+    130.47,
+    "Zâhir",
+    "Now he did not want to be let go."
+   ],
+   [
+    130.47,
+    136.2,
+    "Zâhir",
+    "The Prophet smiled and called out to the market: Who will buy this servant?"
+   ],
+   [
+    136.2,
+    138.63,
+    "Zâhir",
+    "Zahir knew himself."
+   ],
+   [
+    138.63,
+    140.71,
+    "Zâhir",
+    "He was poor, and plain."
+   ],
+   [
+    140.71,
+    146.07,
+    "Zâhir",
+    "He lowered his head and said: O Messenger of God, by God, you will find me worth very little."
+   ],
+   [
+    146.07,
+    150.93,
+    "Zâhir",
+    "The Prophet answered: But in the sight of God, you are not worth little."
+   ],
+   [
+    150.93,
+    155.6,
+    "Zâhir",
+    "In another narration he said: In the sight of God, you are precious."
+   ],
+   [
+    158.8,
+    163.6,
+    "Zâhir",
+    "Imam Ahmad reports this story in his Musnad, and Imam at-Tirmidhi in his Shama'il."
+   ],
+   [
+    163.6,
+    167.23,
+    "Zâhir",
+    "The most beautiful embrace, for a man no one looked at."
+   ],
+   [
+    167.23,
+    170.93,
+    "Zâhir",
+    "The most beautiful words, for a man no one valued."
+   ],
+   [
+    170.93,
+    174.74,
+    "Zâhir",
+    "Maybe tonight one of us feels like Zahir in that market."
+   ],
+   [
+    174.74,
+    176.92,
+    "Zâhir",
+    "Unseen, unnoticed."
+   ],
+   [
+    176.92,
+    182.27,
+    "Zâhir",
+    "Then let us remember these words once more: in the sight of God, you are not worth little."
+   ],
+   [
+    188.47,
+    191.02,
+    "Nugayr",
+    "The second story: the little bird."
+   ],
+   [
+    191.02,
+    194.6,
+    "Nugayr",
+    "Anas ibn Malik served the Prophet for ten years."
+   ],
+   [
+    194.6,
+    197.43,
+    "Nugayr",
+    "Anas had a little brother called Abu Umayr."
+   ],
+   [
+    197.43,
+    200.32,
+    "Nugayr",
+    "He was a tiny child, only just weaned."
+   ],
+   [
+    200.32,
+    202.71,
+    "Nugayr",
+    "And Abu Umayr had a bird."
+   ],
+   [
+    202.71,
+    205.91,
+    "Nugayr",
+    "A small bird like a sparrow, with a reddish beak."
+   ],
+   [
+    205.91,
+    209.15,
+    "Nugayr",
+    "The Arabs called such a bird a nughayr."
+   ],
+   [
+    209.15,
+    211.77,
+    "Nugayr",
+    "Whenever the Prophet visited Anas's home, he would joke with this little boy."
+   ],
+   [
+    211.77,
+    216.83,
+    "Nugayr",
+    "He would call him by his grown-up name, as if he were a man: O Abu Umayr!"
+   ],
+   [
+    216.83,
+    221.27,
+    "Nugayr",
+    "And then he would ask him a little rhyming question: Ma fa'ala an-nughayr?"
+   ],
+   [
+    221.27,
+    223.16,
+    "Nugayr",
+    "O Abu Umayr, what did the little bird do?"
+   ],
+   [
+    223.16,
+    228.89,
+    "Nugayr",
+    "And the little boy would laugh, and tell him all about his bird."
+   ],
+   [
+    232.09,
+    236.22,
+    "Nugayr",
+    "One day, when the Prophet came, he found Abu Umayr sad."
+   ],
+   [
+    236.22,
+    238.88,
+    "Nugayr",
+    "What is wrong with him?"
+   ],
+   [
+    238.88,
+    239.83,
+    "Nugayr",
+    "he asked."
+   ],
+   [
+    239.83,
+    243.27,
+    "Nugayr",
+    "They said: O Messenger of God, his bird has died."
+   ],
+   [
+    243.27,
+    244.8,
+    "Nugayr",
+    "Think about it."
+   ],
+   [
+    244.8,
+    250.55,
+    "Nugayr",
+    "Who knows how many great matters, how many heavy worries there were in Medina that day."
+   ],
+   [
+    250.55,
+    254.29,
+    "Nugayr",
+    "But the Messenger of God stopped for a little boy's little bird."
+   ],
+   [
+    254.29,
+    264.17,
+    "Nugayr",
+    "He sat beside him, comforted him, and asked again, with the same tenderness: O Abu Umayr, what did the little bird do?"
+   ],
+   [
+    264.17,
+    268.18,
+    "Nugayr",
+    "Imam al-Bukhari and Imam Muslim report this hadith."
+   ],
+   [
+    268.18,
+    274.8,
+    "Nugayr",
+    "The part where the bird died and the boy was sad is found in the narrations of Abu Dawud and Imam Ahmad."
+   ],
+   [
+    274.8,
+    285.38,
+    "Nugayr",
+    "Scholars drew so many lessons from this short hadith that one scholar, Ibn al-Qass, wrote a whole book, finding more than sixty rulings and subtle points in it."
+   ],
+   [
+    285.38,
+    289.14,
+    "Nugayr",
+    "The lesson of speaking to a child like a child."
+   ],
+   [
+    289.14,
+    291.84,
+    "Nugayr",
+    "Of honoring him with a grown-up name."
+   ],
+   [
+    291.84,
+    294.35,
+    "Nugayr",
+    "Of letting him love a small animal."
+   ],
+   [
+    294.35,
+    297.78,
+    "Nugayr",
+    "And of seeing a child's small sorrow as something big."
+   ],
+   [
+    303.98,
+    307.21,
+    "Hannâne",
+    "The third story: the weeping palm trunk."
+   ],
+   [
+    307.21,
+    310.96,
+    "Hannâne",
+    "When the Prophet's mosque in Medina was first built, it was very simple."
+   ],
+   [
+    310.96,
+    316.64,
+    "Hannâne",
+    "The walls were mud brick, the roof was palm branches, and the pillars were trunks of palm trees."
+   ],
+   [
+    316.64,
+    321.19,
+    "Hannâne",
+    "On Fridays, while giving the sermon, the Prophet would lean against one of these trunks."
+   ],
+   [
+    321.19,
+    323.8,
+    "Hannâne",
+    "Standing through a long sermon was not easy."
+   ],
+   [
+    323.8,
+    327.4,
+    "Hannâne",
+    "For years, that palm trunk supported the Messenger of God."
+   ],
+   [
+    327.4,
+    333.89,
+    "Hannâne",
+    "As the community grew, a woman from the Ansar said: O Messenger of God, I have a servant who is a carpenter."
+   ],
+   [
+    333.89,
+    335.98,
+    "Hannâne",
+    "Shall he make you a pulpit to sit on?"
+   ],
+   [
+    335.98,
+    337.56,
+    "Hannâne",
+    "The Prophet accepted."
+   ],
+   [
+    337.56,
+    341.09,
+    "Hannâne",
+    "A small pulpit with three steps was made, from tamarisk wood."
+   ],
+   [
+    344.29,
+    345.72,
+    "Hannâne",
+    "Friday came."
+   ],
+   [
+    345.72,
+    350.08,
+    "Hannâne",
+    "The Prophet walked past the palm trunk, and climbed the pulpit."
+   ],
+   [
+    350.08,
+    353.27,
+    "Hannâne",
+    "At that moment a sound rose in the mosque."
+   ],
+   [
+    353.27,
+    354.57,
+    "Hannâne",
+    "A moaning."
+   ],
+   [
+    354.57,
+    358.29,
+    "Hannâne",
+    "Like a she-camel crying for her lost calf."
+   ],
+   [
+    358.29,
+    360.56,
+    "Hannâne",
+    "The people turned to look: the sound was coming from the palm trunk."
+   ],
+   [
+    360.56,
+    363.53,
+    "Hannâne",
+    "The trunk was weeping."
+   ],
+   [
+    363.53,
+    368.44,
+    "Hannâne",
+    "So loudly that everyone in the mosque heard it."
+   ],
+   [
+    368.44,
+    374.11,
+    "Hannâne",
+    "Jabir ibn Abdullah said: The trunk cried out as if it would split apart."
+   ],
+   [
+    374.11,
+    376.58,
+    "Hannâne",
+    "The Prophet came down from the pulpit."
+   ],
+   [
+    376.58,
+    380.84,
+    "Hannâne",
+    "He went to the trunk, placed his hand on it, and held it to his chest."
+   ],
+   [
+    380.84,
+    387.61,
+    "Hannâne",
+    "And the trunk sobbed quietly, like a little child being calmed, and then it fell silent."
+   ],
+   [
+    387.61,
+    392.15,
+    "Hannâne",
+    "The Prophet said: It used to hear the remembrance of God near it."
+   ],
+   [
+    392.15,
+    394.73,
+    "Hannâne",
+    "It wept because it was parted from it."
+   ],
+   [
+    397.93,
+    402.9,
+    "Hannâne",
+    "Imam al-Bukhari reports this hadith in his Sahih, through several different chains."
+   ],
+   [
+    402.9,
+    409.14,
+    "Hannâne",
+    "When the great scholar Hasan al-Basri told this hadith, he would weep and say: O Muslims!"
+   ],
+   [
+    409.14,
+    412.99,
+    "Hannâne",
+    "A piece of dry wood longed for the Messenger of God."
+   ],
+   [
+    412.99,
+    417.86,
+    "Hannâne",
+    "You are more worthy than it, to long for him, and to wish to meet him."
+   ],
+   [
+    424.06,
+    426.19,
+    "son",
+    "Arms that held a Bedouin from behind."
+   ],
+   [
+    426.19,
+    428.57,
+    "son",
+    "Footsteps that stopped for a little bird."
+   ],
+   [
+    428.57,
+    430.86,
+    "son",
+    "Hands that held a weeping palm trunk."
+   ],
+   [
+    430.86,
+    433.27,
+    "son",
+    "All of them pieces of the same mercy."
+   ],
+   [
+    433.27,
+    438.37,
+    "son",
+    "Allahumma salli ala sayyidina Muhammad, wa ala alihi wa sahbihi wa sallim."
+   ],
+   [
+    438.37,
+    439.78,
+    "son",
+    "Sleep tonight with these stories."
+   ],
+   [
+    439.78,
+    444.02,
+    "son",
+    "May God grant us all the intercession of that merciful one."
+   ],
+   [
+    444.02,
+    447.69,
+    "son",
+    "Until the next little-known stories, good night, and peace be upon you."
+   ]
+  ]
+ },
+ "sure": 462.9,
+ "levhalar": {
+  "giris": {
+   "tur": "medine",
+   "baslik": "Little-Known Stories",
+   "alt": "From the life of the Prophet · 1",
+   "turler": [
+    "medine",
+    "col"
+   ]
+  },
+  "Zâhir": {
+   "tur": "col",
+   "baslik": "I · The Embrace in the Market",
+   "alt": "Zahir ibn Haram",
+   "turler": [
+    "col",
+    "medine"
+   ]
+  },
+  "Nugayr": {
+   "tur": "avlu",
+   "baslik": "II · The Little Bird",
+   "alt": "Abu Umayr and his nughayr",
+   "turler": [
+    "avlu",
+    "medine"
+   ]
+  },
+  "Hannâne": {
+   "tur": "mescid",
+   "baslik": "III · The Weeping Palm Trunk",
+   "alt": "Hannana",
+   "turler": [
+    "mescid",
+    "bahce"
+   ]
+  },
+  "son": {
+   "tur": "gece",
+   "turler": [
+    "gece"
+   ]
+  }
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 0,
+  "levha": "col",
+  "p": 0.75,
+  "yazi": [
+   {
+    "m": "LITTLE-KNOWN STORIES · 1",
+    "b": 30,
+    "y": 112,
+    "renk": "#f0cf78"
+   },
+   {
+    "m": "The Prophet Hugged",
+    "b": 66,
+    "y": 190
+   },
+   {
+    "m": "a Poor Man in the Market…",
+    "b": 60,
+    "y": 268
+   }
+  ]
+ },
+ "yt": {
+  "dil": "en",
+  "title": "The Prophet Hugged a Poor Man in the Market… | 3 Little-Known Stories for Sleep #1",
+  "description": "Three true stories from the life of the Prophet Muhammad ﷺ, rarely told, all from authentic sources. Softly narrated for bedtime.\n\n00:00 Intro\n00:52 I. The embrace in the market: the Prophet hugs Zahir, a poor Bedouin, from behind. \"Who will buy this servant?\" (Ahmad, Musnad 12648; at-Tirmidhi, Shama'il 229)\n03:08 II. The little bird: \"O Abu Umayr, what did the little bird do?\" (al-Bukhari 6129; Muslim 2150; Abu Dawud, Adab 69)\n05:03 III. The weeping palm trunk: the trunk that cried when the pulpit was built (al-Bukhari 3583-3585)\n\nQuran verse in the intro: al-Ahzab 33:21 (English meaning). Narration is voiced with an AI voice.\nIllustrations are inspired by Ottoman miniature painting. The Prophet and his companions are never depicted.\n\nCalm, no sudden sounds. Good night, and peace be upon you.\n#seerah #prophetmuhammad #islamicstories",
+  "tags": [
+   "prophet muhammad stories",
+   "seerah",
+   "islamic bedtime stories",
+   "sahaba stories",
+   "stories of the prophet",
+   "islamic stories for adults",
+   "sleep stories",
+   "hadith stories",
+   "little known stories",
+   "muslim bedtime stories",
+   "calm islamic stories"
+  ]
+ },
+ "altyaziStil": {
+  "boy": 44,
+  "renk": "&H00F0F6FA",
+  "kenar": "&H00402010",
+  "kalin": false,
+  "etiket": false,
+  "marj": 90,
+  "cizgi": 3,
+  "yan": 200
+ },
+ "dil": "en"
+}
