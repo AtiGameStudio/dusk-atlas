@@ -21,7 +21,20 @@ function slotlar(gk) {
   return l.sort((a, b) => a.saat.localeCompare(b.saat));
 }
 
-let V = null, YT = null, ytFiltre = 'bekleyen';
+let V = null, YT = null, ytFiltre = 'bekleyen', KLASOR = null;
+// Bilgisayardaki D:\NurGecesi klasörü (File System Access API, tutamak IndexedDB'de saklanır)
+const idb = (m, v) => new Promise((ok, no) => { const r = indexedDB.open('nurgecesi', 1); r.onupgradeneeded = () => r.result.createObjectStore('k');
+  r.onsuccess = () => { const t = r.result.transaction('k', m ? 'readwrite' : 'readonly').objectStore('k'); const q = m ? t.put(v, 'klasor') : t.get('klasor'); q.onsuccess = () => ok(q.result); q.onerror = no; }; r.onerror = no; });
+async function klasorIzin(sor) { if (!KLASOR) return false; const o = { mode: 'readwrite' }; if (await KLASOR.queryPermission(o) === 'granted') return true; return sor ? (await KLASOR.requestPermission(o)) === 'granted' : false; }
+async function klasordenSil(v) {
+  if (!KLASOR || !await klasorIzin(true)) return 0;
+  const taban = v.dosya.replace(/\.mp4$/, ''); let n = 0;
+  for (const [alt, ad] of [['videolar', v.dosya], ['gorseller', taban + '.jpg'], ['metinler', taban + '.txt']]) {
+    try { await (await KLASOR.getDirectoryHandle(alt)).removeEntry(ad); n++; } catch (e) {}
+  }
+  return n;
+}
+function klasorDurum() { const b = $('#klasor-bagla'); if (!b) return; b.textContent = KLASOR ? '📁 Klasör bağlı: ' + KLASOR.name : '📁 D:\\NurGecesi klasörünü bağla'; b.classList.toggle('ok', !!KLASOR); }
 function bildir(m) { const b = $('#bildirim'); b.textContent = m; b.classList.add('acik'); clearTimeout(b._t); b._t = setTimeout(() => b.classList.remove('acik'), 2400); }
 async function post(yol, veri) {
   const r = await fetch(yol, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(veri) });
@@ -109,7 +122,7 @@ function youtube() {
   const l = ytFiltre === 'bekleyen' ? bek : yuk.reverse();
   let h = l.length ? l.map(kart).join('') : `<div class="bos ok">${ytFiltre === 'bekleyen' ? '✓ Yüklenecek video kalmadı.' : 'Henüz yok.'}</div>`;
   if (ytFiltre === 'bekleyen' && YT.eksik_shorts.length)
-    h += `<div class="alt-bas">Hazırlanıyor (Claude) — hazır olunca buraya gelir</div>` + YT.eksik_shorts.map(e => `<div class="olay"><span class="saat">${kisaGun(trT(e.zaman))} 19:00</span><span class="rozet r-yt">Short ${e.no}</span><span class="yazi">${esc(e.kaynak)}</span><span class="durum d-soluk">hazırlanacak</span></div>`).join('');
+    h += `<div class="alt-bas">Bulutta hazırlanıyor — hazır olunca Claude klasöre indirir ve buraya gelir</div>` + YT.eksik_shorts.map(e => `<div class="olay"><span class="saat">${kisaGun(trT(e.zaman))} 19:00</span><span class="rozet r-yt">Short ${e.no}</span><span class="yazi">${esc(e.kaynak)}</span><span class="durum d-altin">hazırlanıyor</span></div>`).join('');
   $('#yt-liste').innerHTML = h;
 }
 
@@ -167,9 +180,17 @@ document.addEventListener('click', async e => {
     if (b.dataset.git) return sekme(b.dataset.git);
     if (b.dataset.f) { ytFiltre = b.dataset.f; document.querySelectorAll('#yt-secici button').forEach(x => x.classList.toggle('aktif', x === b)); return youtube(); }
     if (b.dataset.kopya) { const v = tumVideolar().find(x => x.id === b.dataset.id); await navigator.clipboard.writeText(v[b.dataset.kopya]); const t = b.textContent; b.textContent = 'Kopyalandı ✓'; setTimeout(() => b.textContent = t, 1300); return; }
+    if (b.id === 'klasor-bagla') {
+      if (!window.showDirectoryPicker) return bildir('Bu tarayıcı desteklemiyor (Chrome/Edge kullan)');
+      KLASOR = await showDirectoryPicker({ id: 'nurgecesi', mode: 'readwrite' }); await idb(1, KLASOR); klasorDurum(); return bildir('Klasör bağlandı ✓ Artık "Yükledim" dosyaları da siler');
+    }
     if (b.id === 'hatirlat') { await navigator.clipboard.writeText(b.dataset.metin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     b.disabled = true;
-    if (b.dataset.yt || b.dataset.ytGeri) { await post('/api/yt', { id: b.dataset.yt || b.dataset.ytGeri, yuklendi: !!b.dataset.yt }); bildir(b.dataset.yt ? 'Yüklendi olarak işaretlendi ✓' : 'Geri alındı'); }
+    if (b.dataset.yt || b.dataset.ytGeri) {
+      await post('/api/yt', { id: b.dataset.yt || b.dataset.ytGeri, yuklendi: !!b.dataset.yt });
+      const sil = b.dataset.yt ? await klasordenSil(tumVideolar().find(x => x.id === b.dataset.yt)) : 0;
+      bildir(b.dataset.yt ? (sil ? `Yüklendi ✓ · ${sil} dosya klasörden silindi` : 'Yüklendi olarak işaretlendi ✓') : 'Geri alındı');
+    }
     else if (b.dataset.tamam) { await post('/api/tamam', { id: b.dataset.tamam, cevap: 'Yaptım' }); bildir('Teşekkürler ✓'); }
     else if (b.dataset.ig) {
       if (b.dataset.ig === 'sil' && !confirm('Bu gönderi silinsin mi?')) { b.disabled = false; return; }
@@ -183,5 +204,6 @@ document.addEventListener('click', async e => {
 const q = new URLSearchParams(location.search);
 if (q.has('baglandi')) { bildir(q.get('baglandi') === '1' ? 'Instagram bağlandı ✓' : 'Bağlandı ama yayın izni doğrulanamadı'); history.replaceState(null, '', '/'); }
 if (['youtube', 'instagram'].includes(location.hash.slice(1))) sekme(location.hash.slice(1));
+idb().then(h => { KLASOR = h || null; klasorDurum(); }).catch(() => {});
 yukle();
 setInterval(() => document.visibilityState === 'visible' && yukle(), 60000);
