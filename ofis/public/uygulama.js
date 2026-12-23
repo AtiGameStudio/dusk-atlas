@@ -115,7 +115,8 @@ function youtube() {
           <button class="btn kucuk" data-kopya="baslik" data-id="${esc(v.id)}">Başlığı kopyala</button>
           <button class="btn kucuk" data-kopya="aciklama" data-id="${esc(v.id)}">Açıklamayı kopyala</button>
           <button class="btn kucuk" data-kopya="etiket" data-id="${esc(v.id)}">Etiketleri kopyala</button>
-          ${yuklendiMi(v) ? `<button class="btn kucuk ok" data-yt-geri="${esc(v.id)}">Yüklendi ✓ (geri al)</button>` : `<button class="btn kucuk ana" data-yt="${esc(v.id)}">Yükledim ✓</button>`}
+          ${yuklendiMi(v) ? `<button class="btn kucuk ok" data-yt-geri="${esc(v.id)}">Yüklendi ✓ (geri al)</button>
+            ${localStorage.getItem('silindi:' + v.id) || !v.klasorde ? '<span class="durum d-soluk">klasörde yok</span>' : `<button class="btn kucuk" data-sil="${esc(v.id)}">🗑 Klasörden sil</button>`}` : `<button class="btn kucuk ana" data-yt="${esc(v.id)}">Yükledim ✓</button>`}
         </div>
         <details><summary>Başlık ve açıklamayı göster</summary><pre>${esc(v.baslik)}\n\n${esc(v.aciklama)}</pre></details>
       </div></div>`; };
@@ -180,16 +181,22 @@ document.addEventListener('click', async e => {
     if (b.dataset.git) return sekme(b.dataset.git);
     if (b.dataset.f) { ytFiltre = b.dataset.f; document.querySelectorAll('#yt-secici button').forEach(x => x.classList.toggle('aktif', x === b)); return youtube(); }
     if (b.dataset.kopya) { const v = tumVideolar().find(x => x.id === b.dataset.id); await navigator.clipboard.writeText(v[b.dataset.kopya]); const t = b.textContent; b.textContent = 'Kopyalandı ✓'; setTimeout(() => b.textContent = t, 1300); return; }
+    if (b.dataset.sil) {
+      if (!KLASOR) return bildir('Önce yukarıdan klasörü bağla');
+      const v = tumVideolar().find(x => x.id === b.dataset.sil);
+      if (!confirm(`${v.no} · ${v.kisa}\nVideo, kapak ve metin bilgisayardan silinsin mi?`)) return;
+      const k = await klasordenSil(v); localStorage.setItem('silindi:' + v.id, '1');
+      bildir(k ? `${k} dosya silindi ✓` : 'Dosya bulunamadı (zaten silinmiş olabilir)'); return youtube();
+    }
     if (b.id === 'klasor-bagla') {
       if (!window.showDirectoryPicker) return bildir('Bu tarayıcı desteklemiyor (Chrome/Edge kullan)');
-      KLASOR = await showDirectoryPicker({ id: 'nurgecesi', mode: 'readwrite' }); await idb(1, KLASOR); klasorDurum(); return bildir('Klasör bağlandı ✓ Artık "Yükledim" dosyaları da siler');
+      KLASOR = await showDirectoryPicker({ id: 'nurgecesi', mode: 'readwrite' }); await idb(1, KLASOR); klasorDurum(); return bildir('Klasör bağlandı ✓');
     }
     if (b.id === 'hatirlat') { await navigator.clipboard.writeText(b.dataset.metin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     b.disabled = true;
     if (b.dataset.yt || b.dataset.ytGeri) {
       await post('/api/yt', { id: b.dataset.yt || b.dataset.ytGeri, yuklendi: !!b.dataset.yt });
-      const sil = b.dataset.yt ? await klasordenSil(tumVideolar().find(x => x.id === b.dataset.yt)) : 0;
-      bildir(b.dataset.yt ? (sil ? `Yüklendi ✓ · ${sil} dosya klasörden silindi` : 'Yüklendi olarak işaretlendi ✓') : 'Geri alındı');
+      bildir(b.dataset.yt ? 'Yüklendi ✓ "Yüklenenler"e taşındı' : 'Geri alındı');
     }
     else if (b.dataset.tamam) { await post('/api/tamam', { id: b.dataset.tamam, cevap: 'Yaptım' }); bildir('Teşekkürler ✓'); }
     else if (b.dataset.ig) {
