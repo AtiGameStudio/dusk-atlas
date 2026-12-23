@@ -95,16 +95,28 @@ async function ilerlet(env, g) {
 }
 
 async function istatistik(env) {
+  // Hesabın TÜM gönderileri (sayfalı). Workers'ta çağrı başına ~50 alt istek sınırı var: insights'ı her turda
+  // en yeni 12 + en eski güncellenmiş 15 gönderi için yenile, diğerlerinin önceki değeri korunur.
   const h = await api(env, `/${IG}`, { fields: 'username,followers_count,follows_count,media_count,profile_picture_url' });
   if (h.error) return { hata: h.error };
-  const m = await api(env, `/${IG}/media`, { fields: 'id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit: '12' });
+  const eski = JSON.parse((await env.KAYIT.get('ng:istat')) || '{}'), onceki = Object.fromEntries((eski.medya || []).map(x => [x.id, x]));
+  const ham = []; let sayfa = { fields: 'id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit: '100' };
+  for (let k = 0; k < 5; k++) {
+    const m = await api(env, `/${IG}/media`, sayfa); ham.push(...(m.data || []));
+    const sonraki = m.paging?.cursors?.after; if (!m.paging?.next || !sonraki) break; sayfa = { ...sayfa, after: sonraki };
+  }
+  const yenile = new Set([...ham.slice(0, 12).map(x => x.id), ...ham.slice(12).sort((a, b) => (onceki[a.id]?.it || 0) - (onceki[b.id]?.it || 0)).slice(0, 15).map(x => x.id)]);
   const medya = [];
-  for (const x of m.data || []) {
-    let izlenme = null;
-    const i = await api(env, `/${x.id}/insights`, { metric: 'views' });
-    if (i.data?.[0]) izlenme = i.data[0].values?.[0]?.value ?? i.data[0].total_value?.value ?? null;
+  for (const x of ham) {
+    const o = onceki[x.id] || {}; let { izlenme = null, erisim = null, kaydetme = null, paylasim = null, it = 0 } = o;
+    if (yenile.has(x.id)) {
+      let i = await api(env, `/${x.id}/insights`, { metric: 'views,reach,saved,shares' });
+      if (i.error) i = await api(env, `/${x.id}/insights`, { metric: 'views' });
+      const d = Object.fromEntries((i.data || []).map(q => [q.name, q.values?.[0]?.value ?? q.total_value?.value ?? null]));
+      izlenme = d.views ?? izlenme; erisim = d.reach ?? erisim; kaydetme = d.saved ?? kaydetme; paylasim = d.shares ?? paylasim; it = Date.now();
+    }
     medya.push({ id: x.id, tur: x.media_product_type === 'REELS' ? 'reels' : x.media_type === 'CAROUSEL_ALBUM' ? 'kaydirmali' : 'gorsel', link: x.permalink, zaman: x.timestamp,
-      metin: (x.caption || '').split('\n')[0].slice(0, 90), begeni: x.like_count ?? 0, yorum: x.comments_count ?? 0, izlenme, resim: x.thumbnail_url || x.media_url || null });
+      metin: (x.caption || '').split('\n')[0].slice(0, 90), begeni: x.like_count ?? 0, yorum: x.comments_count ?? 0, izlenme, erisim, kaydetme, paylasim, it, resim: x.thumbnail_url || x.media_url || null });
   }
   const o = { t: Date.now(), hesap: h, medya };
   await env.KAYIT.put('ng:istat', JSON.stringify(o));

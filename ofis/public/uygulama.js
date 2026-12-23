@@ -164,16 +164,20 @@ function igAnaliz(m, h) {
       <div><b>${n(h?.followers_count)}</b><span>takipçi</span></div>
       <div><b>${n(ort(m, x => x.izlenme || 0))}</b><span>gönderi başı ort. izlenme</span></div>
       <div><b>${yuzde(m.reduce((a, x) => a + x.begeni + x.yorum, 0), m.reduce((a, x) => a + (x.izlenme || 0), 0))}</b><span>etkileşim oranı</span></div>
-      <div><b>${n(m.reduce((a, x) => a + x.yorum, 0))}</b><span>toplam yorum</span></div></div>
+      <div><b>${n(m.reduce((a, x) => a + x.yorum, 0))}</b><span>toplam yorum</span></div>
+      <div><b>${n(m.reduce((a, x) => a + (x.kaydetme || 0), 0))}</b><span>toplam kaydetme</span></div>
+      <div><b>${n(m.reduce((a, x) => a + (x.paylasim || 0), 0))}</b><span>toplam paylaşım</span></div></div>
     <div class="analiz-izgara">
       ${sirali('🔥 En çok izlenen', m, x => x.izlenme || 0, x => n(x.izlenme), link)}
       ${sirali('❤️ En çok beğenilen', m, x => x.begeni, x => n(x.begeni), link)}
       ${sirali('💬 En çok yorum', m, x => x.yorum, x => n(x.yorum), link)}
+      ${sirali('🔖 En çok kaydedilen', m, x => x.kaydetme || 0, x => n(x.kaydetme), link)}
+      ${sirali('📤 En çok paylaşılan', m, x => x.paylasim || 0, x => n(x.paylasim), link)}
       ${sirali('💚 En yüksek etkileşim', m.filter(x => x.izlenme), etk, x => yuzde(x.begeni + x.yorum, x.izlenme), link)}
       <div class="analiz-kutu"><h4>📦 Türe göre ortalama</h4><ol>${turler.map(([t, l]) => `<li>${IG_TUR[t] || t} (${l.length})<b>${n(ort(l, x => x.izlenme || 0))} izl · ${n(ort(l, x => x.begeni))} ♥</b></li>`).join('') || '<li>Veri yok</li>'}</ol></div>
       <div class="analiz-kutu"><h4>🕖 Paylaşım saatine göre</h4><ol>${saatler.map(([s, l]) => `<li>${s} (${l.length})<b>${n(ort(l, x => x.izlenme || 0))} izl</b></li>`).join('') || '<li>Veri yok</li>'}</ol></div>
     </div>
-    <p class="ipucu">Son 12 gönderiden hesaplanır, saatte bir güncellenir. Saat tablosu dolunca en iyi Reels saatlerini buna göre seçeceğim.</p>`;
+    <p class="ipucu">Hesaptaki tüm gönderilerden hesaplanır (saatte bir; eski gönderilerin sayıları sırayla yenilenir). Saat tablosu dolunca en iyi Reels saatlerini buna göre seçeceğim.</p>`;
 }
 async function ytIstat() {
   try { YS = await fetch('/api/ytistat').then(r => r.json()); } catch (e) { return; }
@@ -200,7 +204,7 @@ function instagram() {
   const h = V.istat?.hesap, m = V.istat?.medya || [];
   const izl = m.reduce((a, x) => a + (x.izlenme || 0), 0), beg = m.reduce((a, x) => a + (x.begeni || 0), 0);
   $('#ig-istat').innerHTML = `<div class="kutu"><b>${n(h?.followers_count)}</b><span>takipçi</span></div><div class="kutu"><b>${n(h?.media_count)}</b><span>gönderi</span></div>
-    <div class="kutu"><b>${n(m.length ? izl : null)}</b><span>izlenme (son 12)</span></div><div class="kutu"><b>${n(m.length ? beg : null)}</b><span>beğeni (son 12)</span></div>`;
+    <div class="kutu"><b>${n(m.length ? izl : null)}</b><span>toplam izlenme</span></div><div class="kutu"><b>${n(m.length ? beg : null)}</b><span>toplam beğeni</span></div>`;
   $('#ig-analiz').innerHTML = m.length ? igAnaliz(m, h) : '<p class="soluk">İstatistik bekleniyor.</p>';
   const bu = gunKey(new Date()); let html = '';
   for (let i = 0; i < 14; i++) {
@@ -223,7 +227,7 @@ function instagram() {
           ${x.g.hata ? `<span class="hata">${esc(x.g.hata)}</span>` : ''}</div>`).join('')}</div></div>`;
   }
   $('#ig-takvim').innerHTML = html;
-  $('#ig-son').innerHTML = m.length ? m.map(x => `<a class="medya" href="${esc(x.link)}" target="_blank" rel="noopener">${x.resim ? `<img loading="lazy" src="${esc(x.resim)}" alt="">` : '<img alt="">'}
+  $('#ig-son').innerHTML = m.length ? m.slice(0, 12).map(x => `<a class="medya" href="${esc(x.link)}" target="_blank" rel="noopener">${x.resim ? `<img loading="lazy" src="${esc(x.resim)}" alt="">` : '<img alt="">'}
     <div><span>▶ ${n(x.izlenme)}</span><span>♥ ${n(x.begeni)}</span><span>💬 ${n(x.yorum)}</span></div></a>`).join('') : '<div class="bos">İstatistik bekleniyor (saatte bir güncellenir).</div>';
 }
 
