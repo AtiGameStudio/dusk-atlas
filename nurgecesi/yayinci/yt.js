@@ -68,8 +68,10 @@ async function hazirMi(g) {
 
 async function baslat(env, g, tok) {
   g.boyut = await boyut(g.kaynak);
-  const status = { privacyStatus: g.yayin ? 'private' : (g.gizlilik || 'public'), selfDeclaredMadeForKids: !!g.cocuk, embeddable: true };
-  if (g.yayin) status.publishAt = new Date(g.yayin).toISOString();
+  // yayın saati geçmiş ya da 20 dk'dan yakınsa planlama yerine doğrudan herkese açık yükle (geçmiş publishAt hata verir)
+  const plan = g.yayin && new Date(g.yayin).getTime() > Date.now() + 20 * 60000;
+  const status = { privacyStatus: plan ? 'private' : (g.gizlilik || 'public'), selfDeclaredMadeForKids: !!g.cocuk, embeddable: true };
+  if (plan) status.publishAt = new Date(g.yayin).toISOString();
   const govde = { snippet: { title: g.baslik, description: g.aciklama || '', tags: g.etiketler || [], categoryId: g.kategori || '22',
     defaultLanguage: g.dil || 'tr', defaultAudioLanguage: g.dil || 'tr' }, status };
   if (g.yerel) govde.localizations = g.yerel;
