@@ -46,7 +46,7 @@ for no, kod, tar, gun, kisa, v, *sa in UZUN:
         y = json.load(open(f'{ISO}/videolar/{kod}.json', encoding='utf8')).get('yt', {})
         b, a, t = y.get('title', ''), y.get('description', ''), ', '.join(y.get('tags', []))
     uzun.append({'id': kod, 'no': 'T1' if kod.startswith('t') else f'{no:02d}', 'zaman': iso(tar, saat), 'kisa': kisa, 'baslik': b, 'aciklama': a, 'etiket': t,
-                 'dosya': ad + '.mp4', 'kapak': kapak(kod, kod), 'klasorde': os.path.exists(f'{D}/videolar/{ad}.mp4')})
+                 'dosya': ad + '.mp4', 'indir': f'https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/{kod}.mp4', 'kapak_indir': f'https://github.com/AtiGameStudio/dusk-atlas/releases/download/hazir/{kod}.jpg', 'kapak': kapak(kod, kod), 'klasorde': os.path.exists(f'{D}/videolar/{ad}.mp4')})
     uzun[-1]['varsayilan'] = bool(v) or not uzun[-1]['klasorde']  # klasörde yoksa yüklenmiş (kullanıcı yükleyince siler)
 
 shorts = []
@@ -59,7 +59,7 @@ for pj in sorted(glob.glob(f'{ISO}/nur_shorts/*.json')):
         ub = json.load(open(f'{ISO}/videolar/{kaynak}.json', encoding='utf8'))['yt']['title']
         shorts.append({'id': 's_' + s['ad'], 'no': 'S' + etk, 'zaman': iso(tar, saat), 'kisa': s['title'].replace(' #shorts', ''), 'baslik': s['title'],
                        'aciklama': s['description'] + f'\n\nTamamı kanalda: {ub}\n\n#shorts', 'etiket': ', '.join(s.get('tags', [])),
-                       'dosya': dosya + '.mp4', 'kapak': kapak(kaynak, kaynak), 'ilgili': f"{uz[0]:02d} · {ub}", 'klasorde': os.path.exists(f'{D}/videolar/{dosya}.mp4')})
+                       'dosya': dosya + '.mp4', 'indir': f'https://github.com/AtiGameStudio/dusk-atlas/releases/download/shorts/short_{s["ad"]}.mp4', 'kapak': kapak(kaynak, kaynak), 'ilgili': f"{uz[0]:02d} · {ub}", 'klasorde': os.path.exists(f'{D}/videolar/{dosya}.mp4')})
         shorts[-1]['varsayilan'] = not shorts[-1]['klasorde']
 
 # Henüz üretilmemiş Shorts (her uzun videodan 1, uzundan 1 gün sonra 19:00): Claude'un işi

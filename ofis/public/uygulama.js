@@ -10,7 +10,7 @@ const kisaGun = d => d.toLocaleDateString('tr-TR', { timeZone: TZ, day: 'numeric
 const haftaGunu = d => d.toLocaleDateString('tr-TR', { timeZone: TZ, weekday: 'long' });
 const n = v => v == null ? '–' : v >= 1000 ? (v / 1000).toFixed(1).replace('.0', '') + 'B' : String(v);
 const IG_TUR = { reels: 'Reels', gorsel: 'Görsel', kaydirmali: 'Dua kartı', hikaye: 'Hikâye' };
-const IG_DURUM = { bekliyor: ['Hazır, zamanlandı', 'mavi'], isleniyor: ['Paylaşılıyor…', 'altin'], yayinda: ['Yayında ✓', 'yesil'], hata: ['Hata', 'kirmizi'], harici: ['Planlı (Meta)', 'mavi'] };
+const IG_DURUM = { bekliyor: ['Hazır, zamanlandı', 'mavi'], isleniyor: ['Paylaşılıyor…', 'altin'], cocuk: ['Hazırlanıyor…', 'altin'], yayinda: ['Yayında ✓', 'yesil'], hata: ['Hata', 'kirmizi'], harici: ['Planlı (Meta)', 'mavi'] };
 
 // Instagram yayın planı: Reels her gün (saat günden güne değişir), dua kartı Pzt/Çar/Cum 13:00
 const REELS_SAAT = ['18:00', '19:30', '21:00', '20:00', '18:30', '20:30', '19:00'];
@@ -112,7 +112,7 @@ function youtube() {
       <div><div class="no">${esc(v.no)} · ${v.tip}${ytFiltre === 'bekleyen' && i === 0 ? '<span class="etiket-sonraki">SIRADAKİ</span>' : ''}</div>
         <h4>${esc(v.kisa)}</h4>
         <div class="ne-zaman">📅 ${gunAd(d)} · ${saat(d)}</div>
-        <div class="dosya">📁 ${esc(v.dosya)}${v.klasorde ? '' : ' <i>(klasörde yok)</i>'}</div>
+        <div class="dosya">📁 ${esc(v.dosya)}${v.klasorde ? '' : ' <i>(klasörde yok)</i>'}${v.indir ? ` · <a href="${esc(v.indir)}" download>⬇ Videoyu indir</a>` : ''}${v.kapak_indir ? ` · <a href="${esc(v.kapak_indir)}" download>⬇ Kapak</a>` : ''}</div>
         ${v.ilgili ? `<div class="ilgili">🔗 İlgili video olarak bağla: ${esc(v.ilgili)}</div>` : ''}
         <div class="kopyalar">
           <button class="btn kucuk" data-kopya="baslik" data-id="${esc(v.id)}">Başlığı kopyala</button>
@@ -128,6 +128,26 @@ function youtube() {
   if (ytFiltre === 'bekleyen' && YT.eksik_shorts.length)
     h += `<div class="alt-bas">Bulutta hazırlanıyor — hazır olunca Claude klasöre indirir ve buraya gelir</div>` + YT.eksik_shorts.map(e => `<div class="olay"><span class="saat">${kisaGun(trT(e.zaman))} 19:00</span><span class="rozet r-yt">Short ${e.no}</span><span class="yazi">${esc(e.kaynak)}</span><span class="durum d-altin">hazırlanıyor</span></div>`).join('');
   $('#yt-liste').innerHTML = h;
+}
+
+let YS = null;
+async function ytIstat() {
+  try { YS = await fetch('/api/ytistat').then(r => r.json()); } catch (e) { return; }
+  const v = YS.videolar || [], izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
+  $('#yt-istat').innerHTML = `<div class="kutu"><b>${n(YS.abone)}</b><span>abone</span></div><div class="kutu"><b>${n(v.length ? izl : null)}</b><span>izlenme (son ${v.length} video)</span></div>
+    <div class="kutu"><b>${n(v.length ? beg : null)}</b><span>beğeni (son ${v.length})</span></div><div class="kutu"><b>${v.length ? n(Math.max(...v.map(x => x.izlenme))) : '–'}</b><span>en çok izlenen</span></div>`;
+  $('#yt-son').innerHTML = v.map(x => `<a class="medya" href="https://www.youtube.com/watch?v=${esc(x.id)}" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(x.id)}/mqdefault.jpg" alt="" style="aspect-ratio:16/9">
+    <div><span>▶ ${n(x.izlenme)}</span><span>👍 ${n(x.begeni)}</span><span>${kisaGun(new Date(x.tarih))}</span></div><small class="m-baslik">${esc(x.baslik)}</small></a>`).join('') || '<div class="bos">Veri alınamadı.</div>';
+}
+
+// ---------- PLANLAR ----------
+const PLAN_DURUM = { fikir: ['Fikir', 'soluk'], sirada: ['Sırada', 'mavi'], hazirlaniyor: ['Hazırlanıyor', 'altin'], hazir: ['Hazır', 'yesil'], yayinda: ['Yayında ✓', 'yesil'], deneme: ['Deneme', 'altin'] };
+function planlar() {
+  const l = V.nur.planlar || [], gruplar = {};
+  for (const p of l) (gruplar[p.grup || 'Diğer'] ||= []).push(p);
+  $('#plan-liste').innerHTML = Object.entries(gruplar).map(([g, ps]) => `<h3 class="ara">${esc(g)}</h3>` + ps.map(p => { const d = PLAN_DURUM[p.durum] || PLAN_DURUM.fikir;
+    return `<div class="olay"><span class="saat">${esc(p.zaman || '')}</span><span class="rozet r-${p.kanal === 'ig' ? 'ig' : 'yt'}">${p.kanal === 'ig' ? 'Instagram' : 'YouTube'}</span><span class="yazi"><b>${esc(p.baslik)}</b>${p.detay ? `<br><small style="color:var(--soluk)">${esc(p.detay)}</small>` : ''}</span><span class="durum d-${d[1]}">${d[0]}</span></div>`; }).join('')).join('')
+    || '<div class="bos">Plan listesi boş.</div>';
 }
 
 // ---------- INSTAGRAM ----------
@@ -168,7 +188,7 @@ async function yukle() {
   $('#tarih').textContent = gunAd(now);
   const a = senin(), b = benim();
   $('#selam-alt').textContent = a ? `Sende ${a} iş var. Benim listemde ${b} iş var.` : `Senden beklenen bir şey yok. Benim listemde ${b} iş var.`;
-  yakin(); youtube(); instagram();
+  yakin(); youtube(); instagram(); planlar();
 }
 
 function sekme(s) {
@@ -213,7 +233,7 @@ document.addEventListener('click', async e => {
 
 const q = new URLSearchParams(location.search);
 if (q.has('baglandi')) { bildir(q.get('baglandi') === '1' ? 'Instagram bağlandı ✓' : 'Bağlandı ama yayın izni doğrulanamadı'); history.replaceState(null, '', '/'); }
-if (['youtube', 'instagram'].includes(location.hash.slice(1))) sekme(location.hash.slice(1));
+if (['youtube', 'instagram', 'planlar'].includes(location.hash.slice(1))) sekme(location.hash.slice(1));
 idb().then(h => { KLASOR = h || null; klasorDurum(); }).catch(() => {});
-yukle();
+yukle(); ytIstat();
 setInterval(() => document.visibilityState === 'visible' && yukle(), 60000);

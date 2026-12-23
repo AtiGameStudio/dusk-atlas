@@ -565,18 +565,7 @@
  ],
  "nur": {
   "senden": [],
-  "claude": [
-   {
-    "id": "fon-muzik",
-    "baslik": "Dua/hikâye videolarına çok kısık fon müziği (ney + makam) ekle",
-    "detay": "Tilavet bölümlerinde otomatik sussun. Sonraki videoda başlar."
-   },
-   {
-    "id": "dua-karti",
-    "baslik": "Müzikli kaydırmalı dua kartı şablonu",
-    "detay": "Her sayfa kısa video + kendi ney müziğimiz; haftada 3 (Pzt/Çar/Cum 13:00)."
-   }
-  ],
+  "claude": [],
   "youtube": [
    {
     "kod": "T1",
@@ -655,6 +644,136 @@
     "zaman": "2027-01-15T21:00",
     "ad": "Mülk Suresi",
     "durum": "yuklenecek"
+   }
+  ],
+  "planlar": [
+   {
+    "grup": "Yayın sırasındaki videolar",
+    "baslik": "12 uzun video + 12 Short (24 Ara – 16 Oca)",
+    "detay": "Her biri farklı stil: minyatür, hat, suluboya, kâğıt kesik, tezhip, ebru…",
+    "durum": "hazir",
+    "zaman": "24 Ara–16 Oca",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Yayın sırasındaki videolar",
+    "baslik": "Miraç Kandili özel (İsrâ suresi)",
+    "detay": "Yıldız yolu sahnesi, kandilden 1 gün önce",
+    "durum": "hazir",
+    "zaman": "3 Oca",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sıradaki videolar (Claude hazırlayacak)",
+    "baslik": "Lofi tasavvuf — ders/odak müziği",
+    "detay": "Deneysel: lofi davul + ney/tanbur motifleri, makam; kitap/masa sahnesi. Tilavetsiz → telif yok",
+    "durum": "sirada",
+    "zaman": "~10 Oca",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sıradaki videolar (Claude hazırlayacak)",
+    "baslik": "Soru-cevap Shorts serisi (Diyanet kaynaklı hükümler)",
+    "detay": "Kinetik yazı + ikon; haftada 3–4 Short; kaynak her videoda söylenir",
+    "durum": "sirada",
+    "zaman": "Oca",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sıradaki videolar (Claude hazırlayacak)",
+    "baslik": "Yaşanmış hikâyeler (kaynaklı kıssadan hisse)",
+    "detay": "Mürekkep/suluboya, uydurma yok",
+    "durum": "sirada",
+    "zaman": "Oca",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sıradaki videolar (Claude hazırlayacak)",
+    "baslik": "Berat Kandili özel",
+    "detay": "Ay ışığında köy sahnesi",
+    "durum": "sirada",
+    "zaman": "~22 Oca",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sıradaki videolar (Claude hazırlayacak)",
+    "baslik": "Ramazan serisi (mukabele, sahur/iftar duaları)",
+    "detay": "Her cüz başka şehrin camisi",
+    "durum": "fikir",
+    "zaman": "~8 Şub",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Yeni formatlar ve denemeler",
+    "baslik": "Dini sohbet (yağlı boya tablo, Ken Burns)",
+    "detay": "Anne baba hakkı, komşu hakkı, sabır…",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Yeni formatlar ve denemeler",
+    "baslik": "Peygamber kıssaları (kâğıt kesik diorama)",
+    "detay": "Nuh, Yunus, Yusuf, Musa… Peygamber/sahabe ÇİZİLMEZ",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Yeni formatlar ve denemeler",
+    "baslik": "Tasavvuf müziği dinletisi (kendi sentezimiz)",
+    "detay": "Ney + kudüm + tanbur dokusu, makam dizileri; arka planda açılacak",
+    "durum": "deneme",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Yeni formatlar ve denemeler",
+    "baslik": "Kırk hadis (Nevevî)",
+    "detay": "Eski kitap sayfası, tezhipli çerçeve",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Yeni formatlar ve denemeler",
+    "baslik": "Hac/umre adım adım (piksel izometrik harita)",
+    "detay": "",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Yeni formatlar ve denemeler",
+    "baslik": "Mevlit/meclis için uzun dua videoları",
+    "detay": "Sade görüntü, dua ağırlıklı",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Instagram",
+    "baslik": "Reels her gün (18:00–21:00 arası dönüşümlü)",
+    "detay": "Shorts kesitleri + özel kurgular",
+    "durum": "hazirlaniyor",
+    "zaman": "her gün",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Instagram",
+    "baslik": "Dua kartı Pzt/Çar/Cum 13:00",
+    "detay": "Müzikli (video sayfa) ve müziksiz görsel karışık; her kartta farklı tasarım stili",
+    "durum": "hazirlaniyor",
+    "zaman": "haftada 3",
+    "kanal": "ig"
+   },
+   {
+    "grup": "Instagram",
+    "baslik": "Hikâye (story) 07:30 / 22:30",
+    "detay": "Sabah/akşam duası, yeni videoya yönlendirme",
+    "durum": "fikir",
+    "zaman": "",
+    "kanal": "ig"
    }
   ]
  }

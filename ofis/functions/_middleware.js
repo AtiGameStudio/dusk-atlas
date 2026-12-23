@@ -57,6 +57,22 @@ export async function onRequest({ request, env, next, waitUntil }) {
       ig: { bagli: !!tok?.token, zaman: tok?.zaman || null, sure: tok?.sure || null, anahtar: !!(await env.SECIM.get('ng:fbsecret')) },
     });
   }
+  if (P === '/api/ytistat') {  // herkese açık veri: RSS (son 15 video izlenme/beğeni) + kanal sayfası (abone); 30 dk önbellek
+    const ck = new Request('https://ofis.ascdijital.com/_ytistat'), c = caches.default;
+    const eski = await c.match(ck); if (eski) return eski;
+    const KANAL = 'UC6__7RNlLk1NIhdbw56D6pg', UA = { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en' };
+    const [rss, sayfa] = await Promise.all([fetch('https://www.youtube.com/feeds/videos.xml?channel_id=' + KANAL).then(r => r.text()).catch(() => ''),
+      fetch('https://www.youtube.com/channel/' + KANAL, { headers: UA }).then(r => r.text()).catch(() => '')]);
+    const al = (s, re) => (s.match(re) || [])[1];
+    const videolar = rss.split('<entry>').slice(1).map(e => ({ id: al(e, /<yt:videoId>([^<]+)/), baslik: al(e, /<title>([^<]*)/)?.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'"),
+      tarih: al(e, /<published>([^<]+)/), izlenme: +al(e, /views="(\d+)"/) || 0, begeni: +al(e, /starRating count="(\d+)"/) || 0 }));
+    const ab = al(sayfa, /([\d.,]+[KMB]?) subscribers/);
+    const abone = ab ? Math.round(parseFloat(ab.replace(',', '')) * ({ K: 1e3, M: 1e6, B: 1e9 }[ab.slice(-1)] || 1)) : null;
+    const vs = al(sayfa, /([\d,]+) videos/);
+    const r = J({ abone, video: vs ? +vs.replace(/,/g, '') : null, videolar, zaman: new Date().toISOString() });
+    r.headers.set('Cache-Control', 'max-age=1800'); waitUntil(c.put(ck, r.clone()));
+    return r;
+  }
   if (request.method === 'POST' && P.startsWith('/api/')) {
     const b = await request.json().catch(() => ({}));
     if (P === '/api/tamam') {
