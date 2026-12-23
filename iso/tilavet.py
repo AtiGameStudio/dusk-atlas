@@ -140,6 +140,9 @@ metin_gecici = [""]
 def tts(metin, ses, uslup, yol):
     if os.path.exists(yol):
         return yol
+    if len(metin.split()) < 4 and not os.environ.get("KISA_TTS_IZIN"):
+        # Gemini çok kısa metinde bozuk/kalın/cızırtılı ses üretiyor (t01 ST2, 23 Ara). Tekrarlı kısa metin = "zikir" bölümü.
+        raise SystemExit(f"TTS: çok kısa metin ({metin!r}); plan'da 'zikir' bölümü kullan ya da cümleyi uzat")
     for _ in range(4):
         _tts_bir(metin, ses, uslup, yol)
         metin_gecici[0] = metin
@@ -278,6 +281,42 @@ def hizala_whisper(parcalar, n, x):
     return out + [n]
 
 
+def zikir_parcalari(metin, ses, akis=10):
+    """Zikri tek TTS çağrısında `akis` kez art arda okut (doğal tonlama), sessizliklerden tek tek kayıtlara böl.
+    Döner: [(ogg yolu, süre sn)]. Kısa tek kelimelik çağrılar bozuk/kalın ses veriyordu (t01 ST2)."""
+    import hashlib
+    h = hashlib.sha1(f"zikir|{ses}|{akis}|{metin}".encode()).hexdigest()[:12]
+    ana = os.path.join("iso", "dua", "ses", f"{h}.ogg")
+    tts("\n\n".join([metin] * akis), ses, "", ana)
+    x = coz(ana); m = np.abs(x).mean(axis=1)
+    w = int(.02 * SR); e = np.sqrt(np.mean(m[: len(m) // w * w].reshape(-1, w) ** 2, axis=1))
+    ses_var = e > max(np.percentile(e, 90) * .08, 1e-4)
+    bolge, i = [], 0
+    while i < len(ses_var):  # konuşma bölgeleri; 0,3 sn'den kısa susmalar bölmez
+        if not ses_var[i]: i += 1; continue
+        j = i; sus = 0
+        while j < len(ses_var) and sus < 15:
+            sus = 0 if ses_var[j] else sus + 1; j += 1
+        bolge.append((i, j - sus)); i = j
+    out = []
+    for k, (a, b_) in enumerate(bolge):
+        d = (b_ - a) * .02
+        if d < .35 or d > 6: continue
+        y = x[max(0, a * w - int(.08 * SR)): b_ * w + int(.15 * SR)].copy()
+        f = int(.03 * SR); y[:f] *= np.linspace(0, 1, f)[:, None]; y[-f:] *= np.linspace(1, 0, f)[:, None]
+        yol = os.path.join("iso", "dua", "ses", f"{h}_{k}.ogg")
+        if not os.path.exists(yol):
+            subprocess.run([ffmpeg(), "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-c:a", "libopus", "-b:a", "64k", yol],
+                           input=y.astype(np.float32).tobytes(), check=True)
+        out.append((yol.replace(os.sep, "/"), round(len(y) / SR, 3)))
+    if len(out) < max(3, akis // 2):
+        raise SystemExit(f"zikir bölünemedi: {metin} -> {len(out)} parça")
+    med = float(np.median([n for _, n in out]))
+    out = [o for o in out if .6 * med <= o[1] <= 1.5 * med]  # birleşmiş (2 tekrar) ya da kesik kayıtları at
+    # uç değerleri at (ilk/son genelde farklı tonlanır): ortadakiler
+    return out[1:-1] if len(out) > 4 else out
+
+
 def plan_hazirla(plan_yol, cikti):
     import hashlib
     P = json.load(open(plan_yol, encoding="utf-8"))
@@ -288,6 +327,16 @@ def plan_hazirla(plan_yol, cikti):
     for b in P["bolum"]:
         if "bosluk" in b:
             t += b["bosluk"]; continue
+        if "zikir" in b:  # tekrarlı zikir: tek çağrıda akış halinde üret, sessizliklerden kes, sırayla diz
+            bs = b.get("ses", ses)
+            P_ = zikir_parcalari(b["zikir"], bs, b.get("akis", 10))
+            for k in range(b.get("adet", 33)):
+                yol, n = P_[k % len(P_)]
+                seg.append(["tts", yol, round(t, 3)])
+                alt.append([round(t, 2), round(t + n, 2), b.get("etiket", "zikir"), b["zikir"]])
+                t += max(b.get("ara", 3.4), n + .6)
+            print(f"  zikir {b['zikir']} x{b.get('adet', 33)} ({len(P_)} farklı kayıt)")
+            continue
         if "meal" in b:  # sadece Türkçe meal: ayetler tek seste, altyazı ayet ayet
             s_, r_ = b["meal"].split(":"); s_ = int(s_); a0, a1 = map(int, r_.split("-"))
             M = meal(s_); import re

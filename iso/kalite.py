@@ -57,6 +57,16 @@ def dok(x, kelime=False):
     return [(w.start, w.end, w.word) for s in seg for w in s.words] if kelime else ' '.join(s.text for s in seg)
 
 
+def anlasilmaz(x):
+    """Konuşma parçalarının ne kadarı whisper için anlaşılmaz (bozuk/kalın/cızırtılı TTS, t01 dersi).
+    Döner: (oran, toplam parça)."""
+    from faster_whisper import WhisperModel
+    if not _m: _m.append(WhisperModel(os.environ.get('WHISPER', 'base'), compute_type='int8'))
+    seg = [s for s in _m[0].transcribe(x, language=os.environ.get('DIL', 'tr'), beam_size=1)[0] if s.no_speech_prob < .5 and s.end - s.start > .5]
+    kotu = [s for s in seg if s.avg_logprob < -1.0 or s.compression_ratio > 2.6]
+    return (len(kotu) / len(seg) if seg else 0.0), len(seg)
+
+
 def talimat_dizisi(duyulan, beklenen):
     """duyulan kelimelerde, beklenen metinde olmayan üslup kelimelerinden ≥4'lük dizi (1 kaçağa izin)."""
     bek = set(beklenen)
@@ -108,6 +118,14 @@ def main():
             tal = talimat_dizisi(duy, [])
             if tal: sorun.append('sesli okunan talimat: "' + ' '.join(tal) + '"')
             bilgi.append('duyulan: ' + ' '.join(t for _, _, t in d)[:600])
+            from scipy.signal import butter, sosfilt
+            sb = sosfilt(butter(4, [300, 3400], 'bandpass', fs=SR, output='sos'), x); w = SR // 10
+            r = 20 * np.log10(np.sqrt(np.mean(sb[: len(sb) // w * w].reshape(-1, w) ** 2, axis=1)) + 1e-9)
+            aktif = float((r > np.max(r) - 25).sum()) / 10; kelime = len(duy)
+            bilgi.append(f'konuşma bandında aktif {aktif:.0f} sn, tanınan {kelime} kelime')
+            if aktif > 8 and kelime / aktif < .6: sorun.append(f'ses var ama konuşma anlaşılmıyor ({aktif:.0f} sn seste {kelime} kelime): bozuk/kalın TTS olabilir')
+            o, n = anlasilmaz(x); bilgi.append(f'anlaşılmaz konuşma %{o * 100:.0f} ({n} parça)')
+            if n >= 2 and o > .3: sorun.append(f'ses bozuk/anlaşılmaz: konuşmanın %{o * 100:.0f}\'i whisper ile çözülemedi')
         elif T:
             tts = [(s[2], (T['segment'][i + 1][2] if i + 1 < len(T['segment']) else sure)) for i, s in enumerate(T['segment']) if s[0] == 'tts']
             for i, s in enumerate(T['segment']):
@@ -126,6 +144,19 @@ def main():
                 if o < .45: kotu.append(f'{l[0]:.0f} sn (%{o * 100:.0f}): {l[3][:50]}')
             bilgi.append(f'altyazı örneği {len(ornek)} satır, uyumsuz {len(kotu)}')
             if len(kotu) > 2: sorun.append('altyazı sesle uyuşmuyor: ' + ' | '.join(kotu[:5]))
+            # kısa satırlar (zikir gibi 1-3 kelime): tek tek dökülüp metinle karşılaştırılır
+            kisa = [l for l in alt if any(b <= l[0] < e for b, e in tts) and 1 <= len(kel(l[3])) < 4]
+            kisa = kisa[:: max(1, len(kisa) // 15)][:15]; kk = []
+            for l in kisa:
+                duy = norm(dok(x[int(max(0, l[0] - .3) * SR): int((l[1] + .5) * SR)])).replace(' ', '')
+                o = difflib.SequenceMatcher(None, norm(l[3]).replace(' ', ''), duy).ratio()
+                if o < .5: kk.append(f'{l[0]:.0f} sn (%{o * 100:.0f}): {l[3][:30]} -> "{duy[:30]}"')
+            if kisa: bilgi.append(f'kısa satır örneği {len(kisa)}, uyumsuz {len(kk)}')
+            if len(kk) > max(2, len(kisa) // 4): sorun.append('kısa kayıtlar (zikir) bozuk/anlaşılmaz: ' + ' | '.join(kk[:5]))
+            # genel anlaşılmazlık: 3 örnek pencere
+            for b, e in tts[:: max(1, len(tts) // 3)][:3]:
+                o, n = anlasilmaz(x[int(b * SR): int(min(e, b + 40) * SR)])
+                if n >= 2 and o > .4: sorun.append(f'{b:.0f}. sn: ses bozuk/anlaşılmaz (%{o * 100:.0f})')
     except ImportError:
         bilgi.append('faster-whisper yok: talimat/altyazı kontrolü yapılamadı'); sorun.append('whisper kontrolü yapılamadı')
     sonuc = 'KALDI' if sorun else 'GEÇTİ'

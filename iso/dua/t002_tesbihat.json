@@ -1,0 +1,108 @@
+{
+ "okuyucu": "Hani_Rifai_192kbps",
+ "ses": "Charon",
+ "giris": 6,
+ "cikis": 25,
+ "bolum": [
+  {
+   "tts": "Bu gece yatmadan önce, Peygamber Efendimizin kızı Hz. Fâtıma'ya ve Hz. Ali'ye öğrettiği tesbihi birlikte çekeceğiz. Hz. Fâtıma, el değirmeninde un öğütmekten yorulan ellerini anlatmak ve bir yardımcı istemek için babasına gelmişti. Peygamber Efendimiz o gece, onlar yataklarına girmişken yanlarına geldi ve şöyle buyurdu.",
+   "etiket": "giris"
+  },
+  {
+   "tts": "Size, istediğinizden daha hayırlı bir şey öğreteyim mi? Yatağınıza girdiğinizde otuz üç kere Sübhânallah, otuz üç kere Elhamdülillah, otuz dört kere de Allâhu ekber deyin. Bu, sizin için bir hizmetçiden daha hayırlıdır.",
+   "etiket": "hadis"
+  },
+  {
+   "tts": "Buhârî ve Müslim'in rivayet ettiği bu hadisi duyduktan sonra Hz. Ali, bu tesbihi hiç bırakmadığını söylerdi. Işığı kısın, rahatça uzanın. Tesbih tanelerini birlikte sayacağız. İsterseniz içinizden siz de tekrar edin.",
+   "etiket": "giris"
+  },
+  {
+   "bosluk": 5
+  },
+  {
+   "tts": "Önce otuz üç kere: Sübhânallah. Allah'ı her türlü eksiklikten tenzih ederim.",
+   "etiket": "ara"
+  },
+  {
+   "bosluk": 2
+  },
+  {
+   "zikir": "Sübhânallah.",
+   "etiket": "z1",
+   "adet": 33,
+   "ara": 3.4
+  },
+  {
+   "bosluk": 4
+  },
+  {
+   "tts": "Şimdi otuz üç kere: Elhamdülillah. Hamd, yalnızca Allah'a mahsustur.",
+   "etiket": "ara"
+  },
+  {
+   "bosluk": 2
+  },
+  {
+   "zikir": "Elhamdülillah.",
+   "etiket": "z2",
+   "adet": 33,
+   "ara": 3.4
+  },
+  {
+   "bosluk": 4
+  },
+  {
+   "tts": "Ve otuz dört kere: Allâhu ekber. Allah en büyüktür.",
+   "etiket": "ara"
+  },
+  {
+   "bosluk": 2
+  },
+  {
+   "zikir": "Allâhu ekber.",
+   "etiket": "z3",
+   "adet": 34,
+   "ara": 3.4
+  },
+  {
+   "bosluk": 7
+  },
+  {
+   "tts": "Peygamber Efendimiz şöyle buyurur: Kim günde yüz kere Sübhânallahi ve bihamdihî derse, günahları deniz köpüğü kadar da olsa bağışlanır. Buhârî ve Müslim rivayet etmiştir. Şimdi bu tesbihi yüz kere, yavaşça çekelim.",
+   "etiket": "ara"
+  },
+  {
+   "bosluk": 2
+  },
+  {
+   "zikir": "Sübhânallahi ve bihamdihî.",
+   "etiket": "z4",
+   "adet": 100,
+   "ara": 3.4
+  },
+  {
+   "bosluk": 7
+  },
+  {
+   "tts": "Peygamber Efendimiz, ben günde yüz kere Allah'a tövbe ederim, buyururdu. Müslim rivayet etmiştir. Şimdi yüz kere: Estağfirullah. Allah'ım, beni bağışla.",
+   "etiket": "ara"
+  },
+  {
+   "bosluk": 2
+  },
+  {
+   "zikir": "Estağfirullah.",
+   "etiket": "z5",
+   "adet": 100,
+   "ara": 3.4
+  },
+  {
+   "bosluk": 7
+  },
+  {
+   "tts": "Ve son olarak, Peygamber Efendimizin yatağına uzanınca okuduğu dua. Bismike Allâhumme emûtü ve ahyâ. Allah'ım, senin adınla ölür, senin adınla dirilirim. Buhârî rivayet etmiştir. Hayırlı geceler. Allah'a emanet olun.",
+   "etiket": "son"
+  }
+ ],
+ "uslup": ""
+}
