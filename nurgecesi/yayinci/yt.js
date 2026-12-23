@@ -113,6 +113,7 @@ async function kapakKoy(g, tok) {
   if (!k.ok) throw new Error('kapak indirilemedi HTTP ' + k.status);
   const r = await fetch(`https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId=${g.video}`, {
     method: 'POST', body: await k.arrayBuffer(), headers: { Authorization: 'Bearer ' + tok, 'Content-Type': 'image/jpeg' } });
+  if (r.status === 403) { g.kapak_bekliyor = true; g.uyari = 'kapak konamadı (kanal telefonla doğrulanmamış); video yüklendi'; g.durum = 'son'; return; }
   if (!r.ok) throw new Error('kapak HTTP ' + r.status + ': ' + (await r.text()).slice(0, 300));
   g.durum = 'son';
 }

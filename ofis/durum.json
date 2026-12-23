@@ -564,7 +564,13 @@
   }
  ],
  "nur": {
-  "senden": [],
+  "senden": [
+   {
+    "id": "en-dogrula",
+    "baslik": "Noor at Night kanalını telefonla doğrula (2 dk)",
+    "detay": "youtube.com/verify adresinde Noor at Night kanalı seçiliyken telefon numaranla doğrula. Yeni kanal doğrulanmadan videolara özel kapak konamıyor; doğrulayınca kapakları ben koyarım."
+   }
+  ],
   "claude": [
    {
     "id": "dusk-yeni",
