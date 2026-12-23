@@ -1107,13 +1107,13 @@
    "ad": "Nur Gecesi English",
    "ikon": "🌙",
    "kisa": "İngilizce kardeş kanal",
-   "durum": "sirada",
+   "durum": "hazirlaniyor",
    "ozet": "Türkçe kanalın İngilizce uyarlaması: \"Islamic bedtime stories / duas before sleep\". Birebir çeviri değil, İngilizce izleyiciye uyarlanmış anlatım. İngilizce izleyicide reklam geliri Türkçenin 3–5 katı.",
    "adimlar": [
     {
-     "baslik": "Kanalı aç (Claude, tarayıcıdan)",
-     "detay": "Ad adayı \"Noor at Night\"; müsaitlik açarken kontrol edilir. Telefon doğrulaması istenirse sana kalır.",
-     "durum": "sirada",
+     "baslik": "Kanal açıldı: Noor at Night (@nooratnight)",
+     "detay": "Senin Google hesabında marka kanalı",
+     "durum": "yayinda",
      "zaman": ""
     },
     {
@@ -1129,13 +1129,19 @@
      "zaman": ""
     },
     {
-     "baslik": "Buluttan otomatik yükleme bağlantısı",
+     "baslik": "Buluttan otomatik yükleme bağlandı",
      "detay": "Kanal açılınca yükleme izni bağlanır",
-     "durum": "fikir",
+     "durum": "yayinda",
      "zaman": ""
     }
    ],
-   "oncelik": 1
+   "oncelik": 1,
+   "linkler": [
+    {
+     "ad": "Kanal",
+     "url": "https://www.youtube.com/@nooratnight"
+    }
+   ]
   },
   {
    "id": "dusk",
@@ -1152,16 +1158,16 @@
    ],
    "adimlar": [
     {
-     "baslik": "Buluttan otomatik yükleme bağlantısı",
+     "baslik": "Buluttan otomatik yükleme bağlandı",
      "detay": "\"Uyku ve Meditasyon\" hesabı",
-     "durum": "sirada",
+     "durum": "yayinda",
      "zaman": ""
     },
     {
-     "baslik": "003 Karlı kış gecesi (1 saat) yükle + planla",
+     "baslik": "003 Snowy Winter Night Café (1 saat): bulutta render, 24 Ara 21:00 otomatik yayın",
      "detay": "Noel adı kaldırılıp \"Snowy Winter Night\"",
-     "durum": "sirada",
-     "zaman": "Ara sonu"
+     "durum": "hazirlaniyor",
+     "zaman": "24 Ara 21:00"
     },
     {
      "baslik": "Yeni deneme: farklı stil/format",

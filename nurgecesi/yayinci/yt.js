@@ -4,7 +4,7 @@
 // YouTube resumable yüklemesine akar; bir çalışmada en çok PARCA bayt, kalan sonraki cron'da (2 GB'lık videolar da olur).
 // Kanal token'ı: KV 'yt:oauth' (ng) / 'yt:oauth:<kanal>' (nurgecesi/yt_giris.py yazar).
 
-const PARCA = 160 * 1024 * 1024;  // 256 KiB'nin katı
+const PARCA = 64 * 1024 * 1024;  // 256 KiB'nin katı
 const GH = 'https://github.com/AtiGameStudio/dusk-atlas/releases/download/';
 
 async function ytToken(env, kanal) {
@@ -34,7 +34,9 @@ function txtAyir(m) {
     if (c) b[c].push(st);
   }
   const al = (...k) => { for (const x of k) if (b[x]) return b[x].join('\n').trim(); return ''; };
-  return { baslik: al('BAŞLIK', 'TITLE'), aciklama: al('AÇIKLAMA', 'DESCRIPTION'),
+  const trB = al('BAŞLIK (TR çeviri)'), trA = al('AÇIKLAMA (TR çeviri)');
+  return { baslik: al('BAŞLIK', 'TITLE', 'TITLE (EN)'), aciklama: al('AÇIKLAMA', 'DESCRIPTION', 'DESCRIPTION (EN)'),
+    yerel: trB ? { tr: { title: trB.slice(0, 100), description: trA } } : null,
     etiketler: al('ETİKETLER', 'TAGS').replace(/\n/g, ',').split(',').map(t => t.trim()).filter(Boolean) };
 }
 function bolum00(a, dil) {
@@ -57,6 +59,7 @@ async function hazirMi(g) {
     if (!x.baslik) throw new Error('metinde başlık yok: ' + g.txt);
     if (x.baslik.length > 100) throw new Error('başlık 100 karakteri aşıyor');
     g.baslik = x.baslik; g.aciklama = bolum00(x.aciklama, g.dil || 'tr'); g.etiketler = x.etiketler;
+    if (x.yerel && (g.dil || 'tr') !== 'tr') g.yerel = x.yerel;
     while (g.etiketler.join(', ').length > 480) g.etiketler.pop();
   }
   const r = await fetch(GH + g.kaynak, { method: 'HEAD', redirect: 'follow' });
@@ -69,7 +72,8 @@ async function baslat(env, g, tok) {
   if (g.yayin) status.publishAt = new Date(g.yayin).toISOString();
   const govde = { snippet: { title: g.baslik, description: g.aciklama || '', tags: g.etiketler || [], categoryId: g.kategori || '22',
     defaultLanguage: g.dil || 'tr', defaultAudioLanguage: g.dil || 'tr' }, status };
-  const r = await fetch('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status&notifySubscribers=true', {
+  if (g.yerel) govde.localizations = g.yerel;
+  const r = await fetch(`https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status${g.yerel ? ',localizations' : ''}&notifySubscribers=true`, {
     method: 'POST', body: JSON.stringify(govde), headers: { Authorization: 'Bearer ' + tok, 'Content-Type': 'application/json; charset=UTF-8',
       'X-Upload-Content-Length': String(g.boyut), 'X-Upload-Content-Type': 'video/mp4' } });
   if (!r.ok) throw new Error('başlat HTTP ' + r.status + ': ' + (await r.text()).slice(0, 300));
@@ -92,6 +96,14 @@ async function parcaGonder(g, tok) {
   if (r.ok) { const v = await r.json(); g.video = v.id; g.durum = g.kapak ? 'kapak' : 'son'; return true; }
   if (r.status === 404 || r.status === 410) { g.durum = 'bekliyor'; g.yer = null; throw new Error('yükleme oturumu düştü, baştan'); }
   throw new Error('parça HTTP ' + r.status + ': ' + (await r.text()).slice(0, 300));
+}
+
+// Kopan yüklemede YouTube'un aldığı son baytı sor
+async function durumSor(g, tok) {
+  const r = await fetch(g.yer, { method: 'PUT', headers: { Authorization: 'Bearer ' + tok, 'Content-Length': '0', 'Content-Range': `bytes */${g.boyut}` } });
+  if (r.status === 308) { const rg = r.headers.get('range'); g.ofset = rg ? +rg.split('-')[1] + 1 : 0; return; }
+  if (r.ok) { const v = await r.json(); g.video = v.id; g.durum = g.kapak ? 'kapak' : 'son'; return; }
+  if (r.status === 404 || r.status === 410) { g.durum = 'bekliyor'; g.yer = null; g.ofset = 0; }
 }
 
 async function kapakKoy(g, tok) {
@@ -131,6 +143,7 @@ export async function ytCalis(env, log) {
       if (!(await hazirMi(g))) { if (g.durum === 'bekliyor') g.bekle = new Date(Date.now() + 30 * 60e3).toISOString(); await kaydet(env, g); return true; }
       await baslat(env, g, tok);
     }
+    else if (g.durum === 'yukleniyor' && g.yer) await durumSor(g, tok);
     if (g.durum === 'yukleniyor') {
       const t0 = Date.now();
       while (g.durum === 'yukleniyor' && Date.now() - t0 < 4 * 60 * 1000) await parcaGonder(g, tok);
