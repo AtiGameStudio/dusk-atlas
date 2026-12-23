@@ -20,7 +20,7 @@ def norm(t):
     return ''.join(c for c in t if c.isalnum())
 
 
-_MODEL = []; _RAPOR = []; HATA = []
+_MODEL = []; _RAPOR = []; HATA = []; DOKUM = []
 def whisper_hizala(kaynak_mp4, bas, D, satirlar):
     """Satır başlarını gerçek konuşmaya oturt: faster-whisper kelime zamanları + karakter hizalama.
     satirlar: [(t0, t1, yazi)] (kesit zamanı). Eşleşmeyen satır (ör. Arapça tilavet meali) eski zamanında kalır."""
@@ -31,9 +31,12 @@ def whisper_hizala(kaynak_mp4, bas, D, satirlar):
     import difflib, tempfile
     wav = tempfile.mktemp(suffix='.wav')
     try:
-        subprocess.run([FF, '-y', '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', kaynak_mp4, '-ac', '1', '-ar', '16000', wav], check=True, capture_output=True)
+        import numpy as np  # sesi kendimiz çözeriz (faster-whisper'ın PyAV okuyucusu sürüm uyumsuzluğu verdi)
+        ham = subprocess.run([FF, '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', kaynak_mp4, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], check=True, capture_output=True).stdout
+        ses = np.frombuffer(ham, np.int16).astype(np.float32) / 32768
         if not _MODEL: _MODEL.append(WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8'))
-        segs, _ = _MODEL[0].transcribe(wav, language='tr', word_timestamps=True, vad_filter=False, beam_size=5)
+        segs, _ = _MODEL[0].transcribe(ses, language='tr', word_timestamps=True, vad_filter=False, beam_size=5)
+        segs = list(segs); DOKUM.append(' / '.join(f"{sg.start:.1f} {sg.text.strip()}" for sg in segs))
         kel = [(w.start, w.end, norm(w.word)) for sg in segs for w in (sg.words or []) if norm(w.word)]
     except Exception:
         import traceback; HATA.append(traceback.format_exc()); print(HATA[-1]); return satirlar
@@ -58,9 +61,9 @@ def whisper_hizala(kaynak_mp4, bas, D, satirlar):
             out.append((t0, t1, y))
     for i in range(1, len(out)):  # sıra bozulmasın
         if out[i][0] < out[i - 1][0]: out[i] = (out[i - 1][0] + .3, out[i][1], out[i][2])
-    kay = [round(o[0] - s_[0], 1) for o, s_ in zip(out, satirlar)]
-    print('  whisper kayma (sn):', kay)
-    _RAPOR.append((kay, [round(o[0], 1) for o in out], [o[2][:50] for o in out]))
+    kay = [round(float(o[0] - s_[0]), 1) for o, s_ in zip(out, satirlar)]
+    print('  whisper kayma (sn):', [float(q) for q in kay])
+    _RAPOR.append((kay, [round(float(o[0]), 1) for o in out], [o[2][:50] for o in out]))
     return out
 
 
@@ -104,7 +107,7 @@ for k in json.load(open(parti, encoding='utf8')):
         open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('HATA\n' + HATA[-1])
     elif _RAPOR:
         kay, zs, ys = _RAPOR.pop()
-        open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('\n'.join(f'{z:6.1f}  ({q:+.1f})  {y}' for z, q, y in zip(zs, kay, ys)))
+        open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('\n'.join(f'{z:6.1f}  ({q:+.1f})  {y}' for z, q, y in zip(zs, kay, ys)) + '\n\nDUYULAN:\n' + (DOKUM[-1] if DOKUM else ''))
     tags = k.get('tags', [])
     txt = (f"BAŞLIK:\n{k['title']}\n\nAÇIKLAMA:\n{k['description']}\n\nTamamı kanalda: {v['yt']['title']}\n\n#shorts\n\n"
            f"ETİKETLER:\n{', '.join(tags)}\n\nİLGİLİ VİDEO: {v['yt']['title']}\n")
