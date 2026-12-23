@@ -329,6 +329,28 @@ def karisim(cfg, cikti):
         x = x * min(hedef / rms, 3.0)
         i = int(t * SR); j = min(N, i + len(x))
         son[i:j] += x[: j - i]
+    fon = cfg.get("fon", {}) if any(s == "tts" for s, _, _ in T["segment"]) else False
+    if fon is not False:  # çok kısık ney+makam fon müziği; tilavet bölümlerinde susar
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "nurgecesi"))
+        import muzik
+        mk = fon.get("makam", ["hicaz", "ussak", "rast", "nihavend"][hash(cfg.get("ad", "")) % 4])
+        seviye = 10 ** (fon.get("db", -36) / 20)
+        kat = np.ones(N, np.float32)  # susturma zarfı
+        r = int(2.5 * SR)
+        sg = sorted(T["segment"], key=lambda z: z[2])
+        for n_, (s, a, t) in enumerate(sg):
+            if s == "tts": continue
+            bit = sg[n_ + 1][2] if n_ + 1 < len(sg) else S  # tilavet bir sonraki bölüme kadar sürer
+            i = max(0, int(t * SR) - r); j = min(N, int(bit * SR) + r)
+            kat[i:j] = 0
+        kat = np.convolve(kat, np.ones(r) / r, "same").astype(np.float32)
+        BL, XF = 150 * SR, 5 * SR
+        for k, b in enumerate(range(0, N, BL - XF)):
+            e = min(N, b + BL); m = muzik.uret((e - b) / SR, mk, fon.get("tohum", 1) + k)
+            m *= seviye / (math.sqrt(float(np.mean(m ** 2))) + 1e-9)
+            if b > 0: m[:XF] *= np.linspace(0, 1, XF)[:, None]
+            son[b:e] += m * kat[b:e, None]
+            if e >= N: break
     f = int(3 * SR)
     son[:f] *= np.linspace(0, 1, f)[:, None]; son[-f:] *= np.linspace(1, 0, f)[:, None]
     tepe = float(np.max(np.abs(son)))

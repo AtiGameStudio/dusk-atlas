@@ -12,7 +12,8 @@ fs.mkdirSync(CIK, { recursive: true });
   const br = await puppeteer.launch({ executablePath: chrome, headless: 'new', args: ['--no-sandbox', '--allow-file-access-from-files'] });
   const p = await br.newPage();
   await p.setViewport({ width: 540, height: 675, deviceScaleFactor: 2 });
-  await p.goto('file://' + path.resolve(__dirname, 'kart.html'));
+  await p.goto('file://' + path.resolve(__dirname, 'kart.html'), { waitUntil: 'networkidle0' });
+  await p.evaluate(() => document.fonts.ready);
   for (let i = 0; i < kart.sayfalar.length; i++) {
     await p.evaluate((k, i) => window.ciz(k, i), kart, i);
     await new Promise(r => setTimeout(r, 300));
@@ -25,7 +26,7 @@ fs.mkdirSync(CIK, { recursive: true });
   // müzik: tek parça, sayfalara bölünür (kaydırdıkça devam ediyormuş gibi)
   const n = kart.sayfalar.length, wav = path.join(CIK, kart.ad + '_muzik.wav');
   const m = kart.muzik || {};
-  execFileSync('python3', [path.resolve(__dirname, '../muzik.py'), wav, '--sure', String(n * SURE + 2), '--makam', m.makam || 'hicaz', '--tohum', String(m.tohum || 1)], { stdio: 'inherit' });
+  execFileSync(process.env.PYTHON || (process.platform === 'win32' ? 'python' : 'python3'), [path.resolve(__dirname, '../muzik.py'), wav, '--sure', String(n * SURE + 2), '--makam', m.makam || 'hicaz', '--tohum', String(m.tohum || 1)], { stdio: 'inherit' });
   for (let i = 0; i < n; i++) {
     execFileSync(FF, ['-v', 'error', '-y', '-loop', '1', '-framerate', '30', '-i', path.join(CIK, `${kart.ad}_${i + 1}.jpg`),
       '-ss', String(i * SURE), '-t', String(SURE), '-i', wav,

@@ -23,8 +23,8 @@ jobs:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-hosny-amiri fonts-ebgaramond fonts-noto-core
-      - run: pip install -q numpy scipy && npm i --no-save puppeteer-core@23
+      - run: pip install -q numpy scipy imageio-ffmpeg && npm i --no-save puppeteer-core@23
+      - run: echo "FFMPEG=$(python -c 'import imageio_ffmpeg as f;print(f.get_ffmpeg_exe())')" >> $GITHUB_ENV
       - name: Uret
         run: |
           if [ -n "${{ github.event.inputs.kart }}" ]; then L="${{ github.event.inputs.kart }}"; else L=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'nurgecesi/kartlar/*.json'); fi
