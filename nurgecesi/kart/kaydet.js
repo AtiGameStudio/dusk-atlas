@@ -15,7 +15,8 @@ fs.mkdirSync(CIK, { recursive: true });
   await p.goto('file://' + path.resolve(__dirname, 'kart.html'), { waitUntil: 'networkidle0' });
   await p.evaluate(() => document.fonts.ready);
   for (let i = 0; i < kart.sayfalar.length; i++) {
-    await p.evaluate((k, i) => window.ciz(k, i), kart, i);
+    // font yüklenmeden ölçülürse sigdir yanlış boy seçer: çiz → fontları bekle → yeniden çiz
+    await p.evaluate(async (k, i) => { window.ciz(k, i); await document.fonts.ready; window.ciz(k, i); }, kart, i);
     await new Promise(r => setTimeout(r, 300));
     await (await p.$('#k')).screenshot({ path: path.join(CIK, `${kart.ad}_${i + 1}.png`) });
     execFileSync(FF, ['-v', 'error', '-y', '-i', path.join(CIK, `${kart.ad}_${i + 1}.png`), '-q:v', '2', path.join(CIK, `${kart.ad}_${i + 1}.jpg`)]);
