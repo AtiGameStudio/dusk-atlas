@@ -81,7 +81,16 @@ def temiz_pencere(mp4, bas, ALT, yasak=()):
         b0 = max(0, bas - 5)
         ham = subprocess.run([FF, '-loglevel', 'error', '-ss', str(b0), '-t', '100', '-i', mp4, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], check=True, capture_output=True).stdout
         if not _MODEL: _MODEL.append(WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8'))
-        kel = [(b0 + w.start, b0 + w.end, norm(w.word)) for sg in _MODEL[0].transcribe(np.frombuffer(ham, np.int16).astype(np.float32) / 32768, language='tr', word_timestamps=True, beam_size=5)[0] for w in (sg.words or []) if norm(w.word)]
+        segs = list(_MODEL[0].transcribe(np.frombuffer(ham, np.int16).astype(np.float32) / 32768, language='tr', word_timestamps=True, beam_size=5)[0])
+        kel = [(b0 + w.start, b0 + w.end, norm(w.word)) for sg in segs for w in (sg.words or []) if norm(w.word)]
+        # cümle sınırları: whisper kelimelerinde nokta/soru/ünlem ile biten yerler
+        cumle = [(b0 + sg.words[0].start, b0 + sg.words[-1].end) for sg in segs if sg.words]
+        _cb, _bas = [], None
+        for sg in segs:
+            for w in (sg.words or []):
+                if _bas is None: _bas = b0 + w.start
+                if w.word.strip()[-1:] in '.?!': _cb.append((_bas, b0 + w.end)); _bas = None
+        cumle = _cb or cumle
     except Exception:
         import traceback; HATA.append(traceback.format_exc()); return None
     us = lambda w: w in USLUP or any(len(w) > 4 and u[:5] == w[:5] for u in USLUP)
@@ -97,14 +106,13 @@ def temiz_pencere(mp4, bas, ALT, yasak=()):
         i = max(son_iyi + 1, i + 1)
     if not kotu and not any(a < bas + 60 and b > bas for a, b in yasak): return None
     kotu += [(a - .3, b + .3) for a, b in yasak]
-    en = None
-    for t0, t1, _, y in ALT:
-        if not (b0 <= t0 <= bas + 60) or any(a <= t0 < b for a, b in kotu): continue
-        bit = min([a for a, b in kotu if a > t0] + [t0 + 58, b0 + 99])
-        sonlar = [q[1] for q in ALT if t0 < q[1] <= bit - .2]
+    en = None  # pencere: gerçek cümle başından başlar, cümle sonunda biter (whisper)
+    for c0, _ in cumle:
+        if not (b0 <= c0 <= bas + 60) or any(a - .2 <= c0 < b for a, b in kotu): continue
+        bit = min([a for a, b in kotu if a > c0] + [c0 + 58, b0 + 99])
+        sonlar = [c1 for q0, c1 in cumle if q0 >= c0 and c1 <= bit - .1]
         if not sonlar: continue
-        L = max(sonlar) + .6 - t0
-        if not en or L > en[1] - en[0]: en = (t0, max(sonlar) + .6)
+        if not en or max(sonlar) - c0 > en[1] - en[0]: en = (max(0, c0 - .25), max(sonlar) + .7)
     print('  talimat bölgeleri:', [(round(float(a), 1), round(float(b), 1)) for a, b in kotu], '-> pencere', en)
     return en if en and en[1] - en[0] >= 20 else None
 
