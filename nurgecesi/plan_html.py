@@ -81,7 +81,7 @@ skart = []
 for pj in sorted(glob.glob(f'{ISO}/nur_shorts/*.json')):
     for s in json.load(open(pj, encoding='utf8')):
         if 'tarih' in s:  # özel tarihli Short (parti dosyasında tarih/gun/saat/uzun_no/dosya)
-            uz = next(u for u in UZUN if u[0] == s['uzun_no']); ad = s['dosya']; tar, gun, saat, etk = s['tarih'], s['gun'], s['saat'], s['ad'][1:4].upper()
+            uz = next(u for u in UZUN if u[0] == s['uzun_no']); ad = s['dosya']; tar, gun, saat, etk = s['tarih'], s['gun'], s['saat'], s['etiket']
         else:
             no = int(s['ad'][1:3]); uz = next(u for u in UZUN if u[0] == no); ad = f"S{no:02d} - {SHORT_TARIH[no - 1]} - Short"; tar, gun, saat, etk = SHORT_TARIH[no - 1], SHORT_GUN[no - 1], '19:00', str(no)
         mp = f'{V}/{ad}.mp4'
@@ -113,6 +113,8 @@ textarea{width:100%;box-sizing:border-box;border:1px solid #e3d9c4;border-radius
 .sil{background:#fbe3e0;color:#a32a1a;border:0;border-radius:8px;padding:7px 12px;font-weight:700;cursor:pointer}.sil:hover{background:#f6c9c3}.silindi-yazi{display:none;color:#a32a1a;font-weight:700}
 .kart.silindi .sil{display:none}.kart.silindi .silindi-yazi{display:inline}
 .bag{background:#e0a12a;color:#1f1a14;border:0;border-radius:10px;padding:10px 18px;font-size:16px;font-weight:800;cursor:pointer;margin-bottom:10px}.bag.bagli{background:#dcefdc;color:#2d7a3a}
+.sekme{display:flex;gap:8px;margin:6px 0 10px}.sekme button{flex:1;font-size:18px;font-weight:800;padding:12px;border:0;border-radius:10px;cursor:pointer;background:#e3d9c4;color:#5a4a30}.sekme button.on{background:#24305a;color:#ffd88a}
+body.s1 .kart.bitti,body.s1 .kart.silindi{display:none}body.s2 .kart:not(.bitti):not(.silindi){display:none}body.s2 .kart.bitti,body.s2 .kart.silindi{opacity:.85}.bos{display:none;color:#7a6a50;padding:10px}
 .plan{font-size:13px;color:#555;margin-top:6px}.ilgili{background:#eef0fa;border-radius:6px;padding:6px 8px;font-size:13px;margin-bottom:6px}'''
 JS = '''function kopyala(b){const a=b.closest('.alan'),t=a.querySelector('textarea')||a.querySelector('.deger');navigator.clipboard.writeText(t.value??t.textContent);b.textContent='Kopyalandı ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='Kopyala';b.classList.remove('ok')},1500)}
 function durumlar(){document.querySelectorAll('.liste').forEach(l=>{let ilk=null;l.querySelectorAll('.kart').forEach(k=>{const c=k.querySelector('input').checked;k.classList.toggle('bitti',c);k.classList.remove('siradaki');if(!c&&!ilk)ilk=k});if(ilk)ilk.classList.add('siradaki')});
@@ -132,11 +134,12 @@ if(!confirm('Bu içeriğin dosyaları (video, kapak, metin) klasörden silinsin 
 for(const f of JSON.parse(k.dataset.f)){const [a,n]=f.split('/');try{await (await h.getDirectoryHandle(a)).removeEntry(n)}catch(e){if(e.name!=='NotFoundError')throw e}}
 localStorage.setItem('ng_'+k.id,'1');localStorage.setItem('ngsil_'+k.id,'1');k.querySelector('input').checked=true;k.classList.add('silindi');durumlar()}catch(e){alert('Silinemedi: '+e.message)}}
 document.addEventListener('click',e=>{const u=e.target.closest('.ust');if(!u||e.target.closest('label,button,input'))return;const k=u.closest('.kart');if(k.matches('.bitti,.silindi'))k.classList.toggle('acik')});
-function isaretle(i){localStorage.setItem('ng_'+i.closest('.kart').id,i.checked?'1':'0');durumlar()}
-document.querySelectorAll('.kart').forEach(k=>{const v=localStorage.getItem('ng_'+k.id);k.querySelector('input').checked=v===null?k.dataset.v==='1':v==='1';if(k.dataset.yok==='1'||localStorage.getItem('ngsil_'+k.id))k.classList.add('silindi')});durumlar();bagDurum()'''
+function sekme(n){document.body.className='s'+n;localStorage.setItem('ng_sekme',n);document.getElementById('t1').classList.toggle('on',n==1);document.getElementById('t2').classList.toggle('on',n==2);document.querySelectorAll('.liste').forEach(l=>{const g=[...l.querySelectorAll('.kart')].some(k=>getComputedStyle(k).display!=='none');let p=l.previousElementSibling;while(p){p.style.display=g?'':'none';if(p.tagName==='H2')break;p=p.previousElementSibling}l.style.display=g?'':'none'})}
+function isaretle(i){localStorage.setItem('ng_'+i.closest('.kart').id,i.checked?'1':'0');durumlar();sekme(+(localStorage.getItem('ng_sekme')||1))}
+document.querySelectorAll('.kart').forEach(k=>{const v=localStorage.getItem('ng_'+k.id);k.querySelector('input').checked=v===null?k.dataset.v==='1':v==='1';if(k.dataset.yok==='1'||localStorage.getItem('ngsil_'+k.id))k.classList.add('silindi')});durumlar();bagDurum();sekme(+(localStorage.getItem('ng_sekme')||1))'''
 sayfa = f'''<!doctype html><html lang="tr"><meta charset="utf-8"><title>Nur Gecesi · Yayın Planı</title><style>{CSS}</style><body>
 <div class="bas"><h1>Nur Gecesi · Yayın Planı</h1><div class="alt">Dosyalar D:\\NurGecesi içinde: videolar, gorseller (kapaklar), metinler. Yükleyip bitirince “Klasörden sil”e bas: dosyalar klasörden de silinir. Uzun videolar 21:00, Shorts 19:00 (uzun videodan 1 gün sonra). Yükleyince “Yükledim”i işaretle; sayfa hatırlar.</div></div>
-<button id="bag" class="bag" onclick="bagla()">📁 Klasörü bağla (bir kere)</button><div class="ozet" id="say"></div>
+<button id="bag" class="bag" onclick="bagla()">📁 Klasörü bağla (bir kere)</button><div class="sekme"><button id="t1" onclick="sekme(1)">📤 Yüklenecekler</button><button id="t2" onclick="sekme(2)">✅ Yüklenenler</button></div><div class="ozet" id="say"></div><div class="bos" id="bos">Bu sayfada içerik yok.</div>
 <h2>Uzun videolar</h2><div class="liste" id="uzun">{''.join(kartlar)}</div>
 <h2>Shorts</h2><div class="alt">Yüklerken: “İlgili video” olarak yazan uzun videoyu bağla. Kalan Shorts videolar indikçe eklenecek.</div><div class="liste" id="short">{''.join(skart)}</div>
 <script>{JS}</script></body></html>'''
