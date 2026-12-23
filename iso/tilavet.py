@@ -444,6 +444,8 @@ def karisim(cfg, cikti):
         BL, XF = 150 * SR, 5 * SR
         for k, b in enumerate(range(0, N, BL - XF)):
             e = min(N, b + BL); m = muzik.uret((e - b) / SR, mk, fon.get("tohum", 1) + k)
+            if len(m) != e - b:  # muzik.uret yuvarlama: 1 örnek eksik/fazla olabilir
+                m = np.pad(m, ((0, max(0, e - b - len(m))), (0, 0)))[: e - b]
             m *= seviye / (math.sqrt(float(np.mean(m ** 2))) + 1e-9)
             if b > 0: m[:XF] *= np.linspace(0, 1, XF)[:, None]
             son[b:e] += m * kat[b:e, None]
