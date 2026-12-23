@@ -1,0 +1,1487 @@
+{
+ "sahne": "yagliboya",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": true,
+ "ortam": "ates",
+ "tilavet": {
+  "okuyucu": "Minshawy_Murattal_128kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 1501.0,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/0bad23e948fd.ogg",
+    8
+   ],
+   [
+    17,
+    23,
+    24.49
+   ],
+   [
+    17,
+    24,
+    66.494
+   ],
+   [
+    17,
+    25,
+    78.797
+   ],
+   [
+    "tts",
+    "iso/dua/ses/e8a60f1dba21.ogg",
+    102.261
+   ],
+   [
+    14,
+    40,
+    131.721
+   ],
+   [
+    14,
+    41,
+    145.774
+   ],
+   [
+    "tts",
+    "iso/dua/ses/c6a722e4f483.ogg",
+    157.961
+   ],
+   [
+    "tts",
+    "iso/dua/ses/4a844d8e7e9e.ogg",
+    179.051
+   ],
+   [
+    "tts",
+    "iso/dua/ses/37692ddac8c7.ogg",
+    209.291
+   ],
+   [
+    "tts",
+    "iso/dua/ses/eb0ad5152e2c.ogg",
+    239.271
+   ],
+   [
+    1,
+    1,
+    260.151
+   ],
+   [
+    1,
+    2,
+    265.714
+   ],
+   [
+    1,
+    3,
+    271.904
+   ],
+   [
+    1,
+    4,
+    276.84
+   ],
+   [
+    1,
+    5,
+    281.568
+   ],
+   [
+    1,
+    6,
+    288.411
+   ],
+   [
+    1,
+    7,
+    294.053
+   ],
+   [
+    1,
+    1,
+    310.341
+   ],
+   [
+    112,
+    1,
+    315.904
+   ],
+   [
+    112,
+    2,
+    319.717
+   ],
+   [
+    112,
+    3,
+    322.982
+   ],
+   [
+    112,
+    4,
+    326.952
+   ],
+   [
+    1,
+    1,
+    334.28
+   ],
+   [
+    112,
+    1,
+    339.843
+   ],
+   [
+    112,
+    2,
+    343.656
+   ],
+   [
+    112,
+    3,
+    346.921
+   ],
+   [
+    112,
+    4,
+    350.89
+   ],
+   [
+    1,
+    1,
+    358.219
+   ],
+   [
+    112,
+    1,
+    363.782
+   ],
+   [
+    112,
+    2,
+    367.595
+   ],
+   [
+    112,
+    3,
+    370.859
+   ],
+   [
+    112,
+    4,
+    374.829
+   ],
+   [
+    46,
+    15,
+    390.157
+   ],
+   [
+    "tts",
+    "iso/dua/ses/45d5b7afc859.ogg",
+    456.47
+   ],
+   [
+    1,
+    1,
+    481.47
+   ],
+   [
+    36,
+    1,
+    487.033
+   ],
+   [
+    36,
+    2,
+    491.264
+   ],
+   [
+    36,
+    3,
+    495.26
+   ],
+   [
+    36,
+    4,
+    500.04
+   ],
+   [
+    36,
+    5,
+    504.898
+   ],
+   [
+    36,
+    6,
+    509.965
+   ],
+   [
+    36,
+    7,
+    521.353
+   ],
+   [
+    36,
+    8,
+    530.417
+   ],
+   [
+    36,
+    9,
+    544.209
+   ],
+   [
+    36,
+    10,
+    558.941
+   ],
+   [
+    36,
+    11,
+    571.009
+   ],
+   [
+    36,
+    12,
+    587.57
+   ],
+   [
+    36,
+    13,
+    605.306
+   ],
+   [
+    36,
+    14,
+    615.728
+   ],
+   [
+    36,
+    15,
+    634.875
+   ],
+   [
+    36,
+    16,
+    654.074
+   ],
+   [
+    36,
+    17,
+    663.739
+   ],
+   [
+    36,
+    18,
+    670.739
+   ],
+   [
+    36,
+    19,
+    689.781
+   ],
+   [
+    36,
+    20,
+    704.54
+   ],
+   [
+    36,
+    21,
+    716.973
+   ],
+   [
+    36,
+    22,
+    726.481
+   ],
+   [
+    36,
+    23,
+    736.145
+   ],
+   [
+    36,
+    24,
+    755.449
+   ],
+   [
+    36,
+    25,
+    763.938
+   ],
+   [
+    36,
+    26,
+    772.636
+   ],
+   [
+    36,
+    27,
+    781.647
+   ],
+   [
+    36,
+    28,
+    789.353
+   ],
+   [
+    36,
+    29,
+    807.925
+   ],
+   [
+    36,
+    30,
+    819.784
+   ],
+   [
+    36,
+    31,
+    833.602
+   ],
+   [
+    36,
+    32,
+    846.401
+   ],
+   [
+    36,
+    33,
+    855.099
+   ],
+   [
+    36,
+    34,
+    868.865
+   ],
+   [
+    36,
+    35,
+    883.545
+   ],
+   [
+    36,
+    36,
+    895.116
+   ],
+   [
+    36,
+    37,
+    910.737
+   ],
+   [
+    36,
+    38,
+    921.786
+   ],
+   [
+    36,
+    39,
+    932.417
+   ],
+   [
+    36,
+    40,
+    941.611
+   ],
+   [
+    36,
+    41,
+    959.687
+   ],
+   [
+    36,
+    42,
+    969.613
+   ],
+   [
+    36,
+    43,
+    977.239
+   ],
+   [
+    36,
+    44,
+    986.747
+   ],
+   [
+    36,
+    45,
+    994.505
+   ],
+   [
+    36,
+    46,
+    1006.259
+   ],
+   [
+    36,
+    47,
+    1018.954
+   ],
+   [
+    36,
+    48,
+    1053.931
+   ],
+   [
+    36,
+    49,
+    1064.458
+   ],
+   [
+    36,
+    50,
+    1076.578
+   ],
+   [
+    36,
+    51,
+    1088.175
+   ],
+   [
+    36,
+    52,
+    1099.224
+   ],
+   [
+    36,
+    53,
+    1114.871
+   ],
+   [
+    36,
+    54,
+    1128.062
+   ],
+   [
+    36,
+    55,
+    1141.801
+   ],
+   [
+    36,
+    56,
+    1152.067
+   ],
+   [
+    36,
+    57,
+    1162.489
+   ],
+   [
+    36,
+    58,
+    1170.742
+   ],
+   [
+    36,
+    59,
+    1177.298
+   ],
+   [
+    36,
+    60,
+    1183.541
+   ],
+   [
+    36,
+    61,
+    1200.703
+   ],
+   [
+    36,
+    62,
+    1208.826
+   ],
+   [
+    36,
+    63,
+    1220.58
+   ],
+   [
+    36,
+    64,
+    1228.442
+   ],
+   [
+    36,
+    65,
+    1235.259
+   ],
+   [
+    36,
+    66,
+    1253.022
+   ],
+   [
+    36,
+    67,
+    1267.702
+   ],
+   [
+    36,
+    68,
+    1282.303
+   ],
+   [
+    36,
+    69,
+    1293.065
+   ],
+   [
+    36,
+    70,
+    1308.006
+   ],
+   [
+    36,
+    71,
+    1318.272
+   ],
+   [
+    36,
+    72,
+    1334.623
+   ],
+   [
+    36,
+    73,
+    1344.262
+   ],
+   [
+    36,
+    74,
+    1353.09
+   ],
+   [
+    36,
+    75,
+    1363.147
+   ],
+   [
+    36,
+    76,
+    1373.334
+   ],
+   [
+    36,
+    77,
+    1385.192
+   ],
+   [
+    36,
+    78,
+    1399.272
+   ],
+   [
+    36,
+    79,
+    1411.209
+   ],
+   [
+    36,
+    80,
+    1425.941
+   ],
+   [
+    36,
+    81,
+    1441.379
+   ],
+   [
+    36,
+    82,
+    1460.447
+   ],
+   [
+    36,
+    83,
+    1475.833
+   ]
+  ],
+  "altyazi": [
+   [
+    8.0,
+    9.89,
+    "Anne baba için dua",
+    "Bu gece anne ve babalarımız için dua edeceğiz."
+   ],
+   [
+    9.89,
+    14.67,
+    "Anne baba için dua",
+    "Hayatta olanlar için de, bu dünyadan göç etmiş olanlar için de."
+   ],
+   [
+    14.67,
+    21.17,
+    "Anne baba için dua",
+    "Rabbimiz Kur'an'da onlara iyilik etmeyi, kendisine kulluktan hemen sonra emretmiştir."
+   ],
+   [
+    21.17,
+    23.29,
+    "Anne baba için dua",
+    "Önce o ayetleri dinleyelim."
+   ],
+   [
+    24.49,
+    65.89,
+    "İsrâ Suresi · 23",
+    "Rabbin kesin olarak şunları emretti: Ancak kendisine ibadet edin, anne ve babaya iyilik edin. Onlardan biri veya her ikisi senin yanında yaşlanırsa, sakın onlara \"öf\" bile deme ve onları azarlama. İkisine de tatlı ve güzel söz söyle"
+   ],
+   [
+    66.49,
+    78.2,
+    "İsrâ Suresi · 24",
+    "İkisine de acıyarak tevazu kanatlarını indir. Ve şöyle de: \"Ey Rabbim! Onların beni küçükten terbiye edip yetiştirdikleri gibi, sen de kendilerine merhamet et"
+   ],
+   [
+    78.8,
+    93.66,
+    "İsrâ Suresi · 25",
+    "Rabbiniz içinizden geçenleri çok iyi bilir. Eğer iyi kimseler olursanız elbette Allah çok tevbe edenleri bağışlayıcıdır"
+   ],
+   [
+    102.26,
+    110.21,
+    "Rabbirhamhümâ",
+    "Rabbim, onlar beni küçükken nasıl şefkatle büyüttülerse, sen de onlara öyle merhamet et."
+   ],
+   [
+    110.21,
+    118.59,
+    "Rabbirhamhümâ",
+    "Uykusuz kaldıkları geceleri, bizim için döktükleri alın terini, gizli gizli ettikleri duaları sen biliyorsun."
+   ],
+   [
+    118.59,
+    124.52,
+    "Rabbirhamhümâ",
+    "Bizim teşekkürümüz onlara yetmez, sen onları en güzel şekilde mükâfatlandır."
+   ],
+   [
+    131.72,
+    145.17,
+    "Hz. İbrahim'in duası",
+    "Ey Rabbim! Beni ve soyumdan gelecekleri namazını dosdoğru kılanlardan eyle! Ey Rabbimiz! duamı kabul et"
+   ],
+   [
+    145.77,
+    155.36,
+    "Hz. İbrahim'in duası",
+    "Ey Rabbimiz! Herkesin hesaba çekileceği günde beni, anababamı ve müminleri bağışla"
+   ],
+   [
+    157.96,
+    169.85,
+    "Hz. İbrahim'in duası",
+    "Hz. İbrahim'in duası ne güzeldir: Rabbimiz, beni, anne babamı ve müminleri hesabın görüleceği gün bağışla."
+   ],
+   [
+    179.05,
+    186.34,
+    "Hayatta olanlar için",
+    "Allah'ım, hayatta olan annelerimize, babalarımıza sağlık, huzur ve hayırlı ömür ver."
+   ],
+   [
+    186.34,
+    190.48,
+    "Hayatta olanlar için",
+    "Onları bize muhtaç, bizi onlara karşı mahcup etme."
+   ],
+   [
+    190.48,
+    197.9,
+    "Hayatta olanlar için",
+    "Yaşlılıklarında yanlarında olmayı, gönüllerini hoş tutmayı, öf bile demeden hizmet etmeyi bize nasip et."
+   ],
+   [
+    197.9,
+    200.09,
+    "Hayatta olanlar için",
+    "Dualarını üzerimizden eksik etme."
+   ],
+   [
+    209.29,
+    215.3,
+    "Rahmete kavuşanlar için",
+    "Allah'ım, bu dünyadan göçmüş annelerimizi, babalarımızı rahmetinle kucakla."
+   ],
+   [
+    215.3,
+    218.32,
+    "Rahmete kavuşanlar için",
+    "Kabirlerini nurla doldur, genişlet."
+   ],
+   [
+    218.32,
+    222.02,
+    "Rahmete kavuşanlar için",
+    "Hatalarını bağışla, iyiliklerini kabul et."
+   ],
+   [
+    222.02,
+    228.6,
+    "Rahmete kavuşanlar için",
+    "Bizi de onların ardından hayır duayla anan, onlara sadaka ve dua gönderen evlatlardan eyle."
+   ],
+   [
+    228.6,
+    232.07,
+    "Rahmete kavuşanlar için",
+    "Bizi onlarla cennetinde yeniden buluştur."
+   ],
+   [
+    239.27,
+    255.62,
+    "Hayırlı evlat",
+    "Peygamber Efendimiz, insan öldüğünde amel defterinin kapandığını, ancak üç şeyin sevabının devam ettiğini bildirmiştir: Sadaka-i câriye, faydalanılan ilim ve kendisine dua eden hayırlı evlat."
+   ],
+   [
+    255.62,
+    258.95,
+    "Hayırlı evlat",
+    "Biz de şimdi onlar için Fâtiha ve İhlâs okuyalım."
+   ],
+   [
+    260.15,
+    265.11,
+    "Fâtiha Suresi · 1",
+    "Rahmân ve Rahîm olan Allah'ın ismiyle"
+   ],
+   [
+    265.71,
+    271.3,
+    "Fâtiha Suresi · 2",
+    "Hamd o âlemlerin Rabbi"
+   ],
+   [
+    271.9,
+    276.24,
+    "Fâtiha Suresi · 3",
+    "O Rahmân ve Rahim"
+   ],
+   [
+    276.84,
+    280.97,
+    "Fâtiha Suresi · 4",
+    "O, din gününün maliki Allah'ın"
+   ],
+   [
+    281.57,
+    287.81,
+    "Fâtiha Suresi · 5",
+    "Ancak sana ederiz kulluğu, ibadeti ve ancak senden dileriz yardımı, inayeti. (Ya Rab)"
+   ],
+   [
+    288.41,
+    293.45,
+    "Fâtiha Suresi · 6",
+    "Hidayet eyle bizi doğru yola"
+   ],
+   [
+    294.05,
+    307.74,
+    "Fâtiha Suresi · 7",
+    "O kendilerine nimet verdiğin mutlu kimselerin yoluna; o gazaba uğramışların ve o sapmışların yoluna değil"
+   ],
+   [
+    310.34,
+    315.3,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    315.9,
+    319.12,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    319.72,
+    322.38,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    322.98,
+    326.35,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    326.95,
+    331.68,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    334.28,
+    339.24,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    339.84,
+    343.06,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    343.66,
+    346.32,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    346.92,
+    350.29,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    350.89,
+    355.62,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    358.22,
+    363.18,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    363.78,
+    366.99,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    367.59,
+    370.26,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    370.86,
+    374.23,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    374.83,
+    379.56,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    390.16,
+    453.87,
+    "Ahkâf Suresi · 15",
+    "Biz insana ana ve babasına iyilik yapmayı tavsiye ettik. Anası onu zahmetle karnında taşıdı ve zahmetle doğurdu. Onun ana karnında taşınması ile sütten kesilme süresi otuz aydır. Nihayet insan olgunluk çağına ulaşıp, kırk yaşına geldiğinde der ki: \"Ey Rabbim! Bana ve ana babama ihsan ettiğin nimetlerine şükretmemi ve senin hoşnut olacağın salih amel işlememi ilham et. Benim neslimden gelenleri de salih kimseler kıl. Doğrusu ben tevbe edip sana yöneldim. Ve ben gerçekten müslümanlardanım"
+   ],
+   [
+    456.47,
+    462.76,
+    "Şükür duası",
+    "Rabbim, bana ve anne babama verdiğin nimete şükretmemi, razı olacağın iyi işler yapmamı sağla."
+   ],
+   [
+    462.76,
+    464.84,
+    "Şükür duası",
+    "Neslimi de hayırlı kıl."
+   ],
+   [
+    464.84,
+    469.46,
+    "Şükür duası",
+    "Ben sana döndüm ve ben sana teslim olanlardanım."
+   ],
+   [
+    469.46,
+    470.27,
+    "Şükür duası",
+    "Âmin."
+   ],
+   [
+    481.47,
+    486.43,
+    "Yâsîn Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    487.03,
+    490.66,
+    "Yâsîn Suresi",
+    "Yâsîn"
+   ],
+   [
+    491.26,
+    494.66,
+    "Yâsîn Suresi",
+    "Ey Muhammed! Hikmetli Kur'ân'a andolsun ki, sen risâlet görevi ile gönderilen peygamberlerdensin"
+   ],
+   [
+    495.26,
+    499.44,
+    "Yâsîn Suresi",
+    "Ey Muhammed! Hikmetli Kur'ân'a andolsun ki, sen risâlet görevi ile gönderilen peygamberlerdensin"
+   ],
+   [
+    500.04,
+    504.3,
+    "Yâsîn Suresi",
+    "Dosdoğru bir yol üzerindesin"
+   ],
+   [
+    504.9,
+    509.36,
+    "Yâsîn Suresi",
+    "Babaları korkutulmamış ve kendileri de gafil olan bir kavmi, çok güçlü ve çok merhametli olan Allah'ın indirdiği (Kur'ân) ile korkutasın"
+   ],
+   [
+    509.96,
+    520.75,
+    "Yâsîn Suresi",
+    "Babaları korkutulmamış ve kendileri de gafil olan bir kavmi, çok güçlü ve çok merhametli olan Allah'ın indirdiği (Kur'ân) ile korkutasın"
+   ],
+   [
+    521.35,
+    529.82,
+    "Yâsîn Suresi",
+    "Andolsun ki onların çoğunun üzerine azab sözü hak olmuştur. Onlar imana gelmezler"
+   ],
+   [
+    530.42,
+    543.61,
+    "Yâsîn Suresi",
+    "Çünkü biz onların boyunlarına kelepçeler geçirmişiz. O kelepçeler çenelerine dayanmıştır da burunları yukarı, gözleri aşağı somurtmaktadırlar"
+   ],
+   [
+    544.21,
+    558.34,
+    "Yâsîn Suresi",
+    "Hem önlerinden bir sed, arkalarından bir sed çekmişiz, kendilerini sarmışızdır. Baksalar da görmezler"
+   ],
+   [
+    558.94,
+    570.41,
+    "Yâsîn Suresi",
+    "Onları korkutsan da korkutmasan da onlara göre birdir, inanmazlar"
+   ],
+   [
+    571.01,
+    586.97,
+    "Yâsîn Suresi",
+    "Sen ancak Kur'ân'a tabi olan ve görünmediği halde Rahman olan Allah'tan korkan kimseyi sakındırırsın. İşte onu bir bağışlanma ve çok şerefli bir mükafatla müjdele"
+   ],
+   [
+    587.57,
+    604.71,
+    "Yâsîn Suresi",
+    "Gerçekten biz ölüleri diriltiriz, onların önceden yapıp gönderdiklerini ve bıraktıkları eserlerini yazarız. Zaten biz her şeyi açık bir kütükte, bir \"imamı mübin\"de (ana kitapta, yani Levhi mahfuzda) sayıp tesbit etmişizdir"
+   ],
+   [
+    605.31,
+    615.13,
+    "Yâsîn Suresi",
+    "Sen onlara, o şehir halkını örnek ver. Hani oraya peygamberler gelmişti"
+   ],
+   [
+    615.73,
+    634.28,
+    "Yâsîn Suresi",
+    "Hani biz onlara iki peygamber göndermiştik, fakat onlar ikisini de yalanlamışlardı. Biz de (onları) üçüncü bir peygamberle destekledik. Onlara: \"Şüphesiz ki biz size gönderilmiş elçileriz.\" dediler"
+   ],
+   [
+    634.88,
+    653.47,
+    "Yâsîn Suresi",
+    "Onlar da: \"Siz bizim gibi insandan başka birşey değilsiniz, hem Rahman olan Allah, hiçbir şey indirmedi. Siz sadece yalan söylüyorsunuz.\" dediler"
+   ],
+   [
+    654.07,
+    663.14,
+    "Yâsîn Suresi",
+    "Peygamberler dediler ki: \"Rabbimiz biliyor ki biz gerçekten size gönderilmiş elçileriz"
+   ],
+   [
+    663.74,
+    670.14,
+    "Yâsîn Suresi",
+    "Bize düşen de sadece apaçık tebliğdir"
+   ],
+   [
+    670.74,
+    689.18,
+    "Yâsîn Suresi",
+    "Onlar dediler ki: \"Herhalde biz sizin yüzünüzden uğursuzluğa uğradık. Eğer bu işten vazgeçmezseniz, andolsun ki, sizi hiç tınmadan taşlarız ve mutlaka bizden size pek acıklı bir azab dokunur"
+   ],
+   [
+    689.78,
+    703.94,
+    "Yâsîn Suresi",
+    "Peygamberler de şöyle cevap verdiler: \"Sizin uğursuzluğunuz beraberinizdedir. Size öğüt verildi diye mi (uğursuzluğa uğradınız)? Doğrusu siz israfı âdet etmiş bir kavimsiniz"
+   ],
+   [
+    704.54,
+    716.37,
+    "Yâsîn Suresi",
+    "O sırada şehrin ta ucundan bir adam koşarak geldi ve: \"Ey kavmim! Uyun o elçilere"
+   ],
+   [
+    716.97,
+    725.88,
+    "Yâsîn Suresi",
+    "Uyun sizden hiçbir ücret istemeyen o zatlara ki, onlar hidayete ermişlerdir"
+   ],
+   [
+    726.48,
+    735.55,
+    "Yâsîn Suresi",
+    "Bana ne oluyor da kulluk etmeyecekmişim beni yaratana? Hep döndürülüp O'na götürüleceksiniz"
+   ],
+   [
+    736.15,
+    754.85,
+    "Yâsîn Suresi",
+    "Hiç ben O'ndan başka ilâhlar edinir miyim? Eğer O Rahman, bana bir zarar dileyecek olsa, onların şefaati benden yana hiçbir şeye yaramaz ve onlar beni kurtaramazlar"
+   ],
+   [
+    755.45,
+    763.34,
+    "Yâsîn Suresi",
+    "Şüphesiz ki ben, o zaman apaçık bir sapıklık içinde olurum"
+   ],
+   [
+    763.94,
+    772.04,
+    "Yâsîn Suresi",
+    "Şüphesiz ki ben, Rabbinize iman getirdim, gelin dinleyin beni"
+   ],
+   [
+    772.64,
+    781.05,
+    "Yâsîn Suresi",
+    "(Sonra ona) \"haydi gir cennete!\" denildi. O da dedi ki: \"Ne olurdu kavmim bilseydi"
+   ],
+   [
+    781.65,
+    788.75,
+    "Yâsîn Suresi",
+    "Rabbimin beni bağışladığını ve beni kendilerine ikram edilen kullarından kıldığını"
+   ],
+   [
+    789.35,
+    807.33,
+    "Yâsîn Suresi",
+    "Biz arkasından kavminin üzerine bir ordu indirmedik, indirecek de değildik"
+   ],
+   [
+    807.93,
+    819.18,
+    "Yâsîn Suresi",
+    "Sadece bir gürültü oldu, onlar da hemen sönüverdiler"
+   ],
+   [
+    819.78,
+    833.0,
+    "Yâsîn Suresi",
+    "Yazıklar olsun o kullara ki, kendilerine glen her bir peygamberle mutlaka alay ediyorlardı"
+   ],
+   [
+    833.6,
+    845.8,
+    "Yâsîn Suresi",
+    "Görmediler mi ki, kendilerinden önce nice kuşakları helak etmişiz. Onlar artık kendilerine dönüp gelmiyorlar"
+   ],
+   [
+    846.4,
+    854.5,
+    "Yâsîn Suresi",
+    "Onların hepsi toplanıp, sadece bizim huzurumuza getirilmişlerdir"
+   ],
+   [
+    855.1,
+    868.26,
+    "Yâsîn Suresi",
+    "Hem bir delildir onlara ölü toprak. Biz ona hayat verdik ve ondan taneler çıkardık da ondan yiyip duruyorlar"
+   ],
+   [
+    868.86,
+    882.94,
+    "Yâsîn Suresi",
+    "Biz orada hurmalıklardan, üzüm bağlarından bahçeler yaptık. İçlerinde pınarlardan sular fışkırttık"
+   ],
+   [
+    883.54,
+    894.52,
+    "Yâsîn Suresi",
+    "(Bunu), Onun ürününden ve kendi elleriyle yaptıklarından yesinler diye (yaptık). Hâlâ şükretmeyecekler mi"
+   ],
+   [
+    895.12,
+    910.14,
+    "Yâsîn Suresi",
+    "Yerin bitkilerinden, kendi nefislerinden ve daha bilemeyecekleri şeylerden bütün çiftleri yaratan Allah'ın şanı ne yücedir"
+   ],
+   [
+    910.74,
+    921.19,
+    "Yâsîn Suresi",
+    "Gece de onlara bir delildir. Biz ondan gündüzü soyar çıkarırız, bir de bakarlar ki karanlığa dalmışlar"
+   ],
+   [
+    921.79,
+    931.82,
+    "Yâsîn Suresi",
+    "Güneş de bir delildir ki kendi yolunda akıp gidiyor. İşte bu çok güçlü ve her şeyi bilen Allah'ın takdiridir"
+   ],
+   [
+    932.42,
+    941.01,
+    "Yâsîn Suresi",
+    "Ay'a gelince, ona menziller tayin ettik. Nihayet o eski hurma salkımının çöpü gibi (yay haline) dönmüştür"
+   ],
+   [
+    941.61,
+    959.09,
+    "Yâsîn Suresi",
+    "Ne güneşin aya çatması yaraşır, ne de gece gündüzü geçebilir; onların her biri kendi yörüngesinde yüzerler"
+   ],
+   [
+    959.69,
+    969.01,
+    "Yâsîn Suresi",
+    "Onlar için bir delil de bizim, onların neslini dolu bir gemide taşımamızdır"
+   ],
+   [
+    969.61,
+    976.64,
+    "Yâsîn Suresi",
+    "Yine kendileri için onun gibi binecek şeyler yaratmamızdır"
+   ],
+   [
+    977.24,
+    986.15,
+    "Yâsîn Suresi",
+    "Eğer dilesek onları boğarız da o zaman ne onların feryadına yetişen bulunur, ne de onlar kurtarılır"
+   ],
+   [
+    986.75,
+    993.9,
+    "Yâsîn Suresi",
+    "Ancak tarafımızdan bir rahmet ve bir zamana kadar yaşatmak başka"
+   ],
+   [
+    994.5,
+    1005.66,
+    "Yâsîn Suresi",
+    "Durum böyle iken onlara: \"Önünüzdekinden ve arkanızdakinden korkun ki size rahmet edilsin\" denildiği zaman"
+   ],
+   [
+    1006.26,
+    1018.35,
+    "Yâsîn Suresi",
+    "Ve kendilerine Rablerinin âyetlerinden herhangi bir âyet geldiği zaman mutlaka ondan yüz çevirirler"
+   ],
+   [
+    1018.95,
+    1053.33,
+    "Yâsîn Suresi",
+    "Onlara: \"Allah'ın size rızık olarak verdiği şeylerden hayra harcayın\" dendiği zaman, o kâfirler, müminler için: \"Allah'ın dileyince doyurabileceği kimseyi biz mi doyuracağız? Siz apaçık bir sapıklık içinde değil de nesiniz?\" dediler"
+   ],
+   [
+    1053.93,
+    1063.86,
+    "Yâsîn Suresi",
+    "Yine onlar: \"Eğer doğru söylüyorsanız bu (kıyamet) vaadi ne zaman?\" diyorlar"
+   ],
+   [
+    1064.46,
+    1075.98,
+    "Yâsîn Suresi",
+    "Onlar sadece bir tek çığlığa bakıyorlar, bir çığlık ki, onlar çekişip dururken kendilerini yakalayıverir"
+   ],
+   [
+    1076.58,
+    1087.58,
+    "Yâsîn Suresi",
+    "O zaman bir vasiyette bile bulunamazlar. Ailelerine de dönemezler"
+   ],
+   [
+    1088.18,
+    1098.62,
+    "Yâsîn Suresi",
+    "Sûr'a üfürülmüştür, bir de ne baksınlar kabirlerinden Rablerine doğru akın ediyorlar"
+   ],
+   [
+    1099.22,
+    1114.27,
+    "Yâsîn Suresi",
+    "Onlar: \"Eyvah başımıza gelenlere! Mezarımızdan bizi kim kaldırdı? O Rahmân'ın vaad buyurduğu işte bu imiş. Gönderilen peygamberler de doğru söylemişler\" derler"
+   ],
+   [
+    1114.87,
+    1127.46,
+    "Yâsîn Suresi",
+    "Başka değil, sadece bir tek çığlık olmuş, derhal hepsi toplanmış huzurumuza getirilmişlerdir"
+   ],
+   [
+    1128.06,
+    1141.2,
+    "Yâsîn Suresi",
+    "Artık bugün hiç kimseye zerre kadar zulmedilmez. Ancak yaptıklarınızın cezasını çekeceksiniz"
+   ],
+   [
+    1141.8,
+    1151.47,
+    "Yâsîn Suresi",
+    "Gerçekten cennetlik olanlar bugün bir meşguliyet içinde zevk etmektedirler"
+   ],
+   [
+    1152.07,
+    1161.89,
+    "Yâsîn Suresi",
+    "Kendileri ve eşleri gölgelerde koltuklar üzerine kurulmuşlardır"
+   ],
+   [
+    1162.49,
+    1170.14,
+    "Yâsîn Suresi",
+    "Onlara orada bir meyve vardır. İsteyecekleri her şey onlarındır"
+   ],
+   [
+    1170.74,
+    1176.7,
+    "Yâsîn Suresi",
+    "(Onlara) Rahîm olan Rab'den \"selâm\" sözü vardır"
+   ],
+   [
+    1177.3,
+    1182.94,
+    "Yâsîn Suresi",
+    "Ey günahkârlar! Bugün siz bir tarafa ayrılın"
+   ],
+   [
+    1183.54,
+    1200.1,
+    "Yâsîn Suresi",
+    "Ey Âdemoğulları! Şeytana tapmayın, o size apaçık bir düşmandır ve bana kulluk edin, doğru yol budur, diye size and vermedim mi?\" (buyurulacak)"
+   ],
+   [
+    1200.7,
+    1208.23,
+    "Yâsîn Suresi",
+    "Ey Âdemoğulları! Şeytana tapmayın, o size apaçık bir düşmandır ve bana kulluk edin, doğru yol budur, diye size and vermedim mi?\" (buyurulacak)"
+   ],
+   [
+    1208.83,
+    1219.98,
+    "Yâsîn Suresi",
+    "Böyle iken o sizden birçok nesilleri yoldan çıkardı. Ya o zaman düşünmüyor muydunuz"
+   ],
+   [
+    1220.58,
+    1227.84,
+    "Yâsîn Suresi",
+    "İşte bu size vaad edilen cehennemdir"
+   ],
+   [
+    1228.44,
+    1234.66,
+    "Yâsîn Suresi",
+    "Bugün yaslanın ona bakalım inkâr ettiğiniz için"
+   ],
+   [
+    1235.26,
+    1252.42,
+    "Yâsîn Suresi",
+    "Bugün biz onların ağızlarını mühürleriz de neler kazandıklarını bize elleri söyler, ayakları da şahitlik eder"
+   ],
+   [
+    1253.02,
+    1267.1,
+    "Yâsîn Suresi",
+    "Hem dileseydik gözlerini üzerinden silme kör ediverirdik de yola dökülürlerdi. Fakat nereden görecekler"
+   ],
+   [
+    1267.7,
+    1281.7,
+    "Yâsîn Suresi",
+    "Yine dileseydik oldukları yerde kılıklarını değiştirirdik de ne ileri gidebilirlerdi, ne de geri dönebilirlerdi"
+   ],
+   [
+    1282.3,
+    1292.47,
+    "Yâsîn Suresi",
+    "Bununla beraber kimin ömrünü uzatıyorsak, yaratılışta onu (güç ve kuvvetini alarak) tersine çeviriyoruz. Hâlâ akıllanmayacaklar mı"
+   ],
+   [
+    1293.07,
+    1307.41,
+    "Yâsîn Suresi",
+    "Biz ona şiir öğretmedik. Bu ona yaraşmaz da... O sadece bir öğüt ve apaçık bir Kur'ân'dır"
+   ],
+   [
+    1308.01,
+    1317.67,
+    "Yâsîn Suresi",
+    "(Bu), diri olanları uyarmak ve kâfirlere de azab sözünün hak olması içindir"
+   ],
+   [
+    1318.27,
+    1334.02,
+    "Yâsîn Suresi",
+    "Şunu da görmediler mi: Biz onlar için kudretimizin meydana getirdiklerinden birtakım hayvanlar yaratmışız da onlara sahip bulunuyorlar"
+   ],
+   [
+    1334.62,
+    1343.66,
+    "Yâsîn Suresi",
+    "Onları, kendilerinin hizmetine vermişiz de, hem onlardan binekleri var, hem de onlardan yiyorlar"
+   ],
+   [
+    1344.26,
+    1352.49,
+    "Yâsîn Suresi",
+    "Onlarda daha birçok menfaatleri ve türlü içecekleri de var. Hâlâ şükretmeyecekler mi"
+   ],
+   [
+    1353.09,
+    1362.55,
+    "Yâsîn Suresi",
+    "Onlar, Allah'tan başka birtakım ilâhlar edindiler. Güya yardım olunacaklar"
+   ],
+   [
+    1363.15,
+    1372.73,
+    "Yâsîn Suresi",
+    "Onların, onlara yardıma güçleri yetmez. Kendileri ise onlar için bazı askerlerdir"
+   ],
+   [
+    1373.33,
+    1384.59,
+    "Yâsîn Suresi",
+    "O halde onların sözleri seni üzmesin. Biz onların içlerini de biliriz, dışlarını da"
+   ],
+   [
+    1385.19,
+    1398.67,
+    "Yâsîn Suresi",
+    "İnsan, kendisini bir damla sudan yarattığımızı görmedi mi de, şimdi apaçık bir hasım kesildi"
+   ],
+   [
+    1399.27,
+    1410.61,
+    "Yâsîn Suresi",
+    "Yaratılışını unutarak bize bir de mesel fırlattı: \"Kim diriltecekmiş o çürümüş kemikleri?\" dedi"
+   ],
+   [
+    1411.21,
+    1425.34,
+    "Yâsîn Suresi",
+    "De ki: \"Onları ilk defa yaratan diriltecek ve o her yaratmayı bilir"
+   ],
+   [
+    1425.94,
+    1440.78,
+    "Yâsîn Suresi",
+    "Size o yeşil ağaçtan bir ateş yapan O'dur. Şimdi siz ondan tutuşturmaktasınız"
+   ],
+   [
+    1441.38,
+    1459.85,
+    "Yâsîn Suresi",
+    "Gökleri ve yeri yaratan, onlar gibisini yaratmaya kâdir değil midir? Elbette kâdirdir. Çünkü o her şeyi yaratandır, her şeyi bilendir"
+   ],
+   [
+    1460.45,
+    1475.23,
+    "Yâsîn Suresi",
+    "O'nun emri, bir şeyi dileyince ona sadece \"Ol!\" demektir. O da hemen oluverir"
+   ],
+   [
+    1475.83,
+    1486.36,
+    "Yâsîn Suresi",
+    "O halde her şeyin mülkü ve tasarrufu (hükümranlığı) elinde bulunan Allah'ın şanı ne yücedir. Siz de yalnız O'na döndürüleceksiniz"
+   ]
+  ]
+ },
+ "sure": 1501.0,
+ "tablolar": {
+  "Rahmete": "selvi",
+  "Hayatta": "sofra",
+  "İbrahim": "kapi",
+  "Hayırlı": "ocak"
+ },
+ "sira": [
+  "kapi",
+  "ocak",
+  "sofra",
+  "selvi"
+ ],
+ "thumb": {
+  "hazir": true,
+  "t": 0,
+  "tablo": "kapi",
+  "yazi": [
+   {
+    "m": "ANNE BABAYA",
+    "b": 76,
+    "y": 110
+   },
+   {
+    "m": "DUA",
+    "b": 120,
+    "y": 225
+   },
+   {
+    "m": "Hayatta olan ve olmayanlar için",
+    "b": 32,
+    "y": 275,
+    "k": 1,
+    "renk": "#ffe6c0"
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Anne Babası Hayatta Olan ve Olmayanlar İçin Dualar | Rabbirhamhümâ · Minşâvî",
+  "description": "Anne ve babalarımız için, hayatta olanlar ve rahmete kavuşanlar için dualar. İsrâ Suresi'nde anne babaya iyilik ayetleri, Hz. İbrahim'in duası, Ahkâf Suresi 15. ayet, Fâtiha, İhlâs ve Yâsîn-i Şerif. Ekranda yağlı boya tablolar: bahçe kapısında bir çift eski terlik, akşam sofrası, soba başı ve selviler.\n\nEkranı karartıp açabilir, gece boyunca dinleyebilirsiniz. Videoda ani ses ya da parlak ışık yoktur.\n\nAyetler: Muhammed Sıddık el-Minşavi (everyayah.com arşivi) · Meal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir.\n\nDualarınızda bizi de unutmayın. Yeni videolar için abone olabilirsiniz.\n\n#annebabaiçindua #rabbirhamhüma #yasinsuresi",
+  "tags": [
+   "anne baba için dua",
+   "anne babaya dua",
+   "rabbirhamhüma",
+   "vefat eden anne baba için dua",
+   "ölmüş anne baba için dua",
+   "yasin suresi",
+   "hayırlı evlat",
+   "israsuresi 23-24",
+   "kuran dinle",
+   "türkçe meal",
+   "dua dinle"
+  ]
+ },
+ "altyaziStil": {
+  "boy": 46,
+  "renk": "&H00DCF0FF",
+  "kenar": "&H00101820",
+  "cizgi": 3.5,
+  "italik": true,
+  "konum": "ust",
+  "etiket": false,
+  "marj": 50,
+  "yan": 220
+ }
+}
