@@ -565,7 +565,28 @@
  ],
  "nur": {
   "senden": [],
-  "claude": [],
+  "claude": [
+   {
+    "id": "uzun-duzelt-1",
+    "baslik": "Uzun videolarda TTS talimatını kes + altyazıyı hizala (10 video)",
+    "detay": "Bulut düzeltmesi (uzun_duzelt d2) bitince: duzelt release'inden d2.zip indir → repoya aç → y02,y03,y08,y11,y04,y09 önce push (render) → D:\\NurGecesi'ye indir → Studio'da kullanıcı sürükler, Claude detay+plan+eskiyi siler."
+   },
+   {
+    "id": "ses-tara-1",
+    "baslik": "Ses tarama raporunu oku (rapor/ses_tarama_tum1.txt)",
+    "detay": "Tüm y*/t* videolarda fazladan okunan talimat var mı; çıkanları düzeltme listesine ekle."
+   },
+   {
+    "id": "yeni-icerik-30ara",
+    "baslik": "30 Ara sonrası IG Reels + dua kartı slotlarını doldur",
+    "detay": "Kuyruk 29 Ara'da bitiyor. Yeni kart stili (art deco/risograf/tezhip) + müzikli/görsel dönüşümlü; Reels için S06,S08,S10,S11,S12 temiz kesitler hazır."
+   },
+   {
+    "id": "s07-yeni",
+    "baslik": "S07 Yunus Short: bulut dosyası talimatlı, yerel kopya kesildi",
+    "detay": "D:\\NurGecesi'deki S07 temiz (ilk 4 sn kesildi). Release'teki short_s07_yunus.mp4 hâlâ eski."
+   }
+  ],
   "youtube": [
    {
     "kod": "T1",
