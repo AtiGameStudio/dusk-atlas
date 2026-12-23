@@ -648,6 +648,38 @@
   ],
   "planlar": [
    {
+    "grup": "Sade denemeler (çizgi film yok, hangisi tutarsa ona ağırlık)",
+    "baslik": "Güzel arka plan + dua",
+    "detay": "Sakin gece/doğa manzarası, ekranda büyük dua metni + anlamı, kısık ney",
+    "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sade denemeler (çizgi film yok, hangisi tutarsa ona ağırlık)",
+    "baslik": "Günün ayeti",
+    "detay": "Tek ayet: Arapça + meal, sade zemin; Shorts + Reels",
+    "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sade denemeler (çizgi film yok, hangisi tutarsa ona ağırlık)",
+    "baslik": "Günün hadisi (kaynaklı)",
+    "detay": "Buhârî/Müslim vb. kaynak her zaman yazılı; Shorts + Reels",
+    "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
+    "grup": "Sade denemeler (çizgi film yok, hangisi tutarsa ona ağırlık)",
+    "baslik": "Kur'an dinleme — sade arka plan",
+    "detay": "Uzun, akıcı; hareketli ama sade zemin (gökyüzü, su, ışık)",
+    "durum": "sirada",
+    "zaman": "",
+    "kanal": "yt"
+   },
+   {
     "grup": "Yayın sırasındaki videolar",
     "baslik": "12 uzun video + 12 Short (24 Ara – 16 Oca)",
     "detay": "Her biri farklı stil: minyatür, hat, suluboya, kâğıt kesik, tezhip, ebru…",
