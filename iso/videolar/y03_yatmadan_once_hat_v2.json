@@ -1,0 +1,1230 @@
+{
+ "sahne": "hat",
+ "buyut": "yumusak",
+ "fps": 24,
+ "altyazi": false,
+ "ortam": "kalem",
+ "tilavet": {
+  "okuyucu": "Husary_128kbps",
+  "meal": "tur-elmalilihamdiya",
+  "sure": 1617.0,
+  "segment": [
+   [
+    "tts",
+    "iso/dua/ses/d871b89a15eb.ogg",
+    8
+   ],
+   [
+    "tts",
+    "iso/dua/ses/060015e9372d.ogg",
+    33.5
+   ],
+   [
+    2,
+    255,
+    48.8
+   ],
+   [
+    "tts",
+    "iso/dua/ses/4e71abc13ff1.ogg",
+    120.135
+   ],
+   [
+    2,
+    285,
+    132.955
+   ],
+   [
+    2,
+    286,
+    187.707
+   ],
+   [
+    "tts",
+    "iso/dua/ses/ef0096a70bad.ogg",
+    287.123
+   ],
+   [
+    1,
+    1,
+    306.933
+   ],
+   [
+    112,
+    1,
+    312.653
+   ],
+   [
+    112,
+    2,
+    319.078
+   ],
+   [
+    112,
+    3,
+    324.72
+   ],
+   [
+    112,
+    4,
+    331.25
+   ],
+   [
+    1,
+    1,
+    341.974
+   ],
+   [
+    112,
+    1,
+    347.694
+   ],
+   [
+    112,
+    2,
+    354.119
+   ],
+   [
+    112,
+    3,
+    359.761
+   ],
+   [
+    112,
+    4,
+    366.291
+   ],
+   [
+    1,
+    1,
+    377.015
+   ],
+   [
+    112,
+    1,
+    382.735
+   ],
+   [
+    112,
+    2,
+    389.16
+   ],
+   [
+    112,
+    3,
+    394.802
+   ],
+   [
+    112,
+    4,
+    401.331
+   ],
+   [
+    1,
+    1,
+    412.055
+   ],
+   [
+    113,
+    1,
+    417.775
+   ],
+   [
+    113,
+    2,
+    424.671
+   ],
+   [
+    113,
+    3,
+    430.731
+   ],
+   [
+    113,
+    4,
+    439.011
+   ],
+   [
+    113,
+    5,
+    448.832
+   ],
+   [
+    1,
+    1,
+    459.19
+   ],
+   [
+    113,
+    1,
+    464.91
+   ],
+   [
+    113,
+    2,
+    471.806
+   ],
+   [
+    113,
+    3,
+    477.865
+   ],
+   [
+    113,
+    4,
+    486.145
+   ],
+   [
+    113,
+    5,
+    495.967
+   ],
+   [
+    1,
+    1,
+    506.325
+   ],
+   [
+    113,
+    1,
+    512.045
+   ],
+   [
+    113,
+    2,
+    518.94
+   ],
+   [
+    113,
+    3,
+    525.0
+   ],
+   [
+    113,
+    4,
+    533.28
+   ],
+   [
+    113,
+    5,
+    543.101
+   ],
+   [
+    1,
+    1,
+    553.46
+   ],
+   [
+    114,
+    1,
+    559.18
+   ],
+   [
+    114,
+    2,
+    567.695
+   ],
+   [
+    114,
+    3,
+    572.997
+   ],
+   [
+    114,
+    4,
+    578.56
+   ],
+   [
+    114,
+    5,
+    588.59
+   ],
+   [
+    114,
+    6,
+    599.665
+   ],
+   [
+    1,
+    1,
+    610.755
+   ],
+   [
+    114,
+    1,
+    616.475
+   ],
+   [
+    114,
+    2,
+    624.99
+   ],
+   [
+    114,
+    3,
+    630.292
+   ],
+   [
+    114,
+    4,
+    635.856
+   ],
+   [
+    114,
+    5,
+    645.886
+   ],
+   [
+    114,
+    6,
+    656.961
+   ],
+   [
+    1,
+    1,
+    668.051
+   ],
+   [
+    114,
+    1,
+    673.771
+   ],
+   [
+    114,
+    2,
+    682.286
+   ],
+   [
+    114,
+    3,
+    687.588
+   ],
+   [
+    114,
+    4,
+    693.151
+   ],
+   [
+    114,
+    5,
+    703.181
+   ],
+   [
+    114,
+    6,
+    714.256
+   ],
+   [
+    "tts",
+    "iso/dua/ses/f43aff20f5e4.ogg",
+    733.346
+   ],
+   [
+    "tts",
+    "iso/dua/ses/399d4fa39152.ogg",
+    761.536
+   ],
+   [
+    "tts",
+    "iso/dua/ses/a3ee812daa1b.ogg",
+    862.546
+   ],
+   [
+    "tts",
+    "iso/dua/ses/8736ccdd5799.ogg",
+    905.626
+   ],
+   [
+    1,
+    1,
+    918.826
+   ],
+   [
+    67,
+    1,
+    924.546
+   ],
+   [
+    67,
+    2,
+    940.219
+   ],
+   [
+    67,
+    3,
+    963.075
+   ],
+   [
+    67,
+    4,
+    995.989
+   ],
+   [
+    67,
+    5,
+    1014.718
+   ],
+   [
+    67,
+    6,
+    1046.012
+   ],
+   [
+    67,
+    7,
+    1063.879
+   ],
+   [
+    67,
+    8,
+    1077.853
+   ],
+   [
+    67,
+    9,
+    1105.986
+   ],
+   [
+    67,
+    10,
+    1139.657
+   ],
+   [
+    67,
+    11,
+    1158.752
+   ],
+   [
+    67,
+    12,
+    1173.197
+   ],
+   [
+    67,
+    13,
+    1193.154
+   ],
+   [
+    67,
+    14,
+    1212.327
+   ],
+   [
+    67,
+    15,
+    1225.022
+   ],
+   [
+    67,
+    16,
+    1251.587
+   ],
+   [
+    67,
+    17,
+    1270.708
+   ],
+   [
+    67,
+    18,
+    1295.863
+   ],
+   [
+    67,
+    19,
+    1311.379
+   ],
+   [
+    67,
+    20,
+    1347.532
+   ],
+   [
+    67,
+    21,
+    1376.187
+   ],
+   [
+    67,
+    22,
+    1399.2
+   ],
+   [
+    67,
+    23,
+    1426.236
+   ],
+   [
+    67,
+    24,
+    1452.959
+   ],
+   [
+    67,
+    25,
+    1466.28
+   ],
+   [
+    67,
+    26,
+    1482.711
+   ],
+   [
+    67,
+    27,
+    1500.76
+   ],
+   [
+    67,
+    28,
+    1529.103
+   ],
+   [
+    67,
+    29,
+    1554.101
+   ],
+   [
+    67,
+    30,
+    1579.23
+   ]
+  ],
+  "altyazi": [
+   [
+    8.0,
+    10.39,
+    "Hoş geldiniz",
+    "Hoş geldiniz."
+   ],
+   [
+    10.39,
+    20.93,
+    "Hoş geldiniz",
+    "Günün yorgunluğunu geride bırakıp yatağa uzandığınız bu saatte, Peygamber Efendimizin yatmadan önce okuduğu sureleri ve ettiği duaları birlikte dinleyeceğiz."
+   ],
+   [
+    20.93,
+    26.3,
+    "Hoş geldiniz",
+    "Işığı kısabilir, gözlerinizi kapatabilir, sadece dinleyebilirsiniz."
+   ],
+   [
+    33.5,
+    36.07,
+    "Ayetel Kürsi",
+    "İlk olarak Ayetel Kürsi."
+   ],
+   [
+    36.07,
+    47.6,
+    "Ayetel Kürsi",
+    "Ebû Hüreyre'den rivayet edilen hadiste, yatağına girerken Ayetel Kürsi'yi okuyan kimse için sabaha kadar Allah tarafından bir koruyucu bulunduğu bildirilir."
+   ],
+   [
+    48.8,
+    109.53,
+    "Ayetel Kürsi",
+    "Allah'tan başka hiçbir ilâh yoktur. O daima diridir (hayydır), bütün varlığın idaresini yürüten (kayyum)dir. O'nu ne gaflet basar, ne de uyku. Göklerde ve yerde ne varsa hepsi O'nundur. İzni olmadan huzurunda şefaat edecek olan kimdir? O, kullarının önlerinde ve arkalarında ne varsa hepsini bilir. Onlar ise, O'nun dilediği kadarından başka ilminden hiç bir şey kavrayamazlar. O'nun kürsisi, bütün gökleri ve yeri kucaklamıştır. Onların her ikisini de görüp gözetmek O'na bir ağırlık vermez. O çok yücedir, çok büyüktür"
+   ],
+   [
+    120.13,
+    125.66,
+    "Âmenerrasûlü",
+    "Şimdi Bakara Suresinin son iki ayeti, Âmenerrasûlü."
+   ],
+   [
+    125.66,
+    131.75,
+    "Âmenerrasûlü",
+    "Peygamber Efendimiz, geceleyin bu iki ayeti okuyana bunların yeteceğini haber vermiştir."
+   ],
+   [
+    132.95,
+    187.11,
+    "Âmenerrasûlü",
+    "Peygamber, Rabbi'nden kendisine ne indirildiyse ona iman etti. Müminlerin de hepsi Allah'a, meleklerine, kitaplarına ve peygamberlerine iman ettiler. \"Biz Allah'ın peygamberleri arasında ayırım yapmayız, duyduk ve itaat ettik. Ey Rabbimiz, bağışlamanı dileriz, dönüş ancak sanadır.\" dediler"
+   ],
+   [
+    187.71,
+    276.52,
+    "Âmenerrasûlü",
+    "Allah hiç kimseye gücünün yeteceğinden başka yük yüklemez. Herkesin kazandığı hayır kendisine, yaptığı kötülüğün zararı yine kendisinedir. Ey Rabbimiz, eğer unuttuk ya da yanıldıysak bizi tutup sorguya çekme! Ey Rabbimiz, bize bizden öncekilere yüklediğin gibi ağır yük yükleme! Ey Rabbimiz, bize gücümüzün yetmeyeceği yükü de yükleme! Bağışla bizi, mağfiret et bizi, rahmet et bize! Sensin bizim Mevlamız, kâfir kavimlere karşı yardım et bize"
+   ],
+   [
+    287.12,
+    302.33,
+    "İhlâs, Felak, Nâs",
+    "Âişe annemiz anlatıyor: Peygamber Efendimiz her gece yatağına girdiğinde avuçlarını birleştirir, İhlâs, Felak ve Nâs surelerini okuyarak içine üfler, sonra elleriyle bedeninin ulaşabildiği yerleri meshederdi."
+   ],
+   [
+    302.33,
+    304.13,
+    "İhlâs, Felak, Nâs",
+    "Bunu üç kez yapardı."
+   ],
+   [
+    304.13,
+    305.73,
+    "İhlâs, Felak, Nâs",
+    "Biz de üçer kez dinleyelim."
+   ],
+   [
+    306.93,
+    312.05,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    312.65,
+    318.48,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    319.08,
+    324.12,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    324.72,
+    330.65,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    331.25,
+    339.37,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    341.97,
+    347.09,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    347.69,
+    353.52,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    354.12,
+    359.16,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    359.76,
+    365.69,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    366.29,
+    374.41,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    377.01,
+    382.13,
+    "İhlâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    382.73,
+    388.56,
+    "İhlâs Suresi · 1",
+    "De ki; O Allah bir tektir"
+   ],
+   [
+    389.16,
+    394.2,
+    "İhlâs Suresi · 2",
+    "Allah eksiksiz, sameddir (Bütün varlıklar O'na muhtaç, fakat O, hiç bir şeye muhtaç değildir)"
+   ],
+   [
+    394.8,
+    400.73,
+    "İhlâs Suresi · 3",
+    "Doğurmadı ve doğurulmadı"
+   ],
+   [
+    401.33,
+    409.46,
+    "İhlâs Suresi · 4",
+    "O 'na bir denk de olmadı"
+   ],
+   [
+    412.06,
+    417.18,
+    "Felak Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    417.78,
+    424.07,
+    "Felak Suresi · 1",
+    "De ki: \"Ben, ağaran sabahın Rabbine sığınırım"
+   ],
+   [
+    424.67,
+    430.13,
+    "Felak Suresi · 2",
+    "Yarattığı şeylerin şerrinden"
+   ],
+   [
+    430.73,
+    438.41,
+    "Felak Suresi · 3",
+    "Karanlığı çöktüğü zaman gecenin şerrinden"
+   ],
+   [
+    439.01,
+    448.23,
+    "Felak Suresi · 4",
+    "Ve düğümlere üfleyen büyücülerin şerrinden"
+   ],
+   [
+    448.83,
+    456.59,
+    "Felak Suresi · 5",
+    "Ve hased ettiği zaman hasetçinin şerrinden"
+   ],
+   [
+    459.19,
+    464.31,
+    "Felak Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    464.91,
+    471.21,
+    "Felak Suresi · 1",
+    "De ki: \"Ben, ağaran sabahın Rabbine sığınırım"
+   ],
+   [
+    471.81,
+    477.27,
+    "Felak Suresi · 2",
+    "Yarattığı şeylerin şerrinden"
+   ],
+   [
+    477.87,
+    485.55,
+    "Felak Suresi · 3",
+    "Karanlığı çöktüğü zaman gecenin şerrinden"
+   ],
+   [
+    486.15,
+    495.37,
+    "Felak Suresi · 4",
+    "Ve düğümlere üfleyen büyücülerin şerrinden"
+   ],
+   [
+    495.97,
+    503.72,
+    "Felak Suresi · 5",
+    "Ve hased ettiği zaman hasetçinin şerrinden"
+   ],
+   [
+    506.32,
+    511.44,
+    "Felak Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    512.04,
+    518.34,
+    "Felak Suresi · 1",
+    "De ki: \"Ben, ağaran sabahın Rabbine sığınırım"
+   ],
+   [
+    518.94,
+    524.4,
+    "Felak Suresi · 2",
+    "Yarattığı şeylerin şerrinden"
+   ],
+   [
+    525.0,
+    532.68,
+    "Felak Suresi · 3",
+    "Karanlığı çöktüğü zaman gecenin şerrinden"
+   ],
+   [
+    533.28,
+    542.5,
+    "Felak Suresi · 4",
+    "Ve düğümlere üfleyen büyücülerin şerrinden"
+   ],
+   [
+    543.1,
+    550.86,
+    "Felak Suresi · 5",
+    "Ve hased ettiği zaman hasetçinin şerrinden"
+   ],
+   [
+    553.46,
+    558.58,
+    "Nâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    559.18,
+    567.09,
+    "Nâs Suresi · 1",
+    "De ki: Sığınırım ben insanların Rabbine"
+   ],
+   [
+    567.69,
+    572.4,
+    "Nâs Suresi · 2",
+    "İnsanların hükümdârına"
+   ],
+   [
+    573.0,
+    577.96,
+    "Nâs Suresi · 3",
+    "İnsanların ilâhına"
+   ],
+   [
+    578.56,
+    587.99,
+    "Nâs Suresi · 4",
+    "O sinsi vesvesecinin şerrinden"
+   ],
+   [
+    588.59,
+    599.07,
+    "Nâs Suresi · 5",
+    "O ki, insanların göğüslerine vesveseler fısıldar"
+   ],
+   [
+    599.67,
+    608.16,
+    "Nâs Suresi · 6",
+    "Gerek cinlerden, gerek insanlardan"
+   ],
+   [
+    610.76,
+    615.88,
+    "Nâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    616.48,
+    624.39,
+    "Nâs Suresi · 1",
+    "De ki: Sığınırım ben insanların Rabbine"
+   ],
+   [
+    624.99,
+    629.69,
+    "Nâs Suresi · 2",
+    "İnsanların hükümdârına"
+   ],
+   [
+    630.29,
+    635.26,
+    "Nâs Suresi · 3",
+    "İnsanların ilâhına"
+   ],
+   [
+    635.86,
+    645.29,
+    "Nâs Suresi · 4",
+    "O sinsi vesvesecinin şerrinden"
+   ],
+   [
+    645.89,
+    656.36,
+    "Nâs Suresi · 5",
+    "O ki, insanların göğüslerine vesveseler fısıldar"
+   ],
+   [
+    656.96,
+    665.45,
+    "Nâs Suresi · 6",
+    "Gerek cinlerden, gerek insanlardan"
+   ],
+   [
+    668.05,
+    673.17,
+    "Nâs Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    673.77,
+    681.69,
+    "Nâs Suresi · 1",
+    "De ki: Sığınırım ben insanların Rabbine"
+   ],
+   [
+    682.29,
+    686.99,
+    "Nâs Suresi · 2",
+    "İnsanların hükümdârına"
+   ],
+   [
+    687.59,
+    692.55,
+    "Nâs Suresi · 3",
+    "İnsanların ilâhına"
+   ],
+   [
+    693.15,
+    702.58,
+    "Nâs Suresi · 4",
+    "O sinsi vesvesecinin şerrinden"
+   ],
+   [
+    703.18,
+    713.66,
+    "Nâs Suresi · 5",
+    "O ki, insanların göğüslerine vesveseler fısıldar"
+   ],
+   [
+    714.26,
+    722.75,
+    "Nâs Suresi · 6",
+    "Gerek cinlerden, gerek insanlardan"
+   ],
+   [
+    733.35,
+    745.64,
+    "Uyku Duası",
+    "Peygamber Efendimiz yatağına uzandığında elini yanağının altına koyar ve şöyle derdi: Allah'ım, senin adınla ölür, senin adınla dirilirim."
+   ],
+   [
+    745.64,
+    752.46,
+    "Uyku Duası",
+    "Uyandığında ise şöyle derdi: Bizi öldürdükten sonra dirilten Allah'a hamdolsun."
+   ],
+   [
+    752.46,
+    754.34,
+    "Uyku Duası",
+    "Dönüş de O'nadır."
+   ],
+   [
+    761.54,
+    781.29,
+    "Yatmadan önce tesbih",
+    "Yine Peygamber Efendimiz kızı Fâtıma'ya ve Hz. Ali'ye, yatmadan önce otuz üç kez Sübhânallah, otuz üç kez Elhamdülillah ve otuz dört kez Allâhu Ekber demelerini tavsiye etmiş, bunun onlar için bir hizmetçiden daha hayırlı olduğunu söylemiştir."
+   ],
+   [
+    781.29,
+    786.35,
+    "Yatmadan önce tesbih",
+    "Dilerseniz şimdi sessizce, kendi içinizden tesbihinizi çekebilirsiniz."
+   ],
+   [
+    862.55,
+    868.46,
+    "Gece Duası",
+    "Allah'ım, bu günü bize verdiğin için sana şükrederiz."
+   ],
+   [
+    868.46,
+    872.72,
+    "Gece Duası",
+    "Bilerek ya da bilmeyerek işlediğimiz hataları bağışla."
+   ],
+   [
+    872.72,
+    877.62,
+    "Gece Duası",
+    "Kalbimizi kırgınlıklardan, zihnimizi endişelerden arındır."
+   ],
+   [
+    877.62,
+    882.64,
+    "Gece Duası",
+    "Bu geceyi bize huzurla, sabahı sağlıkla ve hayırla göster."
+   ],
+   [
+    882.64,
+    890.92,
+    "Gece Duası",
+    "Sevdiklerimizi koru; uzakta olanları, yolda olanları, hastaları, yalnız olanları rahmetinle kuşat."
+   ],
+   [
+    890.92,
+    895.64,
+    "Gece Duası",
+    "Bizi sana güvenen ve sana dönen kullarından eyle."
+   ],
+   [
+    895.64,
+    896.43,
+    "Gece Duası",
+    "Âmin."
+   ],
+   [
+    905.63,
+    907.72,
+    "Mülk Suresi",
+    "Son olarak Mülk Suresi."
+   ],
+   [
+    907.72,
+    912.02,
+    "Mülk Suresi",
+    "Peygamber Efendimiz Secde ve Mülk surelerini okumadan uyumazdı."
+   ],
+   [
+    912.02,
+    916.56,
+    "Mülk Suresi",
+    "Huzurla dinleyin, uykunuz geldiyse bırakın gelsin."
+   ],
+   [
+    916.56,
+    917.63,
+    "Mülk Suresi",
+    "Hayırlı geceler."
+   ],
+   [
+    918.83,
+    923.95,
+    "Mülk Suresi",
+    "Rahmân ve Rahîm olan Allah'ın adıyla"
+   ],
+   [
+    924.55,
+    939.62,
+    "Mülk Suresi · 1",
+    "Mutlak hükümranlık elinde bulunan Allah, yüceler yücesidir ve O'nun her şeye gücü yeter"
+   ],
+   [
+    940.22,
+    962.48,
+    "Mülk Suresi · 2",
+    "O, hanginizin daha güzel iş yapacağınızı denemek için ölümü ve hayatı yarattı. O, üstündür, bağışlayandır"
+   ],
+   [
+    963.08,
+    995.39,
+    "Mülk Suresi · 3",
+    "O, yedi göğü, birbiri üzerine yarattı. Rahmân'ın yaratmasında bir aykırılık, uygunsuzluk görmezsin. Gözünü döndür de bak, bir bozukluk görüyor musun"
+   ],
+   [
+    995.99,
+    1014.12,
+    "Mülk Suresi · 4",
+    "Sonra gözünü tekrar tekrar döndür (bak). Göz (aradığı bozukluğu bulmaktan) âciz ve bitkin halde sana dönecektir"
+   ],
+   [
+    1014.72,
+    1045.41,
+    "Mülk Suresi · 5",
+    "Andolsun biz, en yakın göğü kandillerle donattık ve onları, şeytanlar için taşlamalar yaptık. Ve onlar için alevli ateş azabını hazırladık"
+   ],
+   [
+    1046.01,
+    1063.28,
+    "Mülk Suresi · 6",
+    "Rablerini inkâr edenler için cehennem azabı vardır. Ne kötü gidilecek yerdir o"
+   ],
+   [
+    1063.88,
+    1077.25,
+    "Mülk Suresi · 7",
+    "Oraya atıldıklarında, onun kaynarken çıkardığı uğultuyu işitirler"
+   ],
+   [
+    1077.85,
+    1105.39,
+    "Mülk Suresi · 8",
+    "Az daha öfkeden çatlayacak. Her ne zaman oraya bir topluluk atılsa, onun bekçileri onlara: \"Size korkutucu bir peygamber gelmemiş miydi?\" diye sorarlar"
+   ],
+   [
+    1105.99,
+    1139.06,
+    "Mülk Suresi · 9",
+    "Derler: \"Evet, bize uyarıcı geldi ama biz yalanladık ve Allah hiçbir şey indirmedi, siz ancak büyük bir sapıklık içindesiniz.\" dedik"
+   ],
+   [
+    1139.66,
+    1158.15,
+    "Mülk Suresi · 10",
+    "Ve derler ki: \"Eğer biz dinleseydik, yahut düşünüp anlasaydık şu çılgın ateşin halkı arasında bulunmazdık"
+   ],
+   [
+    1158.75,
+    1172.6,
+    "Mülk Suresi · 11",
+    "Böylece günahlarını itiraf ederler. (Artık) o çılgın ateş halkı (Allah'ın rahmetinden) uzak olsunlar"
+   ],
+   [
+    1173.2,
+    1192.55,
+    "Mülk Suresi · 12",
+    "Fakat daha görmeden Rablerinden korkanlar var ya, işte onlar için bağışlanma ve büyük bir mükâfat vardır"
+   ],
+   [
+    1193.15,
+    1211.73,
+    "Mülk Suresi · 13",
+    "Sözünüzü ister gizleyin, ister açığa vurun; bilin ki, O, göğüslerin özünü bilir"
+   ],
+   [
+    1212.33,
+    1224.42,
+    "Mülk Suresi · 14",
+    "Hiç yaratan bilmez mi? O, en ince işleri görüp bilmektedir ve her şeyden haberdardır"
+   ],
+   [
+    1225.02,
+    1250.99,
+    "Mülk Suresi · 15",
+    "O size yeri boyun eğer kıldı. Haydi onun omuzlarında (dağlarında, tepelerinde) yürüyün ve Allah'ın rızkından yeyin. Dönüş ancak O'nadır"
+   ],
+   [
+    1251.59,
+    1270.11,
+    "Mülk Suresi · 16",
+    "Her şeyi kuşatmış olan Allah ın yeri sizinle birlikte göçürüvermesinden emin misiniz? O zaman yer çalkalanıyordur"
+   ],
+   [
+    1270.71,
+    1295.26,
+    "Mülk Suresi · 17",
+    "Yoksa siz, gökte olanın üzerinize taş yağdıran bir kasırga göndermeyeceğinden emin misiniz? Tehdidim nasılmış bileceksiniz"
+   ],
+   [
+    1295.86,
+    1310.78,
+    "Mülk Suresi · 18",
+    "Andolsun, onlardan öncekiler de yalanladılar. Ama beni inkâr nasıl oldu"
+   ],
+   [
+    1311.38,
+    1346.93,
+    "Mülk Suresi · 19",
+    "Üstlerinde kanatlarını açıp yumarak uçan kuşları görmüyorlar mı? Onları Rahmân'dan başkası tutmuyor. Doğrusu O, her şeyi görmektedir"
+   ],
+   [
+    1347.53,
+    1375.59,
+    "Mülk Suresi · 20",
+    "Rahmân olan Allah'a karşı şu size yardım edecek askerleriniz hani kimlerdir? İnkârcılar, ancak derin bir gaflet içinde bulunmaktadırlar"
+   ],
+   [
+    1376.19,
+    1398.6,
+    "Mülk Suresi · 21",
+    "Allah size verdiği rızkı kesiverse, size rızık verecek olabilen kimdir? Hayır, onlar azgınlık ve nefrette direnip durmaktadırlar"
+   ],
+   [
+    1399.2,
+    1425.64,
+    "Mülk Suresi · 22",
+    "Şimdi yüz üstü kapanarak yürüyen mi doğru gider, yoksa dosdoğru yolda yürüyen mi"
+   ],
+   [
+    1426.24,
+    1452.36,
+    "Mülk Suresi · 23",
+    "De ki: \"Sizi yaratan, size kulaklar gözler ve gönüller veren O'dur. Ne kadar az şükrediyorsunuz"
+   ],
+   [
+    1452.96,
+    1465.68,
+    "Mülk Suresi · 24",
+    "De ki: \"Sizi yerden üreten O'dur ve O'na toplanıp götürüleceksiniz"
+   ],
+   [
+    1466.28,
+    1482.11,
+    "Mülk Suresi · 25",
+    "(Onlar): \"Doğru iseniz bu tehdit ne zaman olacak?\" diyorlar"
+   ],
+   [
+    1482.71,
+    1500.16,
+    "Mülk Suresi · 26",
+    "De ki: \"(O'na ait) bilgi, Allah'ın yanındadır. Ben ancak apaçık bir uyarıcıyım"
+   ],
+   [
+    1500.76,
+    1528.5,
+    "Mülk Suresi · 27",
+    "Onu yakın görünce inkâr edenlerin yüzleri kötüleşti. Ve: \"İşte çağırıp durduğunuz şey budur!\" dendi"
+   ],
+   [
+    1529.1,
+    1553.5,
+    "Mülk Suresi · 28",
+    "De ki: \"Baksanıza, eğer Allah beni ve benimle beraber olanları öldürse, yahut bize merhamet etse, kâfirleri acı bir azabdan kim kurtarabilir"
+   ],
+   [
+    1554.1,
+    1578.63,
+    "Mülk Suresi · 29",
+    "De ki: \"O çok merhametlidir. O'na inanmış, O'na dayanmışızdır. Yakında kimin apaçık bir sapıklık içinde olduğunu bileceksiniz"
+   ],
+   [
+    1579.23,
+    1602.37,
+    "Mülk Suresi · 30",
+    "De ki: \"Baksanıza, eğer suyunuz çekilse, size kim bir akarsu getirebilir"
+   ]
+  ]
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 600,
+  "yazi": [
+   {
+    "m": "Peygamberimizin",
+    "b": 40,
+    "y": 175,
+    "k": 1,
+    "renk": "#7a4214"
+   },
+   {
+    "m": "YATMADAN ÖNCE",
+    "b": 66,
+    "y": 262
+   },
+   {
+    "m": "OKUDUKLARI",
+    "b": 66,
+    "y": 340
+   },
+   {
+    "m": "Ayetel Kürsi · Üç Kul · Mülk Suresi",
+    "b": 28,
+    "y": 415,
+    "k": 1,
+    "renk": "#7a4214"
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Peygamberimizin Her Gece Yatmadan Önce Okudukları | Ayetel Kürsi, 3 Kul, Mülk Suresi",
+  "description": "Peygamber Efendimizin (s.a.v.) yatmadan önce okuduğu sureler ve ettiği dualar, sırasıyla ve Türkçe açıklamalarıyla: Ayetel Kürsi, Âmenerrasûlü, üçer kez İhlâs, Felak ve Nâs, uyku duası, yatmadan önce tesbih için sessiz bir bölüm, gece duası ve Mülk Suresi.\n\nEkranı karartıp açabilir, gece boyunca dinleyebilirsiniz. Videoda ani ses ya da parlak ışık yoktur.\n\nAyetler: Mahmud Halil el-Husarî (everyayah.com arşivi) · Meal: Elmalılı Hamdi Yazır (sadeleştirilmiş)\nTürkçe dualar yapay zekâ sesiyle seslendirilmiştir.\n\nDualarınızda bizi de unutmayın. Yeni videolar için abone olabilirsiniz.\n\n#yatmadanönceokunacakdualar #uykuduası #ayetelkürsi",
+  "tags": [
+   "yatmadan önce okunacak dualar",
+   "uyku duası",
+   "yatarken okunacak dualar",
+   "ayetel kürsi",
+   "amenerrasulü",
+   "ihlas felak nas",
+   "mülk suresi",
+   "gece duası",
+   "uyumadan önce dinle",
+   "kuran dinle",
+   "türkçe meal",
+   "huzur"
+  ]
+ },
+ "sure": 1617.0
+}
