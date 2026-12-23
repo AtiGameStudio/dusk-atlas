@@ -570,11 +570,6 @@
     "id": "ig-30ara",
     "baslik": "Instagram: 30 Ara sonrası Reels + dua kartı kuyruğunu doldur",
     "detay": "Kuyruk 29 Ara'da bitiyor. zikir.hanesi dersleri: soru kancası, \"şu an için dua\", etkileşimli sayaçlı zikir, yorum/paylaş çağrısı, kendi sabit kapak dili."
-   },
-   {
-    "id": "s07",
-    "baslik": "S07 Yunus Short: buluttaki dosyada okunan talimat var, temiz halini buluttan yeniden üret",
-    "detay": "6 Oca 19:00. Diğer Shorts (S05–S12) otomatik yükleme kuyruğunda."
    }
   ],
   "youtube": [
@@ -1117,15 +1112,15 @@
      "zaman": ""
     },
     {
-     "baslik": "Marka: logo, banner, açıklama",
+     "baslik": "Marka: logo, banner, açıklama, anahtar kelimeler (API ile kondu)",
      "detay": "",
-     "durum": "sirada",
+     "durum": "yayinda",
      "zaman": ""
     },
     {
-     "baslik": "3 deneme videosu",
+     "baslik": "3 deneme videosu: 1) Mesnevî hikâyeleri (İngilizce ses üretiliyor) 2) Az bilinen sahabe hikâyeleri 3) Peygamber duaları",
      "detay": "Mesnevî, Az Bilinen Hikâyeler, Peygamber Duaları uyarlamaları; İngilizce TTS",
-     "durum": "sirada",
+     "durum": "hazirlaniyor",
      "zaman": ""
     },
     {

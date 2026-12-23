@@ -52,7 +52,7 @@ _m = []
 def dok(x, kelime=False):
     from faster_whisper import WhisperModel
     if not _m: _m.append(WhisperModel(os.environ.get('WHISPER', 'base'), compute_type='int8'))
-    seg, _ = _m[0].transcribe(x, language='tr', beam_size=1, word_timestamps=kelime, vad_filter=False)
+    seg, _ = _m[0].transcribe(x, language=os.environ.get('DIL', 'tr'), beam_size=1, word_timestamps=kelime, vad_filter=False)
     seg = list(seg)
     return [(w.start, w.end, w.word) for s in seg for w in s.words] if kelime else ' '.join(s.text for s in seg)
 
@@ -79,6 +79,7 @@ def main():
     a = p.parse_args()
     sorun, bilgi = [], []
     cfg = json.load(open(a.cfg, encoding='utf8')) if a.cfg else {}
+    os.environ.setdefault('DIL', cfg.get('dil') or (cfg.get('yt') or {}).get('dil') or 'tr')
     T = cfg.get('tilavet') if isinstance(cfg.get('tilavet'), dict) else None
     # 1. süre
     x = ses(a.mp4)

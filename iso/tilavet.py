@@ -129,7 +129,7 @@ def sizinti(yol, uslup):
     nr = lambda t: set(w for w in re.findall(r"\w+", t.lower().replace("ı", "i")) if len(w) > 3)
     x = coz(yol)[: 25 * SR, 0]
     x16 = x[:: 3].astype(np.float32)  # 48k -> 16k
-    duyulan = nr(" ".join(sg.text for sg in _wm(os.environ.get("WHISPER_KONTROL", "base")).transcribe(x16, language="tr", beam_size=1)[0]))
+    duyulan = nr(" ".join(sg.text for sg in _wm(os.environ.get("WHISPER_KONTROL", "base")).transcribe(x16, language=os.environ.get("DIL", "tr"), beam_size=1)[0]))
     us = nr(uslup) - nr(metin_gecici[0])
     oran = len(us & duyulan) / max(1, len(us))
     if oran >= .35: print(f"  !! talimat sesli okunmuş (%{oran * 100:.0f}), yeniden üretiliyor")
@@ -232,7 +232,7 @@ def _nr(t):
 def whisper_kelime(x):
     """48k stereo -> faster-whisper kelime listesi [(bas, son, kelime)]."""
     x16 = x[::3, 0].astype(np.float32) if x.ndim == 2 else x[::3].astype(np.float32)
-    segs = _wm(os.environ.get("WHISPER", "small")).transcribe(x16, language="tr", word_timestamps=True, beam_size=5)[0]
+    segs = _wm(os.environ.get("WHISPER", "small")).transcribe(x16, language=os.environ.get("DIL", "tr"), word_timestamps=True, beam_size=5)[0]
     return [(w.start, w.end, w.word) for sg in segs for w in (sg.words or []) if _nr(w.word)]
 
 
@@ -281,6 +281,7 @@ def hizala_whisper(parcalar, n, x):
 def plan_hazirla(plan_yol, cikti):
     import hashlib
     P = json.load(open(plan_yol, encoding="utf-8"))
+    os.environ["DIL"] = P.get("dil", os.environ.get("DIL", "tr"))  # whisper dili (en: İngilizce kanal)
     say = sayac(); oku = P["okuyucu"]; ses = P.get("ses", "Algieba")
     uslup = P.get("uslup", "Gece yatmadan önce, sakin, yavaş, sıcak ve huşu dolu bir sesle, cümleler arasında kısa duraklarla oku")
     t, seg, alt = P.get("giris", 8), [], []
