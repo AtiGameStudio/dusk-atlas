@@ -131,11 +131,56 @@ function youtube() {
 }
 
 let YS = null;
+const yuzde = (a, b) => b ? (100 * a / b).toFixed(1).replace('.0', '') + '%' : '–';
+const ort = (l, f) => l.length ? Math.round(l.reduce((a, x) => a + f(x), 0) / l.length) : null;
+function sirali(baslik, l, f, etiket, satir) {
+  const s = [...l].sort((a, b) => f(b) - f(a)).slice(0, 5);
+  return `<div class="analiz-kutu"><h4>${baslik}</h4>${s.length ? `<ol>${s.map(x => `<li>${satir(x)}<b>${etiket(x)}</b></li>`).join('')}</ol>` : '<p class="soluk">Veri yok</p>'}</div>`;
+}
+function ytAnaliz(v) {
+  const sh = v.filter(x => /#shorts/i.test(x.baslik)), uz = v.filter(x => !/#shorts/i.test(x.baslik));
+  const link = x => `<a href="https://www.youtube.com/watch?v=${esc(x.id)}" target="_blank" rel="noopener">${esc((x.baslik || '').replace(/ ?#shorts/i, ''))}</a>`;
+  const gun = x => Math.max(1, (Date.now() - new Date(x.tarih)) / 864e5);
+  const izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
+  return `<div class="analiz-ozet">
+      <div><b>${n(ort(uz, x => x.izlenme))}</b><span>uzun video ort. izlenme (${uz.length})</span></div>
+      <div><b>${n(ort(sh, x => x.izlenme))}</b><span>Short ort. izlenme (${sh.length})</span></div>
+      <div><b>${yuzde(beg, izl)}</b><span>beğeni oranı (beğeni/izlenme)</span></div>
+      <div><b>${n(YS.abone)}</b><span>abone · ${yuzde(YS.abone || 0, izl)} dönüşüm</span></div></div>
+    <div class="analiz-izgara">
+      ${sirali('🔥 En çok izlenen', v, x => x.izlenme, x => n(x.izlenme), link)}
+      ${sirali('👍 En çok beğenilen', v, x => x.begeni, x => n(x.begeni), link)}
+      ${sirali('💚 En yüksek beğeni oranı', v.filter(x => x.izlenme >= 20), x => x.begeni / x.izlenme, x => yuzde(x.begeni, x.izlenme), link)}
+      ${sirali('⚡ Günlük en hızlı', v, x => x.izlenme / gun(x), x => n(Math.round(x.izlenme / gun(x))) + '/gün', link)}
+    </div>
+    <p class="ipucu">Not: Shorts/uzun ayrımı başlıktaki #shorts etiketinden. Tıklama oranı ve izlenme süresi sadece Studio'da var; ileride YouTube'u bağlarsak buraya gelir.</p>`;
+}
+function igAnaliz(m, h) {
+  const link = x => `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(IG_TUR[x.tur] || '')}: ${esc(x.metin || '(metinsiz)')}</a>`;
+  const etk = x => (x.begeni + x.yorum) / Math.max(1, x.izlenme || 0);
+  const turler = Object.entries(m.reduce((a, x) => ((a[x.tur] ||= []).push(x), a), {}));
+  const saatler = Object.entries(m.reduce((a, x) => { const s = new Date(x.zaman).toLocaleTimeString('tr-TR', { timeZone: TZ, hour: '2-digit' }) + ':00'; (a[s] ||= []).push(x); return a; }, {})).sort();
+  return `<div class="analiz-ozet">
+      <div><b>${n(h?.followers_count)}</b><span>takipçi</span></div>
+      <div><b>${n(ort(m, x => x.izlenme || 0))}</b><span>gönderi başı ort. izlenme</span></div>
+      <div><b>${yuzde(m.reduce((a, x) => a + x.begeni + x.yorum, 0), m.reduce((a, x) => a + (x.izlenme || 0), 0))}</b><span>etkileşim oranı</span></div>
+      <div><b>${n(m.reduce((a, x) => a + x.yorum, 0))}</b><span>toplam yorum</span></div></div>
+    <div class="analiz-izgara">
+      ${sirali('🔥 En çok izlenen', m, x => x.izlenme || 0, x => n(x.izlenme), link)}
+      ${sirali('❤️ En çok beğenilen', m, x => x.begeni, x => n(x.begeni), link)}
+      ${sirali('💬 En çok yorum', m, x => x.yorum, x => n(x.yorum), link)}
+      ${sirali('💚 En yüksek etkileşim', m.filter(x => x.izlenme), etk, x => yuzde(x.begeni + x.yorum, x.izlenme), link)}
+      <div class="analiz-kutu"><h4>📦 Türe göre ortalama</h4><ol>${turler.map(([t, l]) => `<li>${IG_TUR[t] || t} (${l.length})<b>${n(ort(l, x => x.izlenme || 0))} izl · ${n(ort(l, x => x.begeni))} ♥</b></li>`).join('') || '<li>Veri yok</li>'}</ol></div>
+      <div class="analiz-kutu"><h4>🕖 Paylaşım saatine göre</h4><ol>${saatler.map(([s, l]) => `<li>${s} (${l.length})<b>${n(ort(l, x => x.izlenme || 0))} izl</b></li>`).join('') || '<li>Veri yok</li>'}</ol></div>
+    </div>
+    <p class="ipucu">Son 12 gönderiden hesaplanır, saatte bir güncellenir. Saat tablosu dolunca en iyi Reels saatlerini buna göre seçeceğim.</p>`;
+}
 async function ytIstat() {
   try { YS = await fetch('/api/ytistat').then(r => r.json()); } catch (e) { return; }
   const v = YS.videolar || [], izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
   $('#yt-istat').innerHTML = `<div class="kutu"><b>${n(YS.abone)}</b><span>abone</span></div><div class="kutu"><b>${n(v.length ? izl : null)}</b><span>toplam izlenme (${v.length} video)</span></div>
     <div class="kutu"><b>${n(v.length ? beg : null)}</b><span>toplam beğeni</span></div><div class="kutu"><b>${v.length ? n(Math.max(...v.map(x => x.izlenme))) : '–'}</b><span>en çok izlenen</span></div>`;
+  $('#yt-analiz').innerHTML = v.length ? ytAnaliz(v) : '<p class="soluk">Veri yok</p>';
   $('#yt-son').innerHTML = v.map(x => `<a class="medya" href="https://www.youtube.com/watch?v=${esc(x.id)}" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(x.id)}/mqdefault.jpg" alt="" style="aspect-ratio:16/9">
     <div><span>▶ ${n(x.izlenme)}</span><span>👍 ${n(x.begeni)}</span><span>${kisaGun(new Date(x.tarih))}</span></div><small class="m-baslik">${esc(x.baslik)}</small></a>`).join('') || '<div class="bos">Veri alınamadı.</div>';
 }
@@ -156,6 +201,7 @@ function instagram() {
   const izl = m.reduce((a, x) => a + (x.izlenme || 0), 0), beg = m.reduce((a, x) => a + (x.begeni || 0), 0);
   $('#ig-istat').innerHTML = `<div class="kutu"><b>${n(h?.followers_count)}</b><span>takipçi</span></div><div class="kutu"><b>${n(h?.media_count)}</b><span>gönderi</span></div>
     <div class="kutu"><b>${n(m.length ? izl : null)}</b><span>izlenme (son 12)</span></div><div class="kutu"><b>${n(m.length ? beg : null)}</b><span>beğeni (son 12)</span></div>`;
+  $('#ig-analiz').innerHTML = m.length ? igAnaliz(m, h) : '<p class="soluk">İstatistik bekleniyor.</p>';
   const bu = gunKey(new Date()); let html = '';
   for (let i = 0; i < 14; i++) {
     const gk = gunKey(new Date(Date.now() + i * 864e5)), d = new Date(gk + 'T12:00:00+03:00');
