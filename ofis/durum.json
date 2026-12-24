@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-24T10:00:00+03:00",
+   "kim": "Claude",
+   "ne": "Dusk Atlas'a yağmursuz frekans serisi: 005 Delta (derin uyku, 30 Ara), 006 Alfa (odak, 2 Oca), 007 432 Hz kâse + mum (5 Oca) bulutta render ediliyor, yükleme otomatik. Noor at Night'a 6 İngilizce Short planlandı (25 Ara–1 Oca)."
+  },
+  {
    "zaman": "2026-12-24T12:00:00+03:00",
    "kim": "Claude",
    "ne": "İbrahim'in 4 kuşu Short'u düzeltildi: YouTube 1 Oca 18:00, IG 11 Oca 18:30. Nur Gecesi'nde artık 26 Ara–16 Oca her gün Short var."
@@ -579,13 +584,7 @@
   }
  ],
  "nur": {
-  "senden": [
-   {
-    "id": "dusk004-demo",
-    "baslik": "Dusk Atlas 004 demosuna bak: Yağmurlu orman kulübesi (1 dk)",
-    "detay": "İndirilenler'de: DuskAtlas_demo_iso_kulube.mp4 (ya da github.com/AtiGameStudio/dusk-atlas/releases/download/demo/iso_kulube.mp4). Beğenirsen 'Yaptım' de, 1 saatliği başlatırım. Özellikle şömine sesine kulak ver."
-   }
-  ],
+  "senden": [],
   "claude": [
    {
     "id": "ng-uzun-ocak",
@@ -593,14 +592,14 @@
     "detay": "Berat Kandili (~22 Oca), lofi tasavvuf, soru-cevap formatı"
    },
    {
-    "id": "dusk-004",
-    "baslik": "Dusk Atlas 004 Yağmurlu kulübe: demo → onay → 1 saat + 2 Short",
-    "detay": "Sahne yazıldı, demo bulutta"
+    "id": "dusk-008",
+    "baslik": "Dusk Atlas 008+: yeni frekans/spiritüel fikirler + her uzun videodan Short",
+    "detay": "005–007 bulutta; sıradaki: teta meditasyon, 40 Hz odak, kozmik okyanus"
    },
    {
-    "id": "en-shorts",
-    "baslik": "Noor at Night: İngilizce Shorts",
-    "detay": "Kanalda sadece uzun video var"
+    "id": "en-yeni",
+    "baslik": "Noor at Night: 31 Ara sonrası yeni uzun videolar + Shorts",
+    "detay": "Shorts 1 Oca'ya kadar planlı"
    },
    {
     "id": "pinterest",
@@ -1175,9 +1174,9 @@
      "durum": "yayinda"
     },
     {
-     "baslik": "İngilizce Shorts",
+     "baslik": "6 İngilizce Short planlandı: 25, 26, 27, 29, 30 Ara, 1 Oca (02:00 TR = ABD akşamı)",
      "detay": "",
-     "durum": "sirada",
+     "durum": "yayinda",
      "zaman": ""
     }
    ],
@@ -1195,7 +1194,7 @@
    "ikon": "🌆",
    "kisa": "İngilizce uyku/ambiyans kanalı",
    "durum": "hazirlaniyor",
-   "ozet": "Piksel izometrik gece sahneleri + 1 saatlik uyku/odak sesleri. 1 saatlik videolar 4000 izlenme saatine en hızlı giden yol. Haftada 1 uzun video + Shorts.",
+   "ozet": "İngilizce uyku/odak kanalı. İki kol: piksel izometrik gece maketleri + frekans/meditasyon serisi (binaural, kâse; yağmursuz). Haftada 2 uzun + Shorts.",
    "linkler": [
     {
      "ad": "Kanal",
@@ -1216,21 +1215,33 @@
      "zaman": "24 Ara 21:00"
     },
     {
-     "baslik": "004 Yağmurlu orman kulübesi (kesit maket, şömine, camda yağmur)",
-     "detay": "Sahne + ses yazıldı, demo bulutta; onayından sonra 1 saat",
+     "baslik": "004 Rainy Forest Cabin (1 saat): 27 Ara 21:00 otomatik",
+     "detay": "Kalite kontrolünden geçince bulut yükler",
      "durum": "hazirlaniyor",
-     "zaman": ""
+     "zaman": "27 Ara 21:00"
     },
     {
-     "baslik": "Her uzun videodan 2 Short",
-     "detay": "",
-     "durum": "sirada",
-     "zaman": ""
+     "baslik": "005 Delta Waves deep sleep: nefes alan mandala, 6→2 Hz binaural (1 saat)",
+     "detay": "Yeni seri: frekans/meditasyon, yağmur yok",
+     "durum": "hazirlaniyor",
+     "zaman": "30 Ara 21:00"
     },
     {
-     "baslik": "Haftalık düzen: 1 uzun + 2 Short",
+     "baslik": "006 Alpha Waves deep focus: ipek ışık, geceden gün doğumuna, 10 Hz",
      "detay": "",
-     "durum": "fikir",
+     "durum": "hazirlaniyor",
+     "zaman": "2 Oca 21:00"
+    },
+    {
+     "baslik": "007 432 Hz singing bowls: mum + tütsü dumanı, 6 Hz teta",
+     "detay": "Spiritüel",
+     "durum": "hazirlaniyor",
+     "zaman": "5 Oca 21:00"
+    },
+    {
+     "baslik": "Kulübe Shorts (şömine + pencere)",
+     "detay": "İlk render'da oda içinde yağmur görünüyordu, düzeltildi, yeniden render",
+     "durum": "hazirlaniyor",
      "zaman": ""
     }
    ],
