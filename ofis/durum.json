@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-23T13:00:00+03:00",
+ "guncellendi": "2026-12-24T10:30:00+03:00",
  "ozet": "Nur Gecesi: 12 uzun video + Shorts. 01-04 ve 07 yüklendi. 05,06,09,10,11,12 altyazılı/hareketli yeniden çiziliyor (bulutta). Plan: D:\\NurGecesi\\YAYIN_PLANI.html (kopyala düğmeleri, Yükledim işareti).",
  "senden": [
   {
@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-24T10:30:00+03:00",
+   "kim": "Claude",
+   "ne": "Hemen yayın: 2 Short (ağlayan kütük, şikâyet eden deve) YouTube + Instagram Reels. Noor at Night ilk video açıldı. Dusk 004 kulübe sahnesi yazıldı, demo bulutta. 6 yeni Nur Gecesi Short render'da."
+  },
+  {
    "zaman": "2026-12-22T17:45:00+03:00",
    "kim": "Video Ustası",
    "ne": "Birleştirme ve ebru hataları düzeltildi; 6 video altyazılı yeniden çiziliyor; ilk 3 Short hazır; HTML yayın planı."
@@ -566,26 +571,41 @@
  "nur": {
   "senden": [
    {
-    "id": "en-dogrula",
-    "baslik": "Noor at Night kanalını telefonla doğrula (2 dk)",
-    "detay": "youtube.com/verify adresinde Noor at Night kanalı seçiliyken telefon numaranla doğrula. Yeni kanal doğrulanmadan videolara özel kapak konamıyor; doğrulayınca kapakları ben koyarım."
+    "id": "dusk004-demo",
+    "baslik": "Dusk Atlas 004 demosuna bak: Yağmurlu orman kulübesi (1 dk)",
+    "detay": "Hazır olunca indirme linki burada; beğenirsen 'Yaptım' de, 1 saatliği başlatırım. Özellikle şömine sesine kulak ver."
    }
   ],
   "claude": [
    {
-    "id": "dusk-yeni",
-    "baslik": "Dusk Atlas: yeni deneme videosu (yeni sahne) + 2 Short",
-    "detay": "24 Ara sabah"
+    "id": "ng-shorts-6",
+    "baslik": "Nur Gecesi: 6 yeni Short (boş günler 26 Ara–5 Oca) render + yükleme planı",
+    "detay": "Kuşun yası, kel papağan, Hasan-Hüseyin duası, İbrahim'in 4 kuşu, karınca ve kalem, mescidi süpüren kadın; IG'ye 6–11 Oca"
+   },
+   {
+    "id": "ng-uzun-ocak",
+    "baslik": "Nur Gecesi: 15 Oca sonrası yeni uzun videolar",
+    "detay": "Berat Kandili (~22 Oca), lofi tasavvuf, soru-cevap formatı"
+   },
+   {
+    "id": "dusk-004",
+    "baslik": "Dusk Atlas 004 Yağmurlu kulübe: demo → onay → 1 saat + 2 Short",
+    "detay": "Sahne yazıldı, demo bulutta"
+   },
+   {
+    "id": "en-shorts",
+    "baslik": "Noor at Night: İngilizce Shorts",
+    "detay": "Kanalda sadece uzun video var"
    },
    {
     "id": "pinterest",
     "baslik": "Pinterest işletme hesabı + otomatik pin",
-    "detay": "24 Ara"
+    "detay": "sonra"
    },
    {
     "id": "dublaj",
     "baslik": "Dublaj ID/AR: çok dilli ses kontrolü + deneme",
-    "detay": "24 Ara"
+    "detay": "sonra"
    }
   ],
   "youtube": [
@@ -1134,9 +1154,9 @@
      "zaman": ""
     },
     {
-     "baslik": "3 deneme videosu otomatik yüklemede: Rumi papağan (25 Ara), Az bilinen hikâyeler (28 Ara), Peygamber duaları (31 Ara), TR saatiyle 03:00 = ABD akşamı",
+     "baslik": "3 deneme videosu: Rumi papağan YAYINDA (24 Ara, kanal boş görünmesin diye öne alındı), Az bilinen hikâyeler 28 Ara 03:00, Peygamber duaları 31 Ara 03:00",
      "detay": "Mesnevî, Az Bilinen Hikâyeler, Peygamber Duaları uyarlamaları; İngilizce TTS",
-     "durum": "hazirlaniyor",
+     "durum": "yayinda",
      "zaman": ""
     },
     {
@@ -1148,6 +1168,12 @@
     {
      "ad": "Profil resmi kondu",
      "durum": "yayinda"
+    },
+    {
+     "baslik": "İngilizce Shorts",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
     }
    ],
    "oncelik": 1,
@@ -1179,15 +1205,15 @@
      "zaman": ""
     },
     {
-     "baslik": "003 Snowy Winter Night Café (1 saat): kalite GEÇTİ, 24 Ara 21:00 otomatik yayın",
+     "baslik": "003 Snowy Winter Night Café (1 saat): 24 Ara 21:00 otomatik yayın",
      "detay": "Noel adı kaldırılıp \"Snowy Winter Night\"",
      "durum": "sirada",
      "zaman": "24 Ara 21:00"
     },
     {
-     "baslik": "Yeni deneme: farklı stil/format",
-     "detay": "Tren istasyonu (iso), yağmurlu kulübe penceresi, lofi odak; her video ayrı stil",
-     "durum": "sirada",
+     "baslik": "004 Yağmurlu orman kulübesi (kesit maket, şömine, camda yağmur)",
+     "detay": "Sahne + ses yazıldı, demo bulutta; onayından sonra 1 saat",
+     "durum": "hazirlaniyor",
      "zaman": ""
     },
     {
