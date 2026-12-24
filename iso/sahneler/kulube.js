@@ -48,7 +48,7 @@ const T = {
   tas: doku(32, 32, (g, w, h) => { const r = rnd(9); g.fillStyle = '#2c2a2c'; g.fillRect(0, 0, w, h);
     for (let y = 0; y < h; y += 6) for (let x = -(y % 12 ? 5 : 0); x < w; x += 9 + (r() * 3 | 0)) { const v = .75 + r() * .35; g.fillStyle = `rgb(${110 * v | 0},${104 * v | 0},${98 * v | 0})`; g.fillRect(x, y, 8, 5); g.fillStyle = 'rgba(255,255,255,.08)'; g.fillRect(x, y, 8, 1); } }),
   hali: doku(32, 24, (g, w, h) => { g.fillStyle = '#7a2a26'; g.fillRect(0, 0, w, h); g.fillStyle = '#d9b26a'; g.fillRect(2, 2, w - 4, 1); g.fillRect(2, h - 3, w - 4, 1); g.fillRect(2, 2, 1, h - 4); g.fillRect(w - 3, 2, 1, h - 4);
-    g.fillStyle = '#2f3f5e'; g.fillRect(5, 5, w - 10, h - 10); g.fillStyle = '#c9933f'; for (let i = 0; i < 5; i++) { g.fillRect(w / 2 - i, h / 2 - 5 + i, i * 2 + 1, 1); g.fillRect(w / 2 - i, h / 2 + 5 - i, i * 2 + 1, 1); }
+    g.fillStyle = '#2f3f5e'; g.fillRect(5, 5, w - 10, h - 10); g.fillStyle = '#b8b09a'; for (let i = 0; i < 5; i++) { g.fillRect(w / 2 - i, h / 2 - 5 + i, i * 2 + 1, 1); g.fillRect(w / 2 - i, h / 2 + 5 - i, i * 2 + 1, 1); }
     g.fillStyle = '#9a3a32'; for (let x = 7; x < w - 7; x += 4) { g.fillRect(x, 7, 2, 1); g.fillRect(x, h - 8, 2, 1); } }),
   ekose: doku(16, 16, (g, w, h) => { g.fillStyle = '#8c2f2a'; g.fillRect(0, 0, w, h); g.fillStyle = '#5a1c1a'; for (const k of [3, 11]) { g.fillRect(k, 0, 2, h); g.fillRect(0, k, w, 2); } g.fillStyle = '#d8b068'; g.fillRect(7, 0, 1, h); g.fillRect(0, 7, w, 1); }),
   kitaplar: doku(32, 32, (g, w, h) => { const r = rnd(17), renk = ['#7a2e2a', '#2e4a6a', '#3e5a34', '#c9a25a', '#5a3a5e', '#8a6a3a', '#2a2a30'];
@@ -208,7 +208,8 @@ export async function kur(cfg) {
   kutu(B, .1, .16, .1, mat(0x5a7a6a, { r: .2 }), SX + .55, F0 + 1.52, SZ + .1);
   // alevler (sprite) ve közler
   const alevler = [];
-  for (let i = 0; i < 7; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: T.alev, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, color: new THREE.Color(1.6, 1.6, 1.6) })); B.add(s); alevler.push(s); }
+  for (let i = 0; i < 9; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: T.alev, transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, color: new THREE.Color(1.25, 1.1, 1.0) })); B.add(s); alevler.push(s); }
+  const ocakIc = duz(B, .86, .72, new THREE.MeshBasicMaterial({ color: 0xff7a30, transparent: true, opacity: .2, blending: THREE.AdditiveBlending, depthWrite: false }), SX, F0 + .45, SZ + .31);
   const kor = kutu(B, .55, .05, .2, new THREE.MeshBasicMaterial({ color: 0xff5020 }), SX, F0 + .17, SZ + .2, { cs: false });
   // bacadan duman (dışarıda)
   const duman = [];
@@ -271,11 +272,11 @@ export async function kur(cfg) {
   silindir(B, .14, .04, mat(0x2a2a2a), -2.55, F0, .05, 8); silindir(B, .025, 1.75, mat(0x2a2a2a, { m: .5, r: .4 }), -2.55, F0, .05, 6);
   const abajur = silindir(B, .14, .26, new THREE.MeshBasicMaterial({ color: new THREE.Color(0xffd8a0).multiplyScalar(1.6) }), -2.55, F0 + 1.72, .05, 8, .22);
   // kedi: halıda kıvrılmış uyuyor
-  const K = new THREE.Group(); K.position.set(-.55, F0, .35); K.rotation.y = .4; B.add(K);
-  const kediM = mat(0xd08a4a), kediA = mat(0xf0d8b8);
+  const K = new THREE.Group(); K.position.set(-.35, F0, .55); K.rotation.y = .4; K.scale.setScalar(1.3); B.add(K);
+  const kediM = mat(0x8a8a94), kediA = mat(0xf2eee6);
   const kgov = kutu(K, .34, .14, .26, kediM, 0, 0, 0); kutu(K, .2, .12, .18, kediM, -.17, 0, .1); kutu(K, .08, .06, .1, kediA, -.24, 0, .17, { cs: false });
   for (const x of [-.22, -.13]) kutu(K, .04, .05, .03, kediM, x, .12, .1);
-  kutu(K, .36, .05, .05, kediM, .02, 0, .16, { ry: .3 }); for (let i = 0; i < 3; i++) kutu(K, .06, .02, .2, mat(0xa86a34), -.08 + i * .1, .14, 0, { cs: false });
+  kutu(K, .36, .05, .05, kediM, .02, 0, .16, { ry: .3 }); for (let i = 0; i < 3; i++) kutu(K, .06, .02, .2, mat(0x55555e), -.08 + i * .1, .14, 0, { cs: false });
   // yer yastığı, sepet odun
   kutu(B, .5, .14, .5, mat(0x7a4a6a), .5, F0, -.2, { ry: .3 });
   kutu(B, .55, .3, .35, mat(0x6a4a2a), -.25, F0, -2.05); for (let i = 0; i < 5; i++) kutu(B, .5, .09, .09, mat(0x5a3a22), -.25, F0 + .28 + (i % 2) * .07, -2.15 + i * .06, { ry: .1 * i, cs: false });
@@ -360,11 +361,11 @@ export async function kur(cfg) {
     const tit = .82 + .12 * gurultu(t * 3.1) + .06 * gurultu(t * 7.3 + 10);
     const atesSon = cfg.atesSon ? 1 - .55 * sm(cfg.atesSon, cfg.atesSon + 600, t) : 1;   // gece ilerledikçe ateş kora döner
     ates.intensity = 14 * tit * atesSon; ates.position.x = SX + .08 * (gurultu(t * 2) - .5);
-    kor.material.color.setRGB(1.0 * (.7 + .3 * tit), .32 * tit, .1);
+    kor.material.color.setRGB(1.0 * (.7 + .3 * tit), .32 * tit, .1); ocakIc.material.opacity = (.14 + .12 * tit) * atesSon;
     alevler.forEach((s, i) => { const f = hash(i * 7.1), c = (t * (.9 + f * .6) + f) % 1;
       const yuk = (.28 + .22 * gurultu(t * 4 + i * 3)) * atesSon;
-      s.position.set(SX - .28 + (i / 6) * .56 + .04 * Math.sin(t * 3 + i), F0 + .2 + yuk * .45, SZ + .2);
-      s.scale.set(.18 + .06 * gurultu(t * 5 + i), yuk * 1.1 + .05, 1); s.material.opacity = .85 * (1 - c * .4); });
+      s.position.set(SX - .3 + (i / 8) * .6 + .04 * Math.sin(t * 3 + i), F0 + .2 + yuk * .7, SZ + .32);
+      s.scale.set(.24 + .08 * gurultu(t * 5 + i), yuk * 1.7 + .08, 1); s.material.opacity = .85 * (1 - c * .4); });
     mumAlev.forEach((a, i) => { a.scale.y = .85 + .3 * gurultu(t * 4 + i * 9); });
     lambaI.intensity = cfg.lambaSon ? 16 * (1 - sm(cfg.lambaSon, cfg.lambaSon + 8, t)) : 16;
     abajur.material.color.setScalar(cfg.lambaSon ? .4 + 1.2 * (1 - sm(cfg.lambaSon, cfg.lambaSon + 8, t)) : 1.6).multiply(new THREE.Color(0xffd8a0));

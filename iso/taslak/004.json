@@ -1,0 +1,57 @@
+{
+ "thumb": {
+  "plan": "figur",
+  "kamera": [
+   40,
+   27,
+   -1.6,
+   1.4,
+   -0.9,
+   2.5
+  ],
+  "yagmur": 0.95,
+  "lines": [
+   {
+    "text": "RAINY CABIN",
+    "size": 30,
+    "bold": true,
+    "spacing": 1
+   },
+   {
+    "text": "fireplace  ·  rain on the window  ·  soft piano",
+    "size": 13,
+    "color": [
+     214,
+     224,
+     244
+    ]
+   }
+  ],
+  "x": 18,
+  "y": 16,
+  "badge": "1 HOUR"
+ },
+ "yt": {
+  "title": "Rainy Forest Cabin | Crackling Fireplace & Rain on the Window | 1 Hour Sleep & Relax",
+  "title_tr": "Yağmurlu Orman Kulübesi | Şömine Çıtırtısı ve Cama Vuran Yağmur | 1 Saat Uyku ve Rahatlama",
+  "description": "A small log cabin deep in a rainy pine forest. Someone reads by the fire under a warm lamp, wrapped in a plaid blanket, while the cat sleeps on the rug and tea steams on the side table.\n\nRain streams down the windows and drips from the eaves, a lantern sways by the path and smoke rises from the stone chimney. As the night goes on the fire slowly burns down to embers and the reading lamp goes out. A gentle piano melody plays underneath the crackling fire and the steady rain.\n\nPut it on for sleep, reading, studying or just to slow down. A gentle 4 Hz binaural layer sits quietly under the music; best with headphones.\n\nAll visuals, music and sounds are original, created from scratch at Dusk Atlas.\n\n#rainsounds #fireplace #cozycabin",
+  "description_tr": "Yağmurlu bir çam ormanının içinde küçük bir kütük kulübe. Biri ekose battaniyeye sarınmış, sıcak bir lambanın altında şöminenin yanında kitap okuyor; kedi halının üstünde uyuyor, yan sehpada çay buharı yükseliyor.\n\nYağmur camlardan süzülüyor, saçaktan damlıyor; patikadaki fener hafifçe sallanıyor, taş bacadan duman yükseliyor. Gece ilerledikçe ateş yavaşça kora dönüyor ve okuma lambası sönüyor. Şömine çıtırtısının ve yağmurun altında yumuşak bir piyano melodisi çalıyor.\n\nUyku, okuma, ders çalışma ya da sadece yavaşlamak için açın. Müziğin altında hafif bir 4 Hz binaural katman var; kulaklıkla en iyisi.\n\nTüm görüntüler, müzik ve sesler özgündür, Dusk Atlas tarafından sıfırdan üretilmiştir.",
+  "tags": [
+   "rain sounds",
+   "fireplace",
+   "cozy cabin",
+   "rainy night",
+   "cabin ambience",
+   "crackling fire",
+   "rain on window",
+   "sleep sounds",
+   "sleep music",
+   "study music",
+   "reading ambience",
+   "pixel art",
+   "isometric",
+   "lofi",
+   "relaxing"
+  ]
+ }
+}
