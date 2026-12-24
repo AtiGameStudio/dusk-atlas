@@ -1139,7 +1139,8 @@
     "durum": "fikir",
     "kanal": "yt"
    }
-  ]
+  ],
+  "ozet": "24 Ara: YouTube 3 kanal, Instagram ve Facebook otomatik paylaşımda; Shopier'de ilk ürün satışta, PDF otomatik teslim ediliyor. Sırada: ürün sayısını 8–10'a çıkarmak, Instagram'da takipçi büyütme."
  },
  "projeler": [
   {
@@ -1320,7 +1321,7 @@
    "id": "gelir",
    "ad": "Gelir araştırması",
    "ikon": "💰",
-   "kisa": "Shopier + otomatik PDF teslimi çalışıyor",
+   "kisa": "Ürün 1 satışta + otomatik teslim; ürün çoğaltma sırada",
    "durum": "hazirlaniyor",
    "ozet": "Shopier hesabı onaylandı (24 Ara). İlk dijital ürün: \"Yatmadan Önce 7 Sünnet Dua\" yazdırılabilir kart seti (PDF, gece + mürekkep dostu sürüm, kaynaklı). Satış linki IG biyografisi, video açıklamaları, FB sayfasında. \"Nur Gecesi'ni desteklemek için\" diye pazarlanır.",
    "adimlar": [
@@ -1349,9 +1350,51 @@
      "zaman": "24 Ara"
     },
     {
-     "baslik": "Ürün 2–3: çocuk uyku duaları kitapçığı, Ramazan planlayıcısı",
-     "detay": "Ramazan ~8 Şub",
-     "durum": "fikir",
+     "baslik": "Çocuk uyku duaları + boyama kitapçığı",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Ramazan planlayıcısı / oruç takip (8 Şub öncesi)",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Sabah-akşam zikirleri kart seti",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "99 Esmâ kart seti",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Hayat anı duaları seti (yolculuk, sınav, şifa, borç)",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Hatim takip çizelgesi + çocuk namaz kartları",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Âyetü'l-Kürsî hat posteri",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "3'lü paket / indirim",
+     "detay": "",
+     "durum": "sirada",
      "zaman": ""
     },
     {
