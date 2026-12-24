@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-24T12:00:00+03:00",
+   "kim": "Claude",
+   "ne": "İbrahim'in 4 kuşu Short'u düzeltildi: YouTube 1 Oca 18:00, IG 11 Oca 18:30. Nur Gecesi'nde artık 26 Ara–16 Oca her gün Short var."
+  },
+  {
    "zaman": "2026-12-24T11:30:00+03:00",
    "kim": "Claude",
    "ne": "5 yeni Nur Gecesi Short planlandı: kuşun yası 26 Ara, kel papağan 28 Ara, Hasan-Hüseyin duası 30 Ara, karınca ve kalem 3 Oca, mescidi süpüren kadın 5 Oca (18:00); IG Reels 6–10 Oca. Dusk 004 kulübe demosu İndirilenler'de, onay bekliyor."
@@ -582,11 +587,6 @@
    }
   ],
   "claude": [
-   {
-    "id": "ng-shorts-6",
-    "baslik": "Nur Gecesi: İbrahim'in 4 kuşu Short'u (kalite kapısı yanlış alarm) + 1 Oca boş Short günü",
-    "detay": "Diğer 5 Short planlandı (26, 28, 30 Ara, 3, 5 Oca 18:00; IG 6–10 Oca)"
-   },
    {
     "id": "ng-uzun-ocak",
     "baslik": "Nur Gecesi: 15 Oca sonrası yeni uzun videolar",
