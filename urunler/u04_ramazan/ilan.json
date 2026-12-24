@@ -1,0 +1,7 @@
+{"baslik": "Ramazan Planlayıcısı", "alt": "9 sayfa yazdırılabilir defter · PDF · A4",
+ "satir": "30 gün takip · hatim çizelgesi · günlük sayfa · iftar menüsü · dualar",
+ "gorseller": [
+  {"tip": "sayfa", "ek": "Renkli", "parca": [3, 1, 4], "zemin": [[76, 67, 144], [29, 25, 64]], "renk": [246, 238, 221], "renk2": [232, 192, 106]},
+  {"tip": "sayfa", "ek": "Renkli", "parca": [5, 7], "zemin": [[246, 241, 230], [214, 204, 232]], "renk": [59, 52, 112], "renk2": [122, 93, 31], "alt": "Her yıl yeniden kullanılır · tarih senin"},
+  {"tip": "sayfa", "ek": "Murekkep_Dostu", "parca": [8, 1, 6], "zemin": [[250, 248, 253], [210, 200, 228]], "renk": [59, 52, 112], "renk2": [122, 93, 31], "alt": "Mürekkep dostu sürüm de dahil"}
+ ]}

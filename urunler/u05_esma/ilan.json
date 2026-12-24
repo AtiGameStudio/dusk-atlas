@@ -1,0 +1,7 @@
+{"baslik": "Esmâ-ül Hüsnâ · 99 İsim", "alt": "99 kart + kapak + tek sayfa liste · PDF · A4",
+ "satir": "Arapça hat · okunuş · Türkçe anlam · \"Yâ …\" zikri",
+ "gorseller": [
+  {"tip": "yelpaze", "ek": "Lacivert", "parca": [2, 1, 3], "pay": 20, "zemin": [[226, 205, 150], [140, 106, 46]], "renk": [22, 48, 107], "renk2": [255, 248, 228]},
+  {"tip": "sayfa", "ek": "Lacivert", "parca": [2, 1, 13], "zemin": [[36, 71, 154], [13, 31, 73]], "renk": [244, 234, 210], "renk2": [240, 215, 154], "alt": "A4'te 9 kart · kes, her gün bir isim"},
+  {"tip": "yelpaze", "ek": "Murekkep_Dostu", "parca": [5, 1, 9], "pay": 20, "zemin": [[251, 246, 234], [214, 200, 168]], "renk": [22, 48, 107], "renk2": [160, 126, 53], "alt": "Mürekkep dostu açık sürüm de dahil"}
+ ]}

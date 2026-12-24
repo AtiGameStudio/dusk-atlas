@@ -176,7 +176,7 @@ async function teslimEt(env, o) {
   const ad = urunler.map(u => u.ad).join(', ');
   const html = `<div style="font-family:Georgia,serif;max-width:560px;margin:auto;color:#222"><h2 style="color:#1b2a4a">🌙 Siparişin hazır</h2>
 <p>Merhaba,</p><p><b>${ad}</b> siparişin için çok teşekkür ederiz. Dosyaların bu e-postanın ekinde (PDF).</p>
-<p>• <b>Gece</b> sürümü ekranda ve renkli baskıda güzel görünür.<br>• <b>Mürekkep dostu</b> sürüm ev yazıcısı için açık renklidir.<br>A4 kâğıda %100 ölçekle yazdır, kesim çizgilerinden kes.</p>
+${urunler.map(u => u.not ? `<p><b>${u.ad}:</b> ${u.not}</p>` : '').join('') || '<p>• <b>Renkli</b> sürüm ekranda ve renkli baskıda güzel görünür.<br>• <b>Mürekkep dostu</b> sürüm ev yazıcısı için açık renklidir.<br>A4 kâğıda %100 ölçekle yazdır, kesim çizgilerinden kes.</p>'}
 <p>Desteğin sayesinde yeni videolar hazırlamaya devam ediyoruz 🤍</p><p>Hayırlı geceler,<br><b>Nur Gecesi</b><br>
 <a href="https://www.youtube.com/@nurgecesi">YouTube</a> · <a href="https://www.instagram.com/nur_gecesi">Instagram</a></p>
 <p style="font-size:12px;color:#888">Bir sorun olursa Shopier sipariş sayfasından satıcıya mesaj gönderebilirsin.</p></div>`;

@@ -1,0 +1,7 @@
+{"baslik": "Âyetü'l-Kürsî Duvar Posteri", "alt": "3 renk · A4 yazdırılabilir PDF · çerçeveye hazır",
+ "satir": "Gece laciverti · krem altın · sade siyah beyaz · Türkçe mealiyle",
+ "gorseller": [
+  {"tip": "sayfa", "ek": "Gece", "parca": [1], "h": 700, "zemin": [[60, 70, 100], [18, 22, 40]], "renk": [247, 236, 210], "renk2": [217, 182, 108]},
+  {"tip": "sayfa", "ek": "Krem", "parca": [1], "h": 700, "zemin": [[232, 220, 196], [190, 168, 128]], "renk": [29, 39, 66], "renk2": [90, 66, 24], "alt": "Krem altın sürüm"},
+  {"tip": "sayfa", "ek": "Sade", "parca": [1], "h": 700, "zemin": [[215, 215, 215], [150, 150, 150]], "renk": [20, 20, 20], "renk2": [255, 255, 255], "alt": "Sade sürüm: ev yazıcısında az mürekkep"}
+ ]}

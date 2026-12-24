@@ -1,0 +1,7 @@
+{"baslik": "Sabah & Akşam Zikirleri", "alt": "Yazdırılabilir kart seti · PDF · A4 (12 kart)",
+ "satir": "Arapça · okunuş · anlam · kaynak (Buhârî, Müslim, Ebû Dâvûd, Tirmizî)",
+ "gorseller": [
+  {"tip": "yelpaze", "ek": "Safak", "parca": [3, 1, 4], "zemin": [[253, 214, 172], [196, 112, 78]], "renk": [27, 54, 66], "renk2": [255, 246, 230]},
+  {"tip": "yelpaze", "ek": "Safak", "parca": [9, 12, 5], "zemin": [[33, 66, 79], [14, 30, 38]], "renk": [253, 227, 196], "renk2": [243, 178, 125], "alt": "100'lük tesbih sayacı + 7 günlük takip kartı"},
+  {"tip": "yelpaze", "ek": "Murekkep_Dostu", "parca": [6, 1, 8], "zemin": [[246, 241, 231], [226, 212, 190]], "renk": [27, 54, 66], "renk2": [163, 85, 50], "alt": "Mürekkep dostu açık sürüm de dahil"}
+ ]}

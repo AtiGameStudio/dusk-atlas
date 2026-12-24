@@ -1,0 +1,7 @@
+{"baslik": "Namaz Sureleri Ezber Kartları", "alt": "Fâtiha + 10 kısa sure · 12 kart · PDF · A4",
+ "satir": "Arapça · Türkçe okunuş · meal · Okudum / Ezberledim kutuları",
+ "gorseller": [
+  {"tip": "yelpaze", "ek": "Cini", "parca": [2, 1, 10], "pay": 20, "zemin": [[24, 130, 142], [10, 62, 70]], "renk": [251, 248, 241], "renk2": [255, 196, 170]},
+  {"tip": "yelpaze", "ek": "Cini", "parca": [3, 5, 7], "pay": 20, "zemin": [[251, 236, 222], [214, 150, 120]], "renk": [18, 80, 90], "renk2": [80, 30, 20], "alt": "Cebinde taşı, her gün bir ayet ezberle"},
+  {"tip": "yelpaze", "ek": "Murekkep_Dostu", "parca": [11, 1, 12], "pay": 20, "zemin": [[246, 250, 250], [190, 215, 218]], "renk": [18, 80, 90], "renk2": [155, 63, 43], "alt": "Mürekkep dostu sürüm de dahil"}
+ ]}

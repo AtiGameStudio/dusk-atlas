@@ -1,0 +1,7 @@
+{"baslik": "Küçük Dualarım · Boyama", "alt": "12 sayfa boyama kitabı · PDF · A4 · 3–7 yaş",
+ "satir": "10 kısa dua · boyanabilir yazılar · Dua Yıldızlarım çizelgesi",
+ "gorseller": [
+  {"tip": "sayfa", "ek": "Boyama", "parca": [2, 1, 4], "zemin": [[255, 214, 120], [242, 140, 90]], "renk": [40, 30, 60], "renk2": [255, 255, 255]},
+  {"tip": "sayfa", "ek": "Boyama", "parca": [9, 12], "zemin": [[150, 210, 230], [70, 140, 190]], "renk": [255, 255, 255], "renk2": [20, 40, 70], "alt": "Ezberledim / Boyadım kutuları · yıldız çizelgesi"},
+  {"tip": "sayfa", "ek": "Boyama", "parca": [6, 7, 10], "zemin": [[190, 230, 190], [90, 160, 110]], "renk": [20, 50, 30], "renk2": [255, 255, 255], "alt": "Her dua kaynaklı: Buhârî, Müslim, Kur'an"}
+ ]}
