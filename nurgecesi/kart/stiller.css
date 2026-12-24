@@ -89,3 +89,9 @@ html,body{margin:0;background:#000}
 
 /* tek sayfa (Facebook): Arapça + anlam + kaynak bir arada */
 .t-tek .icerik{gap:12px}.t-tek .ar{max-height:150px;line-height:1.9}.t-tek .anlam{max-height:190px}.t-tek .kaynak{max-height:46px;opacity:.8}.t-tek .kapanis{margin-top:6px}
+/* tek kart (FB görseli): sayfa no yok; art deco'da metin kemerin içinde, marka süs çizgilerinin altında */
+.t-tek .sayfano{display:none}
+.s-artdeco.t-tek .icerik{inset:150px 100px 120px}
+.s-artdeco .marka{bottom:12px}
+.s-murekkep.t-tek .icerik{inset:40px 46px 230px}
+.s-tezhip.t-tek .marka{bottom:44px}
