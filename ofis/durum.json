@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-24T23:00:00+03:00",
+   "kim": "Claude",
+   "ne": "Dusk Atlas: eski 45 dk delta videosunun sesi incelendi; aynı tarz saf frekans videosu (010) hazırlanıyor, 31 Ara 21:00."
+  },
+  {
    "zaman": "2026-12-24T22:00:00+03:00",
    "kim": "Claude",
    "ne": "Noor at Night: 4 yeni uzun video (koruma duaları, kaygı duaları, çocuk hikâyesi karınca-hüdhüd, Ashâb-ı Kehf) hazırlanıyor ve 26 Ara–2 Oca 03:00'e planlandı; 9 yeni Short 28 Ara–8 Oca. Dusk Atlas: 2 yeni 1 saatlik video (kuzey ışıkları donmuş göl 9 Oca, ay ışığında deniz feneri 12 Oca; yağmur yok, yeni deniz sesi). Facebook: 7 günlük dua görseli 25–31 Ara 09:00 kuyrukta. Instagram: 15 yorum + 3 takip."
@@ -1205,7 +1210,7 @@
     },
     {
      "baslik": "Dusk: tutan formatın 3 saatlik sürümü",
-     "detay": "Uyku izleyicisi videoyu saatlerce açık bırakır; aynı izlenmeden 2–3 kat izlenme saati. 5 Oca verisine bakıp karar.",
+     "detay": "Kullanıcının fikri. Önce saf frekans serisi 1 saatlikler, sonra 3 saat (acil değil).",
      "durum": "fikir",
      "zaman": "Pazartesi"
     }
@@ -1371,6 +1376,12 @@
      "detay": "Yeni sahneler (shader), yağmur yok; 009 için yeni dalga sesi",
      "durum": "hazirlaniyor",
      "zaman": "9 Oca"
+    },
+    {
+     "baslik": "010 Saf frekans · Delta (31 Ara 21:00)",
+     "detay": "Eski delta videosunun sesi ölçülüp aynı yapıda yeniden yazıldı: sadece sıcak dron + yavaş vuran tonlar, doğa sesi yok. Seri olarak devam.",
+     "durum": "hazirlaniyor",
+     "zaman": "31 Ara"
     }
    ],
    "oncelik": 2
