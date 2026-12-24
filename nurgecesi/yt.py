@@ -6,7 +6,7 @@
      --dosya: release dosya adı farklıysa (Shorts: short_s05_yuz_yil); --kalite: <ad>_kalite.txt GEÇTİ olmadan yüklenmez.
      Metin/dosya henüz yoksa bulut 30 dk'da bir bakar, hazır olunca yükler (günlük kota dolarsa ertesi gün).
   python nurgecesi/yt.py yerel --yol <yerel.mp4> --txt <etiket/ad.txt> --yayin "YYYY-MM-DD HH:MM" [--kapak yerel.jpg] [--kanal]
-     Bilgisayardaki dosyayı doğrudan yükler (≤ ~200 MB).
+     Bilgisayardaki dosyayı doğrudan yükler (≤ ~200 MB). --yayin verilmezse HEMEN herkese açık.
   python nurgecesi/yt.py liste | sil <id> | tekrar <id>
 """
 import json, os, re, sys, time, urllib.request
@@ -64,7 +64,7 @@ elif k == 'yerel':
     if not baslik or len(baslik) > 100: sys.exit('başlık yok/uzun')
     acik = bolum_duzelt(acik)
     ham = open(arg('--yol'), 'rb').read()
-    st = {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}
+    st = {'privacyStatus': 'private' if arg('--yayin') else 'public', 'selfDeclaredMadeForKids': False}  # --yayin yoksa hemen herkese açık
     if arg('--yayin'): st['publishAt'] = datetime.strptime(arg('--yayin'), '%Y-%m-%d %H:%M').replace(tzinfo=TR).isoformat()
     govde = json.dumps({'snippet': {'title': baslik, 'description': acik, 'tags': etiket, 'categoryId': '22', 'defaultLanguage': arg('--dil', 'tr'),
         'defaultAudioLanguage': arg('--dil', 'tr')}, 'status': st}).encode()
