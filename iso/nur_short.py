@@ -130,7 +130,8 @@ for k in json.load(open(parti, encoding='utf8')):
     son += .8
     _sg = sorted(v['tilavet']['segment'], key=lambda z: z[2])
     yasak = [] if k.get('tilavet_ok') else [(z[2], _sg[i + 1][2] if i + 1 < len(_sg) else 1e9) for i, z in enumerate(_sg) if z[0] != 'tts']
-    tp = temiz_pencere(os.path.abspath(f"{KAY}/{k['kaynak']}.mp4"), bas, ALT, yasak)
+    # sabit: aralık elle seçildi (kaynak zaten kalite kapısından geçmiş v2) -> pencere kaydırma yok; kalite.py yine Short'u denetler
+    tp = None if k.get('sabit') else temiz_pencere(os.path.abspath(f"{KAY}/{k['kaynak']}.mp4"), bas, ALT, yasak)
     if tp: bas, son = tp
     D = son - bas
     sg = sorted(v['tilavet']['segment'], key=lambda z: z[2])  # tilavet (everyayah) = Content ID hak talebi: kesitte olmasın
