@@ -1,0 +1,134 @@
+{
+ "ad": "tunel",
+ "sahne": "tunel",
+ "ortam": "pad",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "nefes": 12,
+ "inis": [
+  [
+   0,
+   1
+  ],
+  [
+   1200,
+   0.7
+  ],
+  [
+   3600,
+   0.5
+  ]
+ ],
+ "pad": {
+  "akorlar": [
+   [
+    41,
+    53,
+    57,
+    60,
+    65
+   ],
+   [
+    36,
+    48,
+    55,
+    60,
+    64
+   ],
+   [
+    38,
+    50,
+    57,
+    60,
+    65
+   ],
+   [
+    34,
+    46,
+    53,
+    58,
+    62
+   ],
+   [
+    36,
+    48,
+    55,
+    60,
+    67
+   ]
+  ],
+  "akor_sn": 150,
+  "gecis": 60,
+  "lp": 820,
+  "detune_l": [
+   -0.7,
+   -0.2,
+   0.25,
+   0.65
+  ],
+  "detune_r": [
+   -0.6,
+   -0.25,
+   0.2,
+   0.75
+  ]
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 1500,
+  "badge": "1 HOUR",
+  "lines": [
+   {
+    "text": "BABY SLEEP",
+    "size": 36,
+    "bold": true,
+    "spacing": 7,
+    "y": 54
+   },
+   {
+    "text": "soft warm tones · gentle lullaby chords · no sudden sounds",
+    "size": 15,
+    "y": 330,
+    "color": "#ffdcc8"
+   }
+  ]
+ },
+ "yt": {
+  "title": "Baby Sleep Music | Soft Warm Tones, No Sudden Sounds | 1 Hour Calm Sound for Babies",
+  "title_tr": "Bebek Uyku Müziği | Yumuşak Sıcak Tonlar, Ani Ses Yok | Bebekler için 1 Saat Sakin Ses",
+  "description": "A soft, steady sound for putting a little one to sleep: a low, warm hum and gentle lullaby chords that change very slowly. No melody jumps, no rain, no voices, no sudden sounds. There is no binaural layer, so it works the same through a speaker.\n\nOn screen, warm peach and lavender rings of light open slowly and breathe every twelve seconds, dim enough for a dark room.\n\nTip: keep the volume low and the speaker away from the crib. This is calming background sound, not a medical product.\n\nOriginal sound and visuals, made for Dusk Atlas.",
+  "description_tr": "Küçükleri uyutmak için yumuşak, sabit bir ses: alçak, sıcak bir uğultu ve çok yavaş değişen ninni akorları. Ani melodi sıçraması yok, yağmur yok, ses yok, ani ses yok. Binaural katman yok, bu yüzden hoparlörden de aynı şekilde çalışır.\n\nEkranda sıcak şeftali ve lavanta renkli ışık halkaları yavaşça açılıyor ve on iki saniyede bir nefes alıyor; karanlık oda için yeterince loş.\n\nİpucu: sesi kısık tutun, hoparlörü beşikten uzak koyun. Bu bir sakinleştirici arka plan sesidir, tıbbi ürün değildir.",
+  "tags": [
+   "baby sleep music",
+   "sleep music for babies",
+   "bebek uyku müziği",
+   "bebek uyutma",
+   "calm sound for babies",
+   "lullaby",
+   "white noise alternative",
+   "1 hour baby sleep",
+   "dusk atlas",
+   "newborn sleep"
+  ]
+ },
+ "kenar": 0,
+ "yon": -1,
+ "renk": [
+  [
+   0.95,
+   0.55,
+   0.4
+  ],
+  [
+   0.7,
+   0.45,
+   0.85
+  ],
+  [
+   1.0,
+   0.8,
+   0.6
+  ]
+ ]
+}
