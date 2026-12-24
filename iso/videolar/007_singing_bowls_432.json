@@ -1,0 +1,106 @@
+{
+ "ad": "mum",
+ "sahne": "mum",
+ "ortam": "frekans",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "frekans": {
+  "nefes": 12,
+  "kok": 45,
+  "a4": 432,
+  "inis": [
+   [
+    0,
+    1
+   ],
+   [
+    3600,
+    0.4
+   ]
+  ],
+  "binaural": [
+   [
+    0,
+    7
+   ],
+   [
+    900,
+    6
+   ],
+   [
+    3600,
+    6
+   ]
+  ],
+  "tasiyici": 136.1,
+  "binaural_kaz": 0.035,
+  "kase_sn": 48,
+  "akorlar": [
+   [
+    57,
+    64,
+    69
+   ],
+   [
+    55,
+    62,
+    67
+   ],
+   [
+    53,
+    60,
+    65
+   ],
+   [
+    57,
+    64,
+    67
+   ]
+  ],
+  "akor_sn": 48
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 600,
+  "d": 1,
+  "badge": "1 HOUR",
+  "lines": [
+   {
+    "text": "432 Hz",
+    "size": 34,
+    "bold": true,
+    "spacing": 4,
+    "y": 56
+   },
+   {
+    "text": "singing bowls · candlelight meditation",
+    "size": 15,
+    "y": 332,
+    "color": "#ead6bc"
+   }
+  ]
+ },
+ "yt": {
+  "title": "432 Hz Singing Bowls | Candlelight Meditation with Incense Smoke | 1 Hour Calm & Sleep",
+  "title_tr": "432 Hz Kâseler | Tütsü Dumanı ve Mum Işığında Meditasyon | 1 Saat Huzur ve Uyku",
+  "description": "A single candle in a quiet stone alcove. A thin line of incense smoke curls upward beside a brass bowl, and the flame moves softly in the still air. Over the hour the candle slowly burns down and the room grows darker.\n\nThe sound is tuned to A = 432 Hz: a low drone, slow open chords and singing bowls that ring out and fade every minute or so. Underneath sits a quiet 6 Hz (theta) binaural beat, best with headphones.\n\nUse it for meditation, prayer, quiet reflection or falling asleep.\n\nThis is relaxation audio, not a medical treatment.\n\nAll visuals and sounds are original, created from scratch at Dusk Atlas.\n\n#432hz #singingbowls #meditation",
+  "description_tr": "Sessiz bir taş nişte tek bir mum. Pirinç bir kâsenin yanında ince bir tütsü dumanı kıvrılarak yükseliyor, alev durgun havada hafifçe kıpırdıyor. Saat boyunca mum yavaşça eriyor ve oda kararıyor.\n\nSes A = 432 Hz'e akort edildi: alçak bir drone, yavaş açık akorlar ve dakikada bir çalıp sönen kâseler. Altında sessiz bir 6 Hz (teta) binaural ritim var; kulaklıkla en iyisi.\n\nMeditasyon, dua, sessiz bir tefekkür ya da uykuya dalmak için.\n\nBu bir rahatlama sesidir, tıbbi bir tedavi değildir.\n\nTüm görüntüler ve sesler özgündür, Dusk Atlas tarafından sıfırdan üretilmiştir.",
+  "tags": [
+   "432 hz",
+   "singing bowls",
+   "meditation music",
+   "candle meditation",
+   "incense",
+   "theta waves",
+   "binaural beats",
+   "sleep music",
+   "calm music",
+   "spiritual music",
+   "prayer music",
+   "relaxing",
+   "candlelight",
+   "sound bath"
+  ]
+ }
+}

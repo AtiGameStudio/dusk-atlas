@@ -108,6 +108,8 @@ def kase(f, sure=22):  # şarkı söyleyen kâse: harmonik olmayan kısmi sesler
 
 def frekans(t, n, b0, b1, koy, out):
     F = cfg.get("frekans", {}); nefes = F.get("nefes", 11.0)
+    ay = 12 * math.log2(F.get("a4", 440) / 440)  # akort: a4=432 → tüm notalar ~-0,32 yarım ses
+    mtof = lambda m: 440 * 2 ** ((m + ay - 69) / 12)
     kok = F.get("kok", 45)  # MIDI kök (A2=45)
     inis = egri(F.get("inis"), t, 1.0)  # 1 → 0: zamanla daha karanlık/alçak
     br = 0.5 - 0.5 * np.cos(2 * np.pi * t / nefes)  # görüntüdeki nefesle aynı faz

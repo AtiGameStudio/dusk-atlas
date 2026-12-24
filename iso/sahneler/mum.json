@@ -1,0 +1,8 @@
+{
+  "ad": "mum", "sahne": "mum", "ortam": "frekans", "sure": 60, "fps": 30, "buyut": "yumusak",
+  "frekans": { "nefes": 12, "kok": 45, "a4": 432, "inis": [[0, 1], [60, 0.6]], "binaural": [[0, 6], [60, 6]], "tasiyici": 136.1, "binaural_kaz": 0.035, "kase_sn": 20,
+    "akorlar": [[57, 64, 69], [55, 62, 67], [53, 60, 65], [57, 64, 67]], "akor_sn": 48 },
+  "thumb": { "hazir": true, "t": 30, "d": 1, "badge": "1 HOUR",
+    "lines": [ { "text": "432 Hz", "size": 34, "bold": true, "spacing": 4, "y": 56 },
+               { "text": "singing bowls · candlelight meditation", "size": 15, "y": 332, "color": "#ead6bc" } ] }
+}
