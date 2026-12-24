@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-24T11:30:00+03:00",
+ "guncellendi": "2026-12-24T12:20:00+03:00",
  "ozet": "Nur Gecesi: 12 uzun video + Shorts. 01-04 ve 07 yüklendi. 05,06,09,10,11,12 altyazılı/hareketli yeniden çiziliyor (bulutta). Plan: D:\\NurGecesi\\YAYIN_PLANI.html (kopyala düğmeleri, Yükledim işareti).",
  "senden": [
   {
@@ -1286,7 +1286,7 @@
    "ad": "Endonezya & Arapça dublaj",
    "ikon": "🌍",
    "kisa": "Aynı videoya ek ses dilleri",
-   "durum": "hazirlaniyor",
+   "durum": "yayinda",
    "ozet": "Ayrı kanal yok: mevcut videolara YouTube 'ek ses kanalı' (çok dilli ses). İzlenme saati aynı videoya/kanala yazılır. Endonezce (büyük Müslüman kitle) + Arapça (Körfez, yüksek reklam geliri). Ayet/hadis Arapça aslıyla.",
    "adimlar": [
     {
@@ -1302,9 +1302,9 @@
      "zaman": ""
     },
     {
-     "baslik": "Pilot: Rumi papağanı (en001) Endonezce + Arapça ses",
-     "detay": "Endonezce üretiliyor, sonra Arapça",
-     "durum": "hazirlaniyor",
+     "baslik": "Pilot: Rumi papağanı (en001) Endonezce + Arapça ses YÜKLENDİ",
+     "detay": "Whisper kontrolü %99 doğru dil; başlık/açıklama iki dilde de kondu",
+     "durum": "yayinda",
      "zaman": "24 Ara"
     },
     {
@@ -1384,18 +1384,36 @@
    "id": "gelir",
    "ad": "Gelir araştırması",
    "ikon": "💰",
-   "kisa": "Affiliate + toptan (sonra)",
-   "durum": "fikir",
-   "ozet": "Sayfalar büyüyene kadar SADECE araştırma: satış ortaklığı programları (Trendyol, Hepsiburada, Amazon TR) ve toptan fiziksel ürünler (tesbih, seccade, basılı kart, çocuk kitabı). Dolap = sadece fiziksel; dijital ürünler sonra Shopier.",
+   "kisa": "Shopier açık, ilk ürün hazır",
+   "durum": "hazirlaniyor",
+   "ozet": "Shopier hesabı onaylandı (24 Ara). İlk dijital ürün: \"Yatmadan Önce 7 Sünnet Dua\" yazdırılabilir kart seti (PDF, gece + mürekkep dostu sürüm, kaynaklı). Satış linki IG biyografisi, video açıklamaları, FB sayfasında. \"Nur Gecesi'ni desteklemek için\" diye pazarlanır.",
    "adimlar": [
     {
-     "baslik": "Satış ortaklığı programları karşılaştırması",
+     "baslik": "Shopier hesabı onaylandı",
      "detay": "",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "Ürün 1: Yatmadan Önce 7 Sünnet Dua (PDF, 49,90 TL)",
+     "detay": "10 kart, Arapça+okunuş+anlam+kaynak; ilan görseli hazır",
+     "durum": "hazirlaniyor",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "Satış linkini IG/YT/FB'ye koy",
+     "detay": "",
+     "durum": "sirada",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "Ürün 2–3: çocuk uyku duaları kitapçığı, Ramazan planlayıcısı",
+     "detay": "Ramazan ~8 Şub",
      "durum": "fikir",
      "zaman": ""
     },
     {
-     "baslik": "Toptan ürün listesi + kâr hesabı",
+     "baslik": "Toptan fiziksel ürün araştırması (tesbih, seccade)",
      "detay": "",
      "durum": "fikir",
      "zaman": ""
@@ -1407,30 +1425,54 @@
    "id": "facebook",
    "ad": "Facebook",
    "ikon": "📘",
-   "kisa": "EN SON (her şey bittikten sonra)",
-   "durum": "fikir",
-   "ozet": "Dini içerik Türkiye'de en çok 40+ yaş Facebook kitlesinde dönüyor. Araştırma: Türkiye, Facebook İçerik Para Kazanma programının 2026 ülke listesinde görünüyor (resmi Meta sayfasında teyit edilecek); program davetle, sayfa önce izlenme/takipçi toplamalı. Plan: Instagram'a giden her Reels otomatik olarak Nur Gecesi Facebook sayfasına da gider, ek iş yok.",
+   "kisa": "Sayfa açıldı, IG bağlı",
+   "durum": "hazirlaniyor",
+   "ozet": "Nur Gecesi Facebook sayfası (İçerik üreticisi) açıldı, logo+kapak kondu, @nur_gecesi Instagram bağlandı. Kişisel profilde HİÇBİR paylaşım yok. Sıradaki: sayfa yetkili API anahtarı → IG'ye giden her Reels/kart sayfaya da otomatik gider; panelde Facebook istatistiği.",
    "adimlar": [
     {
-     "baslik": "Meta resmi ülke listesini teyit et",
+     "baslik": "Facebook sayfası açıldı (facebook.com/nurgecesi)",
+     "detay": "Logo, kapak, biyografi; arkadaş daveti atlandı",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "Instagram @nur_gecesi sayfaya bağlandı",
      "detay": "",
-     "durum": "fikir",
-     "zaman": ""
+     "durum": "yayinda",
+     "zaman": "24 Ara"
     },
     {
-     "baslik": "Reels'leri Facebook sayfasına otomatik paylaş",
-     "detay": "Aynı bulut yayıncıya eklenir",
-     "durum": "fikir",
-     "zaman": ""
+     "baslik": "Eski Asecko DigitalArt sayfası silindi",
+     "detay": "",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
     },
     {
-     "baslik": "Professional Dashboard'da para kazanma uygunluğunu izle",
+     "baslik": "Sayfa yetkili API anahtarı",
+     "detay": "pages_manage_posts",
+     "durum": "sirada",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "Reels ve kartlar sayfaya otomatik",
+     "detay": "Bulut yayıncıya eklenecek",
+     "durum": "sirada",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "Panelde Facebook istatistiği",
      "detay": "",
      "durum": "fikir",
      "zaman": ""
     }
    ],
-   "oncelik": 8
+   "oncelik": 8,
+   "linkler": [
+    {
+     "ad": "Facebook sayfası",
+     "url": "https://www.facebook.com/nurgecesi"
+    }
+   ]
   }
  ],
  "promptlar": [
