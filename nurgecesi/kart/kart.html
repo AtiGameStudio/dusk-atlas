@@ -79,9 +79,11 @@ window.ciz = function (kart, i) {
     arapca: () => `<div class="etiket">${s.etiket || 'Arapçası'}</div><div class="ar" dir="rtl" lang="ar">${s.metin}</div>`,
     okunus: () => `<div class="etiket">${s.etiket || 'Okunuşu'}</div><div class="tr okunus">${s.metin}</div>`,
     anlam: () => `<div class="etiket">${s.etiket || 'Anlamı'}</div><div class="tr anlam">${s.metin}</div>`,
+    tek: () => `<div class="ust">${s.ust}</div><div class="ar" dir="rtl" lang="ar">${s.ar}</div><div class="tr anlam">${s.anlam}</div><div class="tr kaynak">${s.kaynak}</div><div class="kapanis">${s.kapanis || 'Kaydet · Sevdiklerine gönder'}</div>`,
     kaynak: () => `<div class="etiket">${s.etiket || 'Kaynak'}</div><div class="tr kaynak">${s.metin}</div>${s.not ? `<div class="not">${s.not}</div>` : ''}<div class="kapanis">${s.kapanis || 'Kaydet · Sevdiklerine gönder'}</div>` }[s.tip]();
   const ic = k.querySelector('.icerik'); ic.innerHTML = h;
-  for (const [sec, mx, mn] of [['.ar', 46, 22], ['.anlam', 30, 17], ['.okunus', 28, 16], ['.baslik', 50, 26], ['.kaynak', 26, 16]]) { const e = ic.querySelector(sec); if (e) sigdir(e, mx, mn); }
+  const tk = s.tip === 'tek';
+  for (const [sec, mx, mn] of tk ? [['.ar', 34, 18], ['.anlam', 25, 15], ['.kaynak', 15, 11]] : [['.ar', 46, 22], ['.anlam', 30, 17], ['.okunus', 28, 16], ['.baslik', 50, 26], ['.kaynak', 26, 16]]) { const e = ic.querySelector(sec); if (e) sigdir(e, mx, mn); }
   return document.fonts.ready.then(() => true);
 };
 </script></body></html>

@@ -34,6 +34,12 @@ async function log(env, s) {
 // Bir gönderiyi bir adım ilerlet. Dönüş: değişti mi.
 async function ilerlet(env, g) {
   const now = Date.now();
+  if (g.durum === 'bekliyor' && Date.parse(g.zaman) <= now && g.kanal === 'fb') {  // sadece Facebook sayfası (IG'ye gitmez)
+    g.fb = await fbPaylas(env, g).catch(e => ({ hata: String(e.message || e) }));
+    if (g.fb.id) { Object.assign(g, { durum: 'yayinda', yayin: now, link: 'https://www.facebook.com/' + g.fb.id, silZaman: now + 3 * 3600e3 }); await log(env, `${g.baslik}: Facebook (yalnız FB) yayında`); }
+    else { g.durum = 'hata'; g.hata = 'FB: ' + g.fb.hata; await log(env, `${g.baslik}: ${g.hata}`); }
+    return true;
+  }
   if (g.durum === 'bekliyor' && Date.parse(g.zaman) <= now) {
     let k;
     const tur = g.tur;

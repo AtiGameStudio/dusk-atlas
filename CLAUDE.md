@@ -21,6 +21,22 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - İyi senaryoda 9–12. ayda $300–1000.
   - Garanti yok; dürüst ol.
 
+## YENİ PLAN (24 Ara akşam) — YENİ SOHBET BURADAN, EN ÜSTTE OKU (aşağıdaki ÖNCELİK bölümünü EZER)
+- **Hedef:** 12 ayda ayda $1000. Kullanıcı 12 ay sabırlı, haftada ~20 dk pazartesi bakışı yapar, gerisi Claude.
+- **Ağırlık:** Noor at Night %40 (EN dini, RPM ~$2–4) · Dusk Atlas %35 (EN uyku/ambiyans, RPM ~$3–8, 4000 saate en hızlı) · Nur Gecesi YT+IG+FB %25 (kuyruk kendi akıyor; haftada 1–2 uzun + Short). Para en hızlı İngilizceden.
+- **Ritim:** Noor at Night haftada 3 uzun (03:00 TR) + her gün 1 Short; Dusk haftada 2 × 1 saat (21:00, her biri farklı sahne/ses, yağmur her videoda değil); NG: FB'ye günlük özel dua görseli 09:00 (`ig.py ekle --kanal fb --tur gorsel`), IG yorum turu. Kuyruk HER ZAMAN 7–10 gün ileri dolu.
+- **Oturum düzeni:** (1) kontrol (`yt.py liste`, `ig.py liste|log`, panel) (2) 7 günlük üretim partisi (3) kuyruk (4) IG yorum turu (5) ofis durum.json + bu dosya. Kullanıcının yeni fikri → durum.json `projeler.buyume` "fikir" adımı olarak yaz, pazartesi bakışında aç; işi bırakıp atlama. Deneme/onay isteme; kaliteyi kendin kontrol et.
+- **Dondurulanlar (1 Mart'a kadar):** yeni ürün, ürün tanıtımı (Shopier 13 ürün + link profillerde kalır), Pinterest, dublaj, yeni kanal.
+- **Pazartesi raporu:** panelde kanal kanal izlenme/abone/CTR/izlenme süresi (yt:oauth* Analytics). Tutmayan format 2 haftada bırakılır. YouTube "Test & compare" ile kapak/başlık testi.
+- **Hedef hat (Ocak):** "bir hikâye → çok çıktı": tek konu → TR+EN uzun, 2+2 Short, IG kaydırmalı, FB görseli, bulutta tek seferde.
+- **Short kuralı:** her Short farklı stil/atmosfer (aynı kaynaktan art arda yok); ilk kare siyah değil; `iso/nur_short.py` yeni düzen: kare kırpma 1080x1080 (gömülü altyazı bandı otomatik dışarıda, `kirp` ile elle), fade-in yok. IG Reels 0–7 izlenme sebebi: siyah açılış/kapak + küçük yatay şerit + aynı minyatür stili.
+- **YARIM KALANLAR (24 Ara ~16:30, iş PC):**
+  - en004–en007 SESLENDİRME HAZIR (`iso/tilavet/en004..007.json`, sesler `iso/dua/ses/`; planlar `iso/dua/en00N_*.json`, üretici `iso/dua/en_plan_yaz.py`). Video cfg: `python -X utf8 iso/dua/en_video_yaz.py en004` → `iso/videolar/en004_sleep_protection.json` → push (iso_uzun her push'ta SADECE ilk yeni json'u render eder: her biri AYRI push) → bitince `yt.py ekle --ad <ad>.mp4 --yayin ".." --kanal en --dil en`. Sahne: en004 hat 8,9 dk · en005 ebru 7,7 · en006 gecelambasi 6,8 · en007 kapadokya 8,4. Plan: en004 26 Ara, en005 27 Ara, en006 30 Ara, en007 2 Oca (03:00 TR); en002 28 Ara, en003 31 Ara zaten planlı.
+  - Noor at Night: 3 Short 24 Ara HEMEN public yapıldı (BcjOZydMBCc, NmrN6Q8iYM0, 96EDnXT7pOU); kalan DC9ePkJI6JI 29 Ara, znjd_7Y_fmU 30 Ara, Xh6-0Vlz2cs 1 Oca. Kanal sayfasında çok az video var → önce en004–007 + EN Short çoğalt.
+  - FB: worker `kanal:'fb'` (yalnız FB) DEPLOY edildi; 7 kart `nurgecesi/fbkart/f01..f07.json` (kart tipi `tek`), görseller scratchpad'de kaldı (silinmiş olabilir) → `NODE_PATH=<Videoduzen>/node_modules node nurgecesi/kart/kaydet.js nurgecesi/fbkart/fNN.json <klasör>` → `<ad>_1.jpg` + `<ad>.txt`... açıklama json `aciklama` alanında → `ig.py ekle --kanal fb --tur gorsel --dosya <jpg> --zaman "2026-12-25 09:00" --baslik .. --metin ..` (25–31 Ara).
+  - Dusk Atlas kuyruğu 5 Oca'da bitiyor → 2 yeni 1 saatlik video (yeni sahne fikirleri: gece treni penceresi, karlı göl, deniz feneri, kütüphane; frekans serisi devam).
+  - Noor at Night için sonraki uzun konular (arama önerileri): "dua before sleeping for protection" (yapıldı), "quran for sleep and protection" (tilavet yok → meaning only), "islamic bedtime stories for adults" serisi (Yusuf, Musa, Ashab al-Uhdud yok), "dua for anxiety", "prophet stories for sleep", "99 names of Allah meaning". Kaynaklı, sağlık iddiası yok.
+
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
 - **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).
 - **2. Instagram @nur_gecesi = Claude'un kontrolünde** ("sen sosyal medya yöneticisisin"): Reels, görsel/kaydırmalı gönderi, hikâye; takipçi + izlenme topla, sonra para kazanma yolu. Ad "Nur Gecesi" bilerek öyle, değiştirme. IG user ID **17841459733142856**; token `../insta secim/imza/ig_token.txt` (app "Ati Secim Hikaye" 2607249023021787, Unified login; nur_gecesi Instagram Tester + işletme portföyü 2166535890063789'a eklendi, token erişimi doğrulandı 23 Ara). API sürümü v27.0, graph.facebook.com.

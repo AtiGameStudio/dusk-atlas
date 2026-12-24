@@ -86,3 +86,6 @@ html,body{margin:0;background:#000}
 .s-risograf .marka{color:#e8457a}
 .s-risograf .sayfano{color:#e8457a}
 .s-risograf .kapanis{color:#f3ece0;background:#e8457a}
+
+/* tek sayfa (Facebook): Arapça + anlam + kaynak bir arada */
+.t-tek .icerik{gap:12px}.t-tek .ar{max-height:150px;line-height:1.9}.t-tek .anlam{max-height:190px}.t-tek .kaynak{max-height:46px;opacity:.8}.t-tek .kapanis{margin-top:6px}

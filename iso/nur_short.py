@@ -2,7 +2,7 @@
 python iso/nur_short.py <parti.json> <kaynak_klasor> <cikti_klasor>
 parti.json: [{"ad","kaynak" (videolar/x.json adı),"bas","son"?,"ust":[satırlar],"title","description","tags"}]
 Kaynak mp4: <kaynak_klasor>/<kaynak>.mp4. Çıktı: short_<ad>.mp4 + short_<ad>.txt
-Düzen 1080x1920: bulanık arka plan + ortada 16:9 video + üstte kanca yazısı + altta büyük altyazı."""
+Düzen 1080x1920: bulanık arka plan + ortada kare kırpılmış 1080x1080 video + üstte kanca yazısı + altta büyük altyazı."""
 import json, sys, os, subprocess, glob
 
 parti, KAY, CIK = sys.argv[1:4]
@@ -144,10 +144,10 @@ for k in PARTI:
     ass = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\n"
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
            "Style: Ust,Noto Serif,76,&H00A8E6FF,&H000000FF,&H00100804,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,70,70,250,1\n"
-           "Style: Alt,Noto Serif,54,&H00F5F5F5,&H000000FF,&H00100804,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,8,80,80,1330,1\n"
-           "Style: Kanal,Noto Serif,38,&H00A8E6FF,&H000000FF,&H00100804,&H00000000,0,-1,0,0,100,100,0,0,1,3,0,2,60,60,150,1\n\n"
+           "Style: Alt,Noto Serif,54,&H00F5F5F5,&H000000FF,&H00100804,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,8,80,80,1585,1\n"
+           "Style: Kanal,Noto Serif,38,&H00A8E6FF,&H000000FF,&H00100804,&H00000000,0,-1,0,0,100,100,0,0,1,3,0,2,60,60,70,1\n\n"
            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
-    ass += f"Dialogue: 0,{zt(0)},{zt(D)},Ust,,0,0,0,,{{\\fad(300,300)}}{'\\N'.join(temiz(x) for x in k['ust'])}\n"
+    ass += f"Dialogue: 0,{zt(0)},{zt(D)},Ust,,0,0,0,,{{\\fad(0,300)}}{'\\N'.join(temiz(x) for x in k['ust'])}\n"
     ass += f"Dialogue: 0,{zt(D - 6)},{zt(D)},Kanal,,0,0,0,,{{\\fad(400,300)}}{'Full story on ▸ Noor at Night' if DIL == 'en' else 'Tamamı kanalda ▸ Nur Gecesi'}\n"
     sat = []
     for i, (t0, t1, _, yazi) in enumerate(ALT if k.get('altyazi', True) else []):
@@ -158,9 +158,17 @@ for k in PARTI:
         e = min(sat[i + 1][0] - .1, t1 + .7) if i + 1 < len(sat) else t1 + .7
         ass += f"Dialogue: 0,{zt(t0)},{zt(min(e, D))},Alt,,0,0,0,,{{\\fad(150,150)}}{temiz(yazi)}\n"
     af = os.path.join(CIK, f"short_{k['ad']}.ass"); open(af, 'w', encoding='utf8').write(ass)
-    fc = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,gblur=sigma=40,eq=brightness=-0.22[bg];"
-          f"[b]scale=1080:-2[fg];[bg][fg]overlay=0:(H-h)/2,subtitles={os.path.basename(af)},"
-          f"fade=in:st=0:d=0.5,fade=out:st={D - .8:.2f}:d=0.8[v];[0:a]afade=in:st=0:d=0.5,afade=out:st={D - 1:.2f}:d=1[au]")
+    # Düzen v2 (24 Ara): 16:9 kare ortadan KARE kırpılır (gömülü altyazı bandı dışarıda kalır) ve 1080x1080 büyük gösterilir;
+    # ilk kare SİYAH OLMAZ (IG/YT kapağı ilk kare + ilk saniyede kaydırma) -> görüntüde fade-in yok. kirp: [oran, üst pay] (kaynak yüksekliğine göre)
+    ko, ky = 0.8, 0.03
+    if v.get('altyazi'):  # kaynağa gömülü altyazı bandını kare dışında bırak (marj/boy 720p ölçeğinde)
+        st = v.get('altyaziStil') or {}; band = (st.get('marj', 64) + 2.6 * st.get('boy', 44)) / 720
+        if st.get('konum') == 'ust': ky = min(band, .4); ko = min(.8, .99 - ky)
+        else: ko = max(.5, min(.8, 1 - band - .02 - ky))
+    ko, ky = k.get('kirp', [ko, ky])
+    fc = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,gblur=sigma=40,eq=brightness=-0.25[bg];"
+          f"[b]crop=ih*{ko}:ih*{ko}:(iw-ih*{ko})/2:ih*{ky},scale=1080:1080[fg];[bg][fg]overlay=0:470,subtitles={os.path.basename(af)},"
+          f"fade=out:st={D - .8:.2f}:d=0.8[v];[0:a]afade=in:st=0:d=0.15,afade=out:st={D - 1:.2f}:d=1[au]")
     out = f"short_{k['ad']}.mp4"
     subprocess.run([FF, '-y', '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', os.path.abspath(f"{KAY}/{k['kaynak']}.mp4"),
                     '-filter_complex', fc, '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium',

@@ -73,7 +73,7 @@ def ekle(a):
     if a.kapak:
         kapak = f'{gid}-kapak{os.path.splitext(a.kapak)[1].lower()}'; dosya_koy(kapak, a.kapak, k)
     s = al('ng:sira', [])
-    s.append({'id': gid, 'tur': a.tur, 'zaman': zaman.isoformat(), 'baslik': a.baslik, 'metin': metin, 'dosyalar': adlar, 'kapak': kapak, 'k': k, 'durum': 'bekliyor', 'eklendi': int(time.time() * 1000)})
+    s.append({'id': gid, 'tur': a.tur, 'zaman': zaman.isoformat(), 'baslik': a.baslik, 'metin': metin, 'dosyalar': adlar, 'kapak': kapak, 'k': k, **({'kanal': a.kanal} if a.kanal else {}), 'durum': 'bekliyor', 'eklendi': int(time.time() * 1000)})
     s.sort(key=lambda g: g['zaman'])
     koy('ng:sira', s)
     print(f'Kuyruğa eklendi: {gid} {a.tur} {a.zaman} "{a.baslik}"')
@@ -105,7 +105,7 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(); alt = p.add_subparsers(dest='k', required=True)
     e = alt.add_parser('ekle'); e.add_argument('--tur', required=True, choices=['reels', 'gorsel', 'kaydirmali', 'hikaye'])
     e.add_argument('--dosya', nargs='+', required=True); e.add_argument('--kapak'); e.add_argument('--zaman', required=True)
-    e.add_argument('--baslik', required=True); e.add_argument('--metin'); e.add_argument('--metin-dosya')
+    e.add_argument('--baslik', required=True); e.add_argument('--kanal', choices=['fb'], help='fb = sadece Facebook sayfası'); e.add_argument('--metin'); e.add_argument('--metin-dosya')
     t = alt.add_parser('tasi'); t.add_argument('id'); t.add_argument('zaman')
     alt.add_parser('liste'); s = alt.add_parser('sil'); s.add_argument('id'); alt.add_parser('istat'); alt.add_parser('log')
     a = p.parse_args()

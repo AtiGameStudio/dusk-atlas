@@ -1145,9 +1145,61 @@
     "kanal": "yt"
    }
   ],
-  "ozet": "24 Ara: YouTube 3 kanal, Instagram ve Facebook otomatik paylaşımda; Shopier'de ilk ürün satışta, PDF otomatik teslim ediliyor. Sırada: ürün sayısını 8–10'a çıkarmak, Instagram'da takipçi büyütme."
+  "ozet": "Büyüme Planı (24 Ara): İngilizce öncelikli. Noor at Night + Dusk Atlas öne, Nur Gecesi kuyruğu kendi akıyor. Ürün tanıtımı/Pinterest 1 Mart'a kadar donduruldu."
  },
  "projeler": [
+  {
+   "id": "buyume",
+   "ad": "Büyüme Planı (24 Ara – 1 Mart)",
+   "ikon": "🧭",
+   "kisa": "İngilizce öncelikli: Noor at Night + Dusk Atlas",
+   "durum": "hazirlaniyor",
+   "ozet": "Karar (24 Ara): para en hızlı İngilizceden gelir → Noor at Night %40, Dusk Atlas %35, Nur Gecesi (YT+IG+FB) %25. Bir hikâye → çok çıktı (TR+EN uzun, Shorts, IG, FB). Her pazartesi rakam raporu. 1 Mart'a kadar yeni ürün, ürün tanıtımı, Pinterest, dublaj DONDURULDU.",
+   "adimlar": [
+    {
+     "baslik": "Noor at Night: haftada 3 uzun + her gün 1 Short",
+     "detay": "Aramaya göre: dua before sleeping, duas for anxiety, islamic bedtime stories (adults/kids). en004–en007 seslendirmesi HAZIR",
+     "durum": "hazirlaniyor",
+     "zaman": "her gün"
+    },
+    {
+     "baslik": "Dusk Atlas: haftada 2 tane 1 saatlik video",
+     "detay": "Her biri farklı sahne/ses (yağmur her videoda yok; frekans, mum, kulübe, yeni sahneler). 5 Oca sonrası boş",
+     "durum": "sirada",
+     "zaman": "Çar/Cmt 21:00"
+    },
+    {
+     "baslik": "Nur Gecesi: kuyruk akıyor (15 Oca'ya kadar), haftada 1–2 uzun + Short",
+     "detay": "IG Reels kuyruğu 11 Oca'ya kadar; FB'ye günlük özel görsel (7 gün hazır)",
+     "durum": "yayinda",
+     "zaman": "sürekli"
+    },
+    {
+     "baslik": "Bir hikâye → çok çıktı hattı",
+     "detay": "Tek konu: TR+EN uzun, 2+2 Short, IG kaydırmalı, FB görseli; bulutta tek seferde",
+     "durum": "sirada",
+     "zaman": "Ocak"
+    },
+    {
+     "baslik": "Her pazartesi rakam raporu (otomatik, panelde)",
+     "detay": "Kanal kanal izlenme, abone, tıklanma, izlenme süresi; tutmayan format 2 haftada bırakılır",
+     "durum": "sirada",
+     "zaman": "Pazartesi"
+    },
+    {
+     "baslik": "Pazartesi 20 dk bakış (sen)",
+     "detay": "Raporu oku, 2–3 karara evet/hayır; fikir listesine bak",
+     "durum": "sirada",
+     "zaman": "Pazartesi"
+    },
+    {
+     "baslik": "1 Mart değerlendirmesi",
+     "detay": "Dondurulanlar (ürün tanıtımı, Pinterest, dublaj) burada; IG 5 bin olunca ürün tanıtımı",
+     "durum": "fikir",
+     "zaman": "1 Mar"
+    }
+   ]
+  },
   {
    "id": "ng-en",
    "ad": "Nur Gecesi English",
@@ -1189,6 +1241,42 @@
      "detay": "",
      "durum": "yayinda",
      "zaman": ""
+    },
+    {
+     "baslik": "3 Short hemen yayına alındı (24 Ara)",
+     "detay": "Palm trunk, Parrot 'die before you die', little boy's bird",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "en004 Duas Before Sleeping for Protection (hat sahnesi, 8,9 dk)",
+     "detay": "Arama: dua before sleeping for protection",
+     "durum": "hazirlaniyor",
+     "zaman": "26 Ara 03:00"
+    },
+    {
+     "baslik": "en005 Duas for Anxiety Before Sleep (ebru, 7,7 dk)",
+     "detay": "Arama: dua for anxiety and sleep",
+     "durum": "hazirlaniyor",
+     "zaman": "27 Ara 03:00"
+    },
+    {
+     "baslik": "en006 Bedtime Story for Kids: The Little Ant & the Hoopoe (gece lambası)",
+     "detay": "Arama: islamic bedtime stories for kids",
+     "durum": "hazirlaniyor",
+     "zaman": "30 Ara 03:00"
+    },
+    {
+     "baslik": "en007 Bedtime Story for Adults: The Sleepers of the Cave (Kapadokya)",
+     "detay": "Arama: islamic bedtime stories for adults",
+     "durum": "hazirlaniyor",
+     "zaman": "2 Oca 03:00"
+    },
+    {
+     "baslik": "Her uzun videodan 2 Short",
+     "detay": "Her biri farklı stil, yeni dikey düzen",
+     "durum": "sirada",
+     "zaman": "Ocak"
     }
    ],
    "oncelik": 1,
@@ -1502,6 +1590,18 @@
      "detay": "",
      "durum": "sirada",
      "zaman": ""
+    },
+    {
+     "baslik": "Sadece-Facebook gönderi desteği (worker)",
+     "detay": "Kuyrukta kanal=fb: IG'ye gitmez, sadece sayfaya",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "7 günlük özel dua görseli (25–31 Ara, 09:00)",
+     "detay": "Sabah, evden çıkarken, anne-baba, kalp sebatı, ilim, af, aile; her biri kaynaklı",
+     "durum": "hazirlaniyor",
+     "zaman": "25 Ara"
     }
    ],
    "oncelik": 8,
