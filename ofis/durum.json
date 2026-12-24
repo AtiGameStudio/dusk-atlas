@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-24T12:20:00+03:00",
+ "guncellendi": "2026-12-24T22:00:00+03:00",
  "ozet": "Nur Gecesi: 12 uzun video + Shorts. 01-04 ve 07 yüklendi. 05,06,09,10,11,12 altyazılı/hareketli yeniden çiziliyor (bulutta). Plan: D:\\NurGecesi\\YAYIN_PLANI.html (kopyala düğmeleri, Yükledim işareti).",
  "senden": [
   {
@@ -512,6 +512,11 @@
   }
  ],
  "gunluk": [
+  {
+   "zaman": "2026-12-24T22:00:00+03:00",
+   "kim": "Claude",
+   "ne": "Noor at Night: 4 yeni uzun video (koruma duaları, kaygı duaları, çocuk hikâyesi karınca-hüdhüd, Ashâb-ı Kehf) hazırlanıyor ve 26 Ara–2 Oca 03:00'e planlandı; 9 yeni Short 28 Ara–8 Oca. Dusk Atlas: 2 yeni 1 saatlik video (kuzey ışıkları donmuş göl 9 Oca, ay ışığında deniz feneri 12 Oca; yağmur yok, yeni deniz sesi). Facebook: 7 günlük dua görseli 25–31 Ara 09:00 kuyrukta. Instagram: 15 yorum + 3 takip."
+  },
   {
    "zaman": "2026-12-24T14:30:00+03:00",
    "kim": "Claude",
@@ -1197,6 +1202,12 @@
      "detay": "Dondurulanlar (ürün tanıtımı, Pinterest, dublaj) burada; IG 5 bin olunca ürün tanıtımı",
      "durum": "fikir",
      "zaman": "1 Mar"
+    },
+    {
+     "baslik": "Dusk: tutan formatın 3 saatlik sürümü",
+     "detay": "Uyku izleyicisi videoyu saatlerce açık bırakır; aynı izlenmeden 2–3 kat izlenme saati. 5 Oca verisine bakıp karar.",
+     "durum": "fikir",
+     "zaman": "Pazartesi"
     }
    ]
   },
@@ -1277,6 +1288,18 @@
      "detay": "Her biri farklı stil, yeni dikey düzen",
      "durum": "sirada",
      "zaman": "Ocak"
+    },
+    {
+     "baslik": "en004–en007 uzun videolar (26, 27, 30 Ara, 2 Oca 03:00)",
+     "detay": "Koruma duaları, kaygı duaları, çocuklar için karınca ve hüdhüd, Mağara Arkadaşları; bulutta hazırlanıyor, hazır olunca kendiliğinden yüklenir",
+     "durum": "hazirlaniyor",
+     "zaman": "26 Ara"
+    },
+    {
+     "baslik": "9 yeni Short (28 Ara–8 Oca, 02:00)",
+     "detay": "E07–E15: kel papağan, Eyyûb, Mûsâ, Süleyman, Âdem, Âyetü'l-Kürsî bekçisi, İbrahim'in sözü, küçük karınca, mağara; art arda aynı kaynak yok",
+     "durum": "sirada",
+     "zaman": "28 Ara"
     }
    ],
    "oncelik": 1,
@@ -1342,6 +1365,12 @@
      "detay": "Oda içi yağmur hatası düzeltildi",
      "durum": "yayinda",
      "zaman": ""
+    },
+    {
+     "baslik": "008 Kuzey Işıkları donmuş göl (9 Oca 21:00) + 009 Ay ışığında deniz feneri (12 Oca 21:00)",
+     "detay": "Yeni sahneler (shader), yağmur yok; 009 için yeni dalga sesi",
+     "durum": "hazirlaniyor",
+     "zaman": "9 Oca"
     }
    ],
    "oncelik": 2
@@ -1599,8 +1628,8 @@
     },
     {
      "baslik": "7 günlük özel dua görseli (25–31 Ara, 09:00)",
-     "detay": "Sabah, evden çıkarken, anne-baba, kalp sebatı, ilim, af, aile; her biri kaynaklı",
-     "durum": "hazirlaniyor",
+     "detay": "Kuyrukta (25–31 Ara 09:00), kart taşmaları düzeltildi",
+     "durum": "sirada",
      "zaman": "25 Ara"
     }
    ],
