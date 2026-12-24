@@ -1320,7 +1320,7 @@
    "id": "gelir",
    "ad": "Gelir araştırması",
    "ikon": "💰",
-   "kisa": "Shopier API bağlı, ürün 1 satışta",
+   "kisa": "Shopier + otomatik PDF teslimi çalışıyor",
    "durum": "hazirlaniyor",
    "ozet": "Shopier hesabı onaylandı (24 Ara). İlk dijital ürün: \"Yatmadan Önce 7 Sünnet Dua\" yazdırılabilir kart seti (PDF, gece + mürekkep dostu sürüm, kaynaklı). Satış linki IG biyografisi, video açıklamaları, FB sayfasında. \"Nur Gecesi'ni desteklemek için\" diye pazarlanır.",
    "adimlar": [
@@ -1338,9 +1338,9 @@
     },
     {
      "baslik": "Otomatik PDF teslimatı (Shopier API)",
-     "detay": "Shopier API bağlandı (sipariş takibi + panel). Alıcıya otomatik e-posta için e-posta servisi gerekiyor; o zamana kadar Claude elle gönderir.",
-     "durum": "hazirlaniyor",
-     "zaman": ""
+     "detay": "Sipariş gelince 30 dk içinde PDF siparis@ascdijital.com adresinden alıcıya gider (Resend). Test edildi.",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
     },
     {
      "baslik": "Satış linkini IG/YT/FB'ye koy",
@@ -1431,7 +1431,16 @@
      "url": "https://www.facebook.com/nurgecesi"
     }
    ]
-  },
+  }
+ ],
+ "promptlar": [
+  {
+   "id": "devam1",
+   "baslik": "Yeni sohbet: kaldığımız yerden",
+   "metin": "Kanka kaldığımız yerden devam. Paneldeki Ana sayfa listesini ve projeleri sırayla yap: uzun video değişimlerini buluttan yükleme kuyruğuyla bitir, Dusk Atlas ve İngilizce kanalın yükleme bağlantısını kur, Kandil & Cuma Mesajları sitesini Miraç Kandili'ne yetiştir."
+  }
+ ],
+ "raf": [
   {
    "id": "isim",
    "ad": "İsimli uyku duası",
@@ -1495,13 +1504,6 @@
     }
    ],
    "oncelik": 99
-  }
- ],
- "promptlar": [
-  {
-   "id": "devam1",
-   "baslik": "Yeni sohbet: kaldığımız yerden",
-   "metin": "Kanka kaldığımız yerden devam. Paneldeki Ana sayfa listesini ve projeleri sırayla yap: uzun video değişimlerini buluttan yükleme kuyruğuyla bitir, Dusk Atlas ve İngilizce kanalın yükleme bağlantısını kur, Kandil & Cuma Mesajları sitesini Miraç Kandili'ne yetiştir."
   }
  ]
 }

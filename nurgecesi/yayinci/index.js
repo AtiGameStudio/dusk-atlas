@@ -157,6 +157,35 @@ async function fbIstat(env) {
 }
 
 // ---- Shopier (KAYIT shopier:pat = {token}) → shopier:istat {t, siparis, ciro, bekleyen, son[]}; yeni siparişte log ----
+// Dijital teslim: KAYIT urun:esle = {<shopier ürün id>: {ad, dosyalar:[KV adı]}}, dosyalar KAYIT 'urun:dosya:<ad>' (PDF).
+// Yeni siparişte alıcı e-postasına Resend ile PDF eki gider (KAYIT resend:anahtar). Teslim edilenler shopier:teslim.
+const b64 = buf => { const u = new Uint8Array(buf); let s = ''; for (let i = 0; i < u.length; i += 0x8000) s += String.fromCharCode(...u.subarray(i, i + 0x8000)); return btoa(s); };
+function epostaBul(o) {
+  for (const k of ['email', 'buyerEmail']) if (typeof o?.[k] === 'string' && o[k].includes('@')) return o[k];
+  for (const k of ['shippingInfo', 'billingInfo', 'buyer', 'customer', 'shippingAddress', 'billingAddress']) { const e = o?.[k]?.email; if (typeof e === 'string' && e.includes('@')) return e; }
+  const m = JSON.stringify(o).match(/[\w.+-]+@[\w-]+\.[\w.-]+/); return m ? m[0] : null;
+}
+async function teslimEt(env, o) {
+  const esle = JSON.parse((await env.KAYIT.get('urun:esle')) || '{}'), js = JSON.stringify(o);
+  const urunler = Object.entries(esle).filter(([id]) => js.includes(id)).map(([, u]) => u);
+  if (!urunler.length) return { hata: 'eşleşen dijital ürün yok' };
+  const kime = epostaBul(o); if (!kime) return { hata: 'alıcı e-postası yok' };
+  const rs = JSON.parse((await env.KAYIT.get('resend:anahtar')) || 'null'); if (!rs) return { hata: 'Resend anahtarı yok' };
+  const ek = [];
+  for (const u of urunler) for (const d of u.dosyalar) { const b = await env.KAYIT.get('urun:dosya:' + d, 'arrayBuffer'); if (b) ek.push({ filename: d, content: b64(b) }); }
+  const ad = urunler.map(u => u.ad).join(', ');
+  const html = `<div style="font-family:Georgia,serif;max-width:560px;margin:auto;color:#222"><h2 style="color:#1b2a4a">🌙 Siparişin hazır</h2>
+<p>Merhaba,</p><p><b>${ad}</b> siparişin için çok teşekkür ederiz. Dosyaların bu e-postanın ekinde (PDF).</p>
+<p>• <b>Gece</b> sürümü ekranda ve renkli baskıda güzel görünür.<br>• <b>Mürekkep dostu</b> sürüm ev yazıcısı için açık renklidir.<br>A4 kâğıda %100 ölçekle yazdır, kesim çizgilerinden kes.</p>
+<p>Desteğin sayesinde yeni videolar hazırlamaya devam ediyoruz 🤍</p><p>Hayırlı geceler,<br><b>Nur Gecesi</b><br>
+<a href="https://www.youtube.com/@nurgecesi">YouTube</a> · <a href="https://www.instagram.com/nur_gecesi">Instagram</a></p>
+<p style="font-size:12px;color:#888">Bir sorun olursa Shopier sipariş sayfasından satıcıya mesaj gönderebilirsin.</p></div>`;
+  const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: 'Bearer ' + rs.token, 'content-type': 'application/json' },
+    body: JSON.stringify({ from: 'Nur Gecesi <siparis@ascdijital.com>', to: [kime], subject: '🌙 Siparişin: ' + ad, html, attachments: ek }) });
+  const j = await r.json().catch(() => ({}));
+  return j.id ? { id: j.id, kime: kime.replace(/^(.).*(@.*)$/, '$1***$2'), ek: ek.length } : { hata: j.message || 'Resend HTTP ' + r.status };
+}
+
 async function shopierIstat(env) {
   const pat = JSON.parse((await env.KAYIT.get('shopier:pat')) || 'null'); if (!pat) return null;
   const r = await fetch('https://api.shopier.com/v1/orders?limit=50', { headers: { Authorization: 'Bearer ' + pat.token } });
@@ -168,8 +197,17 @@ async function shopierIstat(env) {
     urun: (o.lineItems || o.products || o.items || []).map(x => x.title || x.name || '').join(', ').slice(0, 80) }));
   const eski = JSON.parse((await env.KAYIT.get('shopier:istat')) || '{}'), bilinen = new Set((eski.son || []).map(x => x.id));
   for (const x of son) if (eski.t && !bilinen.has(x.id)) await log(env, `Shopier: yeni sipariş ${x.id} (${x.tutar} TL) ${x.urun}`);
+  const teslim = JSON.parse((await env.KAYIT.get('shopier:teslim')) || '{}'); let td = false;
+  for (const o of liste.slice(0, 20)) {
+    const id = String(o.id ?? o.orderId ?? ''); if (!id || teslim[id]?.id) continue;
+    if ((teslim[id]?.deneme || 0) >= 3) continue;
+    const t = await teslimEt(env, o).catch(e => ({ hata: String(e.message || e) }));
+    teslim[id] = { ...t, deneme: (teslim[id]?.deneme || 0) + 1, zaman: Date.now() }; td = true;
+    await log(env, `Shopier ${id}: ${t.id ? 'PDF gönderildi ' + t.kime : 'TESLİM HATASI: ' + t.hata}`);
+  }
+  if (td) await env.KAYIT.put('shopier:teslim', JSON.stringify(teslim));
   const o = { t: Date.now(), siparis: liste.length, ciro: Math.round(liste.reduce((a, x) => a + tutar(x), 0) * 100) / 100,
-    bekleyen: liste.filter(x => !/fulfilled|shipped|completed|delivered|tamam|kargo/i.test(durum(x))).length, son };
+    bekleyen: liste.filter(x => !(teslim[String(x.id ?? x.orderId ?? '')]?.id)).length, son: son.map(x => ({ ...x, teslim: teslim[x.id]?.id ? 'gönderildi' : teslim[x.id]?.hata || 'bekliyor' })) };
   await env.KAYIT.put('shopier:istat', JSON.stringify(o));
   return o;
 }
