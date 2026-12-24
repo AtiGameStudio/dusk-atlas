@@ -109,7 +109,7 @@ def main():
     # 3. siyah ekran
     bd = subprocess.run([FF, '-v', 'info', '-i', a.mp4, '-vf', 'fps=2,blackdetect=d=3:pix_th=0.06', '-an', '-f', 'null', '-'], capture_output=True, text=True).stderr
     siyah = re.findall(r'black_start:([\d.]+) black_end:([\d.]+)', bd)
-    if siyah: sorun.append('siyah ekran: ' + ', '.join(f'{float(s):.0f}-{float(e):.0f} sn' for s, e in siyah[:5]))
+    if siyah and not cfg.get('siyah'): sorun.append('siyah ekran: ' + ', '.join(f'{float(s):.0f}-{float(e):.0f} sn' for s, e in siyah[:5]))
     # 4-5. talimat + altyazı
     try:
         alt = (T or {}).get('altyazi') or []

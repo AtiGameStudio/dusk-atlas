@@ -1,0 +1,150 @@
+{
+ "ad": "tunel",
+ "sahne": "tunel",
+ "ortam": "pad",
+ "sure": 10800,
+ "fps": 30,
+ "buyut": "yumusak",
+ "nefes": 10,
+ "inis": [
+  [
+   0,
+   0.6
+  ],
+  [
+   3000,
+   0.45
+  ],
+  [
+   10800,
+   0.4
+  ]
+ ],
+ "pad": {
+  "akorlar": [
+   [
+    38,
+    50,
+    57,
+    61,
+    64
+   ],
+   [
+    33,
+    45,
+    52,
+    59,
+    61
+   ],
+   [
+    35,
+    47,
+    54,
+    57,
+    62
+   ],
+   [
+    31,
+    43,
+    50,
+    57,
+    59
+   ],
+   [
+    38,
+    50,
+    54,
+    57,
+    64
+   ],
+   [
+    33,
+    45,
+    52,
+    57,
+    61
+   ]
+  ],
+  "akor_sn": 300,
+  "gecis": 90,
+  "lp": 950,
+  "binaural": [
+   [
+    0,
+    3
+   ],
+   [
+    900,
+    2
+   ],
+   [
+    2400,
+    1.5
+   ],
+   [
+    10800,
+    1.5
+   ]
+  ],
+  "tasiyici": 130.8,
+  "binaural_kaz": 0.02
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 1500,
+  "badge": "3 HOURS",
+  "lines": [
+   {
+    "text": "BLACK SCREEN",
+    "size": 34,
+    "bold": true,
+    "spacing": 7,
+    "y": 54
+   },
+   {
+    "text": "deep sleep · delta tones · dark screen",
+    "size": 15,
+    "y": 330,
+    "color": "#bcd4ff"
+   }
+  ]
+ },
+ "yt": {
+  "title": "Black Screen Sleep Music | Deep Delta Tones, No Nature Sounds | 3 Hours Dark Screen",
+  "title_tr": "Siyah Ekran Uyku Müziği | Derin Delta Tonları, Doğa Sesi Yok | 3 Saat Karanlık Ekran",
+  "description": "Black screen, so your room stays dark. Only frequency: a deep, warm drone and slowly shifting tones that gently beat against each other, with a soft binaural layer that drifts down to 1.5 Hz. No rain, no birds, no piano, no sudden sounds. Best with headphones, at low volume.\n\nThe screen is fully black for all 3 hours, so it won't light up your room or drain your phone. Press play, turn over and sleep.\n\nThis is relaxation music and is not a medical treatment.\n\nOriginal sound, made for Dusk Atlas.",
+  "description_tr": "Siyah ekran, oda karanlık kalsın diye. Sadece frekans: derin, sıcak bir dron ve birbirine yumuşakça vuran, yavaşça değişen tonlar; altında 1,5 Hz'e kadar inen hafif bir binaural katman. Yağmur yok, kuş yok, piyano yok, ani ses yok. Kulaklıkla, kısık seste daha iyi.\n\nEkran 3 saat boyunca tamamen siyah; odanızı aydınlatmaz. Oynatın, arkanızı dönün ve uyuyun.\n\nBu bir rahatlama müziğidir, tıbbi tedavi değildir.",
+  "tags": [
+   "black screen sleep music",
+   "black screen",
+   "dark screen sleep",
+   "delta waves",
+   "deep sleep music",
+   "sleep frequency",
+   "binaural beats sleep",
+   "3 hours sleep music",
+   "sleep music no nature sounds",
+   "dusk atlas"
+  ]
+ },
+ "siyah": true,
+ "kenar": 0,
+ "yon": 1,
+ "renk": [
+  [
+   0.06,
+   0.1,
+   0.42
+  ],
+  [
+   0.24,
+   0.1,
+   0.52
+  ],
+  [
+   0.05,
+   0.22,
+   0.58
+  ]
+ ]
+}
