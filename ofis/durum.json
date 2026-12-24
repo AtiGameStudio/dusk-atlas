@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-24T10:50:00+03:00",
+   "kim": "Claude",
+   "ne": "Dublaj başladı: YouTube ek ses kanalı açık; Rumi papağanı videosuna Endonezce + Arapça ses hazırlanıyor. Dusk 004 yüklendi (27 Ara), 005 Delta kaliteden geçti (30 Ara). Ücretli TTS günlük 20 TL sınırla bağlandı."
+  },
+  {
    "zaman": "2026-12-24T10:15:00+03:00",
    "kim": "Claude",
    "ne": "Dusk Atlas kulübe Shorts planlandı: 25 Ara ve 28 Ara 20:00."
@@ -609,11 +614,6 @@
    {
     "id": "pinterest",
     "baslik": "Pinterest işletme hesabı + otomatik pin",
-    "detay": "sonra"
-   },
-   {
-    "id": "dublaj",
-    "baslik": "Dublaj ID/AR: çok dilli ses kontrolü + deneme",
     "detay": "sonra"
    }
   ],
@@ -1220,14 +1220,14 @@
      "zaman": "24 Ara 21:00"
     },
     {
-     "baslik": "004 Rainy Forest Cabin (1 saat): 27 Ara 21:00 otomatik",
+     "baslik": "004 Rainy Forest Cabin YouTube'a yüklendi: 27 Ara 21:00 yayında",
      "detay": "Kalite kontrolünden geçince bulut yükler",
-     "durum": "hazirlaniyor",
+     "durum": "yayinda",
      "zaman": "27 Ara 21:00"
     },
     {
      "baslik": "005 Delta Waves deep sleep: nefes alan mandala, 6→2 Hz binaural (1 saat)",
-     "detay": "Yeni seri: frekans/meditasyon, yağmur yok",
+     "detay": "Kalite GEÇTİ, otomatik yükleniyor",
      "durum": "hazirlaniyor",
      "zaman": "30 Ara 21:00"
     },
@@ -1286,23 +1286,29 @@
    "ad": "Endonezya & Arapça dublaj",
    "ikon": "🌍",
    "kisa": "Aynı videoya ek ses dilleri",
-   "durum": "sirada",
-   "ozet": "Dünyanın en büyük Müslüman kitleleri. Hikâye videolarına Endonezce ve Arapça ses kanalı eklenir (YouTube çok dilli ses). Ekstra izlenme aynı videoya sayılır.",
+   "durum": "hazirlaniyor",
+   "ozet": "Ayrı kanal yok: mevcut videolara YouTube 'ek ses kanalı' (çok dilli ses). İzlenme saati aynı videoya/kanala yazılır. Endonezce (büyük Müslüman kitle) + Arapça (Körfez, yüksek reklam geliri). Ayet/hadis Arapça aslıyla.",
    "adimlar": [
     {
-     "baslik": "Çok dilli ses özelliği kanalda açık mı kontrol",
+     "baslik": "Studio'da ek ses özelliği kontrol edildi: AÇIK (Noor at Night)",
      "detay": "",
-     "durum": "sirada",
+     "durum": "yayinda",
      "zaman": ""
     },
     {
-     "baslik": "İlk video: Mesnevî hikâyeleri ID + AR",
+     "baslik": "Dublaj aracı yazıldı: çeviri → TTS → aynı zamanlama → orijinal fon/ortam",
      "detay": "",
-     "durum": "fikir",
+     "durum": "yayinda",
      "zaman": ""
     },
     {
-     "baslik": "Başlık/açıklama çevirileri",
+     "baslik": "Pilot: Rumi papağanı (en001) Endonezce + Arapça ses",
+     "detay": "Endonezce üretiliyor, sonra Arapça",
+     "durum": "hazirlaniyor",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "İzlenmeye göre: tüm Noor at Night + Nur Gecesi videoları",
      "detay": "",
      "durum": "fikir",
      "zaman": ""

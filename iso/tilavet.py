@@ -112,6 +112,31 @@ def anahtar_listesi():  # sadece ÜCRETSİZ anahtarlar (Sesli Kitap) + GoJump an
     if not out:
         raise SystemExit("Gemini anahtarı bulunamadı")
     return out
+def ucretli_anahtar():  # kullanıcı izni (22 Ara + 24 Ara): ücretsizler tükenince, günde EN FAZLA 20 TL
+    try:
+        d = json.load(open(os.path.join(DEV, "DİĞER", "Claude Sesli Kitap", "cikti", "_anahtarlar.json"), encoding="utf-8"))
+        return next((a["anahtar"] for a in d["gemini"] if a.get("ucretli")), None)
+    except OSError:
+        return None
+
+
+UCRET_DOSYA = os.path.join(DEV, "DİĞER", "Claude Sesli Kitap", "cikti", "_ucretli_gunluk.json")
+UCRET_SINIR_TL, TL_DK = 20.0, 0.67  # ~30 dk ses = 20 TL
+
+
+def ucretli_harcama(ekle_tl=0.0):
+    import datetime
+    gun = datetime.date.today().isoformat()
+    try:
+        d = json.load(open(UCRET_DOSYA, encoding="utf-8"))
+    except (OSError, ValueError):
+        d = {}
+    d[gun] = round(d.get(gun, 0) + ekle_tl, 2)
+    if ekle_tl:
+        json.dump(d, open(UCRET_DOSYA, "w", encoding="utf-8"))
+    return d[gun]
+
+
 TTS_MODEL = os.environ.get("TTS_MODEL", "gemini-3.8-flash-tts")
 _anahtar_i = [0]
 
@@ -165,7 +190,14 @@ def _tts_bir(metin, ses, uslup, yol):
         except urllib.error.HTTPError as e:
             print("  TTS hata", e.code, "-> sonraki anahtar"); _anahtar_i[0] += 1; time.sleep(5 if e.code == 429 else 2)
     else:
-        raise SystemExit("TTS: tüm anahtarlar başarısız")
+        ua = ucretli_anahtar()
+        if not ua or ucretli_harcama() >= UCRET_SINIR_TL:
+            raise SystemExit(f"TTS: ücretsiz anahtarlar bitti; ücretli günlük sınır ({UCRET_SINIR_TL:.0f} TL) doldu ya da anahtar yok, yarın devam")
+        req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{TTS_MODEL}:generateContent?key={ua}",
+                                     data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+        r = json.load(urllib.request.urlopen(req, timeout=600))
+        dk = len(base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])) / (24000 * 2) / 60
+        print(f"  TTS ücretli anahtar: {dk:.1f} dk ses, bugün toplam {ucretli_harcama(dk * TL_DK):.1f} TL")
     d = base64.b64decode(r["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
     i = d.find(b"RIFF")
     ham = yol + ".wav"
