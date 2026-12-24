@@ -1,6 +1,10 @@
 name: Iso demo
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "iso/demo_tetik.txt"
   workflow_dispatch:
     inputs:
       sahne:
