@@ -24,6 +24,7 @@ jobs:
           P=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/nur_shorts/*.json' | head -1)
           if [ -z "$P" ]; then echo "yeni parti yok"; exit 0; fi
           mkdir -p kaynak cikti
+          export DIL=$(python3 -c "import json;print(json.load(open('$P'))[0].get('dil','tr'))")
           for k in $(python3 -c "import json;print(' '.join(sorted({x['kaynak'] for x in json.load(open('$P'))})))"); do
             curl -sL -o kaynak/$k.mp4 "https://github.com/${{ github.repository }}/releases/download/hazir/$k.mp4"
           done

@@ -35,7 +35,7 @@ def whisper_hizala(kaynak_mp4, bas, D, satirlar):
         ham = subprocess.run([FF, '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', kaynak_mp4, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], check=True, capture_output=True).stdout
         ses = np.frombuffer(ham, np.int16).astype(np.float32) / 32768
         if not _MODEL: _MODEL.append(WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8'))
-        segs, _ = _MODEL[0].transcribe(ses, language='tr', word_timestamps=True, vad_filter=False, beam_size=5)
+        segs, _ = _MODEL[0].transcribe(ses, language=DIL, word_timestamps=True, vad_filter=False, beam_size=5)
         segs = list(segs); DOKUM.append(' / '.join(f"{sg.start:.1f} {sg.text.strip()}" for sg in segs))
         kel = [(w.start, w.end, norm(w.word)) for sg in segs for w in (sg.words or []) if norm(w.word)]
     except Exception:
@@ -81,7 +81,7 @@ def temiz_pencere(mp4, bas, ALT, yasak=()):
         b0 = max(0, bas - 5)
         ham = subprocess.run([FF, '-loglevel', 'error', '-ss', str(b0), '-t', '100', '-i', mp4, '-ac', '1', '-ar', '16000', '-f', 's16le', '-'], check=True, capture_output=True).stdout
         if not _MODEL: _MODEL.append(WhisperModel(os.environ.get('WHISPER', 'small'), device='cpu', compute_type='int8'))
-        segs = list(_MODEL[0].transcribe(np.frombuffer(ham, np.int16).astype(np.float32) / 32768, language='tr', word_timestamps=True, beam_size=5)[0])
+        segs = list(_MODEL[0].transcribe(np.frombuffer(ham, np.int16).astype(np.float32) / 32768, language=DIL, word_timestamps=True, beam_size=5)[0])
         kel = [(b0 + w.start, b0 + w.end, norm(w.word)) for sg in segs for w in (sg.words or []) if norm(w.word)]
         # cümle sınırları: whisper kelimelerinde nokta/soru/ünlem ile biten yerler
         cumle = [(b0 + sg.words[0].start, b0 + sg.words[-1].end) for sg in segs if sg.words]
@@ -121,7 +121,9 @@ def temiz(t):
     return str(t).replace('{', '').replace('}', '').replace('\n', ' ')
 
 
-for k in json.load(open(parti, encoding='utf8')):
+PARTI = json.load(open(parti, encoding='utf8'))
+DIL = os.environ.get('DIL') or PARTI[0].get('dil', 'tr')  # en: Noor at Night
+for k in PARTI:
     v = json.load(open(f"iso/videolar/{k['kaynak']}.json", encoding='utf8'))
     ALT = v['tilavet']['altyazi']
     bas = k['bas']
@@ -146,7 +148,7 @@ for k in json.load(open(parti, encoding='utf8')):
            "Style: Kanal,Noto Serif,38,&H00A8E6FF,&H000000FF,&H00100804,&H00000000,0,-1,0,0,100,100,0,0,1,3,0,2,60,60,150,1\n\n"
            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ass += f"Dialogue: 0,{zt(0)},{zt(D)},Ust,,0,0,0,,{{\\fad(300,300)}}{'\\N'.join(temiz(x) for x in k['ust'])}\n"
-    ass += f"Dialogue: 0,{zt(D - 6)},{zt(D)},Kanal,,0,0,0,,{{\\fad(400,300)}}Tamamı kanalda ▸ Nur Gecesi\n"
+    ass += f"Dialogue: 0,{zt(D - 6)},{zt(D)},Kanal,,0,0,0,,{{\\fad(400,300)}}{'Full story on ▸ Noor at Night' if DIL == 'en' else 'Tamamı kanalda ▸ Nur Gecesi'}\n"
     sat = []
     for i, (t0, t1, _, yazi) in enumerate(ALT if k.get('altyazi', True) else []):
         if max(t1, t0 + .5) < bas or t0 > son: continue
@@ -171,7 +173,7 @@ for k in json.load(open(parti, encoding='utf8')):
         kay, zs, ys = _RAPOR.pop()
         open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('\n'.join(f'{z:6.1f}  ({q:+.1f})  {y}' for z, q, y in zip(zs, kay, ys)) + '\n\nDUYULAN:\n' + (DOKUM[-1] if DOKUM else ''))
     tags = k.get('tags', [])
-    txt = (f"BAŞLIK:\n{k['title']}\n\nAÇIKLAMA:\n{k['description']}\n\nTamamı kanalda: {v['yt']['title']}\n\n#shorts\n\n"
+    txt = (f"BAŞLIK:\n{k['title']}\n\nAÇIKLAMA:\n{k['description']}\n\n{'Full video on the channel' if DIL == 'en' else 'Tamamı kanalda'}: {v['yt']['title']}\n\n#shorts\n\n"
            f"ETİKETLER:\n{', '.join(tags)}\n\nİLGİLİ VİDEO: {v['yt']['title']}\n")
     open(os.path.join(CIK, f"short_{k['ad']}.txt"), 'w', encoding='utf8').write(txt)
     print('tamam', k['ad'], round(D, 1), 'sn')
