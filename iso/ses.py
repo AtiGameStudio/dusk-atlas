@@ -79,6 +79,7 @@ def ep(f, sure, hiz):  # FM elektrik piyano
 
 DUSUS = math.sqrt(2.78 / 4.9)
 KAR = cfg.get("ortam") == "kar"
+KUL = cfg.get("ortam") == "kulube"  # orman kulübesi: yağmur + şömine, şehir/araba yok
 M = cfg.get("muzik")
 IR = []
 for k in range(2):
@@ -129,7 +130,26 @@ def blok(b0, b1, bi):
 
     # uzak şehir uğultusu
     u = hp(np.cumsum(rng.standard_normal(n)), 8); u = lp(u, 140, 4); u /= np.abs(u).max() + 1e-9
-    out += pan(u * (0.09 + 0.02 * np.sin(2 * np.pi * t / 31)) * (0.5 if KAR else 1), 0.1)
+    out += pan(u * (0.09 + 0.02 * np.sin(2 * np.pi * t / 31)) * (0.5 if KAR else 1) * (0 if KUL else 1), 0.1)
+
+    # şömine (kulübe): alçak alev uğultusu + seyrek çıtırtı; cfg.atesSon'dan sonra yavaşça kora döner
+    if KUL:
+        a_s = cfg.get("atesSon")
+        guc = 1 - 0.55 * np.clip((t - a_s) / 600, 0, 1) if a_s else np.ones(n)
+        g = rng.standard_normal(n)
+        ug = lp(g, 160, 2) * (0.75 + 0.25 * np.sin(2 * np.pi * t / 5.3) * np.sin(2 * np.pi * t / 2.1))
+        out += pan(ug * 0.5 * guc, -0.25)
+        cit = np.zeros(n)
+        for _ in range(int(7 * (b1 - b0))):
+            i0 = int(rng.integers(0, n)); L = int(SR * rng.uniform(0.002, 0.012))
+            if i0 + L >= n: continue
+            e = np.exp(-np.arange(L) / (L / 4)) * rng.uniform(0.15, 1) ** 2
+            cit[i0:i0 + L] += rng.standard_normal(L) * e
+        for _ in range(int((b1 - b0) / 5)):  # ara sıra daha belirgin odun patlaması
+            i0 = int(rng.integers(0, n)); L = int(SR * 0.03)
+            if i0 + L < n: cit[i0:i0 + L] += rng.standard_normal(L) * np.exp(-np.arange(L) / (L / 6)) * 1.6
+        cit = bp(cit, 900, 7000)
+        out += pan(cit * 0.07 * guc, -0.25)
 
     # uzak çan (kar): cfg.can zamanlarında 3-5 vuruş, yankılı ve kısık
     for i, tc in enumerate(cfg.get("can", [])):

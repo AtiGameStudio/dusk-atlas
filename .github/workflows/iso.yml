@@ -29,7 +29,7 @@ jobs:
 
       - name: Render
         run: |
-          AD="${{ github.event.inputs.sahne || 'noel' }}"
+          AD="${{ github.event.inputs.sahne || 'kulube' }}"
           python iso/ses.py "iso/sahneler/$AD.json" "output/$AD.wav"
           node iso/kaydet.js "$AD" --kare 3,14,30,42 --cikti output/kareler
           node iso/kaydet.js "$AD" --cikti "output/iso_$AD.mp4" --ses "output/$AD.wav"
