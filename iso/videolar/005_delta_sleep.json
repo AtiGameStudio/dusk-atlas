@@ -1,0 +1,127 @@
+{
+ "ad": "nefes",
+ "sahne": "nefes",
+ "ortam": "frekans",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "frekans": {
+  "nefes": 11,
+  "kok": 45,
+  "inis": [
+   [
+    0,
+    1
+   ],
+   [
+    600,
+    0.8
+   ],
+   [
+    1200,
+    0.55
+   ],
+   [
+    3600,
+    0.35
+   ]
+  ],
+  "binaural": [
+   [
+    0,
+    6
+   ],
+   [
+    480,
+    4.5
+   ],
+   [
+    1200,
+    2
+   ],
+   [
+    3600,
+    2
+   ]
+  ],
+  "tasiyici": 150,
+  "binaural_kaz": 0.05,
+  "kase_sn": 75,
+  "akorlar": [
+   [
+    57,
+    64,
+    69,
+    71
+   ],
+   [
+    53,
+    60,
+    65,
+    69
+   ],
+   [
+    55,
+    62,
+    67,
+    71
+   ],
+   [
+    52,
+    59,
+    64,
+    67
+   ],
+   [
+    50,
+    57,
+    62,
+    69
+   ]
+  ],
+  "akor_sn": 44
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 900,
+  "badge": "1 HOUR",
+  "lines": [
+   {
+    "text": "DELTA WAVES",
+    "size": 34,
+    "bold": true,
+    "spacing": 6,
+    "y": 52
+   },
+   {
+    "text": "deep sleep · 2 Hz binaural beats",
+    "size": 15,
+    "y": 330,
+    "color": "#d9cdea"
+   }
+  ]
+ },
+ "yt": {
+  "title": "Delta Waves for Deep Sleep | 2 Hz Binaural Beats & Singing Bowls | Breathing Mandala, 1 Hour",
+  "title_tr": "Derin Uyku için Delta Dalgaları | 2 Hz Binaural Ritim ve Kâseler | Nefes Alan Mandala, 1 Saat",
+  "description": "A slow, dark meditation for falling asleep. A mandala of thin golden light breathes in deep space: it widens as you breathe in and settles as you breathe out, one full breath every 11 seconds. Follow it for a few minutes, then let your eyes close.\n\nThe sound is a warm low drone, soft chord pads and a singing bowl every minute or so. There is no rain, no nature sound and no melody to follow.\n\nBinaural beats (best with headphones): the beat starts at 6 Hz (theta) and glides down to 2 Hz (delta) over the first 20 minutes, then stays there until the end. The light and colours slowly dim along with it, from dusk violet to deep indigo.\n\nThis is relaxation audio, not a medical treatment. Do not listen while driving.\n\nAll visuals and sounds are original, created from scratch at Dusk Atlas.\n\n#deltawaves #binauralbeats #deepsleep",
+  "description_tr": "Uykuya dalmak için yavaş, karanlık bir meditasyon. Derin uzayda ince altın ışıktan bir mandala nefes alıyor: nefes alırken genişliyor, verirken duruluyor; her nefes 11 saniye. Birkaç dakika onu takip edin, sonra gözlerinizi kapatın.\n\nSes sıcak, alçak bir drone, yumuşak akor pedleri ve dakikada bir çalan bir kâseden oluşuyor. Yağmur, doğa sesi ya da takip edilecek bir melodi yok.\n\nBinaural ritim (kulaklıkla en iyisi): 6 Hz'de (teta) başlıyor, ilk 20 dakikada yavaşça 2 Hz'e (delta) iniyor ve sonuna kadar orada kalıyor. Işık ve renkler de onunla birlikte, alacakaranlık morundan derin laciverde doğru yavaşça kararıyor.\n\nBu bir rahatlama sesidir, tıbbi bir tedavi değildir. Araç kullanırken dinlemeyin.\n\nTüm görüntüler ve sesler özgündür, Dusk Atlas tarafından sıfırdan üretilmiştir.",
+  "tags": [
+   "delta waves",
+   "binaural beats",
+   "deep sleep",
+   "sleep meditation",
+   "2 hz",
+   "delta binaural",
+   "singing bowls",
+   "sleep music",
+   "meditation music",
+   "breathing meditation",
+   "mandala",
+   "theta waves",
+   "relaxing",
+   "dark screen sleep",
+   "sacred geometry"
+  ]
+ }
+}

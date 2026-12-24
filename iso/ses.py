@@ -80,12 +80,71 @@ def ep(f, sure, hiz):  # FM elektrik piyano
 DUSUS = math.sqrt(2.78 / 4.9)
 KAR = cfg.get("ortam") == "kar"
 KUL = cfg.get("ortam") == "kulube"  # orman kulübesi: yağmur + şömine, şehir/araba yok
+FRK = cfg.get("ortam") == "frekans"  # frekans/meditasyon: doğa sesi yok; derin drone + akor pedi + kâse + kayan binaural
 M = cfg.get("muzik")
 IR = []
 for k in range(2):
     Lr = int(3.5 * SR); tr = np.arange(Lr) / SR
     ir = lp(np.random.default_rng(90 + k).standard_normal(Lr) * np.exp(-tr / 0.9), 5000)
     IR.append(ir / np.sqrt((ir ** 2).sum()))
+
+
+def faz_egri(k, t):
+    """Parçalı doğrusal frekans eğrisi f(t) için mutlak faz 2π∫f dt (bloklar arası kesintisiz)."""
+    ts = np.array([a for a, _ in k], float); fs = np.array([b for _, b in k], float)
+    tc = np.clip(t, ts[0], ts[-1]); i = np.clip(np.searchsorted(ts, tc, "right") - 1, 0, len(ts) - 2)
+    alan = np.concatenate([[0], np.cumsum((fs[1:] + fs[:-1]) / 2 * np.diff(ts))])
+    eg = (fs[i + 1] - fs[i]) / np.maximum(ts[i + 1] - ts[i], 1e-9); dt = tc - ts[i]
+    f = alan[i] + fs[i] * dt + eg * dt * dt / 2 + fs[0] * np.minimum(t - ts[0], 0) + fs[-1] * np.maximum(t - ts[-1], 0)
+    return 2 * np.pi * f
+
+
+def kase(f, sure=22):  # şarkı söyleyen kâse: harmonik olmayan kısmi sesler, uzun sönüm, hafif vuru
+    L = int(sure * SR); tt = np.arange(L) / SR
+    x = sum(a * np.sin(2 * np.pi * f * r * tt + 0.3 * np.sin(2 * np.pi * v * tt)) * np.exp(-tt / d) for r, a, d, v in
+            ((1, 1, 9, .7), (1.003, .5, 8, .4), (2.76, .32, 5, 1.1), (5.4, .12, 2.5, 1.6), (8.9, .05, 1.2, 2)))
+    return lp(x * np.minimum(1, tt / 0.02), 4000)
+
+
+def frekans(t, n, b0, b1, koy, out):
+    F = cfg.get("frekans", {}); nefes = F.get("nefes", 11.0)
+    kok = F.get("kok", 45)  # MIDI kök (A2=45)
+    inis = egri(F.get("inis"), t, 1.0)  # 1 → 0: zamanla daha karanlık/alçak
+    br = 0.5 - 0.5 * np.cos(2 * np.pi * t / nefes)  # görüntüdeki nefesle aynı faz
+    # drone: kök + beşli + oktav, yavaş koro, kesim frekansı nefesle açılır
+    for k in range(2):
+        d = 0
+        for q, a in ((0, 1), (7, .45), (12, .35), (-12, .5)):
+            f0 = mtof(kok + q)
+            d = d + a * np.sin(2 * np.pi * f0 * t * (1 + (-.0011 if k else .0011)) + 0.6 * np.sin(2 * np.pi * t / (19 + 3 * k + q)))
+        gov = lp(d, 500 + 300 * inis.mean()) * (0.78 + 0.22 * br)
+        out[:, k] += gov * 0.11
+    # akor pedi: 40 sn'lik akorlar, birbirine geçerek
+    AK = F.get("akorlar", [[57, 64, 69, 71], [53, 60, 65, 69], [55, 62, 67, 71], [52, 59, 64, 67]]); AS = F.get("akor_sn", 40.0)
+    kuru = np.zeros((n, 2))
+    for j in range(max(0, int((b0 - AS - 8) // AS)), int(b1 // AS) + 1):
+        ak = AK[j % len(AK)]; t0 = j * AS; L = int((AS + 16) * SR); tp = np.arange(L) / SR
+        zarf = np.sin(np.pi * np.clip(tp / (AS + 16), 0, 1)) ** 2
+        pd = sum(np.sin(2 * np.pi * mtof(q - 12 * (1 - inis.mean() > .5)) * tp * (1 + dd)) for q in ak for dd in (-0.002, 0.002)) / (2 * len(ak))
+        koy(lp(pd, 900) * zarf * 0.16, t0, 0.25 * math.sin(j * 1.7), kuru)
+    # kâse: ~50–90 sn'de bir, deterministik (mutlak sıra numarasından)
+    KS = F.get("kase_sn", 70.0)
+    for j in range(max(0, int((b0 - 25) // KS)), int(b1 // KS) + 1):
+        h = jshash(j * 3.1 + 7); tk = j * KS + h * KS * 0.6 + 5
+        if F.get("kase", True) and jshash(j * 1.3) < 0.8:
+            f = mtof(kok + 12 + [0, 7, 12, 3][int(jshash(j * 5.7) * 4)])
+            koy(kase(f) * (0.10 + 0.05 * h), tk, (h - .5) * 1.2, kuru)
+    islak = np.stack([fftconvolve(kuru[:, k], IR[k])[:n] for k in range(2)], 1)
+    out += lp(kuru * 0.5 + islak * 1.1, 6000)
+    # çok kısık kahverengi gürültü (derinlik)
+    rng = np.random.default_rng(int(b0 * 7) + 11)
+    for k in range(2):
+        out[:, k] += lp(rng.standard_normal(n), 220, 1) * 0.05
+    # kayan binaural: taşıyıcı sol, taşıyıcı+fark sağ
+    BE = F.get("binaural") or [[0, 2.0]]; ta = F.get("tasiyici", 150.0); kz = F.get("binaural_kaz", 0.05)
+    out[:, 0] += np.sin(2 * np.pi * ta * t) * kz
+    out[:, 1] += np.sin(2 * np.pi * ta * t + faz_egri(BE, t)) * kz
+    return out
 
 
 def blok(b0, b1, bi):
@@ -101,6 +160,9 @@ def blok(b0, b1, bi):
         a, b = max(0, i0), min(n, i0 + len(sig))
         if a < b:
             hedef[a:b] += pan(sig[a - i0:b - i0], p)
+
+    if FRK:
+        return frekans(t, n, b0, b1, koy, out)
 
     # kar: yumuşak rüzgâr (yavaş esintiler), uzak şehir sessizliği
     if KAR:
@@ -231,7 +293,7 @@ while b < SURE:
     b0, b1 = max(0.0, b - ON), min(SURE, b + BLOK)
     x = blok(b0, b1, bi)
     if kazanc is None:
-        kazanc = 0.85 / (np.abs(x).max() + 1e-9)
+        kazanc = 0.85 / (np.abs(x).max() + 1e-9) * (0.5 if FRK else 1)
     x *= kazanc
     nO = int(round((b - b0) * SR))
     if onceki is not None and nO > 0:

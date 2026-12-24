@@ -1,0 +1,7 @@
+{
+  "ad": "nefes", "sahne": "nefes", "ortam": "frekans", "sure": 60, "fps": 30, "buyut": "yumusak",
+  "frekans": { "nefes": 11, "kok": 45, "inis": [[0, 1], [60, 0.4]], "binaural": [[0, 6], [60, 2]], "tasiyici": 150, "binaural_kaz": 0.05, "kase_sn": 30 },
+  "thumb": { "hazir": true, "t": 40, "badge": "1 HOUR",
+    "lines": [ { "text": "DELTA WAVES", "size": 34, "bold": true, "spacing": 6, "y": 52 },
+               { "text": "deep sleep · 2 Hz binaural beats", "size": 15, "y": 330, "color": "#d9cdea" } ] }
+}
