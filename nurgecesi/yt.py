@@ -25,8 +25,11 @@ def arg(ad, vars_=None):
 def txt_ayir(metin):
     bol, cur = {}, None
     for satir in metin.splitlines():
-        m = re.match(r'^(?:=== ?(.+?) ?===|([A-ZÇĞİÖŞÜ ]{4,}):)$', satir.strip())
-        if m: cur = (m.group(1) or m.group(2)).strip(); bol[cur] = []; continue
+        m = re.match(r'^(?:=== ?(.+?) ?===|([A-ZÇĞİÖŞÜ ]{4,})(?: \((\w+)\))?:)$', satir.strip())
+        if m:
+            cur = (m.group(1) or m.group(2)).strip()
+            if m.group(3) and m.group(3).upper() != 'EN': cur += ' ' + m.group(3).upper()  # "BAŞLIK (TR)" ayrı tutulur
+            bol[cur] = []; continue
         if cur: bol[cur].append(satir)
     al = lambda *k: next(('\n'.join(bol[x]).strip() for x in k if x in bol), '')
     return al('BAŞLIK', 'TITLE'), al('AÇIKLAMA', 'DESCRIPTION'), [t.strip() for t in al('ETİKETLER', 'TAGS').replace('\n', ',').split(',') if t.strip()]
