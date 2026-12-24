@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-24T10:30:00+03:00",
+ "guncellendi": "2026-12-24T11:30:00+03:00",
  "ozet": "Nur Gecesi: 12 uzun video + Shorts. 01-04 ve 07 yüklendi. 05,06,09,10,11,12 altyazılı/hareketli yeniden çiziliyor (bulutta). Plan: D:\\NurGecesi\\YAYIN_PLANI.html (kopyala düğmeleri, Yükledim işareti).",
  "senden": [
   {
@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-24T11:30:00+03:00",
+   "kim": "Claude",
+   "ne": "5 yeni Nur Gecesi Short planlandı: kuşun yası 26 Ara, kel papağan 28 Ara, Hasan-Hüseyin duası 30 Ara, karınca ve kalem 3 Oca, mescidi süpüren kadın 5 Oca (18:00); IG Reels 6–10 Oca. Dusk 004 kulübe demosu İndirilenler'de, onay bekliyor."
+  },
+  {
    "zaman": "2026-12-24T10:30:00+03:00",
    "kim": "Claude",
    "ne": "Hemen yayın: 2 Short (ağlayan kütük, şikâyet eden deve) YouTube + Instagram Reels. Noor at Night ilk video açıldı. Dusk 004 kulübe sahnesi yazıldı, demo bulutta. 6 yeni Nur Gecesi Short render'da."
@@ -579,8 +584,8 @@
   "claude": [
    {
     "id": "ng-shorts-6",
-    "baslik": "Nur Gecesi: 6 yeni Short (boş günler 26 Ara–5 Oca) render + yükleme planı",
-    "detay": "Kuşun yası, kel papağan, Hasan-Hüseyin duası, İbrahim'in 4 kuşu, karınca ve kalem, mescidi süpüren kadın; IG'ye 6–11 Oca"
+    "baslik": "Nur Gecesi: İbrahim'in 4 kuşu Short'u (kalite kapısı yanlış alarm) + 1 Oca boş Short günü",
+    "detay": "Diğer 5 Short planlandı (26, 28, 30 Ara, 3, 5 Oca 18:00; IG 6–10 Oca)"
    },
    {
     "id": "ng-uzun-ocak",
