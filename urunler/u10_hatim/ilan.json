@@ -1,0 +1,7 @@
+{"baslik": "Hatim Takip Defteri", "alt": "8 sayfa yazdırılabilir defter · PDF · A4",
+ "satir": "604 sayfa çizelge · aile hatmi · yıllık okuma takvimi · ayet defteri",
+ "gorseller": [
+  {"tip": "sayfa", "ek": "Renkli", "parca": [3, 1, 5], "zemin": [[31, 77, 63], [14, 36, 30]], "renk": [245, 236, 214], "renk2": [222, 186, 118]},
+  {"tip": "sayfa", "ek": "Renkli", "parca": [2, 6], "zemin": [[245, 241, 230], [201, 214, 207]], "renk": [31, 77, 63], "renk2": [122, 93, 31], "alt": "Tek başına ya da ailece · her yıl yeniden yazdır"},
+  {"tip": "sayfa", "ek": "Murekkep_Dostu", "parca": [4, 1, 8], "zemin": [[250, 251, 249], [200, 214, 207]], "renk": [31, 77, 63], "renk2": [122, 93, 31], "alt": "Mürekkep dostu sürüm de dahil"}
+ ]}

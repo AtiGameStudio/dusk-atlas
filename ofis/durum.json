@@ -1328,7 +1328,7 @@
    "ikon": "💰",
    "kisa": "9 dijital ürün satışta, hepsi otomatik PDF teslimli",
    "durum": "hazirlaniyor",
-   "ozet": "Shopier dükkânında 9 dijital ürün (29,90–99,90 TL): yatmadan önce, sabah-akşam, hayat anı duaları, Ramazan planlayıcısı, 99 Esmâ, çocuk boyama, Âyetü'l-Kürsî posteri, namaz sureleri ve 3'lü set. Her biri kaynaklı; sipariş gelince PDF otomatik e-postayla gider.",
+   "ozet": "Shopier dükkânında 13 dijital ürün (29,90–99,90 TL): dualar, zikirler, Ramazan planlayıcısı, 99 Esmâ, boyama, poster, namaz sureleri, hatim defteri, ezber defteri, çocuk namaz çizelgesi ve 2 set. Her biri kaynaklı; sipariş gelince PDF otomatik e-postayla gider.",
    "adimlar": [
     {
      "baslik": "Shopier hesabı onaylandı",
@@ -1419,6 +1419,30 @@
      "detay": "",
      "durum": "fikir",
      "zaman": ""
+    },
+    {
+     "baslik": "YAYINDA: Hatim Takip Defteri · 8 sayfa (44,90 TL)",
+     "detay": "shopier.com/nurgecesi/54610016 · otomatik PDF teslimi bağlı",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "YAYINDA: Namaz Yıldızlarım · çocuk namaz çizelgesi (39,90 TL)",
+     "detay": "shopier.com/nurgecesi/54610048 · otomatik PDF teslimi bağlı",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "YAYINDA: Kur'an Ezber Takip Defteri · Amme cüzü (39,90 TL)",
+     "detay": "shopier.com/nurgecesi/54610143 · otomatik PDF teslimi bağlı",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "YAYINDA: Kur'an & Namaz Aile Seti · 3 defter (89,90 TL, %28 indirim)",
+     "detay": "shopier.com/nurgecesi/54610211 · otomatik PDF teslimi bağlı",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
     }
    ],
    "oncelik": 7,

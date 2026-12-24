@@ -1,0 +1,7 @@
+{"baslik": "Namaz Yıldızlarım", "alt": "Çocuklar için namaz takip çizelgesi · 8 sayfa · PDF",
+ "satir": "4 haftalık yıldız çizelgesi · rekât tablosu · abdest adımları · sertifika",
+ "gorseller": [
+  {"tip": "sayfa", "ek": "Renkli", "parca": [4, 1, 3], "zemin": [[46, 90, 133], [28, 58, 92]], "renk": [255, 255, 255], "renk2": [255, 213, 138]},
+  {"tip": "sayfa", "ek": "Renkli", "parca": [2, 8], "zemin": [[253, 246, 234], [242, 200, 138]], "renk": [36, 71, 107], "renk2": [140, 80, 10], "alt": "Her namaza bir yıldız · hafta sonu ödül"},
+  {"tip": "sayfa", "ek": "Murekkep_Dostu", "parca": [5, 1, 6], "zemin": [[250, 252, 255], [205, 220, 236]], "renk": [36, 71, 107], "renk2": [140, 80, 10], "alt": "Mürekkep dostu sürüm de dahil · tekrar yazdır"}
+ ]}
