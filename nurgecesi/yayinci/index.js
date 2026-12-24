@@ -156,6 +156,24 @@ async function fbIstat(env) {
   return o;
 }
 
+// ---- Shopier (KAYIT shopier:pat = {token}) → shopier:istat {t, siparis, ciro, bekleyen, son[]}; yeni siparişte log ----
+async function shopierIstat(env) {
+  const pat = JSON.parse((await env.KAYIT.get('shopier:pat')) || 'null'); if (!pat) return null;
+  const r = await fetch('https://api.shopier.com/v1/orders?limit=50', { headers: { Authorization: 'Bearer ' + pat.token } });
+  if (!r.ok) { const o = { t: Date.now(), hata: 'Shopier HTTP ' + r.status }; await env.KAYIT.put('shopier:istat', JSON.stringify(o)); return o; }
+  const L = await r.json(); const liste = Array.isArray(L) ? L : (L.data || L.orders || []);
+  const tutar = o => +(o.totals?.total ?? o.total ?? o.totalPrice ?? o.price ?? 0) || 0;
+  const durum = o => String(o.status ?? o.fulfillmentStatus ?? o.shippingStatus ?? '');
+  const son = liste.slice(0, 15).map(o => ({ id: String(o.id ?? o.orderId ?? ''), zaman: o.dateCreated ?? o.createdAt ?? o.date ?? null, tutar: tutar(o), durum: durum(o),
+    urun: (o.lineItems || o.products || o.items || []).map(x => x.title || x.name || '').join(', ').slice(0, 80) }));
+  const eski = JSON.parse((await env.KAYIT.get('shopier:istat')) || '{}'), bilinen = new Set((eski.son || []).map(x => x.id));
+  for (const x of son) if (eski.t && !bilinen.has(x.id)) await log(env, `Shopier: yeni sipariş ${x.id} (${x.tutar} TL) ${x.urun}`);
+  const o = { t: Date.now(), siparis: liste.length, ciro: Math.round(liste.reduce((a, x) => a + tutar(x), 0) * 100) / 100,
+    bekleyen: liste.filter(x => !/fulfilled|shipped|completed|delivered|tamam|kargo/i.test(durum(x))).length, son };
+  await env.KAYIT.put('shopier:istat', JSON.stringify(o));
+  return o;
+}
+
 async function istatistik(env) {
   // Hesabın TÜM gönderileri (sayfalı). Workers'ta çağrı başına ~50 alt istek sınırı var: insights'ı her turda
   // en yeni 12 + en eski güncellenmiş 15 gönderi için yenile, diğerlerinin önceki değeri korunur.
@@ -206,7 +224,9 @@ async function calis(env, zorla) {
   if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
   let fbi = null;
   if (zorla || (d.getUTCMinutes() >= 30 && d.getUTCMinutes() < 40)) fbi = await fbIstat(env).catch(e => ({ hata: String(e) }));
-  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok'), fb: fbi && (fbi.hata || 'ok'), yt, uy };
+  let shp = null;
+  if (zorla || d.getUTCMinutes() >= 20 && d.getUTCMinutes() < 30 || d.getUTCMinutes() >= 50) shp = await shopierIstat(env).catch(e => ({ hata: String(e) }));
+  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok'), fb: fbi && (fbi.hata || 'ok'), shp: shp && (shp.hata || 'ok'), yt, uy };
 }
 
 export default {

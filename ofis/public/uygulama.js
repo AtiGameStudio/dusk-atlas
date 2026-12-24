@@ -242,8 +242,11 @@ function fbBolum() {
 }
 function shopierBolum() {
   const S = V.shopier;
-  if (!S) return '<div class="bos">Sipariş/satış istatistiği: Shopier iki adımlı doğrulama açılınca otomatik bağlanacak.</div>';
-  return `<div class="istat">${[[S.siparis, 'Sipariş'], [S.ciro, 'Ciro (TL)'], [S.urun, 'Ürün'], [S.bekleyen, 'Teslim bekleyen']].map(([d, e]) => `<div class="kutu"><b>${sayi(d)}</b><span>${e}</span></div>`).join('')}</div>`;
+  if (!S) return '<div class="bos">Shopier verisi ilk kez birkaç dakika içinde gelir.</div>';
+  if (S.hata) return `<div class="bos hata">${esc(S.hata)}</div>`;
+  return `<div class="istat">${[[S.siparis, 'Sipariş'], [S.ciro, 'Ciro (TL)'], [S.bekleyen, 'Teslim bekleyen']].map(([d, e]) => `<div class="kutu"><b>${sayi(d)}</b><span>${e}</span></div>`).join('')}</div>
+    <small style="color:var(--soluk)">Shopier son kontrol ${saat(new Date(S.t))} · 30 dakikada bir</small>
+    <h3 class="ara">Son siparişler</h3>${(S.son || []).map(x => `<div class="olay"><span class="saat">${esc(String(x.zaman || '').slice(0, 10))}</span><span class="yazi"><b>${esc(x.urun || x.id)}</b><br><small style="color:var(--soluk)">${sayi(x.tutar)} TL · ${esc(x.durum)}</small></span></div>`).join('') || '<div class="bos">Henüz sipariş yok.</div>'}`;
 }
 const OZEL_BOLUM = { facebook: fbBolum, gelir: shopierBolum };
 function projeler() {

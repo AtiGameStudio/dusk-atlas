@@ -594,14 +594,7 @@
   }
  ],
  "nur": {
-  "senden": [
-   {
-    "id": "shopier-2fa",
-    "baslik": "Shopier: iki adımlı doğrulamayı aç",
-    "detay": "Shopier → Hesap Yönetimi → Hesap Güvenliği → İki adımlı doğrulama (telefon). Sonra Claude API anahtarını alıp PDF teslimatını otomatik yapar.",
-    "zaman": "2026-12-24 13:00"
-   }
-  ],
+  "senden": [],
   "claude": [
    {
     "id": "ng-uzun-ocak",
@@ -1327,7 +1320,7 @@
    "id": "gelir",
    "ad": "Gelir araştırması",
    "ikon": "💰",
-   "kisa": "Shopier açık, ilk ürün hazır",
+   "kisa": "Shopier API bağlı, ürün 1 satışta",
    "durum": "hazirlaniyor",
    "ozet": "Shopier hesabı onaylandı (24 Ara). İlk dijital ürün: \"Yatmadan Önce 7 Sünnet Dua\" yazdırılabilir kart seti (PDF, gece + mürekkep dostu sürüm, kaynaklı). Satış linki IG biyografisi, video açıklamaları, FB sayfasında. \"Nur Gecesi'ni desteklemek için\" diye pazarlanır.",
    "adimlar": [
@@ -1345,8 +1338,8 @@
     },
     {
      "baslik": "Otomatik PDF teslimatı (Shopier API)",
-     "detay": "API anahtarı için Shopier hesabında iki adımlı doğrulama açılmalı (senden)",
-     "durum": "sirada",
+     "detay": "Shopier API bağlandı (sipariş takibi + panel). Alıcıya otomatik e-posta için e-posta servisi gerekiyor; o zamana kadar Claude elle gönderir.",
+     "durum": "hazirlaniyor",
      "zaman": ""
     },
     {
