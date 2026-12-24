@@ -1,0 +1,8 @@
+{
+  "ad": "ipek", "sahne": "ipek", "ortam": "frekans", "sure": 60, "fps": 30, "buyut": "yumusak",
+  "frekans": { "nefes": 9, "kok": 50, "inis": [[0, 0.1], [60, 0.9]], "binaural": [[0, 10], [60, 10]], "tasiyici": 210, "binaural_kaz": 0.045, "kase_sn": 40,
+    "akorlar": [[62, 66, 69, 73], [59, 62, 66, 69], [67, 71, 74, 76], [64, 67, 71, 74]], "akor_sn": 30 },
+  "thumb": { "hazir": true, "t": 120, "d": 0.8, "badge": "1 HOUR",
+    "lines": [ { "text": "ALPHA WAVES", "size": 34, "bold": true, "spacing": 6, "y": 60 },
+               { "text": "deep focus · 10 Hz binaural beats", "size": 15, "y": 328, "color": "#f0dcc8" } ] }
+}

@@ -1,0 +1,105 @@
+{
+ "ad": "ipek",
+ "sahne": "ipek",
+ "ortam": "frekans",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "frekans": {
+  "nefes": 9,
+  "kok": 50,
+  "inis": [
+   [
+    0,
+    0.05
+   ],
+   [
+    3600,
+    1
+   ]
+  ],
+  "binaural": [
+   [
+    0,
+    10
+   ],
+   [
+    3600,
+    10
+   ]
+  ],
+  "tasiyici": 210,
+  "binaural_kaz": 0.045,
+  "kase_sn": 110,
+  "akorlar": [
+   [
+    62,
+    66,
+    69,
+    73
+   ],
+   [
+    59,
+    62,
+    66,
+    69
+   ],
+   [
+    67,
+    71,
+    74,
+    76
+   ],
+   [
+    64,
+    67,
+    71,
+    74
+   ]
+  ],
+  "akor_sn": 36
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 2700,
+  "d": 0.8,
+  "badge": "1 HOUR",
+  "lines": [
+   {
+    "text": "ALPHA WAVES",
+    "size": 34,
+    "bold": true,
+    "spacing": 6,
+    "y": 60
+   },
+   {
+    "text": "deep focus · 10 Hz binaural beats",
+    "size": 15,
+    "y": 328,
+    "color": "#f0dcc8"
+   }
+  ]
+ },
+ "yt": {
+  "title": "Alpha Waves for Deep Focus | 10 Hz Binaural Beats | Silk Light from Night to Sunrise, 1 Hour",
+  "title_tr": "Derin Odak için Alfa Dalgaları | 10 Hz Binaural Ritim | Geceden Gün Doğumuna İpek Işık, 1 Saat",
+  "description": "One quiet hour for work, study or reading. Thin ribbons of silk light drift across the screen while the night sky slowly turns into sunrise: the hour starts in deep blue and ends in warm gold, so you can see how far you've come without looking at a clock.\n\nThe sound is a soft, warm drone with slow major chords and an occasional singing bowl. No rain, no nature sounds, no melody pulling your attention away.\n\nBinaural beats (headphones recommended): a steady 10 Hz (alpha) beat from start to finish. Keep the volume low; it is meant to sit in the background.\n\nThis is background audio for concentration, not a medical treatment.\n\nAll visuals and sounds are original, created from scratch at Dusk Atlas.\n\n#alphawaves #binauralbeats #focusmusic",
+  "description_tr": "Çalışma, ders ya da okuma için sessiz bir saat. İnce ipek ışık şeritleri ekranda süzülürken gece gökyüzü yavaşça gün doğumuna dönüyor: saat koyu maviyle başlıyor, ılık altınla bitiyor; saate bakmadan ne kadar ilerlediğinizi görebilirsiniz.\n\nSes yumuşak, sıcak bir drone, yavaş majör akorlar ve ara sıra çalan bir kâseden oluşuyor. Yağmur, doğa sesi ya da dikkatinizi çeken bir melodi yok.\n\nBinaural ritim (kulaklık önerilir): baştan sona sabit 10 Hz (alfa). Sesi kısık tutun; arka planda durması için tasarlandı.\n\nBu, odaklanmak için bir arka plan sesidir; tıbbi bir tedavi değildir.\n\nTüm görüntüler ve sesler özgündür, Dusk Atlas tarafından sıfırdan üretilmiştir.",
+  "tags": [
+   "alpha waves",
+   "binaural beats",
+   "focus music",
+   "deep focus",
+   "study music",
+   "10 hz",
+   "concentration music",
+   "work music",
+   "alpha binaural",
+   "background music for studying",
+   "sunrise",
+   "ambient",
+   "productivity",
+   "meditation"
+  ]
+ }
+}
