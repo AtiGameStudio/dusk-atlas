@@ -85,7 +85,7 @@ def talimat_dizisi(duyulan, beklenen):
 
 
 def main():
-    p = argparse.ArgumentParser(); p.add_argument('mp4'); p.add_argument('rapor'); p.add_argument('--cfg'); p.add_argument('--short', action='store_true')
+    p = argparse.ArgumentParser(); p.add_argument('mp4'); p.add_argument('rapor'); p.add_argument('--cfg'); p.add_argument('--short', action='store_true'); p.add_argument('--bek', help='Short: ekrandaki altyazı metni (bu kelimeler talimat sayılmaz)')
     a = p.parse_args()
     sorun, bilgi = [], []
     cfg = json.load(open(a.cfg, encoding='utf8')) if a.cfg else {}
@@ -115,7 +115,8 @@ def main():
         alt = (T or {}).get('altyazi') or []
         if a.short:
             d = dok(x, True); duy = [w for _, _, t in d for w in kel(t)]
-            tal = talimat_dizisi(duy, [])
+            bek = kel(open(a.bek, encoding='utf-8').read()) if a.bek and os.path.exists(a.bek) else []
+            tal = talimat_dizisi(duy, bek)
             if tal: sorun.append('sesli okunan talimat: "' + ' '.join(tal) + '"')
             bilgi.append('duyulan: ' + ' '.join(t for _, _, t in d)[:600])
             F = np.fft.rfft(x); fr = np.fft.rfftfreq(len(x), 1 / SR); F[(fr < 300) | (fr > 3400)] = 0

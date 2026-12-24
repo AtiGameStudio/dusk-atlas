@@ -31,7 +31,7 @@ jobs:
           # kalite kapisi: kalan Short yayinlanmaz, raporu yuklenir
           for f in cikti/short_*.mp4; do
             [ -f "$f" ] || continue; b="${f%.mp4}"
-            python3 iso/kalite.py "$f" "${b}_kalite.txt" --short || { echo "KALDI: $f"; mv "$f" "${b}.kaldi"; }
+            python3 iso/kalite.py "$f" "${b}_kalite.txt" --short --bek "${b}_metin.bek" || { echo "KALDI: $f"; mv "$f" "${b}.kaldi"; }
           done
           ls -la cikti
       - name: Yayinla ("shorts")
@@ -41,4 +41,4 @@ jobs:
         run: |
           [ -d cikti ] || exit 0
           gh release view shorts >/dev/null 2>&1 || gh release create shorts --title "Shorts" --notes "Dikey kisa videolar"
-          gh release upload shorts $(ls cikti/short_* | grep -v "\.kaldi$") --clobber
+          gh release upload shorts $(ls cikti/short_* | grep -v -e "\.kaldi$" -e "\.bek$") --clobber

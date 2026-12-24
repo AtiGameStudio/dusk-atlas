@@ -163,6 +163,7 @@ for k in json.load(open(parti, encoding='utf8')):
     subprocess.run([FF, '-y', '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', os.path.abspath(f"{KAY}/{k['kaynak']}.mp4"),
                     '-filter_complex', fc, '-map', '[v]', '-map', '[au]', '-c:v', 'libx264', '-crf', '20', '-preset', 'medium',
                     '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', out], check=True, cwd=CIK)
+    open(os.path.join(CIK, f"short_{k['ad']}_metin.bek"), 'w', encoding='utf8').write('\n'.join(y for _, _, y in sat))  # kalite.py --bek
     os.remove(af)
     if HATA:
         open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('HATA\n' + HATA[-1])
