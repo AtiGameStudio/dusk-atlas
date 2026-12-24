@@ -1,0 +1,125 @@
+{
+ "ad": "fener",
+ "sahne": "fener",
+ "ortam": "deniz",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "fenerSn": 26,
+ "inis": [
+  [
+   0,
+   1
+  ],
+  [
+   500,
+   0.75
+  ],
+  [
+   1400,
+   0.3
+  ],
+  [
+   3600,
+   0.05
+  ]
+ ],
+ "muzik": {
+  "bpm": 48,
+  "tohum": 47,
+  "akorlar": [
+   [
+    45,
+    52,
+    57,
+    59,
+    64
+   ],
+   [
+    41,
+    48,
+    53,
+    57,
+    64
+   ],
+   [
+    43,
+    50,
+    55,
+    59,
+    62
+   ],
+   [
+    40,
+    47,
+    52,
+    55,
+    59
+   ],
+   [
+    38,
+    45,
+    50,
+    53,
+    57
+   ],
+   [
+    43,
+    50,
+    55,
+    57,
+    62
+   ]
+  ],
+  "olcek": [
+   64,
+   67,
+   69,
+   71,
+   72,
+   76
+  ],
+  "yogunluk": 0.2,
+  "pad": 0.24,
+  "bas": 0.16,
+  "seviye": 1.9
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 1400,
+  "badge": "1 HOUR",
+  "lines": [
+   {
+    "text": "OCEAN WAVES",
+    "size": 34,
+    "bold": true,
+    "spacing": 5,
+    "y": 54
+   },
+   {
+    "text": "moonlit lighthouse · soft piano · deep sleep",
+    "size": 15,
+    "y": 330,
+    "color": "#e6dcc8"
+   }
+  ]
+ },
+ "yt": {
+  "title": "Moonlit Lighthouse by the Sea | Gentle Ocean Waves & Soft Piano | 1 Hour Deep Sleep",
+  "title_tr": "Ay Işığında Deniz Feneri | Sakin Dalga Sesi ve Yumuşak Piyano | 1 Saat Derin Uyku",
+  "description": "An old lighthouse on a rocky shore, turning slowly under the moon. Waves roll in and fall back, the moon leaves a silver path on the water, and thin clouds drift across the stars. Dusk turns into a deep, quiet night over the hour.\n\nSounds: gentle ocean waves breaking on the rocks, a soft sea breeze and a slow, quiet piano. No rain, no sudden sounds: made for falling asleep, reading or a calm evening.\n\nOriginal visuals and music, generated for Dusk Atlas.",
+  "description_tr": "Kayalık bir kıyıda, ayın altında yavaşça dönen eski bir deniz feneri. Dalgalar gelip geri çekiliyor, ay suyun üstünde gümüş bir yol bırakıyor, ince bulutlar yıldızların önünden geçiyor. Bir saat boyunca alacakaranlık sakin, derin bir geceye dönüşüyor.\n\nSesler: kayalara vuran sakin dalgalar, hafif deniz esintisi ve yavaş bir piyano. Yağmur yok, ani ses yok.",
+  "tags": [
+   "ocean waves",
+   "ocean sounds for sleep",
+   "lighthouse",
+   "sea sounds",
+   "sleep music",
+   "relaxing piano",
+   "waves for sleep",
+   "1 hour sleep",
+   "dusk atlas",
+   "moonlight"
+  ]
+ }
+}
