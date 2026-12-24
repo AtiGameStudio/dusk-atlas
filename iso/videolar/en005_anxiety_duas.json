@@ -1,0 +1,523 @@
+{
+"sahne": "ebru",
+"buyut": "yumusak",
+"fps": 24,
+"altyazi": true,
+"ortam": "sessiz",
+"sure": 464.3,
+"thumb": {
+"hazir": true,
+"t": 200,
+"yazi": [
+{
+"m": "DUAS FOR ANXIETY",
+"b": 84,
+"y": 290
+},
+{
+"m": "7 prayers the Prophet ﷺ made in worry",
+"b": 40,
+"y": 370,
+"k": 1
+}
+]
+},
+"dil": "en",
+"altyaziStil": {
+"boy": 46,
+"renk": "&H00F4F0EA",
+"kenar": "&H00402018",
+"cizgi": 3.5,
+"italik": true,
+"etiket": false,
+"marj": 70,
+"yan": 200
+},
+"tilavet": {
+"okuyucu": "Saood_ash-Shuraym_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 464.3,
+"segment": [
+[
+"tts",
+"iso/dua/ses/f214c5a0ecfc.ogg",
+5
+],
+[
+"tts",
+"iso/dua/ses/6962983dad06.ogg",
+29.09
+],
+[
+"tts",
+"iso/dua/ses/f966fe006f4c.ogg",
+50.02
+],
+[
+"tts",
+"iso/dua/ses/0c9ca63442b5.ogg",
+78.09
+],
+[
+"tts",
+"iso/dua/ses/7f812f494008.ogg",
+97.39
+],
+[
+"tts",
+"iso/dua/ses/e96fe2b07cf9.ogg",
+132.02
+],
+[
+"tts",
+"iso/dua/ses/7881b8cfd7c6.ogg",
+151.17
+],
+[
+"tts",
+"iso/dua/ses/c13d999e531f.ogg",
+169.37
+],
+[
+"tts",
+"iso/dua/ses/a66b9e2f544d.ogg",
+194.9
+],
+[
+"tts",
+"iso/dua/ses/97aa66d99298.ogg",
+222.09
+],
+[
+"tts",
+"iso/dua/ses/23f9b547d9c5.ogg",
+242.62
+],
+[
+"tts",
+"iso/dua/ses/0ef314d13c66.ogg",
+260.07
+],
+[
+"tts",
+"iso/dua/ses/a4863ab7b7ff.ogg",
+277.68
+],
+[
+"tts",
+"iso/dua/ses/adcba64955c0.ogg",
+294.67
+],
+[
+"tts",
+"iso/dua/ses/811c5e75832e.ogg",
+309.39
+],
+[
+"tts",
+"iso/dua/ses/78c328423006.ogg",
+333.45
+],
+[
+"tts",
+"iso/dua/ses/d599c22ff143.ogg",
+360.32
+],
+[
+"tts",
+"iso/dua/ses/e43175bfc4b3.ogg",
+384.03
+],
+[
+"tts",
+"iso/dua/ses/c0b917e006ad.ogg",
+399.25
+],
+[
+"tts",
+"iso/dua/ses/8678dd427ffb.ogg",
+421.72
+]
+],
+"altyazi": [
+[
+5.0,
+7.54,
+"When the heart is heavy",
+"Some nights, the mind does not stop."
+],
+[
+7.54,
+11.86,
+"When the heart is heavy",
+"Thoughts come one after another, and the heart feels heavy."
+],
+[
+11.86,
+15.39,
+"When the heart is heavy",
+"The Prophet, peace be upon him, also knew sadness."
+],
+[
+15.39,
+17.22,
+"When the heart is heavy",
+"He lost people he loved."
+],
+[
+17.22,
+20.01,
+"When the heart is heavy",
+"He was hurt, and he was tired."
+],
+[
+20.01,
+23.89,
+"When the heart is heavy",
+"And in those moments, he turned to Allah with simple words."
+],
+[
+29.09,
+34.21,
+"When the heart is heavy",
+"Tonight, we will listen to seven of those prayers, each one with its source."
+],
+[
+34.21,
+36.2,
+"When the heart is heavy",
+"You do not need to do anything."
+],
+[
+36.2,
+38.82,
+"When the heart is heavy",
+"Just listen, and breathe out slowly."
+],
+[
+50.02,
+52.98,
+"Worry and grief",
+"Anas ibn Malik served the Prophet for years."
+],
+[
+52.98,
+60.01,
+"Worry and grief",
+"He said that he often heard him pray: O Allah, I seek refuge in You from worry and from grief."
+],
+[
+60.01,
+62.45,
+"Worry and grief",
+"From weakness and from laziness."
+],
+[
+62.45,
+65.12,
+"Worry and grief",
+"From miserliness and from cowardice."
+],
+[
+65.12,
+69.3,
+"Worry and grief",
+"From the burden of debt, and from being overpowered by people."
+],
+[
+69.3,
+72.89,
+"Worry and grief",
+"Sahih al-Bukhari, six thousand three hundred sixty-nine."
+],
+[
+78.09,
+81.54,
+"Worry and grief",
+"Notice that worry looks to the future, and grief looks to the past."
+],
+[
+81.54,
+84.19,
+"Worry and grief",
+"In one sentence, he handed both of them to Allah."
+],
+[
+97.39,
+104.74,
+"The prayer of distress",
+"Ibn Abbas said that in times of distress, the Prophet would say: There is no god but Allah, the Mighty, the Forbearing."
+],
+[
+104.74,
+108.43,
+"The prayer of distress",
+"There is no god but Allah, Lord of the magnificent Throne."
+],
+[
+108.43,
+114.51,
+"The prayer of distress",
+"There is no god but Allah, Lord of the heavens, Lord of the earth, and Lord of the noble Throne."
+],
+[
+114.51,
+118.82,
+"The prayer of distress",
+"Sahih al-Bukhari, six thousand three hundred forty-six, and Sahih Muslim."
+],
+[
+132.02,
+142.09,
+"O Ever-Living",
+"Anas also said: When something worried the Prophet greatly, he would say: O Ever-Living, O Sustainer of all, in Your mercy I seek relief."
+],
+[
+142.09,
+145.97,
+"O Ever-Living",
+"Jami at-Tirmidhi, three thousand five hundred twenty-four."
+],
+[
+151.17,
+156.17,
+"O Ever-Living",
+"The One who never sleeps, and never tires, is the One holding your night."
+],
+[
+169.37,
+176.44,
+"Jonah in the darkness",
+"Jonah, peace be upon him, was in the belly of the whale, in the depth of the sea, in the darkness of the night."
+],
+[
+176.44,
+179.81,
+"Jonah in the darkness",
+"Three darknesses, one inside the other."
+],
+[
+179.81,
+183.07,
+"Jonah in the darkness",
+"From there he said: There is no god but You."
+],
+[
+183.07,
+184.6,
+"Jonah in the darkness",
+"Glory be to You."
+],
+[
+184.6,
+187.55,
+"Jonah in the darkness",
+"Truly, I was among the wrongdoers."
+],
+[
+187.55,
+190.7,
+"Jonah in the darkness",
+"Quran, chapter twenty-one, verse eighty-seven."
+],
+[
+194.9,
+205.05,
+"Jonah in the darkness",
+"And the Prophet, peace be upon him, said: No Muslim ever calls upon his Lord with this prayer, about anything, except that Allah answers him."
+],
+[
+205.05,
+208.89,
+"Jonah in the darkness",
+"Jami at-Tirmidhi, three thousand five hundred five."
+],
+[
+222.09,
+227.72,
+"Allah is my Lord",
+"Asma bint Umays said: The Prophet taught me words to say when I am in distress."
+],
+[
+227.72,
+230.68,
+"Allah is my Lord",
+"Allah, Allah is my Lord."
+],
+[
+230.68,
+233.3,
+"Allah is my Lord",
+"I do not associate anything with Him."
+],
+[
+233.3,
+237.42,
+"Allah is my Lord",
+"Sunan Abu Dawud, one thousand five hundred twenty-five."
+],
+[
+242.62,
+244.03,
+"Allah is my Lord",
+"Only a few words."
+],
+[
+244.03,
+246.87,
+"Allah is my Lord",
+"Easy to remember, even on the hardest night."
+],
+[
+260.07,
+270.76,
+"The spring of my heart",
+"Abdullah ibn Masud narrated that the Prophet said: No one is struck by worry or grief and says this prayer, except that Allah removes his sorrow, and replaces it with joy."
+],
+[
+270.76,
+273.48,
+"The spring of my heart",
+"Musnad Ahmad, three thousand seven hundred twelve."
+],
+[
+277.68,
+284.59,
+"The spring of my heart",
+"O Allah, I am Your servant, the son of Your servant, the son of Your maidservant."
+],
+[
+284.59,
+287.1,
+"The spring of my heart",
+"My forelock is in Your hand."
+],
+[
+287.1,
+291.47,
+"The spring of my heart",
+"Your command over me is done, and Your decree for me is just."
+],
+[
+294.67,
+306.19,
+"The spring of my heart",
+"I ask You by every name that is Yours, by which You named Yourself, or revealed in Your Book, or taught to anyone of Your creation, or kept with Yourself in the knowledge of the unseen."
+],
+[
+309.39,
+318.25,
+"The spring of my heart",
+"Make the Quran the spring of my heart, the light of my chest, the remover of my sadness, and the reliever of my worry."
+],
+[
+333.45,
+343.02,
+"Allah is enough for us",
+"When Abraham, peace be upon him, was thrown into the fire, his last words were: Allah is sufficient for us, and He is the best Disposer of affairs."
+],
+[
+343.02,
+348.6,
+"Allah is enough for us",
+"And the companions said the same words when they were told that a great army had gathered against them."
+],
+[
+348.6,
+355.12,
+"Allah is enough for us",
+"Sahih al-Bukhari, four thousand five hundred sixty-three, and Quran, chapter three, verse one hundred seventy-three."
+],
+[
+360.32,
+362.82,
+"Allah is enough for us",
+"Hasbunallahu wa nimal wakil."
+],
+[
+362.82,
+365.05,
+"Allah is enough for us",
+"Allah is enough for me."
+],
+[
+365.05,
+368.83,
+"Allah is enough for us",
+"Say it once more in your heart, and let your shoulders drop."
+],
+[
+384.03,
+387.08,
+"Two promises",
+"Before we end, two short promises from the Quran."
+],
+[
+387.08,
+392.2,
+"Two promises",
+"The first: Verily, in the remembrance of Allah, hearts find rest."
+],
+[
+392.2,
+394.05,
+"Two promises",
+"Chapter thirteen, verse twenty-eight."
+],
+[
+399.25,
+405.12,
+"Two promises",
+"And the second, repeated twice so that we never forget it: So surely, with hardship comes ease."
+],
+[
+405.12,
+407.85,
+"Two promises",
+"Surely, with hardship comes ease."
+],
+[
+407.85,
+410.52,
+"Two promises",
+"Chapter ninety-four, verses five and six."
+],
+[
+421.72,
+426.96,
+"Two promises",
+"Whatever is heavy tonight, you do not have to carry it until morning."
+],
+[
+426.96,
+428.22,
+"Two promises",
+"Put it down, and rest."
+],
+[
+428.22,
+429.07,
+"Two promises",
+"Good night."
+]
+]
+},
+"yt": {
+"dil": "en",
+"title": "Duas for Anxiety Before Sleep | 7 Prophetic Duas for Worry & Sadness · Calm English",
+"description": "Some nights the mind does not stop. These are seven prayers the Prophet, peace be upon him, made in worry, grief and distress, each with its source and meaning, read slowly over flowing ebru marbling.\n\n00:00 When the heart is heavy\n00:50 Worry and grief\n01:37 The prayer of distress\n02:12 O Ever-Living\n02:49 Jonah in the darkness\n03:42 Allah is my Lord\n04:20 The spring of my heart\n05:33 Allah is enough for us\n06:24 Two promises\n\nEnglish meanings of the Quran and hadith in our own simple words, each with its source. Narration is voiced with an AI voice. No recitation, no music beats, no sudden sounds.\nThe prophets are never depicted.\n\nGood night, and peace be upon you.\n#dua #anxiety #islam",
+"tags": [
+"dua for anxiety",
+"dua for anxiety and sleep",
+"dua for worry",
+"dua for sadness",
+"dua for stress",
+"dua of distress",
+"hasbunallah",
+"dua of yunus",
+"islamic duas",
+"calm before sleep",
+"noor at night"
+]
+}
+}
