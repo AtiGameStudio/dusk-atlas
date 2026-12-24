@@ -1,0 +1,143 @@
+{
+ "ad": "s004_kulube_pencere",
+ "ortam": "kulube",
+ "sure": 36,
+ "fps": 30,
+ "araba": [],
+ "yaya": [],
+ "damla": [
+  3,
+  9,
+  15,
+  22,
+  28,
+  33
+ ],
+ "yudum": [
+  14
+ ],
+ "kamera": [
+  [
+   0,
+   54,
+   20,
+   -2.5,
+   1.6,
+   0.5,
+   2.3
+  ],
+  [
+   18,
+   50,
+   24,
+   -2.2,
+   1.4,
+   0.6,
+   2.6
+  ],
+  [
+   36,
+   54,
+   20,
+   -2.5,
+   1.6,
+   0.5,
+   2.3
+  ]
+ ],
+ "yagmur": [
+  [
+   0,
+   1.0
+  ],
+  [
+   36,
+   1.0
+  ]
+ ],
+ "muzik": {
+  "bpm": 56,
+  "tohum": 21,
+  "akorlar": [
+   [
+    45,
+    52,
+    55,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    53,
+    57,
+    60
+   ],
+   [
+    48,
+    52,
+    55,
+    59,
+    62
+   ],
+   [
+    43,
+    50,
+    55,
+    59,
+    62
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    38,
+    50,
+    53,
+    57,
+    60
+   ],
+   [
+    41,
+    48,
+    52,
+    55,
+    60
+   ],
+   [
+    40,
+    47,
+    52,
+    55,
+    59
+   ]
+  ],
+  "olcek": [
+   69,
+   71,
+   72,
+   74,
+   76,
+   79
+  ],
+  "yogunluk": 0.3,
+  "pad": 0.26,
+  "bas": 0.2,
+  "seviye": 2.6
+ },
+ "binaural": [
+  150,
+  4,
+  0.02
+ ],
+ "sahne": "kulube",
+ "dikey": true,
+ "short": {
+  "title": "rain on the cabin window, the cat is asleep 🐈🌧️ #rain #cozy #lofi",
+  "description": "Full 1 hour version on the channel: Rainy Forest Cabin.\n#rainonwindow #cabin #cat #pixelart #sleep"
+ }
+}
