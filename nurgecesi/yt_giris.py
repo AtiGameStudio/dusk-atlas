@@ -12,7 +12,7 @@ c = json.load(open(glob.glob(os.path.join(IMZA, 'client_secret_*.json'))[0]))['i
 PORT = 8765
 RED = f'http://localhost:{PORT}'
 SC = ('https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly '
-      'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube')
+      'https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube https://www.googleapis.com/auth/youtube.force-ssl')
 KANAL = sys.argv[sys.argv.index('--kanal') + 1] if '--kanal' in sys.argv else 'ng'
 ANAHTAR = 'yt:oauth' if KANAL == 'ng' else 'yt:oauth:' + KANAL
 url = 'https://accounts.google.com/o/oauth2/v2/auth?' + urllib.parse.urlencode({
