@@ -12,7 +12,7 @@ export async function kur(cfg) {
 in vec2 p; void main(){ gl_Position = vec4(p,0.,1.); }`;
   const fs = `#version 300 es
 precision highp float;
-uniform vec2 R; uniform float T, B, D, K, S; out vec4 o;
+uniform vec2 R; uniform float T, B, D, K, S, NK, YON; uniform vec3 CA, CB, CC; out vec4 o;
 float h(vec2 p){ p = fract(p*vec2(123.34,456.21)); p += dot(p,p+45.32); return fract(p.x*p.y); }
 float h1(float x){ return fract(sin(x*127.1)*43758.5453); }
 float n2(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
@@ -30,9 +30,10 @@ void main(){
   vec2 uv = (gl_FragCoord.xy - .5*R) / R.y; float t = T, d = D;
   float br = .5 - .5*cos(6.2832*t/S);                      // S sn nefes
   vec2 m = uv + .02*vec2(sin(t*.031), cos(t*.023));         // merkez çok yavaş gezer
-  float r = length(m), a = atan(m.y, m.x);
+  float a = atan(m.y, m.x), r = length(m);
+  if (NK > 2.5) { float sk = 6.2832/NK, aa = mod(a + t*.006, sk) - sk*.5; r = r*cos(aa)/cos(sk*.5); }  // çokgen halkalar (cfg.kenar)
   float z = .32/(r + .02);                                  // derinlik
-  float akis = t*.11;
+  float akis = t*.11*YON;
   float hal = 0.;
   float u = z + akis;
   float f = fract(u), id = floor(u);
@@ -41,8 +42,8 @@ void main(){
   float f2 = fract(u*2. + .25); hal += .35*exp(-pow((f2-.5)/.03, 2.));
   hal *= (.75 + .25*sin(a*3. + t*.05 + id) * sin(a*5. - t*.04)) * (K > 1.01 ? 1.6 : 1.);   // halkada yumuşak dalgalanma; kapakta parlak
   float sis = exp(-r*1.4);
-  vec3 c1 = mix(vec3(.10,.35,.95), vec3(.30,.20,.85), .5+.5*sin(t*.004));
-  vec3 c2 = vec3(.15,.75,1.);
+  vec3 c1 = mix(CA, CB, .5+.5*sin(t*.004));
+  vec3 c2 = CC;
   vec3 col = vec3(.004,.006,.02);
   float derin = smoothstep(.0, .12, r) * (1. - smoothstep(.75, 1.1, r));
   col += mix(c1, c2, .3*br) * hal * derin * (.55 + .45*br) * mix(.55, 1., d) * 1.1;
@@ -59,7 +60,8 @@ void main(){
   const bf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
   const lp = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(lp); gl.vertexAttribPointer(lp, 2, gl.FLOAT, false, 0, 0);
   const U = n => gl.getUniformLocation(pr, n);
-  const uR = U('R'), uT = U('T'), uB = U('B'), uD = U('D'), uK = U('K'), uS = U('S');
+  const uR = U('R'), uT = U('T'), uB = U('B'), uD = U('D'), uK = U('K'), uS = U('S'), uN = U('NK'), uY = U('YON'), uA = U('CA'), uBb = U('CB'), uC = U('CC');
+  const RN = cfg.renk || [[.10,.35,.95],[.30,.20,.85],[.15,.75,1.]];
   gl.viewport(0, 0, GW, GH);
   const th = cfg.thumb || {};
 
@@ -68,7 +70,7 @@ void main(){
     const br = 0.5 - 0.5 * Math.cos(2 * Math.PI * t / NEFES);
     const giris = Math.min(1, t / 6);  // ilk saniyelerde mandala yavaşça belirir
     gl.uniform2f(uR, GW, GH); gl.uniform1f(uT, t); gl.uniform1f(uB, cfg.kapak ? .75 : br);
-    gl.uniform1f(uD, cfg.kapak ? 1 : egri(INIS, t)); gl.uniform1f(uK, cfg.kapak ? 1.05 : giris); gl.uniform1f(uS, cfg.nefes || 10);
+    gl.uniform1f(uD, cfg.kapak ? 1 : egri(INIS, t)); gl.uniform1f(uK, cfg.kapak ? 1.05 : giris); gl.uniform1f(uS, cfg.nefes || 10); gl.uniform1f(uN, cfg.kenar || 0); gl.uniform1f(uY, cfg.yon || 1); gl.uniform3fv(uA, RN[0]); gl.uniform3fv(uBb, RN[1]); gl.uniform3fv(uC, RN[2]);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     c.imageSmoothingQuality = 'high'; c.drawImage(gc, 0, 0, W, H);
     if (cfg.kapak && th.lines) {
