@@ -1,0 +1,150 @@
+{
+ "ad": "tunel",
+ "sahne": "tunel",
+ "ortam": "pad",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "nefes": 8,
+ "inis": [
+  [
+   0,
+   0.6
+  ],
+  [
+   1800,
+   0.85
+  ],
+  [
+   3600,
+   1
+  ]
+ ],
+ "pad": {
+  "akorlar": [
+   [
+    40,
+    52,
+    59,
+    64,
+    66
+   ],
+   [
+    45,
+    57,
+    64,
+    69,
+    71
+   ],
+   [
+    43,
+    55,
+    62,
+    66,
+    71
+   ],
+   [
+    40,
+    52,
+    59,
+    62,
+    67
+   ],
+   [
+    38,
+    50,
+    57,
+    62,
+    66
+   ]
+  ],
+  "akor_sn": 160,
+  "gecis": 60,
+  "lp": 1150,
+  "detune_l": [
+   -1.2,
+   -0.4,
+   0.45,
+   1.2
+  ],
+  "detune_r": [
+   -1.5,
+   -0.5,
+   0.3,
+   1.0
+  ],
+  "binaural": [
+   [
+    0,
+    8
+   ],
+   [
+    300,
+    10
+   ],
+   [
+    3600,
+    10
+   ]
+  ],
+  "tasiyici": 164.8,
+  "binaural_kaz": 0.02
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 2400,
+  "badge": "1 HOUR",
+  "lines": [
+   {
+    "text": "ALPHA WAVES",
+    "size": 36,
+    "bold": true,
+    "spacing": 6,
+    "y": 54
+   },
+   {
+    "text": "calm focus · pure warm tones · nothing else",
+    "size": 15,
+    "y": 330,
+    "color": "#c6f2e8"
+   }
+  ]
+ },
+ "yt": {
+  "title": "Alpha Waves for Calm Focus | Pure Frequency Tones for Study & Work, No Nature Sounds | 1 Hour",
+  "title_tr": "Sakin Odak için Alfa Dalgaları | Ders ve Çalışma için Saf Frekans Sesleri | 1 Saat",
+  "description": "Only frequency. No rain, no birds, no piano, no lyrics: a steady, warm drone and slowly shifting tones with a soft 10 Hz binaural layer underneath. Calm background sound for studying, reading or deep work. Best with headphones.\n\nOn screen, teal square rings of light drift slowly toward you; the light grows a little brighter over the hour.\n\nThis is relaxation music and is not a medical treatment.\n\nOriginal sound and visuals, made for Dusk Atlas.",
+  "description_tr": "Sadece frekans. Yağmur yok, kuş yok, piyano yok, söz yok: sabit, sıcak bir dron ve yavaşça değişen tonlar; altında hafif 10 Hz binaural katman. Ders, okuma ya da derin çalışma için sakin arka plan. Kulaklıkla daha iyi.\n\nEkranda turkuaz kare ışık halkaları yavaşça size doğru akıyor; ışık bir saat boyunca biraz aydınlanıyor.\n\nBu bir rahatlama müziğidir, tıbbi tedavi değildir.",
+  "tags": [
+   "alpha waves",
+   "focus music",
+   "study music",
+   "alpha binaural beats",
+   "concentration music",
+   "pure tones",
+   "music for deep work",
+   "1 hour focus",
+   "dusk atlas",
+   "work music no lyrics"
+  ]
+ },
+ "kenar": 4,
+ "yon": 1,
+ "renk": [
+  [
+   0.1,
+   0.55,
+   0.6
+  ],
+  [
+   0.15,
+   0.4,
+   0.75
+  ],
+  [
+   0.55,
+   1.0,
+   0.85
+  ]
+ ]
+}
