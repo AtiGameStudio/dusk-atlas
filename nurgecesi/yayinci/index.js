@@ -24,7 +24,7 @@ async function api(env, yol, params = {}, method = 'GET') {
 }
 
 const sira = async env => JSON.parse((await env.KAYIT.get('ng:sira')) || '[]');
-const medyaUrl = (g, ad) => `${KOK}/m/${encodeURIComponent(ad)}?k=${g.k}`;
+const medyaUrl = (g, ad) => /^https:/.test(ad) ? ad : `${KOK}/m/${encodeURIComponent(ad)}?k=${g.k}`;
 
 async function log(env, s) {
   const l = JSON.parse((await env.KAYIT.get('ng:log')) || '[]');
@@ -85,7 +85,9 @@ async function ilerlet(env, g) {
         const p = await api(env, `/${y.id}`, { fields: 'permalink' });
         Object.assign(g, { durum: 'yayinda', medya: y.id, link: p.permalink || null, yayin: Date.now() });
         await log(env, `${g.baslik}: yayında`);
-        for (const d of [...g.dosyalar, g.kapak].filter(Boolean)) await env.KAYIT.delete('m:' + d);
+        // Facebook sayfasına da paylaş (hata IG akışını bozmaz). Medya Facebook çekebilsin diye 3 saat sonra silinir.
+        if (g.tur !== 'hikaye' && !g.fb) { g.fb = await fbPaylas(env, g).catch(e => ({ hata: String(e.message || e) })); await log(env, `${g.baslik}: Facebook ${g.fb.id ? 'yayında' : 'hata: ' + g.fb.hata}`); }
+        g.silZaman = Date.now() + 3 * 3600e3;
       } else { g.durum = 'hata'; g.hata = y.error?.message || 'yayın hatası'; await log(env, `${g.baslik}: ${g.hata}`); }
       return true;
     }
@@ -95,6 +97,63 @@ async function ilerlet(env, g) {
     }
   }
   return false;
+}
+
+// ---- Facebook sayfası (KAYIT fb:sayfa = {id, token} süresiz sayfa anahtarı) ----
+async function fbSayfa(env) { return JSON.parse((await env.KAYIT.get('fb:sayfa')) || 'null'); }
+async function fb(env, yol, params = {}, method = 'GET') {
+  const s = await fbSayfa(env); if (!s) return { error: { message: 'Facebook bağlı değil' } };
+  const q = new URLSearchParams({ ...params, access_token: s.token });
+  const r = method === 'GET' ? await fetch(`${G}${yol}?${q}`) : await fetch(`${G}${yol}`, { method, body: q });
+  return r.json().catch(() => ({ error: { message: 'HTTP ' + r.status } }));
+}
+
+async function fbPaylas(env, g) {
+  const s = await fbSayfa(env); if (!s) return { hata: 'Facebook bağlı değil' };
+  const metin = g.metin || '';
+  const videolar = g.dosyalar.filter(d => /\.mp4$/i.test(d)), resimler = g.dosyalar.filter(d => !/\.mp4$/i.test(d));
+  if (g.tur === 'reels' || (g.tur === 'kaydirmali' && !resimler.length && videolar.length)) {
+    const b = await fb(env, `/${s.id}/video_reels`, { upload_phase: 'start' }, 'POST');
+    if (!b.video_id) return { hata: b.error?.message || 'reels başlatılamadı' };
+    const u = await fetch(`https://rupload.facebook.com/video-upload/v27.0/${b.video_id}`, { method: 'POST', headers: { Authorization: 'OAuth ' + s.token, file_url: medyaUrl(g, videolar[0]) } });
+    const uj = await u.json().catch(() => ({}));
+    if (!uj.success) return { hata: uj.debug_info?.message || uj.error?.message || 'reels yüklenemedi' };
+    const f = await fb(env, `/${s.id}/video_reels`, { upload_phase: 'finish', video_id: b.video_id, video_state: 'PUBLISHED', description: metin }, 'POST');
+    return f.success ? { id: b.video_id, tur: 'reels' } : { hata: f.error?.message || 'reels bitirilemedi' };
+  }
+  if (resimler.length === 1) {
+    const p = await fb(env, `/${s.id}/photos`, { url: medyaUrl(g, resimler[0]), message: metin }, 'POST');
+    return p.id ? { id: p.post_id || p.id, tur: 'foto' } : { hata: p.error?.message || 'foto hatası' };
+  }
+  if (resimler.length > 1) {
+    const ek = [];
+    for (const d of resimler.slice(0, 10)) {
+      const p = await fb(env, `/${s.id}/photos`, { url: medyaUrl(g, d), published: 'false' }, 'POST');
+      if (!p.id) return { hata: p.error?.message || 'foto hatası' };
+      ek.push({ media_fbid: p.id });
+    }
+    const q = { message: metin }; ek.forEach((x, i) => q[`attached_media[${i}]`] = JSON.stringify(x));
+    const f = await fb(env, `/${s.id}/feed`, q, 'POST');
+    return f.id ? { id: f.id, tur: 'albüm' } : { hata: f.error?.message || 'gönderi hatası' };
+  }
+  return { hata: 'paylaşılacak dosya yok' };
+}
+
+async function fbIstat(env) {
+  const s = await fbSayfa(env); if (!s) return null;
+  const h = await fb(env, `/${s.id}`, { fields: 'name,link,followers_count,fan_count,picture{url}' });
+  if (h.error) return { hata: h.error.message };
+  const p = await fb(env, `/${s.id}/published_posts`, { fields: 'id,message,created_time,permalink_url,full_picture,shares,reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0)', limit: '25' });
+  const gonderi = (p.data || []).map(x => ({ id: x.id, metin: (x.message || '').split('\n')[0].slice(0, 90), zaman: x.created_time, link: x.permalink_url, resim: x.full_picture || null,
+    tepki: x.reactions?.summary?.total_count ?? 0, yorum: x.comments?.summary?.total_count ?? 0, paylasim: x.shares?.count ?? 0 }));
+  const ins = {};
+  for (const m of ['page_media_view', 'page_total_media_view_unique', 'page_post_engagements', 'page_views_total', 'page_daily_follows_unique', 'page_video_views']) {
+    const i = await fb(env, `/${s.id}/insights`, { metric: m, period: 'day', date_preset: 'last_28d' });
+    if (i.data?.[0]) ins[m] = i.data[0].values.reduce((a, v) => a + (+v.value || 0), 0);
+  }
+  const o = { t: Date.now(), hesap: { ad: h.name, link: h.link, takipci: h.followers_count ?? null, begeni: h.fan_count ?? null, resim: h.picture?.data?.url || null }, gonderi, ins28: ins };
+  await env.KAYIT.put('fb:istat', JSON.stringify(o));
+  return o;
 }
 
 async function istatistik(env) {
@@ -133,6 +192,10 @@ async function calis(env, zorla) {
   const s = await sira(env);
   let degisti = false;
   for (const g of s) {
+    if (g.durum === 'yayinda' && g.silZaman && Date.now() > g.silZaman) {  // Facebook de çektikten sonra geçici medyayı sil
+      for (const d of [...g.dosyalar, g.kapak].filter(Boolean)) await env.KAYIT.delete('m:' + d);
+      delete g.silZaman; degisti = true; continue;
+    }
     if (!['bekliyor', 'isleniyor', 'cocuk'].includes(g.durum)) continue;
     try { if (await ilerlet(env, g)) degisti = true; }
     catch (e) { g.durum = 'hata'; g.hata = String(e.message || e); degisti = true; }
@@ -141,7 +204,9 @@ async function calis(env, zorla) {
   const d = new Date();
   let ist = null;
   if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
-  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok'), yt, uy };
+  let fbi = null;
+  if (zorla || (d.getUTCMinutes() >= 30 && d.getUTCMinutes() < 40)) fbi = await fbIstat(env).catch(e => ({ hata: String(e) }));
+  return { adet: s.length, durumlar: s.map(g => g.durum), ist: ist && (ist.hata || 'ok'), fb: fbi && (fbi.hata || 'ok'), yt, uy };
 }
 
 export default {
@@ -163,6 +228,11 @@ export default {
       return new Response(m.value, { headers: { 'content-type': m.metadata.tip || 'application/octet-stream', 'content-length': String(m.value.byteLength) } });
     }
     // panel "şimdi çalıştır" (ofis Pages Function çağırır)
+    // elle Facebook paylaşımı (dış https dosya adresleriyle): {tur, dosyalar:[url], metin}
+    if (u.pathname === '/fbelle' && req.method === 'POST' && env.PANEL_ANAHTAR && req.headers.get('x-anahtar') === env.PANEL_ANAHTAR) {
+      const g = await req.json(); return Response.json(await fbPaylas(env, g));
+    }
+    if (u.pathname === '/fbistat' && env.PANEL_ANAHTAR && req.headers.get('x-anahtar') === env.PANEL_ANAHTAR) return Response.json(await fbIstat(env));
     if (u.pathname === '/calis' && env.PANEL_ANAHTAR && req.headers.get('x-anahtar') === env.PANEL_ANAHTAR) {
       return Response.json(await calis(env, true));
     }

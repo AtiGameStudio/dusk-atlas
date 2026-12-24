@@ -1351,8 +1351,8 @@
     },
     {
      "baslik": "Satış linkini IG/YT/FB'ye koy",
-     "detay": "",
-     "durum": "sirada",
+     "detay": "IG biyografi, tüm Nur Gecesi YouTube açıklamaları, FB ürün gönderisi",
+     "durum": "yayinda",
      "zaman": "24 Ara"
     },
     {
@@ -1384,9 +1384,9 @@
    "id": "facebook",
    "ad": "Facebook",
    "ikon": "📘",
-   "kisa": "Sayfa açıldı, IG bağlı",
-   "durum": "hazirlaniyor",
-   "ozet": "Nur Gecesi Facebook sayfası (İçerik üreticisi) açıldı, logo+kapak kondu, @nur_gecesi Instagram bağlandı. Kişisel profilde HİÇBİR paylaşım yok. Sıradaki: sayfa yetkili API anahtarı → IG'ye giden her Reels/kart sayfaya da otomatik gider; panelde Facebook istatistiği.",
+   "kisa": "API bağlı, Reels otomatik",
+   "durum": "yayinda",
+   "ozet": "Nur Gecesi Facebook sayfası açık, @nur_gecesi bağlı, süresiz sayfa API anahtarı alındı. Instagram'a giden her Reels ve dua kartı sayfaya da otomatik gidiyor. İstatistik saatte bir yenilenir. Kişisel profilde HİÇBİR paylaşım yok.",
    "adimlar": [
     {
      "baslik": "Facebook sayfası açıldı (facebook.com/nurgecesi)",
@@ -1408,20 +1408,26 @@
     },
     {
      "baslik": "Sayfa yetkili API anahtarı",
-     "detay": "pages_manage_posts",
-     "durum": "sirada",
+     "detay": "Süresiz sayfa anahtarı, bulutta saklı",
+     "durum": "yayinda",
      "zaman": "24 Ara"
     },
     {
      "baslik": "Reels ve kartlar sayfaya otomatik",
-     "detay": "Bulut yayıncıya eklenecek",
-     "durum": "sirada",
+     "detay": "Bugün: Ağlayan kütük + Şikâyet eden deve Reels sayfada",
+     "durum": "yayinda",
      "zaman": "24 Ara"
     },
     {
      "baslik": "Panelde Facebook istatistiği",
      "detay": "",
-     "durum": "fikir",
+     "durum": "yayinda",
+     "zaman": "24 Ara"
+    },
+    {
+     "baslik": "Takipçi büyütme: yorumlara cevap, sayfa davetleri yerine içerik",
+     "detay": "",
+     "durum": "sirada",
      "zaman": ""
     }
    ],

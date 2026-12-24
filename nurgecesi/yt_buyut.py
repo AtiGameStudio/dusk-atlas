@@ -18,7 +18,7 @@ AYAR = {
                                   'Uyumadan önce dinlenecek sakin hikâyeler, dualar ve kıssalar. Her gece yeni bir video.'),
                          'kisa': ('Kısa Kıssalar · 1 Dakikada Bir Hikâye',
                                   'Peygamberimizin ve sahabenin hayatından kısa, kaynaklı hikâyeler.')},
-               alt='🌙 Uyumadan önce dinlenecek tüm hikâyeler: {uzun}\n🔔 Abone ol, her gece yeni hikâye: {abone}\n📲 Instagram: https://www.instagram.com/nur_gecesi',
+               alt='🌙 Uyumadan önce dinlenecek tüm hikâyeler: {uzun}\n🔔 Abone ol, her gece yeni hikâye: {abone}\n📲 Instagram: https://www.instagram.com/nur_gecesi\n🤍 Nur Gecesi’ni destekle · yazdırılabilir dua kartları: https://www.shopier.com/nurgecesi',
                yorum='Bu gece hangi hikâyeyle uyuyorsun? 🌙 Bir sonraki videoda hangi kıssayı ya da duayı dinlemek istersin? Yoruma yaz, en çok istenenle devam edeceğim.'),
     'en': dict(listeler={'uzun': ('Islamic Bedtime Stories · Calm Sleep',
                                   'Calm Islamic stories, duas and Rumi tales to fall asleep to. A new one every week.'),
@@ -117,8 +117,13 @@ for t, pid in liste.items():
 alt = AYAR['alt'].format(uzun=plink['uzun'], frekans=plink['frekans'], abone=abone)
 for v in vid:
     s = v['snippet']
-    if ISARET in s.get('description', ''): continue
-    yeni = (s.get('description', '').rstrip() + '\n\n' + alt + ISARET)[:5000]
+    acik = s.get('description', '')
+    if ISARET in acik:  # alt bilgi var: aynıysa geç, eskiyse (ör. Shopier satırı yoksa) değiştir
+        if alt in acik: continue
+        i = acik.rfind('\n\n' + AYAR['alt'].split('{')[0])
+        if i < 0: continue
+        acik = acik[:i]
+    yeni = (acik.rstrip() + '\n\n' + alt + ISARET)[:5000]
     print('  açıklama:', s['title'][:60])
     if not KURU:
         sn_ = {k: s[k] for k in ('title', 'categoryId', 'tags', 'defaultLanguage', 'defaultAudioLanguage') if k in s}

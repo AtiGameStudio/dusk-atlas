@@ -229,6 +229,23 @@ const kanalBolum = k => `<div class="istat" id="k${k}-istat"></div>
   <h3 class="ara">Planlanan videolar (kanalda)</h3><div id="k${k}-plan"></div>
   <h3 class="ara">Buluttan otomatik yükleme</h3><div id="k${k}-sira"></div>
   <h3 class="ara">Kanalda son videolar</h3><div id="k${k}-son" class="izgara"></div>`;
+const sayi = n => n == null ? '–' : Number(n).toLocaleString('tr-TR');
+function fbBolum() {
+  const F = V.fb; if (!F) return '<div class="bos">Facebook istatistiği ilk kez saat başını 30 geçe toplanır.</div>';
+  if (F.hata) return `<div class="bos hata">Facebook: ${esc(F.hata)}</div>`;
+  const h = F.hesap || {}, i = F.ins28 || {}, g = F.gonderi || [];
+  const k = [[h.takipci, 'Takipçi'], [h.begeni, 'Sayfa beğenisi'], [g.length, 'Gönderi (son 25)'], [i.page_media_view, 'Görüntülenme (28 gün)'], [i.page_total_media_view_unique, 'Tekil izleyici (28 gün)'],
+    [i.page_post_engagements, 'Etkileşim (28 gün)'], [i.page_views_total, 'Sayfa ziyareti (28 gün)'], [i.page_daily_follows_unique, 'Yeni takip (28 gün)'], [i.page_video_views, 'Video izlenme (28 gün)']];
+  return `<div class="istat">${k.map(([d, e]) => `<div class="kutu"><b>${sayi(d)}</b><span>${e}</span></div>`).join('')}</div>
+    <small style="color:var(--soluk)">Son güncelleme ${saat(new Date(F.t))} · her saat yenilenir</small>
+    <h3 class="ara">Sayfadaki son gönderiler</h3>${g.map(x => `<div class="olay"><span class="saat">${esc((x.zaman || '').slice(0, 10))}</span><span class="yazi"><a href="${esc(x.link)}" target="_blank" rel="noopener"><b>${esc(x.metin || '(metinsiz)')}</b></a><br><small style="color:var(--soluk)">❤ ${sayi(x.tepki)} · 💬 ${sayi(x.yorum)} · ↗ ${sayi(x.paylasim)}</small></span></div>`).join('') || '<div class="bos">Henüz gönderi yok.</div>'}`;
+}
+function shopierBolum() {
+  const S = V.shopier;
+  if (!S) return '<div class="bos">Sipariş/satış istatistiği: Shopier iki adımlı doğrulama açılınca otomatik bağlanacak.</div>';
+  return `<div class="istat">${[[S.siparis, 'Sipariş'], [S.ciro, 'Ciro (TL)'], [S.urun, 'Ürün'], [S.bekleyen, 'Teslim bekleyen']].map(([d, e]) => `<div class="kutu"><b>${sayi(d)}</b><span>${e}</span></div>`).join('')}</div>`;
+}
+const OZEL_BOLUM = { facebook: fbBolum, gelir: shopierBolum };
 function projeler() {
   const P = V.projeler || [];
   $('#proje-menu').innerHTML = P.map(p => `<div class="kg"><div class="kg-bas">${esc(p.ikon || '•')} ${esc(p.ad)}</div>
@@ -237,7 +254,7 @@ function projeler() {
     return `<section id="s-p-${esc(p.id)}" class="sayfa ${location.hash === '#p-' + p.id ? 'aktif' : ''}"><div class="sayfa-bas"><h1>${esc(p.ikon || '')} ${esc(p.ad)} <span class="durum d-${d[1]}">${d[0]}</span></h1></div>
       <div class="proje-ozet">${esc(p.ozet || '')}</div>
       ${(p.linkler || []).length ? `<div class="linkler">${p.linkler.map(l => `<a class="btn kucuk" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.ad)} ↗</a>`).join('')}</div>` : ''}
-      ${KANAL_SAYFA[p.id] ? kanalBolum(KANAL_SAYFA[p.id]) : (p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : ''}
+      ${KANAL_SAYFA[p.id] ? kanalBolum(KANAL_SAYFA[p.id]) : OZEL_BOLUM[p.id] ? ((p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : '') + OZEL_BOLUM[p.id]() : (p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : ''}
       <h3 class="ara">Adımlar</h3>${(p.adimlar || []).map(a => { const ad = PLAN_DURUM[a.durum] || PLAN_DURUM.fikir;
         return `<div class="olay"><span class="saat">${esc(a.zaman || '')}</span><span class="yazi"><b>${esc(a.baslik)}</b>${a.detay ? `<br><small style="color:var(--soluk)">${esc(a.detay)}</small>` : ''}</span><span class="durum d-${ad[1]}">${ad[0]}</span></div>`; }).join('') || '<div class="bos">Henüz adım yok.</div>'}
     </section>`; }).join('');
