@@ -1,0 +1,700 @@
+{
+"sahne": "kapadokya",
+"buyut": "yumusak",
+"fps": 24,
+"altyazi": true,
+"ortam": "col",
+"sure": 504.3,
+"thumb": {
+"hazir": true,
+"t": 0,
+"yazi": [
+{
+"m": "309 YEARS ASLEEP",
+"b": 80,
+"y": 150,
+"x": 60
+},
+{
+"m": "The Sleepers of the Cave",
+"b": 40,
+"y": 208,
+"x": 64,
+"w": 640,
+"serif": 1,
+"renk": "#ffd9a8"
+},
+{
+"m": "Surah Al-Kahf · a story for sleep",
+"b": 26,
+"y": 252,
+"x": 66,
+"w": 500,
+"renk": "#e8e0ff"
+}
+]
+},
+"dil": "en",
+"altyaziStil": {
+"boy": 44,
+"renk": "&H00F4F0F0",
+"kenar": "&H00301810",
+"cizgi": 3.5,
+"italik": true,
+"etiket": false,
+"marj": 50,
+"yan": 240
+},
+"tilavet": {
+"okuyucu": "Saood_ash-Shuraym_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 504.3,
+"segment": [
+[
+"tts",
+"iso/dua/ses/54ee4b0ab329.ogg",
+5
+],
+[
+"tts",
+"iso/dua/ses/22b2d0235102.ogg",
+35.05
+],
+[
+"tts",
+"iso/dua/ses/ef13d0ce7309.ogg",
+62.82
+],
+[
+"tts",
+"iso/dua/ses/fc33983e33a4.ogg",
+86.74
+],
+[
+"tts",
+"iso/dua/ses/a3379eb29c9b.ogg",
+105.25
+],
+[
+"tts",
+"iso/dua/ses/70710e848492.ogg",
+120.47
+],
+[
+"tts",
+"iso/dua/ses/dd30847e1ec6.ogg",
+141.84
+],
+[
+"tts",
+"iso/dua/ses/a66e508a7dfe.ogg",
+162.03
+],
+[
+"tts",
+"iso/dua/ses/d0edac4d3057.ogg",
+176.26
+],
+[
+"tts",
+"iso/dua/ses/8a387d0b535a.ogg",
+205.35
+],
+[
+"tts",
+"iso/dua/ses/2237f8076ca5.ogg",
+223.72
+],
+[
+"tts",
+"iso/dua/ses/a406efcb480c.ogg",
+239.2
+],
+[
+"tts",
+"iso/dua/ses/53e53173c4e7.ogg",
+260.97
+],
+[
+"tts",
+"iso/dua/ses/c6526e6a5b19.ogg",
+285.58
+],
+[
+"tts",
+"iso/dua/ses/cd2f6c38fea4.ogg",
+305.88
+],
+[
+"tts",
+"iso/dua/ses/1b6b61c738c7.ogg",
+324.14
+],
+[
+"tts",
+"iso/dua/ses/ab2d5512027c.ogg",
+346.51
+],
+[
+"tts",
+"iso/dua/ses/64f13975e5ce.ogg",
+371.59
+],
+[
+"tts",
+"iso/dua/ses/d41313b312e8.ogg",
+388.39
+],
+[
+"tts",
+"iso/dua/ses/0d98079c2c9b.ogg",
+413.77
+],
+[
+"tts",
+"iso/dua/ses/a70cb2929bff.ogg",
+433.82
+],
+[
+"tts",
+"iso/dua/ses/2e18d5efe5e6.ogg",
+456.21
+]
+],
+"altyazi": [
+[
+5.0,
+8.85,
+"A story for the night",
+"Tonight's story is one of the most beautiful stories in the Quran."
+],
+[
+8.85,
+10.86,
+"A story for the night",
+"A story about sleep."
+],
+[
+10.86,
+18.46,
+"A story for the night",
+"About a few young people, a cave, a dog, and a sleep that lasted for more than three hundred years."
+],
+[
+18.46,
+22.36,
+"A story for the night",
+"It is told in the chapter called al-Kahf, the Cave."
+],
+[
+22.36,
+25.85,
+"A story for the night",
+"Settle into your bed, and let the story carry you."
+],
+[
+35.05,
+40.29,
+"The young believers",
+"Long ago, in a city ruled by a harsh king, there lived a group of young men."
+],
+[
+40.29,
+45.65,
+"The young believers",
+"The people around them worshipped idols, but these young men believed in one God."
+],
+[
+45.65,
+52.7,
+"The young believers",
+"The Quran says: They were young men who believed in their Lord, and We increased them in guidance."
+],
+[
+52.7,
+54.84,
+"The young believers",
+"And We made their hearts firm."
+],
+[
+54.84,
+57.62,
+"The young believers",
+"Chapter eighteen, verses thirteen and fourteen."
+],
+[
+62.82,
+67.51,
+"The young believers",
+"They knew that if they stayed, they would be forced to give up their faith."
+],
+[
+67.51,
+70.7,
+"The young believers",
+"So they decided to leave everything behind."
+],
+[
+70.7,
+73.68,
+"The young believers",
+"Their homes, their families, their city."
+],
+[
+73.68,
+77.54,
+"The young believers",
+"They walked out into the hills, in the quiet of the night."
+],
+[
+86.74,
+88.58,
+"The cave",
+"They found a cave in the mountains."
+],
+[
+88.58,
+91.36,
+"The cave",
+"They went inside, and they made a prayer."
+],
+[
+91.36,
+98.03,
+"The cave",
+"Our Lord, grant us mercy from Yourself, and prepare for us right guidance in our affair."
+],
+[
+98.03,
+100.05,
+"The cave",
+"Chapter eighteen, verse ten."
+],
+[
+105.25,
+106.98,
+"The cave",
+"It is a short prayer."
+],
+[
+106.98,
+110.28,
+"The cave",
+"They did not ask for a palace, or for victory."
+],
+[
+110.28,
+113.27,
+"The cave",
+"They asked only for mercy, and for the right way."
+],
+[
+120.47,
+128.26,
+"The cave",
+"A dog had followed them, and he lay at the entrance of the cave, with his front legs stretched out on the ground."
+],
+[
+128.26,
+130.64,
+"The cave",
+"And then, Allah let sleep fall over them."
+],
+[
+141.84,
+145.17,
+"The long sleep",
+"The Quran describes their sleep with great tenderness."
+],
+[
+145.17,
+149.71,
+"The long sleep",
+"You would see the sun when it rose, turning away from their cave to the right."
+],
+[
+149.71,
+154.75,
+"The long sleep",
+"And when it set, passing them by on the left, while they lay in its open space."
+],
+[
+154.75,
+156.83,
+"The long sleep",
+"Chapter eighteen, verse seventeen."
+],
+[
+162.03,
+165.15,
+"The long sleep",
+"You would think they were awake, yet they were asleep."
+],
+[
+165.15,
+169.04,
+"The long sleep",
+"And We turned them over, to the right and to the left."
+],
+[
+169.04,
+171.06,
+"The long sleep",
+"Chapter eighteen, verse eighteen."
+],
+[
+176.26,
+178.33,
+"The long sleep",
+"Outside, the years passed."
+],
+[
+178.33,
+179.94,
+"The long sleep",
+"Kings came and went."
+],
+[
+179.94,
+181.38,
+"The long sleep",
+"The city changed."
+],
+[
+181.38,
+182.91,
+"The long sleep",
+"Children grew old."
+],
+[
+182.91,
+186.26,
+"The long sleep",
+"And inside the cave, everything was still."
+],
+[
+186.26,
+192.15,
+"The long sleep",
+"Only the slow breathing of the sleepers, and the light of the sun moving softly across the stone."
+],
+[
+205.35,
+207.78,
+"Waking up",
+"Then, one day, Allah woke them."
+],
+[
+207.78,
+209.79,
+"Waking up",
+"They sat up and looked at each other."
+],
+[
+209.79,
+214.06,
+"Waking up",
+"One of them asked: How long have we stayed here?"
+],
+[
+214.06,
+216.52,
+"Waking up",
+"They said: A day, or part of a day."
+],
+[
+216.52,
+218.52,
+"Waking up",
+"Chapter eighteen, verse nineteen."
+],
+[
+223.72,
+224.64,
+"Waking up",
+"They were hungry."
+],
+[
+224.64,
+229.1,
+"Waking up",
+"So they sent one of them to the city with a silver coin, to buy some food."
+],
+[
+229.1,
+234.0,
+"Waking up",
+"They told him: Be gentle, and be careful, so that no one notices you."
+],
+[
+239.2,
+242.35,
+"Waking up",
+"But when he walked into the city, nothing looked the same."
+],
+[
+242.35,
+245.63,
+"Waking up",
+"The streets were different."
+],
+[
+245.63,
+247.48,
+"Waking up",
+"The faces were different."
+],
+[
+247.48,
+249.74,
+"Waking up",
+"And when he held out his coin, the people looked at it in surprise."
+],
+[
+249.74,
+255.77,
+"Waking up",
+"It was a coin from a time long gone, from the days of a king who had died centuries ago."
+],
+[
+260.97,
+262.59,
+"Waking up",
+"The city had changed."
+],
+[
+262.59,
+265.41,
+"Waking up",
+"Its people now believed in one God."
+],
+[
+265.41,
+271.7,
+"Waking up",
+"And the story of the young men who had disappeared long ago, had become a story that people told."
+],
+[
+271.7,
+274.38,
+"Waking up",
+"Now they saw it with their own eyes."
+],
+[
+285.58,
+288.05,
+"How many years",
+"People argued about them."
+],
+[
+288.05,
+290.11,
+"How many years",
+"How many were they?"
+],
+[
+290.11,
+291.96,
+"How many years",
+"Three, and the dog the fourth?"
+],
+[
+291.96,
+294.13,
+"How many years",
+"Five, and the dog the sixth?"
+],
+[
+294.13,
+295.69,
+"How many years",
+"Seven, and the dog the eighth?"
+],
+[
+295.69,
+298.59,
+"How many years",
+"The Quran says: Say, my Lord knows best their number."
+],
+[
+298.59,
+300.68,
+"How many years",
+"Chapter eighteen, verse twenty-two."
+],
+[
+305.88,
+310.62,
+"How many years",
+"And it says: They remained in their cave for three hundred years, and added nine."
+],
+[
+310.62,
+312.94,
+"How many years",
+"Chapter eighteen, verse twenty-five."
+],
+[
+324.14,
+327.35,
+"If Allah wills",
+"In the middle of this story, the Quran gives a small lesson."
+],
+[
+327.35,
+333.67,
+"If Allah wills",
+"And never say of anything: I will surely do that tomorrow, without adding: if Allah wills."
+],
+[
+333.67,
+336.22,
+"If Allah wills",
+"And remember your Lord when you forget."
+],
+[
+336.22,
+339.31,
+"If Allah wills",
+"Chapter eighteen, verses twenty-three and twenty-four."
+],
+[
+346.51,
+348.55,
+"If Allah wills",
+"Tomorrow belongs to Allah."
+],
+[
+348.55,
+350.64,
+"If Allah wills",
+"Our plans are only plans."
+],
+[
+350.64,
+353.4,
+"If Allah wills",
+"And maybe that is a comfort, tonight."
+],
+[
+353.4,
+356.31,
+"If Allah wills",
+"You do not have to hold tomorrow in your hands."
+],
+[
+356.31,
+358.39,
+"If Allah wills",
+"It is already in better hands."
+],
+[
+371.59,
+373.87,
+"Sleep as a sign",
+"The story of the cave is a story of sleep."
+],
+[
+373.87,
+377.4,
+"Sleep as a sign",
+"And in the Quran, sleep itself is called a sign."
+],
+[
+377.4,
+381.62,
+"Sleep as a sign",
+"And among His signs is your sleep, by night and by day."
+],
+[
+381.62,
+383.19,
+"Sleep as a sign",
+"Chapter thirty, verse twenty-three."
+],
+[
+388.39,
+393.85,
+"Sleep as a sign",
+"Every night, Allah takes our souls in sleep, and every morning He returns them."
+],
+[
+393.85,
+398.21,
+"Sleep as a sign",
+"For those young men, the night lasted three hundred and nine years."
+],
+[
+398.21,
+400.76,
+"Sleep as a sign",
+"For us, it lasts only a few hours."
+],
+[
+400.76,
+402.57,
+"Sleep as a sign",
+"But it is the same mercy."
+],
+[
+413.77,
+422.5,
+"Sleep as a sign",
+"The Prophet, peace be upon him, also said: Whoever memorizes the first ten verses of the chapter of the Cave, will be protected from the false messiah."
+],
+[
+422.5,
+424.62,
+"Sleep as a sign",
+"Sahih Muslim, eight hundred nine."
+],
+[
+433.82,
+438.26,
+"Sleep as a sign",
+"So, like those young men, let us make their prayer before we sleep."
+],
+[
+438.26,
+445.01,
+"Sleep as a sign",
+"Our Lord, grant us mercy from Yourself, and prepare for us right guidance in our affair."
+],
+[
+456.21,
+457.44,
+"Sleep as a sign",
+"Rest now."
+],
+[
+457.44,
+463.17,
+"Sleep as a sign",
+"Let the night pass gently over you, the way the sun passed gently over the cave."
+],
+[
+463.17,
+464.13,
+"Sleep as a sign",
+"Good night."
+]
+]
+},
+"yt": {
+"dil": "en",
+"title": "Islamic Bedtime Story for Adults | The Sleepers of the Cave · Surah Al-Kahf · Calm Sleep",
+"description": "A few young believers, a cave, a dog, and a sleep of three hundred and nine years. The story of the People of the Cave from Surah al-Kahf, told slowly for the night, with the verses' meanings and sources, over a quiet valley of caves.\n\n00:00 A story for the night\n00:35 The young believers\n01:26 The cave\n02:21 The long sleep\n03:25 Waking up\n04:45 How many years\n05:24 If Allah wills\n06:11 Sleep as a sign\n\nEnglish meanings of the Quran and hadith in our own simple words, each with its source. Narration is voiced with an AI voice. No recitation, no music beats, no sudden sounds.\nThe prophets are never depicted.\n\nGood night, and peace be upon you.\n#quranstories #surahkahf #sleepstory",
+"tags": [
+"islamic bedtime stories for adults",
+"people of the cave",
+"ashab al kahf",
+"surah kahf story",
+"sleepers of the cave",
+"quran stories",
+"islamic sleep story",
+"prophet stories for adults",
+"calm islamic story",
+"noor at night"
+]
+}
+}
