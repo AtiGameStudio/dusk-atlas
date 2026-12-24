@@ -321,7 +321,7 @@ export async function kur(cfg) {
   {
     const rr = rnd(31), pos = [], aP = [], aE = [], aS = [], n = 4200, alan = 16;
     for (let i = 0; i < n; i++) { const x = (rr() * 2 - 1) * alan, z = (rr() * 2 - 1) * alan; if (kulubede(x, z)) continue; const f = rr();
-      const on = x > X0 - 1 && z > Z0 - 1 && x < X1 + 6 && z < Z1 + 6 ? .35 : 1; // kesitin önündekiler odayı örtmesin
+      const on = x > X0 - 1 && z > Z0 - 1 && (cfg.onYagmur !== undefined || (x < X1 + 6 && z < Z1 + 6)) ? (cfg.onYagmur ?? .35) : 1; // kesitin önündekiler odayı örtmesin (Shorts yakın plan: 0)
       for (const e of [0, 1]) { pos.push(0, 0, z); aP.push(x, f, ust_(x, z)); aE.push(e); aS.push(on); } }
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3));
     g.setAttribute('aP', new THREE.Float32BufferAttribute(aP, 3)); g.setAttribute('aE', new THREE.Float32BufferAttribute(aE, 1)); g.setAttribute('aS', new THREE.Float32BufferAttribute(aS, 1));
