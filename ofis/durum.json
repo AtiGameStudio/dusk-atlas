@@ -594,7 +594,13 @@
   }
  ],
  "nur": {
-  "senden": [],
+  "senden": [
+   {
+    "id": "shopier-2fa",
+    "ne": "Shopier → Hesap Yönetimi → Hesap Güvenliği → İki adımlı doğrulamayı aç (telefon). Sonra Claude API anahtarını alıp PDF teslimatını otomatik yapar.",
+    "zaman": "24 Ara"
+   }
+  ],
   "claude": [
    {
     "id": "ng-uzun-ocak",
@@ -1317,70 +1323,6 @@
    "oncelik": 4
   },
   {
-   "id": "isim",
-   "ad": "İsimli uyku duası",
-   "ikon": "👶",
-   "kisa": "Çocuğun adıyla uyku duası videosu",
-   "durum": "fikir",
-   "ozet": "Çocuğun adı söylenir ve ekranda yazar; sakin gece sahnesi + uyku duası. Önce popüler isimlerle örnek Shorts (Elif, Yusuf, Zeynep, Ömer, Asel, Mehmet…) → istek gelirse kişiye özel (Shopier, sonra).",
-   "adimlar": [
-    {
-     "baslik": "Sahne + isim seslendirme testi",
-     "detay": "",
-     "durum": "fikir",
-     "zaman": ""
-    },
-    {
-     "baslik": "İlk 6 isim Short",
-     "detay": "",
-     "durum": "fikir",
-     "zaman": ""
-    },
-    {
-     "baslik": "Kişiye özel sipariş (sonra)",
-     "detay": "",
-     "durum": "fikir",
-     "zaman": ""
-    }
-   ],
-   "oncelik": 5
-  },
-  {
-   "id": "kandil",
-   "ad": "Kandil & Cuma Mesajları",
-   "ikon": "🕌",
-   "kisa": "Deneme (düşük öncelik)",
-   "durum": "fikir",
-   "ozet": "\"Kandil mesajları\" ve \"cuma mesajları\" Türkiye'de her hafta çok aranıyor. Kart motorumuzla üretilmiş indirilebilir / WhatsApp'tan paylaşılabilir görseller, her görselde Nur Gecesi imzası. Gelir: AdSense reklamı; ayrıca YouTube/IG'ye trafik. Not: Pinterest daha çok tutabilir; site önce küçük bir denemeyle, Pinterest pinlerinin gideceği yer olarak kurulur.",
-   "adimlar": [
-    {
-     "baslik": "Site iskeleti + ilk 60 görsel",
-     "detay": "Cuma, Miraç Kandili, Regaip, Berat; her biri ayrı sayfa (arama için)",
-     "durum": "fikir",
-     "zaman": "Miraç 4 Oca'dan önce"
-    },
-    {
-     "baslik": "Arama motoru kaydı (Google Search Console)",
-     "detay": "",
-     "durum": "fikir",
-     "zaman": ""
-    },
-    {
-     "baslik": "AdSense başvurusu",
-     "detay": "Site birkaç hafta içerik toplayınca; hesap/vergi bilgisi sana kalabilir",
-     "durum": "fikir",
-     "zaman": ""
-    },
-    {
-     "baslik": "Her cuma yeni görseller (otomatik)",
-     "detay": "",
-     "durum": "fikir",
-     "zaman": ""
-    }
-   ],
-   "oncelik": 6
-  },
-  {
    "id": "gelir",
    "ad": "Gelir araştırması",
    "ikon": "💰",
@@ -1395,10 +1337,16 @@
      "zaman": "24 Ara"
     },
     {
-     "baslik": "Ürün 1: Yatmadan Önce 7 Sünnet Dua (PDF, 49,90 TL)",
-     "detay": "10 kart, Arapça+okunuş+anlam+kaynak; ilan görseli hazır",
-     "durum": "hazirlaniyor",
+     "baslik": "Ürün 1 YAYINDA: Yatmadan Önce 7 Sünnet Dua (49,90 TL)",
+     "detay": "shopier.com/nurgecesi/54606216",
+     "durum": "yayinda",
      "zaman": "24 Ara"
+    },
+    {
+     "baslik": "Otomatik PDF teslimatı (Shopier API)",
+     "detay": "API anahtarı için Shopier hesabında iki adımlı doğrulama açılmalı (senden)",
+     "durum": "sirada",
+     "zaman": ""
     },
     {
      "baslik": "Satış linkini IG/YT/FB'ye koy",
@@ -1419,7 +1367,17 @@
      "zaman": ""
     }
    ],
-   "oncelik": 7
+   "oncelik": 7,
+   "linkler": [
+    {
+     "ad": "Ürün sayfası",
+     "url": "https://www.shopier.com/nurgecesi/54606216"
+    },
+    {
+     "ad": "Dükkân",
+     "url": "https://www.shopier.com/nurgecesi"
+    }
+   ]
   },
   {
    "id": "facebook",
@@ -1473,6 +1431,70 @@
      "url": "https://www.facebook.com/nurgecesi"
     }
    ]
+  },
+  {
+   "id": "isim",
+   "ad": "İsimli uyku duası",
+   "ikon": "👶",
+   "kisa": "EN SONA (kullanıcı 24 Ara)",
+   "durum": "fikir",
+   "ozet": "Çocuğun adı söylenir ve ekranda yazar; sakin gece sahnesi + uyku duası. Önce popüler isimlerle örnek Shorts (Elif, Yusuf, Zeynep, Ömer, Asel, Mehmet…) → istek gelirse kişiye özel (Shopier, sonra).",
+   "adimlar": [
+    {
+     "baslik": "Sahne + isim seslendirme testi",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "İlk 6 isim Short",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Kişiye özel sipariş (sonra)",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ],
+   "oncelik": 99
+  },
+  {
+   "id": "kandil",
+   "ad": "Kandil & Cuma Mesajları",
+   "ikon": "🕌",
+   "kisa": "EN SONA (kullanıcı 24 Ara)",
+   "durum": "fikir",
+   "ozet": "\"Kandil mesajları\" ve \"cuma mesajları\" Türkiye'de her hafta çok aranıyor. Kart motorumuzla üretilmiş indirilebilir / WhatsApp'tan paylaşılabilir görseller, her görselde Nur Gecesi imzası. Gelir: AdSense reklamı; ayrıca YouTube/IG'ye trafik. Not: Pinterest daha çok tutabilir; site önce küçük bir denemeyle, Pinterest pinlerinin gideceği yer olarak kurulur.",
+   "adimlar": [
+    {
+     "baslik": "Site iskeleti + ilk 60 görsel",
+     "detay": "Cuma, Miraç Kandili, Regaip, Berat; her biri ayrı sayfa (arama için)",
+     "durum": "fikir",
+     "zaman": "Miraç 4 Oca'dan önce"
+    },
+    {
+     "baslik": "Arama motoru kaydı (Google Search Console)",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "AdSense başvurusu",
+     "detay": "Site birkaç hafta içerik toplayınca; hesap/vergi bilgisi sana kalabilir",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Her cuma yeni görseller (otomatik)",
+     "detay": "",
+     "durum": "fikir",
+     "zaman": ""
+    }
+   ],
+   "oncelik": 99
   }
  ],
  "promptlar": [
