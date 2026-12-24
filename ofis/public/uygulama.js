@@ -139,8 +139,10 @@ function sirali(baslik, l, f, etiket, satir) {
   const s = [...l].sort((a, b) => f(b) - f(a)).slice(0, 5);
   return `<div class="analiz-kutu"><h4>${baslik}</h4>${s.length ? `<ol>${s.map(x => `<li>${satir(x)}<b>${etiket(x)}</b></li>`).join('')}</ol>` : '<p class="soluk">Veri yok</p>'}</div>`;
 }
-function ytAnaliz(v) {
-  const sh = v.filter(x => /#shorts/i.test(x.baslik)), uz = v.filter(x => !/#shorts/i.test(x.baslik));
+const sn = d => { const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(d || '') || []; return (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0); };
+const kisaMi = x => x.sure ? sn(x.sure) <= 180 : /#shorts/i.test(x.baslik);
+function ytAnaliz(v, YS) {
+  const sh = v.filter(kisaMi), uz = v.filter(x => !kisaMi(x));
   const link = x => `<a href="https://www.youtube.com/watch?v=${esc(x.id)}" target="_blank" rel="noopener">${esc((x.baslik || '').replace(/ ?#shorts/i, ''))}</a>`;
   const gun = x => Math.max(1, (Date.now() - new Date(x.tarih)) / 864e5);
   const izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
@@ -155,7 +157,7 @@ function ytAnaliz(v) {
       ${sirali('💚 En yüksek beğeni oranı', v.filter(x => x.izlenme >= 20), x => x.begeni / x.izlenme, x => yuzde(x.begeni, x.izlenme), link)}
       ${sirali('⚡ Günlük en hızlı', v, x => x.izlenme / gun(x), x => n(Math.round(x.izlenme / gun(x))) + '/gün', link)}
     </div>
-    <p class="ipucu">Not: Shorts/uzun ayrımı başlıktaki #shorts etiketinden. Tıklama oranı ve izlenme süresi sadece Studio'da var; ileride YouTube'u bağlarsak buraya gelir.</p>`;
+    <p class="ipucu">Short = 3 dk ve altı. İzlenme saati ve abone YouTube Analytics'ten (2–3 gün gecikmeli).</p>`;
 }
 function igAnaliz(m, h) {
   const link = x => `<a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(IG_TUR[x.tur] || '')}: ${esc(x.metin || '(metinsiz)')}</a>`;
@@ -181,28 +183,36 @@ function igAnaliz(m, h) {
     </div>
     <p class="ipucu">Hesaptaki tüm gönderilerden hesaplanır (saatte bir; eski gönderilerin sayıları sırayla yenilenir). Saat tablosu dolunca en iyi Reels saatlerini buna göre seçeceğim.</p>`;
 }
-async function ytIstat() {
-  try { YS = await fetch('/api/ytistat').then(r => r.json()); } catch (e) { return; }
+const YSK = {};
+async function ytIstat(k = 'ng', on = 'yt') {
+  if (!YSK[k]) { try { YSK[k] = await fetch('/api/ytistat?k=' + k).then(r => r.json()); } catch (e) { return; } }
+  const YS = YSK[k], el = id => document.getElementById(on + '-' + id); if (!el('istat')) return;
   const R = YS.resmi && !YS.resmi.hata ? YS.resmi : null;
-  const v = (YS.videolar || []).filter(x => !x.planli), izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
-  $('#yt-istat').innerHTML = `<div class="kutu"><b>${n(YS.abone)}</b><span>abone</span></div><div class="kutu"><b>${n(v.length ? izl : null)}</b><span>toplam izlenme (${v.length} video)</span></div>
+  const hepsi = YS.videolar || [], v = hepsi.filter(x => !x.planli), izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
+  el('istat').innerHTML = `<div class="kutu"><b>${n(YS.abone)}</b><span>abone</span></div><div class="kutu"><b>${n(v.length ? izl : null)}</b><span>toplam izlenme (${v.length} video)</span></div>
     <div class="kutu"><b>${n(v.length ? beg : null)}</b><span>toplam beğeni</span></div><div class="kutu"><b>${v.length ? n(Math.max(...v.map(x => x.izlenme))) : '–'}</b><span>en çok izlenen</span></div>`
     + (R ? `<div class="kutu"><b>${n(R.yil.saat)} / 4000</b><span>izlenme saati (son 12 ay)</span><div class="cubuk"><i style="width:${Math.min(100, R.yil.saat / 40)}%"></i></div></div>
     <div class="kutu"><b>${n(R.abone)} / 1000</b><span>abone (para kazanma şartı)</span><div class="cubuk"><i style="width:${Math.min(100, R.abone / 10)}%"></i></div></div>
     <div class="kutu"><b>+${n(R.yil.aboneKazanc)} / −${n(R.yil.aboneKayip)}</b><span>abone kazanılan / kaybedilen (12 ay)</span></div>
-    <div class="kutu"><b>${n((YS.videolar || []).filter(x => x.planli).length)}</b><span>planlı video (henüz yayında değil)</span></div>`
+    <div class="kutu"><b>${n(hepsi.filter(x => x.planli).length)}</b><span>planlı video (henüz yayında değil)</span></div>`
     : `<p class="ipucu">${YS.resmi?.hata ? 'Google bağlantı hatası: ' + esc(YS.resmi.hata) : 'Google girişi bekleniyor: bağlanınca gerçek abone ve izlenme saati görünür.'}</p>`);
-  $('#yt-analiz').innerHTML = v.length ? ytAnaliz(v) : '<p class="soluk">Veri yok</p>';
-  $('#yt-son').innerHTML = v.map(x => `<a class="medya" href="https://www.youtube.com/watch?v=${esc(x.id)}" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(x.id)}/mqdefault.jpg" alt="" style="aspect-ratio:16/9">
-    <div><span>▶ ${n(x.izlenme)}</span><span>👍 ${n(x.begeni)}</span><span>${kisaGun(new Date(x.tarih))}</span></div><small class="m-baslik">${esc(x.baslik)}</small></a>`).join('') || '<div class="bos">Veri alınamadı.</div>';
+  el('analiz').innerHTML = v.length ? ytAnaliz(v, YS) : '<p class="soluk">Henüz yayında video yok.</p>';
+  const pl = hepsi.filter(x => x.planli).sort((a, b) => a.tarih.localeCompare(b.tarih));
+  if (el('plan')) el('plan').innerHTML = pl.map(x => { const d = new Date(x.tarih);
+    return `<div class="olay"><span class="saat">${kisaGun(d)} ${saat(d)}</span><span class="rozet r-yt">${kisaMi(x) ? 'Short' : 'Uzun'}</span>
+      <span class="yazi"><a href="https://studio.youtube.com/video/${esc(x.id)}/edit" target="_blank" rel="noopener">${esc(x.baslik)}</a><br><small style="color:var(--soluk)">${haftaGunu(d)}</small></span><span class="durum d-mavi">Planlı</span></div>`; }).join('')
+    || '<div class="bos">Kanalda planlı video yok.</div>';
+  el('son').innerHTML = v.map(x => `<a class="medya" href="https://www.youtube.com/watch?v=${esc(x.id)}" target="_blank" rel="noopener"><img loading="lazy" src="https://i.ytimg.com/vi/${esc(x.id)}/mqdefault.jpg" alt="" style="aspect-ratio:16/9">
+    <div><span>▶ ${n(x.izlenme)}</span><span>👍 ${n(x.begeni)}</span><span>${kisaGun(new Date(x.tarih))}</span></div><small class="m-baslik">${esc(x.baslik)}</small></a>`).join('') || '<div class="bos">Henüz yayında video yok.</div>';
 }
 
 // ---------- BULUT YÜKLEME (YouTube) ----------
 const YT_DURUM = { bekliyor: ['Sırada', 'mavi'], yukleniyor: ['Yükleniyor…', 'altin'], kapak: ['Kapak konuyor…', 'altin'], son: ['Bitiriliyor…', 'altin'], tamam: ['Yüklendi ✓', 'yesil'], hata: ['Hata', 'kirmizi'] };
 const KANAL_AD = { ng: 'Nur Gecesi', en: 'Nur Gecesi EN', da: 'Dusk Atlas' };
-function ytSira() {
-  const l = [...(V.ytsira || [])].sort((a, b) => (b.eklendi || 0) - (a.eklendi || 0)).slice(0, 25);
-  $('#yt-sira').innerHTML = l.length ? l.map(g => { const d = YT_DURUM[g.durum] || YT_DURUM.bekliyor, z = g.yayin ? new Date(g.yayin) : null;
+function ytSira(k = 'ng', hedef = '#yt-sira') {
+  const l = [...(V.ytsira || [])].filter(g => (g.kanal || 'ng') === k).sort((a, b) => (b.eklendi || 0) - (a.eklendi || 0)).slice(0, 25);
+  if (!$(hedef)) return;
+  $(hedef).innerHTML = l.length ? l.map(g => { const d = YT_DURUM[g.durum] || YT_DURUM.bekliyor, z = g.yayin ? new Date(g.yayin) : null;
     const yuzdeY = g.boyut ? Math.round(100 * (g.ofset || 0) / g.boyut) : 0;
     return `<div class="olay"><span class="saat">${z ? kisaGun(z) + ' ' + saat(z) : 'hemen'}</span><span class="rozet r-yt">${esc(KANAL_AD[g.kanal] || g.kanal)}</span>
       <span class="yazi">${g.video ? `<a href="https://www.youtube.com/watch?v=${esc(g.video)}" target="_blank" rel="noopener">${esc(g.baslik)}</a>` : esc(g.baslik)}
@@ -213,6 +223,12 @@ function ytSira() {
 }
 
 // ---------- PROJELER (sol menü kartları) ----------
+const KANAL_SAYFA = { 'ng-en': 'en', dusk: 'da' };
+const kanalBolum = k => `<div class="istat" id="k${k}-istat"></div>
+  <details class="analiz" open><summary>📊 Detaylı analiz</summary><div id="k${k}-analiz"></div></details>
+  <h3 class="ara">Planlanan videolar (kanalda)</h3><div id="k${k}-plan"></div>
+  <h3 class="ara">Buluttan otomatik yükleme</h3><div id="k${k}-sira"></div>
+  <h3 class="ara">Kanalda son videolar</h3><div id="k${k}-son" class="izgara"></div>`;
 function projeler() {
   const P = V.projeler || [];
   $('#proje-menu').innerHTML = P.map(p => `<div class="kg"><div class="kg-bas">${esc(p.ikon || '•')} ${esc(p.ad)}</div>
@@ -221,7 +237,7 @@ function projeler() {
     return `<section id="s-p-${esc(p.id)}" class="sayfa ${location.hash === '#p-' + p.id ? 'aktif' : ''}"><div class="sayfa-bas"><h1>${esc(p.ikon || '')} ${esc(p.ad)} <span class="durum d-${d[1]}">${d[0]}</span></h1></div>
       <div class="proje-ozet">${esc(p.ozet || '')}</div>
       ${(p.linkler || []).length ? `<div class="linkler">${p.linkler.map(l => `<a class="btn kucuk" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.ad)} ↗</a>`).join('')}</div>` : ''}
-      ${(p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : ''}
+      ${KANAL_SAYFA[p.id] ? kanalBolum(KANAL_SAYFA[p.id]) : (p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : ''}
       <h3 class="ara">Adımlar</h3>${(p.adimlar || []).map(a => { const ad = PLAN_DURUM[a.durum] || PLAN_DURUM.fikir;
         return `<div class="olay"><span class="saat">${esc(a.zaman || '')}</span><span class="yazi"><b>${esc(a.baslik)}</b>${a.detay ? `<br><small style="color:var(--soluk)">${esc(a.detay)}</small>` : ''}</span><span class="durum d-${ad[1]}">${ad[0]}</span></div>`; }).join('') || '<div class="bos">Henüz adım yok.</div>'}
     </section>`; }).join('');
@@ -302,6 +318,8 @@ async function yukle() {
   const a = senin(), b = benim();
   $('#selam-alt').textContent = a ? `Sende ${a} iş var. Benim listemde ${b} iş var.` : `Senden beklenen bir şey yok. Benim listemde ${b} iş var.`;
   yakin(); youtube(); instagram(); planlar(); ytSira(); projeler(); promptlar(); uyarilar();
+  for (const k of ['en', 'da']) { ytSira(k, `#k${k}-sira`); ytIstat(k, 'k' + k); }
+  if (YSK.ng) ytIstat();
   const hedef = aktif?.startsWith('s-p-') ? aktif.slice(2) : (ilkSekme.startsWith('p-') && !V._ilk ? ilkSekme : null); V._ilk = 1;
   if (hedef) sekme(hedef);
 }

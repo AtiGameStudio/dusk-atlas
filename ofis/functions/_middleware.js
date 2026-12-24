@@ -60,8 +60,16 @@ export async function onRequest({ request, env, next, waitUntil }) {
     });
   }
   if (P === '/api/ytistat') {  // herkese açık veri: RSS (son 15 video izlenme/beğeni) + kanal sayfası (abone); 30 dk önbellek
-    const ck = new Request('https://ofis.ascdijital.com/_ytistat3'), c = caches.default;
+    const K = ['ng', 'en', 'da'].includes(url.searchParams.get('k')) ? url.searchParams.get('k') : 'ng';
+    const ck = new Request('https://ofis.ascdijital.com/_ytistat4_' + K), c = caches.default;
     const eski = await c.match(ck); if (eski) return eski;
+    if (K !== 'ng') {  // EN / Dusk: sadece Google girişi (yt:oauth:<kanal>)
+      let resmi = null;
+      try { resmi = await ytResmi(env, 'yt:oauth:' + K); } catch (e) { resmi = { hata: String(e).slice(0, 200) }; }
+      const r = J({ abone: resmi?.abone ?? null, video: resmi?.video ?? null, videolar: resmi?.videolar || [], resmi, zaman: new Date().toISOString() });
+      r.headers.set('Cache-Control', 'max-age=900'); waitUntil(c.put(ck, r.clone()));
+      return r;
+    }
     const KANAL = 'UC6__7RNlLk1NIhdbw56D6pg', UA = { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en' };
     const [rss, sayfa] = await Promise.all([fetch('https://www.youtube.com/feeds/videos.xml?channel_id=' + KANAL).then(r => r.text()).catch(() => ''),
       fetch('https://www.youtube.com/channel/' + KANAL, { headers: UA }).then(r => r.text()).catch(() => '')]);
@@ -135,8 +143,8 @@ export async function onRequest({ request, env, next, waitUntil }) {
   return new Response(res.body, { status: res.status, headers: h });
 }
 
-async function ytResmi(env) {
-  const o = await kv(env, 'yt:oauth', null); if (!o) return null;
+async function ytResmi(env, anahtar = 'yt:oauth') {
+  const o = await kv(env, anahtar, null); if (!o) return null;
   const t = await fetch('https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ client_id: o.client_id, client_secret: o.client_secret, refresh_token: o.refresh_token, grant_type: 'refresh_token' }) }).then(r => r.json());
   if (!t.access_token) return { hata: 'token: ' + (t.error || '?') };
   const g = u => fetch(u, { headers: { Authorization: 'Bearer ' + t.access_token } }).then(r => r.json());
