@@ -597,8 +597,9 @@
   "senden": [
    {
     "id": "shopier-2fa",
-    "ne": "Shopier → Hesap Yönetimi → Hesap Güvenliği → İki adımlı doğrulamayı aç (telefon). Sonra Claude API anahtarını alıp PDF teslimatını otomatik yapar.",
-    "zaman": "24 Ara"
+    "baslik": "Shopier: iki adımlı doğrulamayı aç",
+    "detay": "Shopier → Hesap Yönetimi → Hesap Güvenliği → İki adımlı doğrulama (telefon). Sonra Claude API anahtarını alıp PDF teslimatını otomatik yapar.",
+    "zaman": "2026-12-24 13:00"
    }
   ],
   "claude": [
