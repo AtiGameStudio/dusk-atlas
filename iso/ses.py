@@ -82,7 +82,8 @@ KAR = cfg.get("ortam") == "kar"
 KUL = cfg.get("ortam") == "kulube"  # orman kulübesi: yağmur + şömine, şehir/araba yok
 DEN = cfg.get("ortam") == "deniz"  # gece denizi: dalga + kıyı + hafif rüzgâr; yağmur/şehir yok
 KURU = KAR or DEN  # yağmursuz ortamlar
-FRK = cfg.get("ortam") == "frekans"  # frekans/meditasyon: doğa sesi yok; derin drone + akor pedi + kâse + kayan binaural
+FRK = cfg.get("ortam") == "frekans"
+PAD = cfg.get("ortam") == "pad"  # saf frekans pedi (eski delta videosu gibi): bas dron + detune kümeli akorlar, 1 kHz altı, başka ses yok  # frekans/meditasyon: doğa sesi yok; derin drone + akor pedi + kâse + kayan binaural
 M = cfg.get("muzik")
 IR = []
 for k in range(2):
@@ -151,6 +152,38 @@ def frekans(t, n, b0, b1, koy, out):
     return out
 
 
+def pad_sesi(t, n, b0, b1, out):
+    """Eski kanal videosunun ses analizine göre (24 Ara): her nota 4 sesli detune küme (yavaş vuru), kanal başına farklı detune
+    (geniş stereo / binaural benzeri), kök + bir alt oktav bas dronu, akorlar cfg.pad.akor_sn'de bir uzun geçişle; LP ~1 kHz."""
+    P = cfg.get("pad", {}); AK = P.get("akorlar", [[41, 53, 57, 60, 64], [36, 48, 55, 62, 64], [33, 45, 55, 60, 64], [36, 48, 55, 62, 67]])
+    AS = P.get("akor_sn", 180.0); G = P.get("gecis", 60.0)
+    DL = np.array(P.get("detune_l", [-1.15, -0.35, 0.42, 1.3])); DR = np.array(P.get("detune_r", [-1.45, -0.55, 0.3, 0.95]))
+    sm = lambda x: np.sin(np.pi / 2 * np.clip(x, 0, 1)) ** 2
+    kuru = np.zeros((n, 2))
+    for j in range(max(0, int((b0 - G) // AS)), int((b1 + G) // AS) + 1):
+        w = sm((t - (j * AS - G / 2)) / G) * (1 - sm((t - ((j + 1) * AS - G / 2)) / G))
+        if j == 0: w = 1 - sm((t - (AS - G / 2)) / G)
+        if not w.any(): continue
+        ak = AK[j % len(AK)]
+        notalar = [(ak[0] - 12, .55), (ak[0], .8)] + [(q, .5 - .06 * i) for i, q in enumerate(ak[1:])]
+        for q, a in notalar:
+            f = mtof(q); olc = f / 261.6
+            for k, D in ((0, DL), (1, DR)):
+                x = 0
+                for v, d in enumerate(D):
+                    lfo = 0.75 + 0.25 * np.sin(2 * np.pi * t / (23 + 7 * v + 3 * k + q % 5) + v + q)
+                    x = x + np.sin(2 * np.pi * (f + d * olc) * t + v * 1.7 + q) * lfo
+                kuru[:, k] += x * w * a / len(D)
+    for k in range(2):
+        out[:, k] += lp(lp(kuru[:, k], P.get("lp", 950)), P.get("lp", 950) * 1.3) * 0.2
+    BE = P.get("binaural")
+    if BE:
+        ta = P.get("tasiyici", 130.8); kz = P.get("binaural_kaz", 0.02)
+        out[:, 0] += np.sin(2 * np.pi * ta * t) * kz
+        out[:, 1] += np.sin(2 * np.pi * ta * t + faz_egri(BE, t)) * kz
+    return out
+
+
 def blok(b0, b1, bi):
     """[b0, b1) saniye aralığının sesi (stereo float)."""
     n = int(round((b1 - b0) * SR)); i_b = int(round(b0 * SR))
@@ -167,6 +200,8 @@ def blok(b0, b1, bi):
 
     if FRK:
         return frekans(t, n, b0, b1, koy, out)
+    if PAD:
+        return pad_sesi(t, n, b0, b1, out)
 
     # kar: yumuşak rüzgâr (yavaş esintiler), uzak şehir sessizliği
     if KAR:
@@ -314,7 +349,7 @@ while b < SURE:
     b0, b1 = max(0.0, b - ON), min(SURE, b + BLOK)
     x = blok(b0, b1, bi)
     if kazanc is None:
-        kazanc = 0.85 / (np.abs(x).max() + 1e-9) * (0.5 if FRK else 1)
+        kazanc = 0.85 / (np.abs(x).max() + 1e-9) * (0.5 if FRK or PAD else 1)
     x *= kazanc
     nO = int(round((b - b0) * SR))
     if onceki is not None and nO > 0:

@@ -1,0 +1,134 @@
+{
+ "ad": "tunel",
+ "sahne": "tunel",
+ "ortam": "pad",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "nefes": 10,
+ "inis": [
+  [
+   0,
+   1
+  ],
+  [
+   900,
+   0.75
+  ],
+  [
+   2400,
+   0.5
+  ],
+  [
+   3600,
+   0.4
+  ]
+ ],
+ "pad": {
+  "akorlar": [
+   [
+    41,
+    53,
+    57,
+    60,
+    64
+   ],
+   [
+    36,
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    33,
+    45,
+    55,
+    60,
+    64
+   ],
+   [
+    36,
+    48,
+    55,
+    62,
+    67
+   ],
+   [
+    41,
+    53,
+    60,
+    64,
+    69
+   ],
+   [
+    36,
+    48,
+    55,
+    60,
+    62
+   ]
+  ],
+  "akor_sn": 200,
+  "gecis": 70,
+  "lp": 1050,
+  "binaural": [
+   [
+    0,
+    4
+   ],
+   [
+    600,
+    3
+   ],
+   [
+    1500,
+    2
+   ],
+   [
+    3600,
+    2
+   ]
+  ],
+  "tasiyici": 130.8,
+  "binaural_kaz": 0.02
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 1500,
+  "badge": "1 HOUR",
+  "lines": [
+   {
+    "text": "DEEP SLEEP",
+    "size": 36,
+    "bold": true,
+    "spacing": 7,
+    "y": 54
+   },
+   {
+    "text": "delta waves · pure warm tones · nothing else",
+    "size": 15,
+    "y": 330,
+    "color": "#bcd4ff"
+   }
+  ]
+ },
+ "yt": {
+  "title": "Delta Waves Deep Sleep Music | Pure Warm Frequency Tones, No Nature Sounds | 1 Hour",
+  "title_tr": "Delta Dalgaları Derin Uyku Müziği | Sadece Sıcak Frekans Sesleri, Doğa Sesi Yok | 1 Saat",
+  "description": "Only frequency. No rain, no birds, no piano, no sudden sounds: a deep, warm drone and slowly shifting tones that gently beat against each other, with a soft 2 Hz binaural layer underneath. Best with headphones.\n\nOn screen, soft rings of blue light drift slowly inward and breathe every ten seconds. Let it play in the dark and fall asleep.\n\nThis is relaxation music and is not a medical treatment.\n\nOriginal sound and visuals, made for Dusk Atlas.",
+  "description_tr": "Sadece frekans. Yağmur yok, kuş yok, piyano yok, ani ses yok: derin, sıcak bir dron ve birbirine yumuşakça vuran, yavaşça değişen tonlar; altında hafif 2 Hz binaural katman. Kulaklıkla daha iyi.\n\nEkranda mavi ışık halkaları yavaşça içeri akıyor ve on saniyede bir nefes alıyor. Karanlıkta açık bırakın ve uykuya dalın.\n\nBu bir rahatlama müziğidir, tıbbi tedavi değildir.",
+  "tags": [
+   "delta waves",
+   "deep sleep music",
+   "sleep frequency",
+   "binaural beats sleep",
+   "delta waves sleep",
+   "pure tones",
+   "sleep music no nature sounds",
+   "1 hour sleep",
+   "dusk atlas",
+   "meditation music"
+  ]
+ }
+}
