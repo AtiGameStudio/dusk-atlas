@@ -1,0 +1,124 @@
+{
+ "ad": "aurora",
+ "sahne": "aurora",
+ "ortam": "kar",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "inis": [
+  [
+   0,
+   1
+  ],
+  [
+   600,
+   0.7
+  ],
+  [
+   1500,
+   0.25
+  ],
+  [
+   3600,
+   0
+  ]
+ ],
+ "muzik": {
+  "bpm": 50,
+  "tohum": 31,
+  "akorlar": [
+   [
+    50,
+    57,
+    62,
+    65,
+    69
+   ],
+   [
+    46,
+    53,
+    58,
+    62,
+    65
+   ],
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    55,
+    58,
+    62
+   ],
+   [
+    46,
+    53,
+    57,
+    62,
+    65
+   ]
+  ],
+  "olcek": [
+   69,
+   72,
+   74,
+   76,
+   77,
+   81
+  ],
+  "yogunluk": 0.22,
+  "pad": 0.28,
+  "bas": 0.18,
+  "seviye": 2.3
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 1500,
+  "badge": "1 HOUR",
+  "lines": [
+   {
+    "text": "NORTHERN LIGHTS",
+    "size": 34,
+    "bold": true,
+    "spacing": 5,
+    "y": 54
+   },
+   {
+    "text": "frozen lake · soft winter wind · gentle piano",
+    "size": 15,
+    "y": 330,
+    "color": "#cfe6e0"
+   }
+  ]
+ },
+ "yt": {
+  "title": "Northern Lights over a Frozen Lake | Soft Winter Wind & Gentle Piano | 1 Hour Sleep Music",
+  "title_tr": "Donmuş Gölün Üstünde Kuzey Işıkları | Yumuşak Kış Rüzgârı ve Sakin Piyano | 1 Saat Uyku Müziği",
+  "description": "A frozen lake deep in the north. Green and violet curtains of light drift slowly over the pines, a single cabin window glows on the far shore, and a few snowflakes fall in the still air. The last blue of dusk fades into a deep, starry night over the hour.\n\nSounds: soft winter wind and a slow, quiet piano. No rain, no sudden sounds, nothing bright: made to be left on while you fall asleep, read or rest.\n\nOriginal visuals and music, generated for Dusk Atlas.",
+  "description_tr": "Kuzeyde donmuş bir göl. Yeşil ve mor ışık perdeleri çamların üstünde yavaşça dalgalanıyor, karşı kıyıda tek bir kulübe penceresi yanıyor, durgun havada birkaç kar tanesi düşüyor. Bir saat boyunca alacakaranlığın son mavisi yıldızlı, derin bir geceye dönüşüyor.\n\nSesler: yumuşak kış rüzgârı ve yavaş, sessiz bir piyano. Yağmur yok, ani ses yok: uyurken, okurken ya da dinlenirken açık bırakmak için.",
+  "tags": [
+   "northern lights",
+   "aurora borealis",
+   "sleep music",
+   "frozen lake",
+   "winter ambience",
+   "relaxing piano",
+   "calm music for sleep",
+   "1 hour sleep",
+   "dusk atlas",
+   "cozy winter night"
+  ]
+ }
+}

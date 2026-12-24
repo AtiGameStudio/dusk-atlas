@@ -80,6 +80,8 @@ def ep(f, sure, hiz):  # FM elektrik piyano
 DUSUS = math.sqrt(2.78 / 4.9)
 KAR = cfg.get("ortam") == "kar"
 KUL = cfg.get("ortam") == "kulube"  # orman kulübesi: yağmur + şömine, şehir/araba yok
+DEN = cfg.get("ortam") == "deniz"  # gece denizi: dalga + kıyı + hafif rüzgâr; yağmur/şehir yok
+KURU = KAR or DEN  # yağmursuz ortamlar
 FRK = cfg.get("ortam") == "frekans"  # frekans/meditasyon: doğa sesi yok; derin drone + akor pedi + kâse + kayan binaural
 M = cfg.get("muzik")
 IR = []
@@ -172,8 +174,25 @@ def blok(b0, b1, bi):
             g = rng.standard_normal(n)
             es = 0.55 + 0.3 * np.sin(2 * np.pi * t / 37 + k * 1.3) + 0.15 * np.sin(2 * np.pi * t / 11.3 + 2 * k)
             out[:, k] += (lp(g, 380, 2) * 0.55 + bp(g, 600, 2400) * 0.05) * es * 0.22
+    # deniz: sürekli alçak dalga uğultusu + deterministik dalga kırılmaları (~9–15 sn) + geri çekilen köpük hışırtısı
+    if DEN:
+        for k in range(2):
+            g = rng.standard_normal(n)
+            out[:, k] += lp(g, 240, 2) * (0.5 + 0.12 * np.sin(2 * np.pi * t / 29 + k)) * 0.3
+            out[:, k] += lp(g, 420, 2) * (0.55 + 0.3 * np.sin(2 * np.pi * t / 41 + 1.7 * k)) * 0.05  # rüzgâr
+        DS = 12.0
+        for j in range(max(0, int((b0 - 22) // DS)), int(b1 // DS) + 1):
+            h = jshash(j * 2.3 + 1); td = j * DS + h * 4.5; guc = 0.55 + 0.45 * jshash(j * 4.1 + 2)
+            dr = np.random.default_rng(3000 + j); L = int(16 * SR); tt = np.arange(L) / SR
+            sis = np.clip(tt / 3.2, 0, 1) ** 2 * np.exp(-np.maximum(tt - 3.2, 0) / 1.6)   # kabarma + kırılma
+            cek = np.clip((tt - 4.0) / 1.5, 0, 1) * np.exp(-np.maximum(tt - 5.5, 0) / 3.2)  # geri çekilen köpük
+            for k, p_ in ((0, (h - .5) * 1.1), (1, (h - .5) * 1.1 + 0.15)):
+                gg = dr.standard_normal(L)
+                w = lp(gg, 520, 2) * sis * 0.5 + bp(gg, 700, 2600) * sis ** 3 * 0.10 + bp(gg, 1100, 4200) * cek * 0.05
+                w *= np.minimum(1, np.minimum(tt, 16 - tt) / 0.5) * guc * 0.42
+                koy(w, td, p_ + (0.2 if k else -0.2))
     # yağmur yatağı
-    for k in range(2 if not KAR else 0):
+    for k in range(2 if not KURU else 0):
         g = rng.standard_normal(n)
         yatak = bp(g, 500, 9000) * 0.5 + lp(g, 900) * 0.6
         mod = 1 + 0.12 * np.sin(2 * np.pi * t / 23 + k) + 0.06 * np.sin(2 * np.pi * t / 7.3 + 2 * k)
@@ -188,13 +207,13 @@ def blok(b0, b1, bi):
             np.add.at(d, idx, rng.uniform(0.3, 1, idx.size))
             m[:, k] = renk(rng.standard_normal(n)) * fftconvolve(d, zarf)[:n] * kazanc
         return m * yog[:, None]
-    if not KAR:
+    if not KURU:
         out += tikirti(260, 6, lambda x: hp(x, 2500), 0.05)
         out += pan(tikirti(70, 25, lambda x: bp(x, 250, 1400), 0.09)[:, 0], -0.3)
 
     # uzak şehir uğultusu
     u = hp(np.cumsum(rng.standard_normal(n)), 8); u = lp(u, 140, 4); u /= np.abs(u).max() + 1e-9
-    out += pan(u * (0.09 + 0.02 * np.sin(2 * np.pi * t / 31)) * (0.5 if KAR else 1) * (0 if KUL else 1), 0.1)
+    out += pan(u * (0.09 + 0.02 * np.sin(2 * np.pi * t / 31)) * (0.5 if KAR else 1) * (0 if KUL or DEN else 1), 0.1)
 
     # şömine (kulübe): alçak alev uğultusu + seyrek çıtırtı; cfg.atesSon'dan sonra yavaşça kora döner
     if KUL:
@@ -225,7 +244,7 @@ def blok(b0, b1, bi):
 
     # tente damlası
     L = int(0.25 * SR); tt = np.arange(L) / SR
-    for i, td in enumerate([] if KAR else cfg.get("damla", [])):
+    for i, td in enumerate([] if KURU else cfg.get("damla", [])):
         ta = td + DUSUS
         if ta + 0.25 < b0 or ta > b1:
             continue
