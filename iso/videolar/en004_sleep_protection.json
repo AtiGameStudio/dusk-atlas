@@ -1,0 +1,614 @@
+{
+"sahne": "hat",
+"buyut": "yumusak",
+"fps": 24,
+"altyazi": false,
+"ortam": "kalem",
+"sure": 534.6,
+"thumb": {
+"hazir": true,
+"t": 300,
+"yazi": [
+{
+"m": "The Prophet's ﷺ",
+"b": 40,
+"y": 175,
+"k": 1,
+"renk": "#7a4214"
+},
+{
+"m": "NIGHT ROUTINE",
+"b": 66,
+"y": 262
+},
+{
+"m": "FOR PROTECTION",
+"b": 58,
+"y": 335
+},
+{
+"m": "Ayat al-Kursi · 3 Quls · Before Sleep Duas",
+"b": 26,
+"y": 405,
+"k": 1,
+"renk": "#7a4214"
+}
+]
+},
+"dil": "en",
+"tilavet": {
+"okuyucu": "Saood_ash-Shuraym_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 534.6,
+"segment": [
+[
+"tts",
+"iso/dua/ses/3ec8bb46005b.ogg",
+5
+],
+[
+"tts",
+"iso/dua/ses/c45de8c783ec.ogg",
+27.9
+],
+[
+"tts",
+"iso/dua/ses/30d3cd037ddf.ogg",
+44.21
+],
+[
+"tts",
+"iso/dua/ses/aa76cfb67323.ogg",
+62.17
+],
+[
+"tts",
+"iso/dua/ses/de124dcd381b.ogg",
+91.36
+],
+[
+"tts",
+"iso/dua/ses/257c9be1536e.ogg",
+108.63
+],
+[
+"tts",
+"iso/dua/ses/5a47c150d8c9.ogg",
+134.64
+],
+[
+"tts",
+"iso/dua/ses/0f2838127bd6.ogg",
+149.96
+],
+[
+"tts",
+"iso/dua/ses/4a8f1bd70c50.ogg",
+165.28
+],
+[
+"tts",
+"iso/dua/ses/8331e6b53920.ogg",
+193.17
+],
+[
+"tts",
+"iso/dua/ses/f816b5444986.ogg",
+210.95
+],
+[
+"tts",
+"iso/dua/ses/4202f7948176.ogg",
+227.43
+],
+[
+"tts",
+"iso/dua/ses/8602660d8f7e.ogg",
+244.82
+],
+[
+"tts",
+"iso/dua/ses/107a00196da1.ogg",
+270.69
+],
+[
+"tts",
+"iso/dua/ses/4e92867a1853.ogg",
+294.41
+],
+[
+"tts",
+"iso/dua/ses/5b9f275f2c02.ogg",
+311.47
+],
+[
+"tts",
+"iso/dua/ses/4e561510db0d.ogg",
+328.56
+],
+[
+"tts",
+"iso/dua/ses/1e3df4fde134.ogg",
+354.4
+],
+[
+"tts",
+"iso/dua/ses/5bd10f0a7f1e.ogg",
+384.38
+],
+[
+"tts",
+"iso/dua/ses/8e7f765c2e13.ogg",
+442.22
+],
+[
+"tts",
+"iso/dua/ses/5cf40997aa82.ogg",
+460.59
+],
+[
+"tts",
+"iso/dua/ses/28a9310e9043.ogg",
+488.41
+]
+],
+"altyazi": [
+[
+5.0,
+9.21,
+"The Night Routine",
+"Tonight, we will follow the night routine of the Prophet, peace be upon him."
+],
+[
+9.21,
+12.08,
+"The Night Routine",
+"Simple things he did every night before sleep."
+],
+[
+12.08,
+15.87,
+"The Night Routine",
+"Small words of protection, that take only a few minutes."
+],
+[
+15.87,
+20.7,
+"The Night Routine",
+"You can listen with your eyes closed, and let each one settle in your heart."
+],
+[
+27.9,
+29.93,
+"The Night Routine",
+"Let your body grow heavy."
+],
+[
+29.93,
+32.53,
+"The Night Routine",
+"Let your breath slow down."
+],
+[
+32.53,
+35.01,
+"The Night Routine",
+"There is nothing more to do today."
+],
+[
+44.21,
+51.83,
+"Wudu and the right side",
+"The Prophet, peace be upon him, said to one of his companions: When you go to your bed, perform ablution as you do for prayer."
+],
+[
+51.83,
+53.97,
+"Wudu and the right side",
+"Then lie down on your right side."
+],
+[
+53.97,
+57.97,
+"Wudu and the right side",
+"Sahih al-Bukhari, two hundred forty-seven, and Sahih Muslim."
+],
+[
+62.17,
+67.61,
+"Wudu and the right side",
+"And then he taught him to say: O Allah, I submit myself to You."
+],
+[
+67.61,
+69.64,
+"Wudu and the right side",
+"I turn my face to You."
+],
+[
+69.64,
+77.29,
+"Wudu and the right side",
+"I entrust my affairs to You, and I rely on You completely, out of hope and out of awe of You."
+],
+[
+77.29,
+81.97,
+"Wudu and the right side",
+"There is no refuge and no escape from You, except to You."
+],
+[
+81.97,
+87.16,
+"Wudu and the right side",
+"I believe in Your Book which You revealed, and in Your Prophet whom You sent."
+],
+[
+91.36,
+95.06,
+"Wudu and the right side",
+"And he said: If you die that night, you die upon the natural faith."
+],
+[
+95.06,
+97.43,
+"Wudu and the right side",
+"So make these the last words you say."
+],
+[
+108.63,
+112.45,
+"The Verse of the Throne",
+"Abu Hurayrah was once guarding the charity of Ramadan at night."
+],
+[
+112.45,
+118.17,
+"The Verse of the Throne",
+"A visitor came to him and said: When you go to your bed, recite the Verse of the Throne."
+],
+[
+118.17,
+123.3,
+"The Verse of the Throne",
+"A guardian from Allah will stay with you, and no devil will come near you until morning."
+],
+[
+123.3,
+127.36,
+"The Verse of the Throne",
+"The Prophet, peace be upon him, said: He told you the truth."
+],
+[
+127.36,
+130.44,
+"The Verse of the Throne",
+"Sahih al-Bukhari, two thousand three hundred eleven."
+],
+[
+134.64,
+136.82,
+"The Verse of the Throne",
+"Here is its meaning, slowly."
+],
+[
+136.82,
+137.96,
+"The Verse of the Throne",
+"Allah."
+],
+[
+137.96,
+143.74,
+"The Verse of the Throne",
+"There is no god but Him, the Ever-Living, the Sustainer of all existence."
+],
+[
+143.74,
+146.76,
+"The Verse of the Throne",
+"Neither drowsiness overtakes Him, nor sleep."
+],
+[
+149.96,
+154.66,
+"The Verse of the Throne",
+"To Him belongs whatever is in the heavens and whatever is on the earth."
+],
+[
+154.66,
+158.95,
+"The Verse of the Throne",
+"Who is it that can intercede with Him, except by His permission?"
+],
+[
+158.95,
+162.08,
+"The Verse of the Throne",
+"He knows what is before them, and what is behind them."
+],
+[
+165.28,
+169.58,
+"The Verse of the Throne",
+"And they encompass nothing of His knowledge, except what He wills."
+],
+[
+169.58,
+175.16,
+"The Verse of the Throne",
+"His Throne extends over the heavens and the earth, and guarding them does not tire Him."
+],
+[
+175.16,
+178.37,
+"The Verse of the Throne",
+"And He is the Most High, the Most Great."
+],
+[
+178.37,
+181.97,
+"The Verse of the Throne",
+"Quran, chapter two, verse two hundred fifty-five."
+],
+[
+193.17,
+194.53,
+"The Verse of the Throne",
+"Think about that for a moment."
+],
+[
+194.53,
+197.76,
+"The Verse of the Throne",
+"Tonight, while you sleep, He does not sleep."
+],
+[
+197.76,
+199.75,
+"The Verse of the Throne",
+"Your worries can rest with Him."
+],
+[
+210.95,
+219.26,
+"The last two verses of al-Baqarah",
+"The Prophet, peace be upon him, said: Whoever recites the last two verses of Surah al-Baqarah at night, they will be enough for him."
+],
+[
+219.26,
+223.23,
+"The last two verses of al-Baqarah",
+"Sahih al-Bukhari, five thousand nine, and Sahih Muslim."
+],
+[
+227.43,
+229.37,
+"The last two verses of al-Baqarah",
+"Their meaning ends with a prayer."
+],
+[
+229.37,
+232.65,
+"The last two verses of al-Baqarah",
+"Allah does not burden a soul beyond what it can bear."
+],
+[
+232.65,
+237.0,
+"The last two verses of al-Baqarah",
+"Our Lord, do not take us to task if we forget or make a mistake."
+],
+[
+237.0,
+241.62,
+"The last two verses of al-Baqarah",
+"Our Lord, do not place on us a burden like the one You placed on those before us."
+],
+[
+244.82,
+249.47,
+"The last two verses of al-Baqarah",
+"Our Lord, do not burden us with what we have no strength to bear."
+],
+[
+249.47,
+253.68,
+"The last two verses of al-Baqarah",
+"Pardon us, forgive us, and have mercy on us."
+],
+[
+253.68,
+255.81,
+"The last two verses of al-Baqarah",
+"You are our Protector."
+],
+[
+255.81,
+259.49,
+"The last two verses of al-Baqarah",
+"Quran, chapter two, verse two hundred eighty-six."
+],
+[
+270.69,
+281.37,
+"The three Quls",
+"Aisha, may Allah be pleased with her, said: Every night, when the Prophet went to bed, he would cup his hands together, recite into them the last three chapters of the Quran, and blow gently into them."
+],
+[
+281.37,
+286.29,
+"The three Quls",
+"Then he would wipe his hands over as much of his body as he could, beginning with his head and face."
+],
+[
+286.29,
+287.75,
+"The three Quls",
+"He did this three times."
+],
+[
+287.75,
+290.21,
+"The three Quls",
+"Sahih al-Bukhari, five thousand seventeen."
+],
+[
+294.41,
+299.03,
+"The three Quls",
+"The first: Say, He is Allah, the One."
+],
+[
+299.03,
+301.96,
+"The three Quls",
+"Allah, the Eternal Refuge."
+],
+[
+301.96,
+305.12,
+"The three Quls",
+"He neither begets, nor is born."
+],
+[
+305.12,
+307.27,
+"The three Quls",
+"And there is none comparable to Him."
+],
+[
+311.47,
+324.36,
+"The three Quls",
+"The second: Say, I seek refuge with the Lord of daybreak, from the evil of what He has created, from the evil of the darkness when it settles, and from the evil of the envier when he envies."
+],
+[
+328.56,
+343.2,
+"The three Quls",
+"The third: Say, I seek refuge with the Lord of mankind, the King of mankind, the God of mankind, from the evil of the whisperer who withdraws, who whispers into the hearts of people."
+],
+[
+354.4,
+361.39,
+"Glory, praise and greatness",
+"Fatimah, the daughter of the Prophet, once asked her father for a servant, because her hands were tired from work."
+],
+[
+361.39,
+366.96,
+"Glory, praise and greatness",
+"He came to her at night and said: Shall I not tell you something better than a servant?"
+],
+[
+366.96,
+376.99,
+"Glory, praise and greatness",
+"When you go to your bed, say Subhan Allah thirty-three times, Alhamdulillah thirty-three times, and Allahu Akbar thirty-four times."
+],
+[
+376.99,
+380.18,
+"Glory, praise and greatness",
+"Sahih al-Bukhari, three thousand seven hundred five."
+],
+[
+384.38,
+387.95,
+"Glory, praise and greatness",
+"Subhan Allah means: Glory be to Allah."
+],
+[
+387.95,
+392.24,
+"Glory, praise and greatness",
+"Alhamdulillah means: All praise belongs to Allah."
+],
+[
+392.24,
+396.37,
+"Glory, praise and greatness",
+"And Allahu Akbar means: Allah is the Greatest."
+],
+[
+396.37,
+401.02,
+"Glory, praise and greatness",
+"You can count them now on your fingers, slowly, with the rhythm of your breath."
+],
+[
+442.22,
+454.67,
+"The last words",
+"When the Prophet, peace be upon him, lay down to sleep, he would place his right hand under his cheek and say: O Allah, protect me from Your punishment on the day You resurrect Your servants."
+],
+[
+454.67,
+456.39,
+"The last words",
+"Sunan Abu Dawud, five thousand forty-five."
+],
+[
+460.59,
+465.01,
+"The last words",
+"And he would say: In Your name, O Allah, I die and I live."
+],
+[
+465.01,
+473.67,
+"The last words",
+"And when he woke up, he would say: All praise belongs to Allah, who gave us life after He caused us to die, and to Him is the return."
+],
+[
+473.67,
+477.21,
+"The last words",
+"Sahih al-Bukhari, six thousand three hundred twenty-four."
+],
+[
+488.41,
+491.48,
+"The last words",
+"Sleep is a small rest for the soul."
+],
+[
+491.48,
+493.78,
+"The last words",
+"Every morning is a new beginning."
+],
+[
+493.78,
+498.48,
+"The last words",
+"May Allah protect you tonight, and wake you to a gentle morning."
+],
+[
+498.48,
+499.44,
+"The last words",
+"Good night."
+]
+]
+},
+"yt": {
+"dil": "en",
+"title": "Duas Before Sleeping for Protection | The Prophet's ﷺ Night Routine · Ayat al-Kursi Meaning",
+"description": "What did the Prophet, peace be upon him, do every night before he slept? Wudu, the right side, Ayat al-Kursi, the last two verses of al-Baqarah, the three Quls, and a few short words of protection. All with authentic sources, slowly, in English.\n\n00:00 The Night Routine\n00:44 Wudu and the right side\n01:48 The Verse of the Throne\n03:30 The last two verses of al-Baqarah\n04:30 The three Quls\n05:54 Glory, praise and greatness\n07:22 The last words\n\nEnglish meanings of the Quran and hadith in our own simple words, each with its source. Narration is voiced with an AI voice. No recitation, no music beats, no sudden sounds.\nThe prophets are never depicted.\n\nGood night, and peace be upon you.\n#dua #sunnah #islamicsleep",
+"tags": [
+"dua before sleeping",
+"dua before sleeping for protection",
+"night routine sunnah",
+"ayatul kursi before sleep",
+"3 quls before sleep",
+"islamic sleep",
+"duas before sleep",
+"sunnah before sleeping",
+"bedtime duas",
+"protection dua",
+"noor at night"
+]
+}
+}
