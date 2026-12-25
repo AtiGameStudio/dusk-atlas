@@ -8,6 +8,12 @@ Dil: İngilizce ana; başlık/açıklama + ses Türkçe ek. Durum: kullanıcı a
 - Her videoda bir yere saklı tek kırmızı vida (izleyici arar).
 - Gerçek olay, en az 2 kaynak; kaynaklar açıklamada. Kaynaklar çelişiyorsa söyle.
 
+## Görüntü dili (25 Ara, kullanıcının iki isteği)
+- "Alex Vede gibi dış kontur" + "ortamlar anime gibi, karakterler değil". Kopya yok; ilke alınır: kopan/kalınlaşan mürekkep çizgisi, tek parça gölge lekesi, 2–3 renk, kuru fırça tarama; boyanmış kümülüs gökyüzü, yanan pencere, ışık huzmesi.
+- Figürler yüzsüz torna tahtası kalır. Yazılar fırça lekesi üstünde; altın çerçeveli kutu yok.
+- Her video kendi paletini alır: göl = turkuaz + toprak, Türk = bordo + mum, bira = mor akşam + kehribar.
+- Kod: `iso/sahneler/osl_kit.js` (`kur0({cizgi:{murek,golge,isik,ton,esik,kalin,tara}})`, `gokyuzu(S, renkler, tohum)`, `levhalar`), sahneler `osl_gol|osl_turk|osl_bira.js`, ses `python iso/osl_ses.py <sahne> x.wav`. Video yerelde ~5 dk: `node iso/kaydet.js osl_gol --v sahneler/osl_gol.json --ses x.wav --cikti x.mp4` (FFMPEG env). Yuvarlak parçalar en az 56 dilim olmalı, yoksa çizgi tel kafes çıkarır.
+
 ## Değişen: anlatım biçimi (aynı biçim art arda gelmez)
 1. TEK KESİT: kesintisiz tek çekim, konuşma yok, ekranda saat. → Lake Peigneur 1980
 2. NEREDE SAKLI?: izleyici tahmin eder, dolap kapak kapak açılır. → Mekanik Türk (satranç makinesi)

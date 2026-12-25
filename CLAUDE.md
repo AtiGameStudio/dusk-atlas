@@ -63,7 +63,8 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - **YENİ KANAL = One Screw Left (TR görünen ad: Dört Vida)**, plan ve araştırma günlüğü `dortvida/PLAN.md` (ÖNCE OKU). İngilizce + TR çeviri + TR dublaj. Kullanıcı (25 Ara, ısrarla): herkes gibi olma, AI slop olmasın, tek formatla gitme, konular çok çeşitli olsun, tutandan devam et.
   - **DÜZENLİ GÖREV (kullanıcı istedi, IG yorum turu gibi):** her oturumda ve kullanıcı "ne durumdayız / ne işin var" deyince konu + video biçimi + hikâye araştır (`araclar/konu_ara.py`), PLAN.md günlüğüne yaz, sonucu kullanıcıya DETAYLI anlat. Kullanıcı kısa geçiştiren cevaba kızdı: plan anlatırken ne, nasıl, neden açık yazılır.
   - Hangi YouTube kanalı: iş PC'sindeki özel hafızada (repo herkese açık, buraya yazma).
-  - Yeni logolar `brand/yeni/logolar.py` (karsilastirma.png); kullanıcı 25 Ara ONAYLADI, kanallara konacak (henüz konmadı). Nur Gecesi'nde ALEV/ATEŞ kullanma (nur ışık, nar ateş).
+  - Yeni logolar `brand/yeni/logolar.py` (karsilastirma.png); kullanıcı 25 Ara ONAYLADI; NG, Noor at Night ve Dusk Atlas YouTube'a KONDU (bannerlar, IG ve FB resmi eski).
+  - **ONE SCREW LEFT 3 DENEME (25 Ara):** göl / satranç makinesi / bira seli yapıldı, İndirilenler'de `DortVida_deneme_1..3.mp4`; kullanıcı onayı BEKLENİYOR. Görüntü dili ve komutlar: `dortvida/PLAN.md` "Görüntü dili". Onay gelmeden eski kanala dokunma. Nur Gecesi'nde ALEV/ATEŞ kullanma (nur ışık, nar ateş).
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
 - **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).
