@@ -57,6 +57,10 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Noor at Night için sonraki uzun konular: "quran for sleep and protection" (meaning only), "islamic bedtime stories for adults" (Yusuf, Musa, Ashab al-Uhdud), "prophet stories for sleep", "99 names of Allah meaning". Kaynaklı, sağlık iddiası yok.
   - FİKİR (pazartesi bakışında aç): Dusk'ta tutan formatın 3 saatlik sürümü (uyku izleyicisi uzun açık bırakır → izlenme saati/izlenme 2–3 kat; shader sahnelerde 1 sa ≈ 400 MB, 3 sa 2 GB sınırı altında).
 
+- **ARAÇLAR + YENİ TR KANAL DENEMESİ (25 Ara):**
+  - Kullanıcı: logolar ve videolar "ben yapay zekayım" diyor. Kurulan beceriler (`.claude/skills/`, iki PC'de de çalışır): `antialgorithm` (logo/kapak/sahne/isim kararlarında ilk klasik fikri ele), `insan-gibi-yaz` (yayına çıkan HER metinde), `anatomy` (makine kesiti çizimi; örnekleri kısaltıldı, topluluğa yayınlama betiği bilerek alınmadı). claude-animated-shorts ve sprite-stacking kurulmadı; ilki "Gerçek olaylar" denemesinde değerlendirilir.
+  - Yeni TR içerik, kullanıcı üçünü de uygun buldu: "İçinde Ne Var?" (makine kesiti), "Şöyle olsa ne olurdu?", "Gerçek olaylar". Ramazan serisinden sonra "İçinde Ne Var?" 3 Short denemesi: asansör, kapı kilidi, jet motoru; önce kullanıcıya göster. Hangi kanal: iş PC'sindeki özel hafızada (repo herkese açık, buraya yazma).
+
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
 - **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).
 - **2. Instagram @nur_gecesi = Claude'un kontrolünde** ("sen sosyal medya yöneticisisin"): Reels, görsel/kaydırmalı gönderi, hikâye; takipçi + izlenme topla, sonra para kazanma yolu. Ad "Nur Gecesi" bilerek öyle, değiştirme. IG user ID **17841459733142856**; token `../insta secim/imza/ig_token.txt` (app "Ati Secim Hikaye" 2607249023021787, Unified login; nur_gecesi Instagram Tester + işletme portföyü 2166535890063789'a eklendi, token erişimi doğrulandı 23 Ara). API sürümü v27.0, graph.facebook.com.
