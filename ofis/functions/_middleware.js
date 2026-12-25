@@ -60,8 +60,8 @@ export async function onRequest({ request, env, next, waitUntil }) {
     });
   }
   if (P === '/api/ytistat') {  // herkese açık veri: RSS (son 15 video izlenme/beğeni) + kanal sayfası (abone); 30 dk önbellek
-    const K = ['ng', 'en', 'da'].includes(url.searchParams.get('k')) ? url.searchParams.get('k') : 'ng';
-    const ck = new Request('https://ofis.ascdijital.com/_ytistat4_' + K), c = caches.default;
+    const K = ['ng', 'en', 'da', 'dv'].includes(url.searchParams.get('k')) ? url.searchParams.get('k') : 'ng';
+    const ck = new Request('https://ofis.ascdijital.com/_ytistat5_' + K), c = caches.default;
     const eski = await c.match(ck); if (eski) return eski;
     if (K !== 'ng') {  // EN / Dusk: sadece Google girişi (yt:oauth:<kanal>)
       let resmi = null;

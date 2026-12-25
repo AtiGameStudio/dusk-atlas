@@ -1,0 +1,42 @@
+"""One Screw Left (kanal kodu dv) yerel yükleyici. Metinler dortvida/videolar.json: {ad:{baslik,aciklama,etiketler,baslik_tr,aciklama_tr,kategori?,yayin?,video?}}
+  python nurgecesi/dv.py yukle <ad> <video.mp4> [--kapak x.jpg]   (yayin yoksa/geçmişse hemen herkese açık; id dosyaya yazılır)
+  python nurgecesi/dv.py liste | metin <ad> | tasi <ad> "YYYY-MM-DD HH:MM"
+"""
+import json, os, sys, urllib.request, urllib.parse
+from datetime import datetime, timedelta, timezone
+sys.stdout.reconfigure(encoding='utf-8'); K = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, K)
+import ig
+D = os.path.join(K, '../dortvida/videolar.json'); TR = timezone(timedelta(hours=3)); API = 'https://www.googleapis.com/'
+V = json.load(open(D, encoding='utf-8'))
+def token():
+    o = ig.al('yt:oauth:dv'); return json.load(urllib.request.urlopen('https://oauth2.googleapis.com/token', urllib.parse.urlencode({**{k: o[k] for k in ('client_id', 'client_secret', 'refresh_token')}, 'grant_type': 'refresh_token'}).encode(), timeout=60))['access_token']
+T = token()
+def istek(yol, veri=None, yontem=None, tip='application/json; charset=UTF-8', ek=None, ham=False):
+    if veri is not None and not isinstance(veri, bytes): veri = json.dumps(veri).encode()
+    try: r = urllib.request.urlopen(urllib.request.Request(yol if yol.startswith('http') else API + yol, veri, {'Authorization': 'Bearer ' + T, 'Content-Type': tip, **(ek or {})}, method=yontem), timeout=900)
+    except urllib.error.HTTPError as e: sys.exit(f'HTTP {e.code}: {e.read().decode()[:500]}')
+    return r if ham else json.loads(r.read() or b'{}')
+def govde(v):
+    assert len(v['baslik']) <= 100 and len(v['baslik_tr']) <= 100, 'başlık uzun'
+    st = {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'embeddable': True}
+    if v.get('yayin'):
+        z = datetime.strptime(v['yayin'], '%Y-%m-%d %H:%M').replace(tzinfo=TR)
+        if z > datetime.now(TR) + timedelta(minutes=15): st.update(privacyStatus='private', publishAt=z.isoformat())
+    return {'snippet': {'title': v['baslik'], 'description': v['aciklama'], 'tags': v['etiketler'], 'categoryId': v.get('kategori', '27'), 'defaultLanguage': 'en', 'defaultAudioLanguage': 'en'},
+            'status': st, 'localizations': {'tr': {'title': v['baslik_tr'], 'description': v['aciklama_tr']}}}
+def yaz(): json.dump(V, open(D, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+k = sys.argv[1]
+if k == 'yukle':
+    ad, yol = sys.argv[2:4]; v = V[ad]
+    if v.get('video'): sys.exit('zaten yüklü: ' + v['video'])
+    ham = open(yol, 'rb').read()
+    r = istek('upload/youtube/v3/videos?uploadType=resumable&part=snippet,status,localizations', govde(v), 'POST', ek={'X-Upload-Content-Length': str(len(ham)), 'X-Upload-Content-Type': 'video/mp4'}, ham=True)
+    v['video'] = istek(r.headers['Location'], ham, 'PUT', 'video/mp4')['id']; yaz(); print('yüklendi', v['video'], v['baslik'], v.get('yayin') or 'HEMEN')
+    if '--kapak' in sys.argv: istek('upload/youtube/v3/thumbnails/set?videoId=' + v['video'], open(sys.argv[sys.argv.index('--kapak') + 1], 'rb').read(), 'POST', 'image/jpeg'); print('kapak tamam')
+elif k in ('metin', 'tasi'):
+    v = V[sys.argv[2]]
+    if k == 'tasi': v['yayin'] = sys.argv[3]
+    istek('youtube/v3/videos?part=snippet,status,localizations', {'id': v['video'], **govde(v)}, 'PUT'); yaz(); print('güncellendi')
+elif k == 'liste':
+    ids = [v['video'] for v in V.values() if v.get('video')]
+    for x in istek('youtube/v3/videos?part=snippet,status,statistics,processingDetails&id=' + ','.join(ids))['items'] if ids else []: print(x['id'], x['status']['privacyStatus'], x['status'].get('publishAt', ''), x['processingDetails']['processingStatus'], x['statistics'].get('viewCount'), x['snippet']['title'])

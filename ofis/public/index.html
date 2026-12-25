@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0d1326">
-<title>Nur Gecesi Paneli</title>
-<link rel="stylesheet" href="/stil.css?v=20">
+<title>Para Ofisi</title>
+<link rel="stylesheet" href="/stil.css?v=21">
 </head>
 <body>
 <header class="mob-ust"><button id="menu-ac" aria-label="Menü">☰</button><span class="marka">☾ Para <b>Ofisi</b></span></header>
@@ -14,7 +14,8 @@
 <div class="duzen">
 <aside class="yan" id="sekmeler">
   <div class="marka">☾ Para <b>Ofisi</b></div>
-  <button data-s="bugun" class="aktif">🏠 Ana sayfa</button>
+  <button data-s="bugun" class="aktif">🏠 Komuta merkezi</button>
+  <button data-s="takvim">📅 Tüm takvim</button>
   <div class="kg"><div class="kg-bas">☾ Nur Gecesi <small>TR</small></div>
     <button data-s="youtube"><i class="nokta yt"></i>YouTube</button>
     <button data-s="instagram"><i class="nokta ig"></i>Instagram</button>
@@ -28,6 +29,11 @@
   <section id="s-bugun" class="sayfa aktif">
     <div class="selam"><h1 id="tarih"></h1><p id="selam-alt"></p></div>
     <div id="uyarilar"></div>
+    <div id="kanallar" class="kanallar"></div>
+    <div id="para" class="para"></div>
+    <h3 class="ara">Bugün ve yarın yayına girenler</h3>
+    <div id="yakin"></div>
+    <h3 class="ara">İşler</h3>
     <div class="iki">
       <div class="sutun">
         <div class="sutun-bas"><span class="ikon sen">🙋</span><div><h2>Senin işlerin</h2><p>Sadece bunlar sende. Bitince "Yaptım"a bas.</p></div></div>
@@ -42,8 +48,12 @@
     <h3 class="ara">Claude'a verilecek komutlar</h3>
     <p class="ipucu">Yeni sohbet açınca sırayla kopyalayıp yapıştır. Gerisini ben yaparım.</p>
     <div id="promptlar"></div>
-    <h3 class="ara">Bugün ve yarın yayına girenler</h3>
-    <div id="yakin"></div>
+  </section>
+
+  <section id="s-takvim" class="sayfa">
+    <div class="sayfa-bas"><h1>Tüm takvim</h1><div class="secici" id="takvim-suz"></div></div>
+    <p class="ipucu">Bütün kanallar, Instagram ve Facebook tek yerde. Önümüzdeki 21 gün.</p>
+    <div id="takvim-liste"></div>
   </section>
 
   <!-- YOUTUBE -->
@@ -88,6 +98,6 @@
 </main>
 </div>
 <div id="bildirim" class="bildirim"></div>
-<script src="/uygulama.js?v=27"></script>
+<script src="/uygulama.js?v=29"></script>
 </body>
 </html>

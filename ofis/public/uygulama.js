@@ -70,7 +70,7 @@ function claudeIsleri() {
   const bosReels = [], bosKart = [];
   for (let i = 0; i < 7; i++) {
     const gk = gunKey(new Date(+bugun + i * 864e5));
-    for (const s of slotlar(gk)) if (new Date(gk + 'T' + s.saat + ':00+03:00') > bugun && !V.sira.some(g => g.tur === s.tur && gunKey(new Date(g.zaman)) === gk)) (s.tur === 'reels' ? bosReels : bosKart).push(gk);
+    for (const s of slotlar(gk)) if (new Date(gk + 'T' + s.saat + ':00+03:00') > bugun && !V.sira.some(g => !fbMi(g) && g.tur === s.tur && gunKey(new Date(g.zaman)) === gk)) (s.tur === 'reels' ? bosReels : bosKart).push(gk);
   }
   const tarihler = a => a.map(g => kisaGun(new Date(g + 'T12:00:00+03:00'))).join(', ');
   if (bosReels.length) l.push({ d: new Date(bosReels[0] + 'T18:00:00+03:00'), b: `Instagram Reels hazırla (${bosReels.length} gün boş)`, s: tarihler(bosReels), p: `Reels hazırla: ${tarihler(bosReels)}` });
@@ -88,20 +88,50 @@ function claudeIsleri() {
 }
 function benim() {
   const l = claudeIsleri();
-  $('#benim').innerHTML = l.length ? l.map(i => { const [t, c] = kalan(i.d); return `<div class="is"><div class="ic"><b>${esc(i.b)}</b><span>${esc(i.s)}</span></div>${i.d - Date.now() < 25 * 864e5 ? `<span class="son-gun ${c}">${t}</span>` : ''}</div>`; }).join('')
+  $('#benim').innerHTML = l.length ? l.slice(0, 8).map(i => { const [t, c] = kalan(i.d); return `<div class="is"><div class="ic"><b>${esc(i.b)}</b><span>${esc(i.s)}</span></div>${i.d - Date.now() < 25 * 864e5 ? `<span class="son-gun ${c}">${t}</span>` : ''}</div>`; }).join('') + (l.length > 8 ? `<div class="bos">+${l.length - 8} iş daha (proje sayfalarında)</div>` : '')
     : '<div class="bos ok">✓ Hazırlanacak bir şey yok, her şey kuyrukta.</div>';
   $('#hatirlat').style.display = l.length ? '' : 'none';
   $('#hatirlat').dataset.metin = 'Kanka panelde senin işlerin var, hepsini yap:\n' + l.map(i => '- ' + i.p).join('\n');
   return l.length;
 }
 
-function yakin() {
-  const bu = gunKey(new Date()), ya = gunKey(new Date(Date.now() + 864e5)), ol = [];
-  for (const v of tumVideolar()) { const d = trT(v.zaman), k = gunKey(d); if (k === bu || k === ya) ol.push({ d, p: 'yt', ad: `${v.tip}: ${v.kisa}`, s: yuklendiMi(v) ? ['Planlandı', 'mavi'] : ['Yüklenmedi!', 'kirmizi'] }); }
-  for (const g of V.sira) { const d = new Date(g.zaman), k = gunKey(d); if (k === bu || k === ya) ol.push({ d, p: 'ig', ad: `${IG_TUR[g.tur]}: ${g.baslik}`, s: IG_DURUM[g.durum] }); }
-  ol.sort((a, b) => a.d - b.d);
-  $('#yakin').innerHTML = ol.length ? ol.map(o => `<div class="olay"><span class="saat">${gunKey(o.d) === bu ? 'Bugün' : 'Yarın'} ${saat(o.d)}</span><span class="rozet r-${o.p}">${o.p === 'yt' ? 'YouTube' : 'Instagram'}</span><span class="yazi">${esc(o.ad)}</span><span class="durum d-${o.s[1]}">${o.s[0]}</span></div>`).join('')
-    : '<div class="bos">Bugün ve yarın planlı paylaşım yok.</div>';
+// ---------- KOMUTA MERKEZİ ----------
+// YouTube 1 Şubat 2027'den sonra başvurana 8.000 saat istiyor (support.google.com/youtube/answer/12843009)
+const SAAT_HEDEF = () => Date.now() < Date.parse('2027-02-01T00:00:00+03:00') ? 4000 : 8000;
+const KANALLAR = [['ng', 'youtube', '☾'], ['en', 'p-ng-en', '🌙'], ['da', 'p-dusk', '🌆'], ['dv', 'p-dort-vida', '🔩']];
+const PLT = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ig: 'Instagram', fb: 'Facebook' };
+let takvimSuz = 'hepsi';
+function olaylar() {
+  const ol = [];
+  for (const [k] of KANALLAR) for (const x of YSK[k]?.videolar || []) if (x.planli || (x.durum ?? 'public') === 'public') ol.push({ d: new Date(x.tarih), p: k, tur: kisaMi(x) ? 'Short' : 'Uzun', ad: (x.baslik || '').replace(/ ?#shorts/i, ''), s: x.planli ? ['Planlı', 'mavi'] : ['Yayında ✓', 'yesil'], link: x.planli ? `https://studio.youtube.com/video/${x.id}/edit` : `https://www.youtube.com/watch?v=${x.id}` });
+  for (const g of V.sira) ol.push({ d: new Date(g.zaman), p: fbMi(g) ? 'fb' : 'ig', tur: IG_TUR[g.tur] || '', ad: temizAd(g), s: IG_DURUM[g.durum] || IG_DURUM.bekliyor, link: g.link });
+  return ol.sort((a, b) => a.d - b.d);
+}
+const olaySatir = o => `<div class="olay"><span class="saat kisa">${saat(o.d)}</span><span class="rozet r-${o.p}">${PLT[o.p]}</span><span class="tur-k">${esc(o.tur)}</span><span class="yazi">${o.link ? `<a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(o.ad)}</a>` : esc(o.ad)}</span><span class="durum d-${o.s[1]}">${o.s[0]}</span></div>`;
+function komuta() {
+  const ol = olaylar(), simdi = Date.now(), bu = gunKey(new Date()), ya = gunKey(new Date(simdi + 864e5));
+  const ig = V.istat?.hesap, fb = V.fb?.hesap || {};
+  const sonraki = p => { const o = ol.find(x => x.p === p && +x.d > simdi); return o ? `Sıradaki: ${kisaGun(o.d)} ${saat(o.d)}` : 'Planlı paylaşım yok'; };
+  const bitis = p => { const l = ol.filter(x => x.p === p && +x.d > simdi); return l.length; };
+  const kart = (p, git, ikon, sayilar, cubuk) => `<button class="kanal k-${p}" data-git="${git}"><span class="k-ad">${ikon} ${PLT[p]}</span><span class="k-sayi">${sayilar.map(([a, b]) => `<span><b>${a}</b>${b}</span>`).join('')}</span>${cubuk || ''}<span class="k-alt">${sonraki(p)} · ${bitis(p)} planlı</span></button>`;
+  let saatT = 0;
+  const yk = KANALLAR.map(([k, git, ikon]) => { const Y = YSK[k], R = Y?.resmi && !Y.resmi.hata ? Y.resmi : null, v = (Y?.videolar || []).filter(x => !x.planli && (x.durum ?? 'public') === 'public');
+    const h = !R ? null : k === 'dv' ? Math.round(v.reduce((a, x) => a + (x.dakika || 0), 0) / 6) / 10 : R.yil.saat, H = SAAT_HEDEF(); saatT += h || 0;
+    const son7 = v.filter(x => simdi - new Date(x.tarih) < 7 * 864e5).reduce((a, x) => a + x.izlenme, 0);
+    return kart(k, git, ikon, [[Y ? sayi(Y.abone) : '…', 'abone'], [Y ? sayi(son7) : '…', 'yeni izlenme (7 gün)'], [h == null ? '–' : sayi(Math.round(h)), 'izlenme saati']],
+      `<span class="hedef"><i style="width:${Math.min(100, (Y?.abone || 0) / 10)}%"></i></span><span class="hedef-y">abone ${sayi(Y?.abone ?? 0)} / 1.000</span><span class="hedef saat-h"><i style="width:${Math.min(100, 100 * (h || 0) / H)}%"></i></span><span class="hedef-y">saat ${sayi(Math.round(h ?? 0))} / ${sayi(H)}</span>`); }).join('');
+  const m = V.istat?.medya || [];
+  $('#kanallar').innerHTML = yk + kart('ig', 'instagram', '◎', [[n(ig?.followers_count), 'takipçi'], [n(m.reduce((a, x) => a + (x.izlenme || 0), 0)), 'izlenme'], [n(ig?.media_count), 'gönderi']])
+    + kart('fb', 'p-facebook', 'f', [[n(fb.takipci), 'takipçi'], [n(V.fb?.ins28?.page_media_view), 'görüntülenme (28 gün)'], [n((V.fb?.gonderi || []).length), 'gönderi']]);
+  const S = V.shopier, para = S && !S.hata ? S.ciro || 0 : 0;
+  $('#para').innerHTML = `<div><b>${sayi(para)} TL</b><span>ürün satışı (toplam)</span></div><div><b>$0</b><span>YouTube geliri (henüz açılmadı)</span></div><div><b>$1.000 / ay</b><span>hedef</span></div>
+    <p>YouTube reklam geliri için bir kanalda 1.000 abone ve ${sayi(SAAT_HEDEF())} saat uzun video izlenmesi gerekiyor. 1 Şubat'tan sonra başvurana 8.000 saat istenecek.</p>`;
+  const g = k => ol.filter(o => gunKey(o.d) === k);
+  $('#yakin').innerHTML = [['Bugün', bu], ['Yarın', ya]].map(([a, k]) => `<div class="gun-bas">${a} <small>${g(k).length} paylaşım</small></div>${g(k).map(olaySatir).join('') || '<div class="bos">Paylaşım yok.</div>'}`).join('');
+  // takvim sayfası: bugünden 21 gün
+  const gunler = []; for (let i = 0; i < 21; i++) { const d = new Date(simdi + i * 864e5), k = gunKey(d), l = g(k).filter(o => takvimSuz === 'hepsi' || o.p === takvimSuz); if (l.length || takvimSuz === 'hepsi') gunler.push(`<div class="gun-bas">${i === 0 ? 'Bugün · ' : i === 1 ? 'Yarın · ' : ''}${gunAd(d)} <small>${l.length}</small></div>${l.map(olaySatir).join('') || '<div class="bos">Boş gün</div>'}`); }
+  $('#takvim-liste').innerHTML = gunler.join('') || '<div class="bos">Bu kanalda planlı paylaşım yok.</div>';
+  $('#takvim-suz').innerHTML = [['hepsi', 'Hepsi'], ...Object.entries(PLT)].map(([k, a]) => `<button data-suz="${k}" class="${k === takvimSuz ? 'aktif' : ''}">${a}</button>`).join('');
 }
 
 // ---------- YOUTUBE ----------
@@ -186,12 +216,12 @@ function igAnaliz(m, h) {
 const YSK = {};
 async function ytIstat(k = 'ng', on = 'yt') {
   if (!YSK[k]) { try { YSK[k] = await fetch('/api/ytistat?k=' + k).then(r => r.json()); } catch (e) { return; } }
-  const YS = YSK[k], el = id => document.getElementById(on + '-' + id); if (!el('istat')) return;
+  komuta(); const YS = YSK[k], el = id => document.getElementById(on + '-' + id); if (!el('istat')) return;
   const R = YS.resmi && !YS.resmi.hata ? YS.resmi : null;
-  const hepsi = YS.videolar || [], v = hepsi.filter(x => !x.planli), izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
+  const hepsi = YS.videolar || [], v = hepsi.filter(x => !x.planli && (x.durum ?? 'public') === 'public'), izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
   el('istat').innerHTML = `<div class="kutu"><b>${n(YS.abone)}</b><span>abone</span></div><div class="kutu"><b>${n(v.length ? izl : null)}</b><span>toplam izlenme (${v.length} video)</span></div>
     <div class="kutu"><b>${n(v.length ? beg : null)}</b><span>toplam beğeni</span></div><div class="kutu"><b>${v.length ? n(Math.max(...v.map(x => x.izlenme))) : '–'}</b><span>en çok izlenen</span></div>`
-    + (R ? `<div class="kutu"><b>${n(R.yil.saat)} / 4000</b><span>izlenme saati (son 12 ay)</span><div class="cubuk"><i style="width:${Math.min(100, R.yil.saat / 40)}%"></i></div></div>
+    + (R ? `<div class="kutu"><b>${n(R.yil.saat)} / ${n(SAAT_HEDEF())}</b><span>izlenme saati (son 12 ay, uzun video)</span><div class="cubuk"><i style="width:${Math.min(100, 100 * R.yil.saat / SAAT_HEDEF())}%"></i></div></div>
     <div class="kutu"><b>${n(R.abone)} / 1000</b><span>abone (para kazanma şartı)</span><div class="cubuk"><i style="width:${Math.min(100, R.abone / 10)}%"></i></div></div>
     <div class="kutu"><b>+${n(R.yil.aboneKazanc)} / −${n(R.yil.aboneKayip)}</b><span>abone kazanılan / kaybedilen (12 ay)</span></div>
     <div class="kutu"><b>${n(hepsi.filter(x => x.planli).length)}</b><span>planlı video (henüz yayında değil)</span></div>`
@@ -208,7 +238,7 @@ async function ytIstat(k = 'ng', on = 'yt') {
 
 // ---------- BULUT YÜKLEME (YouTube) ----------
 const YT_DURUM = { bekliyor: ['Sırada', 'mavi'], yukleniyor: ['Yükleniyor…', 'altin'], kapak: ['Kapak konuyor…', 'altin'], son: ['Bitiriliyor…', 'altin'], tamam: ['Yüklendi ✓', 'yesil'], hata: ['Hata', 'kirmizi'] };
-const KANAL_AD = { ng: 'Nur Gecesi', en: 'Nur Gecesi EN', da: 'Dusk Atlas' };
+const KANAL_AD = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left' };
 function ytSira(k = 'ng', hedef = '#yt-sira') {
   const l = [...(V.ytsira || [])].filter(g => (g.kanal || 'ng') === k).sort((a, b) => (b.eklendi || 0) - (a.eklendi || 0)).slice(0, 25);
   if (!$(hedef)) return;
@@ -223,7 +253,7 @@ function ytSira(k = 'ng', hedef = '#yt-sira') {
 }
 
 // ---------- PROJELER (sol menü kartları) ----------
-const KANAL_SAYFA = { 'ng-en': 'en', dusk: 'da' };
+const KANAL_SAYFA = { 'ng-en': 'en', dusk: 'da', 'dort-vida': 'dv' };
 const kanalBolum = k => `<div class="istat" id="k${k}-istat"></div>
   <details class="analiz" open><summary>📊 Detaylı analiz</summary><div id="k${k}-analiz"></div></details>
   <h3 class="ara">Planlanan videolar (kanalda)</h3><div id="k${k}-plan"></div>
@@ -238,7 +268,7 @@ function fbBolum() {
     [i.page_post_engagements, 'Etkileşim (28 gün)'], [i.page_views_total, 'Sayfa ziyareti (28 gün)'], [i.page_daily_follows_unique, 'Yeni takip (28 gün)'], [i.page_video_views, 'Video izlenme (28 gün)']];
   return `<div class="istat">${k.map(([d, e]) => `<div class="kutu"><b>${sayi(d)}</b><span>${e}</span></div>`).join('')}</div>
     <small style="color:var(--soluk)">Son güncelleme ${saat(new Date(F.t))} · her saat yenilenir</small>
-    <h3 class="ara">Sayfadaki son gönderiler</h3>${g.map(x => `<div class="olay"><span class="saat">${esc((x.zaman || '').slice(0, 10))}</span><span class="yazi"><a href="${esc(x.link)}" target="_blank" rel="noopener"><b>${esc(x.metin || '(metinsiz)')}</b></a><br><small style="color:var(--soluk)">❤ ${sayi(x.tepki)} · 💬 ${sayi(x.yorum)} · ↗ ${sayi(x.paylasim)}</small></span></div>`).join('') || '<div class="bos">Henüz gönderi yok.</div>'}`;
+    <h3 class="ara">Önümüzdeki 14 gün</h3>${fbTakvim()}<h3 class="ara">Sayfadaki son gönderiler</h3>${g.map(x => `<div class="olay"><span class="saat">${esc((x.zaman || '').slice(0, 10))}</span><span class="yazi"><a href="${esc(x.link)}" target="_blank" rel="noopener"><b>${esc(x.metin || '(metinsiz)')}</b></a><br><small style="color:var(--soluk)">❤ ${sayi(x.tepki)} · 💬 ${sayi(x.yorum)} · ↗ ${sayi(x.paylasim)}</small></span></div>`).join('') || '<div class="bos">Henüz gönderi yok.</div>'}`;
 }
 function shopierBolum() {
   const S = V.shopier;
@@ -298,6 +328,23 @@ function planlar() {
 }
 
 // ---------- INSTAGRAM ----------
+const fbMi = g => g.kanal === 'fb' || /^FB:/.test(g.baslik || '');
+const temizAd = g => String(g.baslik || '').replace(/^FB:\s*/, '');
+const gonderiSatir = (g, tur) => { const d = IG_DURUM[g.durum] || IG_DURUM.bekliyor; return `<div class="slot" data-id="${esc(g.id)}"><span class="tur">${tur || IG_TUR[g.tur] || ''}</span><span class="s-saat">${saat(new Date(g.zaman))}</span><span class="s-yazi">${esc(temizAd(g))}</span>
+          <span class="durum d-${d[1]}">${d[0]}</span>
+          ${g.link ? `<a class="btn kucuk" href="${esc(g.link)}" target="_blank" rel="noopener">Aç ↗</a>` : ''}
+          ${g.durum === 'bekliyor' ? '<button class="btn kucuk" data-ig="simdi">Şimdi paylaş</button>' : ''}
+          ${g.durum === 'hata' ? '<button class="btn kucuk ana" data-ig="tekrar">Tekrar dene</button><button class="btn kucuk" data-ig="sil">Sil</button>' : ''}
+          ${g.hata ? `<span class="hata">${esc(g.hata)}</span>` : ''}</div>`; };
+// Facebook sayfasının 14 günü: sayfaya özel gönderiler + Instagram'dan otomatik kopyalananlar
+function fbTakvim() {
+  let h = ''; for (let i = 0; i < 14; i++) {
+    const gk = gunKey(new Date(Date.now() + i * 864e5)), d = new Date(gk + 'T12:00:00+03:00');
+    const l = V.sira.filter(g => gunKey(new Date(g.zaman)) === gk && g.tur !== 'hikaye').sort((a, b) => new Date(a.zaman) - new Date(b.zaman));
+    h += gunKutu(i, d, l.map(g => fbMi(g) ? gonderiSatir(g, 'Sayfaya özel') : `<div class="slot"><span class="tur">IG'den</span><span class="s-saat">${saat(new Date(g.zaman))}</span><span class="s-yazi">${esc(temizAd(g))}</span><span class="durum d-soluk">otomatik kopya</span></div>`).join('') || '<div class="slot bos-slot bosgun">Paylaşım yok</div>');
+  } return `<div class="ig-takvim">${h}</div>`;
+}
+const gunKutu = (i, d, ic) => `<div class="ig-gun ${i === 0 ? 'bugun' : ''}"><div class="gun-ad">${i === 0 ? 'Bugün' : i === 1 ? 'Yarın' : kisaGun(d)}<small>${haftaGunu(d)}</small></div><div class="slotlar">${ic}</div></div>`;
 function instagram() {
   const h = V.istat?.hesap, m = V.istat?.medya || [];
   const izl = m.reduce((a, x) => a + (x.izlenme || 0), 0), beg = m.reduce((a, x) => a + (x.begeni || 0), 0);
@@ -307,7 +354,7 @@ function instagram() {
   const bu = gunKey(new Date()); let html = '';
   for (let i = 0; i < 14; i++) {
     const gk = gunKey(new Date(Date.now() + i * 864e5)), d = new Date(gk + 'T12:00:00+03:00');
-    const gunun = V.sira.filter(g => gunKey(new Date(g.zaman)) === gk), kullanilan = new Set(), satir = [];
+    const gunun = V.sira.filter(g => !fbMi(g) && gunKey(new Date(g.zaman)) === gk), kullanilan = new Set(), satir = [];
     for (const s of slotlar(gk)) {
       const g = gunun.find(x => x.tur === s.tur && !kullanilan.has(x));
       if (g) kullanilan.add(g); else if (new Date(gk + 'T' + s.saat + ':00+03:00') > new Date()) satir.push({ bos: true, ...s });
@@ -317,12 +364,7 @@ function instagram() {
     if (!satir.length) satir.push({ yok: true });
     html += `<div class="ig-gun ${gk === bu ? 'bugun' : ''}"><div class="gun-ad">${i === 0 ? 'Bugün' : i === 1 ? 'Yarın' : kisaGun(d)}<small>${haftaGunu(d)}</small></div><div class="slotlar">${satir.map(x => x.yok ? '<div class="slot bos-slot" style="color:var(--soluk);border-color:var(--cizgi)">Bugün için başka paylaşım yok</div>' : x.bos
       ? `<div class="slot bos-slot"><span class="tur">${IG_TUR[x.tur]}</span><span class="s-saat">${x.saat}</span><span class="s-yazi">Boş — Claude hazırlayacak</span></div>`
-      : `<div class="slot" data-id="${esc(x.g.id)}"><span class="tur">${IG_TUR[x.tur]}</span><span class="s-saat">${x.saat}</span><span class="s-yazi">${esc(x.g.baslik)}</span>
-          <span class="durum d-${IG_DURUM[x.g.durum][1]}">${IG_DURUM[x.g.durum][0]}</span>
-          ${x.g.link ? `<a class="btn kucuk" href="${esc(x.g.link)}" target="_blank" rel="noopener">Aç ↗</a>` : ''}
-          ${x.g.durum === 'bekliyor' ? '<button class="btn kucuk" data-ig="simdi">Şimdi paylaş</button>' : ''}
-          ${x.g.durum === 'hata' ? '<button class="btn kucuk ana" data-ig="tekrar">Tekrar dene</button><button class="btn kucuk" data-ig="sil">Sil</button>' : ''}
-          ${x.g.hata ? `<span class="hata">${esc(x.g.hata)}</span>` : ''}</div>`).join('')}</div></div>`;
+      : gonderiSatir(x.g)).join('')}</div></div>`;
   }
   $('#ig-takvim').innerHTML = html;
   $('#ig-son').innerHTML = m.length ? m.slice(0, 12).map(x => `<a class="medya" href="${esc(x.link)}" target="_blank" rel="noopener">${x.resim ? `<img loading="lazy" src="${esc(x.resim)}" alt="">` : '<img alt="">'}
@@ -337,9 +379,9 @@ async function yukle() {
   $('#tarih').textContent = gunAd(now);
   const a = senin(), b = benim();
   $('#selam-alt').textContent = a ? `Sende ${a} iş var. Benim listemde ${b} iş var.` : `Senden beklenen bir şey yok. Benim listemde ${b} iş var.`;
-  yakin(); youtube(); instagram(); planlar(); ytSira(); projeler(); promptlar(); uyarilar();
-  for (const k of ['en', 'da']) { ytSira(k, `#k${k}-sira`); ytIstat(k, 'k' + k); }
-  if (YSK.ng) ytIstat();
+  youtube(); instagram(); planlar(); ytSira(); projeler(); promptlar(); uyarilar();
+  for (const k of ['en', 'da', 'dv']) { ytSira(k, `#k${k}-sira`); ytIstat(k, 'k' + k); }
+  if (YSK.ng) ytIstat(); komuta();
   const hedef = aktif?.startsWith('s-p-') ? aktif.slice(2) : (ilkSekme.startsWith('p-') && !V._ilk ? ilkSekme : null); V._ilk = 1;
   if (hedef) sekme(hedef);
 }
@@ -355,6 +397,7 @@ document.addEventListener('click', async e => {
   try {
     if (b.dataset.s) return sekme(b.dataset.s);
     if (b.dataset.git) return sekme(b.dataset.git);
+    if (b.dataset.suz) { takvimSuz = b.dataset.suz; return komuta(); }
     if (b.dataset.f) { ytFiltre = b.dataset.f; document.querySelectorAll('#yt-secici button').forEach(x => x.classList.toggle('aktif', x === b)); return youtube(); }
     if (b.dataset.kopya) { const v = tumVideolar().find(x => x.id === b.dataset.id); await navigator.clipboard.writeText(v[b.dataset.kopya]); const t = b.textContent; b.textContent = 'Kopyalandı ✓'; setTimeout(() => b.textContent = t, 1300); return; }
     if (b.dataset.sil) {
@@ -390,7 +433,7 @@ document.addEventListener('click', async e => {
 const q = new URLSearchParams(location.search);
 if (q.has('baglandi')) { bildir(q.get('baglandi') === '1' ? 'Instagram bağlandı ✓' : 'Bağlandı ama yayın izni doğrulanamadı'); history.replaceState(null, '', '/'); }
 const ilkSekme = location.hash.slice(1);
-if (['youtube', 'instagram', 'planlar'].includes(ilkSekme)) sekme(ilkSekme);
+if (['youtube', 'instagram', 'planlar', 'takvim'].includes(ilkSekme)) sekme(ilkSekme);
 idb().then(h => { KLASOR = h || null; klasorDurum(); }).catch(() => {});
 yukle(); ytIstat();
 setInterval(() => document.visibilityState === 'visible' && yukle(), 60000);
