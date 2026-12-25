@@ -1256,33 +1256,33 @@
    "adimlar": [
     {
      "baslik": "Göl: dibi delinen göl",
-     "detay": "Maket, anlatıcılı",
+     "detay": "Maket, anlatıcılı · yüklendi, saati gelince yayınlanır",
      "zaman": "25 Ara 18:00",
-     "durum": "sirada"
+     "durum": "hazir"
     },
     {
      "baslik": "Satranç makinesinde saklanan adam",
-     "detay": "Maket, bul bakalım",
+     "detay": "Maket, bul bakalım · yüklendi, saati gelince yayınlanır",
      "zaman": "25 Ara 21:30",
-     "durum": "sirada"
+     "durum": "hazir"
     },
     {
      "baslik": "Göz testi",
-     "detay": "Üç yanılsama, siyah beyaz desen",
+     "detay": "Üç yanılsama, siyah beyaz desen · yüklendi, saati gelince yayınlanır",
      "zaman": "26 Ara 20:00",
-     "durum": "hazirlaniyor"
+     "durum": "hazir"
     },
     {
      "baslik": "Bira seli, geriye doğru",
-     "detay": "Maket, ters zaman",
+     "detay": "Maket, ters zaman · yüklendi, saati gelince yayınlanır",
      "zaman": "27 Ara 21:00",
-     "durum": "sirada"
+     "durum": "hazir"
     },
     {
      "baslik": "Burj Khalifa'dan gerçek zamanlı düşüş",
-     "detay": "Afiş çizimi, tahmin oyunu",
+     "detay": "Afiş çizimi, tahmin oyunu · yüklendi, saati gelince yayınlanır",
      "zaman": "28 Ara 20:00",
-     "durum": "hazirlaniyor"
+     "durum": "hazir"
     },
     {
      "baslik": "Tahta Adamlar Ligi 1: Deprem",
@@ -1292,15 +1292,15 @@
     },
     {
      "baslik": "Yeni yıl dünyayı 26 saatte dolaşır",
-     "detay": "Nokta küre",
+     "detay": "Nokta küre · yüklendi, saati gelince yayınlanır",
      "zaman": "30 Ara 20:00",
-     "durum": "hazirlaniyor"
+     "durum": "hazir"
     },
     {
      "baslik": "100 mahkûm bilmecesi",
-     "detay": "Kibrit kutusu baskısı",
+     "detay": "Kibrit kutusu baskısı · yüklendi, saati gelince yayınlanır",
      "zaman": "1 Oca 20:00",
-     "durum": "hazirlaniyor"
+     "durum": "hazir"
     },
     {
      "baslik": "Tahta Adamlar Ligi 2: Yıkım topu",
@@ -1310,15 +1310,15 @@
     },
     {
      "baslik": "11 deniz feneri",
-     "detay": "Konuşmasız, müzikli sonsuz döngü",
+     "detay": "Konuşmasız, müzikli sonsuz döngü · yüklendi, saati gelince yayınlanır",
      "zaman": "3 Oca 20:00",
-     "durum": "hazirlaniyor"
+     "durum": "hazir"
     },
     {
      "baslik": "Halifax 1917: son telgraf",
-     "detay": "Mors sesi, anlatıcısız",
+     "detay": "Mors sesi, anlatıcısız · yüklendi, saati gelince yayınlanır",
      "zaman": "5 Oca 20:00",
-     "durum": "hazirlaniyor"
+     "durum": "hazir"
     },
     {
      "baslik": "Tahta Adamlar Ligi 3: Çöken köprü",
