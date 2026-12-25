@@ -27,11 +27,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 30
       - id: p
         run: |
           V="${{ github.event.inputs.video }}"
-          if [ -z "$V" ]; then V=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/videolar/*.json' | head -1); fi
+          # push birden cok commit icerebilir: son commit degil, push oncesiyle karsilastir
+          B="${{ github.event.before }}"; git cat-file -e "$B^{commit}" 2>/dev/null || B=HEAD~1
+          if [ -z "$V" ]; then V=$(git diff --name-only --diff-filter=A "$B" HEAD -- 'iso/videolar/*.json' | head -1); fi
           if [ -z "$V" ]; then echo "yeni video yok"; exit 0; fi
           N=$(python3 -c "import json,math;d=json.load(open('$V'));print(1 if d.get('siyah') else max(1,min(20,math.ceil(d['sure']/180))))")
           echo "video=$V" >> $GITHUB_OUTPUT
