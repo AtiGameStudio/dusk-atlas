@@ -66,6 +66,20 @@ const SAHNE = {
       <circle cx="${(sol ? 430 : 110) + 4}" cy="94" r="46" fill="none" stroke="#2b2a5c" stroke-width="1.5" opacity=".35"/>
       ${nk}${[...Array(14)].map(() => `<path d="M${R() * 540} ${R() * 300} l4 -9 l4 9z" fill="#e8457a" opacity=".5"/>`).join('')}</g>`);
   },
+  cini(i, r) {
+    // İznik çinisi: kobalt/turkuaz sekiz kollu yıldız karolar kenarda, ortada açık sır
+    const y = (cx, cy, R1, R2, f) => `<polygon points="${[...Array(16)].map((_, n) => { const a = n * Math.PI / 8, q = n % 2 ? R2 : R1; return (cx + q * Math.sin(a)).toFixed(1) + ',' + (cy - q * Math.cos(a)).toFixed(1); }).join(' ')}" fill="${f}"/>`;
+    let g = ''; for (let a = 0; a < 6; a++) for (let b = 0; b < 8; b++) { const x = 45 + a * 90, z = 22 + b * 90; g += y(x, z, 44, 30, '#1d4f9c') + y(x, z, 30, 19, '#f4f7f2') + y(x, z, 19, 11, '#1fa3a0') + `<circle cx="${x}" cy="${z}" r="5" fill="#c8402f"/><circle cx="${x + 45}" cy="${z + 45}" r="9" fill="#1fa3a0"/><circle cx="${x + 45}" cy="${z + 45}" r="4" fill="#f4f7f2"/>`; }
+    return SVG(540, 675, g + `<path d="M62 640 V190 Q62 120 150 96 Q236 74 270 40 Q304 74 390 96 Q478 120 478 190 V640 Z" fill="#fbfaf3" stroke="#1d4f9c" stroke-width="5"/><path d="M74 628 V194 Q74 132 156 108 Q236 86 270 56 Q304 86 384 108 Q466 132 466 194 V628 Z" fill="none" stroke="#1fa3a0" stroke-width="1.5"/>`);
+  },
+  col(i, r) {
+    // gece çölü: yıldızlar, hilal, katmanlı kum tepeleri, tek ağaç
+    const R = rnd(31 + r); const yz = [...Array(90)].map(() => `<circle cx="${(R() * 540).toFixed(0)}" cy="${(R() * 430).toFixed(0)}" r="${(R() * 1.3 + .3).toFixed(1)}" fill="#fff" opacity="${(R() * .6 + .2).toFixed(2)}"/>`).join('');
+    return SVG(540, 675, `<defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1838"/><stop offset=".6" stop-color="#3a3468"/><stop offset="1" stop-color="#c9785a"/></linearGradient></defs><rect width="540" height="675" fill="url(#cg)"/>${yz}
+      <circle cx="442" cy="86" r="30" fill="#ffe9bd"/><circle cx="430" cy="79" r="27" fill="#152048"/>
+      <path d="M0 560 Q140 500 290 556 T540 530 V675 H0Z" fill="#8a4a4c"/><path d="M0 606 Q170 548 330 604 T540 590 V675 H0Z" fill="#5d2f41"/><path d="M0 650 Q200 604 540 648 V675 H0Z" fill="#33192f"/>
+      <path d="M86 604 q4 -34 -2 -58" stroke="#1d1024" stroke-width="5" fill="none"/><ellipse cx="82" cy="536" rx="38" ry="14" fill="#1d1024"/><ellipse cx="98" cy="526" rx="26" ry="11" fill="#1d1024"/>`);
+  },
 };
 
 function sigdir(el, maks, min) { let f = maks; el.style.fontSize = f + 'px'; while ((el.scrollHeight > el.clientHeight + 2 || el.scrollWidth > el.clientWidth + 4) && f > min) { f -= 1; el.style.fontSize = f + 'px'; } }

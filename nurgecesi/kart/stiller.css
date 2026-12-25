@@ -95,3 +95,23 @@ html,body{margin:0;background:#000}
 .s-artdeco .marka{bottom:12px}
 .s-murekkep.t-tek .icerik{inset:40px 46px 230px}
 .s-tezhip.t-tek .marka{bottom:44px}
+
+/* ---------- ÇİNİ: kobalt/turkuaz karo, kemerli açık orta ---------- */
+.s-cini .zemin{background:#e9f0ea}
+.s-cini{color:#16325f}
+.s-cini .icerik{inset:120px 92px 78px}
+.s-cini .ust{color:#c8402f}
+.s-cini .ar{color:#123a7a}
+.s-cini .tr{color:#1f2d45}
+.s-cini .marka{color:#1d4f9c;bottom:48px}
+.s-cini .kapanis{color:#fbfaf3;background:#1d4f9c}
+
+/* ---------- ÇÖL: gece gökyüzü, kum tepeleri ---------- */
+.s-col .zemin{background:#0c1838}
+.s-col{color:#fdf1dc}
+.s-col .icerik{inset:110px 46px 170px}
+.s-col .ust{color:#ffcf8a}
+.s-col .ar{color:#fff4dc}
+.s-col .tr{color:#fdf1dc}
+.s-col .marka{color:#f0c9a0}
+.s-col .kapanis{color:#2a1836;background:#ffcf8a}
