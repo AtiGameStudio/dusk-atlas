@@ -72,3 +72,11 @@ Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone
 - YENİ BİÇİM ADAYI (öneri, kullanıcı onayı BEKLİYOR): **Tahta Adamlar Ligi**. Aynı mürekkepli maket dünyası, renkli/adlı 8 tahta takım, her bölüm başka parkur (sel, çöken köprü, deprem, dev top). Sonuç gerçek fizik hesabından çıkar, senaryo yok. Puan tablosu bölümden bölüme taşınır, sonraki parkuru yorumlar seçer. Gerçek hikâyeler aynı dünyada ara sıra özel bölüm olur.
 - Yeni konular: selde ayakta kalan ev (saman/tahta/taş), depremde 5 yapı, tek vida sökülünce çöken köprü.
 - Elenen: köprü tasarım testi (tek başına çok az izleniyor), "her abone kasabaya taşınır" (çok az), sıradan bilye yarışı.
+
+### 25 Ara 2026, 3. tur (10 arama) — oyun, yanılsama, simülasyon
+- Yanılsama en güçlü alan: "optical illusion you can't unsee" ortanca 2,2M, bir Short 1 ayda 17M; "Stare at the dot" 7,6M; 13 seviyeli yanılsama testi 3 ayda 3,2M.
+- Ses tahmini: ortanca 316B; "arabayı hızlanma sesinden bil" 3,4M.
+- Öğrenen yapay zeka hâlâ büyüyor: Code Bullet'ın uçan arabası 3 günde 2,4M. Asecko'nun halay, dolmuş, klima fikirlerinin aynısı ilk sonuçlarda yok.
+- YENİ KONULAR (yenilik araması üretimden önce ayrıca yapılacak): (1) 15 sn akan suya bak, sonra duran duvar akıyor gibi görünsün; (2) sen bakarken sahnede 7 şey yavaşça değişir, sonda geri sarılıp gösterilir; (3) karanlık ekran, düşen eşyayı sesinden bil.
+- YENİ BİÇİM: seviye seviye zorlaşan tek test (Short 5 seviye, uzun hali 13+).
+- Elenen: "kim kazanır" top arenası (Short'lar 1–6B izlenme, çok benzeri var).
