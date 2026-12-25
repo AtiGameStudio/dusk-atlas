@@ -39,7 +39,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - **PANEL ☰ (25 Ara):** genel tıklama işleyicisi tanımadığı düğmeyi `disabled` bırakıyordu → düzeltildi (v27). Yeni düğme eklerken işlem data-* listesine ekle.
 - **YENİ SOHBET BURADAN (25 Ara ~10:30) — RAMAZAN SERİSİ:**
   - Yeni sahneler: `ramazan.js` (eski şehir damı; `cfg.fazlar` [[t,faz]] aksam|gece|sahur|seher|gunduz|ikindi|iftar|fener|son) ve `kadir.js` (kemerli pencere, dağ, şafak; `cfg.safak`, `cfg.magara`). Kareler yerelde kontrol edildi, iyi.
-  - EN: en008_ramadan_duas push edildi, bulutta render; kuyrukta 6 Oca 03:00. `en008_ramadan_duas_kalite.txt` + kareler KONTROL EDİLMEDİ (ilk iş).
+  - EN: en008_ramadan_duas render bitti, kalite GEÇTİ, kapak + 9 kare kontrol edildi (iyi); kuyrukta 6 Oca 03:00.
   - en009_laylatul_qadr: metin hazır, TTS yarıda (günlük kota doldu, 429). Devam: `python iso/tilavet.py plan --plan iso/dua/en009_laylatul_qadr.json --cikti iso/tilavet/en009.json` (önbellekten sürer; FFMPEG env) → `python iso/dua/en_ramazan_video.py en009` → kare kontrol → push → `yt.py ekle` (öneri 13 Oca 03:00).
   - TR: r01_ramazan_dualari, r02_kadir_gecesi metinleri hazır, TTS başlamadı. Aynı yol: `iso/dua/tr_ramazan_video.py r01|r02` (öneri 18 ve 25 Oca 21:00). Her video AYRI push.
   - Hadis numaraları hadis-api (cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/eng-bukhari.min.json vb.) ile kontrol edildi; yeni metinlerde de böyle yap.
