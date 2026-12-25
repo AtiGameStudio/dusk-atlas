@@ -141,14 +141,15 @@ for k in PARTI:
     if til and not k.get('tilavet_ok'):
         print(f"ATLANDI {k['ad']}: kesitte tilavet var ({til[0][:2]}) -> Content ID; baska 'bas' sec ya da 'tilavet_ok': true")
         open(os.path.join(CIK, f"short_{k['ad']}_hizala.txt"), 'w', encoding='utf8').write('ATLANDI: kesitte tilavet var'); continue
+    gor = {'font': 'Noto Serif', 'boy': 76, 'yazi': '&H00A8E6FF', 'kenar': '&H00100804', 'kutu': 1, 'kalin': 5, 'italik': 0, 'ust_y': 250, 'zemin': None, **k.get('gor', {})}
     ass = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\nScaledBorderAndShadow: yes\n\n[V4+ Styles]\n"
            "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
-           "Style: Ust,Noto Serif,76,&H00A8E6FF,&H000000FF,&H00100804,&H00000000,-1,0,0,0,100,100,0,0,1,5,0,8,70,70,250,1\n"
+           f"Style: Ust,{gor['font']},{gor['boy']},{gor['yazi']},&H000000FF,{gor['kenar']},{gor['kenar']},-1,{gor['italik']},0,0,100,100,0,0,{gor['kutu']},{gor['kalin']},0,8,60,60,{gor['ust_y']},1\n"
            "Style: Alt,Noto Serif,54,&H00F5F5F5,&H000000FF,&H00100804,&H64000000,-1,0,0,0,100,100,0,0,1,4,1,8,80,80,1585,1\n"
            "Style: Kanal,Noto Serif,38,&H00A8E6FF,&H000000FF,&H00100804,&H00000000,0,-1,0,0,100,100,0,0,1,3,0,2,60,60,70,1\n\n"
            "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n")
     ass += f"Dialogue: 0,{zt(0)},{zt(D)},Ust,,0,0,0,,{{\\fad(0,300)}}{'\\N'.join(temiz(x) for x in k['ust'])}\n"
-    ass += f"Dialogue: 0,{zt(D - 6)},{zt(D)},Kanal,,0,0,0,,{{\\fad(400,300)}}{'Full story on ▸ Noor at Night' if DIL == 'en' else 'Tamamı kanalda ▸ Nur Gecesi'}\n"
+    ass += f"Dialogue: 0,{zt(D - 6)},{zt(D)},Kanal,,0,0,0,,{{\\fad(400,300)}}{k.get('son_yazi') or ('Full story on ▸ Noor at Night' if DIL == 'en' else 'Tamamı kanalda ▸ Nur Gecesi')}\n"
     sat = []
     for i, (t0, t1, _, yazi) in enumerate(ALT if k.get('altyazi', True) else []):
         if max(t1, t0 + .5) < bas or t0 > son: continue
@@ -166,8 +167,11 @@ for k in PARTI:
         if st.get('konum') == 'ust': ky = min(band, .4); ko = min(.8, .99 - ky)
         else: ko = max(.5, min(.8, 1 - band - .02 - ky))
     ko, ky = k.get('kirp', [ko, ky])
-    fc = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,gblur=sigma=40,eq=brightness=-0.25[bg];"
-          f"[b]crop=ih*{ko}:ih*{ko}:(iw-ih*{ko})/2:ih*{ky},scale=1080:1080[fg];[bg][fg]overlay=0:470,subtitles={os.path.basename(af)},"
+    kx = k.get('kx', .5)  # kare kırpmanın yatay yeri (0 sol, 1 sağ)
+    # gor.zemin "0xRRGGBB": bulanık arka plan yerine o renge boyanmış zemin (her Short farklı görünsün)
+    zem = f"drawbox=c={gor['zemin']}@0.82:t=fill" if gor['zemin'] else 'eq=brightness=-0.25'
+    fc = (f"[0:v]split[a][b];[a]scale=-2:1920,crop=1080:1920,gblur=sigma=40,{zem}[bg];"
+          f"[b]crop=ih*{ko}:ih*{ko}:(iw-ih*{ko})*{kx}:ih*{ky},scale=1080:1080[fg];[bg][fg]overlay=0:470,subtitles={os.path.basename(af)},"
           f"fade=out:st={D - .8:.2f}:d=0.8[v];[0:a]afade=in:st=0:d=0.15,afade=out:st={D - 1:.2f}:d=1[au]")
     out = f"short_{k['ad']}.mp4"
     subprocess.run([FF, '-y', '-loglevel', 'error', '-ss', str(bas), '-t', f"{D:.2f}", '-i', os.path.abspath(f"{KAY}/{k['kaynak']}.mp4"),

@@ -17,11 +17,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 2
+          fetch-depth: 30
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core && pip install -q faster-whisper
       - name: Uret
         run: |
-          P=$(git diff --name-only --diff-filter=A HEAD~1 HEAD -- 'iso/nur_shorts/*.json' | head -1)
+          B="${{ github.event.before }}"; git cat-file -e "$B^{commit}" 2>/dev/null || B=HEAD~1
+          P=$(git diff --name-only --diff-filter=A "$B" HEAD -- 'iso/nur_shorts/*.json' | head -1)
           if [ -z "$P" ]; then echo "yeni parti yok"; exit 0; fi
           mkdir -p kaynak cikti
           export DIL=$(python3 -c "import json;print(json.load(open('$P'))[0].get('dil','tr'))")
