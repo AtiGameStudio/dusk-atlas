@@ -1180,8 +1180,8 @@
     {
      "baslik": "Ramazan serisi (4 video)",
      "detay": "İngilizce: Ramazan duaları (6 Ocak, hazırlanıyor), Kadir Gecesi (metni hazır, seslendirmesi yarıda). Türkçe: ikisinin metni hazır, seslendirme sırada",
-     "durum": "hazirlaniyor",
-     "zaman": "Ocak"
+     "durum": "sirada",
+     "zaman": "Ramazan yaklaşınca"
     },
     {
      "baslik": "Noor at Night: haftada 3 uzun + her gün 1 Short",
@@ -1248,6 +1248,52 @@
      "detay": "Onayladın. Kadir Gecesi'nin aranacağı tek geceler için",
      "durum": "sirada",
      "zaman": "Ramazan"
+    }
+   ]
+  },
+  {
+   "id": "dort-vida",
+   "ad": "Dört Vida (yeni Türkçe kanal)",
+   "ikon": "🔩",
+   "kisa": "Gerçek firar ve soygunlar, kesit maketle",
+   "durum": "hazirlaniyor",
+   "ozet": "Gerçek firar ve soygunları, duvarın ve kilidin içini açan 3B maketle anlatıyoruz. Aramada bu konunun uzun videoları 300–400 bin civarı izleniyor; kapı kilidi gibi düz anlatımlar çok daha az.",
+   "adimlar": [
+    {
+     "baslik": "Konu araştırması",
+     "detay": "28 arama karşılaştırıldı: firar ve soygun önde",
+     "durum": "yayinda",
+     "zaman": "25 Ara"
+    },
+    {
+     "baslik": "Ad ve logo",
+     "detay": "Senin onayını bekliyor",
+     "durum": "hazirlaniyor",
+     "zaman": "25 Ara"
+    },
+    {
+     "baslik": "Short 1: Alcatraz havalandırması",
+     "detay": "Hücre duvarının arkasını kesitle göster",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Short 2: Kırşehir tüneli (1988)",
+     "detay": "Yerin altından kesit",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "Short 3: Antwerp elmas kasası",
+     "detay": "Kasa kapısının içi",
+     "durum": "sirada",
+     "zaman": ""
+    },
+    {
+     "baslik": "İlk uzun video",
+     "detay": "Üç Short içinde en çok izlenen konudan",
+     "durum": "sirada",
+     "zaman": ""
     }
    ]
   },

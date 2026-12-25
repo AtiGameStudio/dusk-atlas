@@ -59,7 +59,9 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 
 - **ARAÇLAR + YENİ TR KANAL DENEMESİ (25 Ara):**
   - Kullanıcı: logolar ve videolar "ben yapay zekayım" diyor. Kurulan beceriler (`.claude/skills/`, iki PC'de de çalışır): `antialgorithm` (logo/kapak/sahne/isim kararlarında ilk klasik fikri ele), `insan-gibi-yaz` (yayına çıkan HER metinde), `anatomy` (makine kesiti çizimi; örnekleri kısaltıldı, topluluğa yayınlama betiği bilerek alınmadı). claude-animated-shorts ve sprite-stacking kurulmadı; ilki "Gerçek olaylar" denemesinde değerlendirilir.
-  - Yeni TR içerik, kullanıcı üçünü de uygun buldu: "İçinde Ne Var?" (makine kesiti), "Şöyle olsa ne olurdu?", "Gerçek olaylar". Ramazan serisinden sonra "İçinde Ne Var?" 3 Short denemesi: asansör, kapı kilidi, jet motoru; önce kullanıcıya göster. Hangi kanal: iş PC'sindeki özel hafızada (repo herkese açık, buraya yazma).
+  - **SIRA DEĞİŞTİ (kullanıcı 25 Ara):** logolar → yeni TR kanal → diğerleri. RAMAZAN serisi DURDU: "yaklaşınca konuşuruz"; kullanıcı açmadan başlama (kuyruktaki en008 duruyor).
+  - Yeni TR kanal önerisi: ad **Dört Vida** (onay bekliyor), konu gerçek firar/soygun + kesit maket. 25 Ara YouTube araması (ilk sonuçların medyanı): soygun ~430B, hapishane kaçışı ~370B, gizem ~350B; düz "nasıl çalışır" Short'ları çoğu 1–5B, pazar kopya dolu. İlk 3 Short: Alcatraz havalandırması, Kırşehir tüneli 1988, Antwerp kasası; önce kullanıcıya göster. Gerçek olaylar kaynaklı yazılır. Hangi kanal: iş PC'sindeki özel hafızada (repo herkese açık, buraya yazma).
+  - Yeni logolar `brand/yeni/logolar.py` (karsilastirma.png); kullanıcı onaylamadan kanallara KOYMA. Nur Gecesi'nde ALEV/ATEŞ kullanma (nur ışık, nar ateş).
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
 - **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).
