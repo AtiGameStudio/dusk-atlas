@@ -1,6 +1,6 @@
 {
- "guncellendi": "2026-12-25T15:45:00+03:00",
- "ozet": "One Screw Left'te 10 Ocak'a kadar 22 video hazır, hepsinde Türkçe ses ya da altyazı var. Dusk Atlas'ın 8 ve 3 saatlik videoları bulutta hazırlanıyor.",
+ "guncellendi": "2026-12-25T15:43:00+03:00",
+ "ozet": "Asecko'da 28 Aralık'a, One Screw Left'te 10 Ocak'a kadar videolar yüklü. Dusk Atlas'ın 8 ve 3 saatlik videoları bulutta hazırlanıyor.",
  "senden": [
   {
    "id": "nurgecesi-plan",
@@ -513,7 +513,7 @@
  ],
  "gunluk": [
   {
-   "zaman": "2026-12-25T16:30:00+03:00",
+   "zaman": "2026-12-25T15:40:00+03:00",
    "kim": "Claude",
    "ne": "Asecko Studio: “Bu ne? Terlik” (27 Ara 19:00) ve “Davulsuz halay” (28 Ara 19:30) YouTube ve Instagram'a planlandı. One Screw Left için göz yanılsaması, sesinden bil ve seviyeli test biçimleri onaylandı."
   },
@@ -1170,7 +1170,7 @@
     "kanal": "yt"
    }
   ],
-  "ozet": "One Screw Left'te bugün 4 video: göz testi yayında, göl 18:00, Burj Khalifa düşüşü 20:00, satranç makinesi 21:30. Senden beklenen iş yok."
+  "ozet": "Bu akşam One Screw Left: göl 18:00, Burj Khalifa 20:00, satranç makinesi 21:30. Asecko: dosya adı kavgası 18:30, katman 21:00. Yeni hazır olanlar: terlik (27 Ara) ve davulsuz halay (28 Ara). Senden beklenen iş yok."
  },
  "projeler": [
   {
@@ -1402,9 +1402,9 @@
      "durum": "hazir"
     },
     {
-     "baslik": "10 Ocak sonrası: oyun, tahmin, yanılsama ve deney videoları",
-     "detay": "Düz hikâye anlatan yeni video yok. 1 Ocak'ta izlenme süresi ve kaydırıp geçme oranına bakılacak, tutan biçim çoğalacak",
-     "zaman": "1 Oca",
+     "baslik": "10 Ocak sonrası: göz yanılsaması, sesinden bil, seviyeli test",
+     "detay": "Onayladın. Akan duvar, sen bakarken değişen 7 şey, düşen eşyayı sesinden bilmek. Düz hikâye yok",
+     "zaman": "10 Oca sonrası",
      "durum": "sirada"
     },
     {
@@ -1693,57 +1693,63 @@
      "zaman": ""
     },
     {
-     "baslik": "003 Snowy Winter Night Café (1 saat): 24 Ara 21:00 otomatik yayın",
-     "detay": "Noel adı kaldırılıp \"Snowy Winter Night\"",
-     "durum": "sirada",
+     "baslik": "003 Karlı kış gecesi kafesi (1 saat)",
+     "detay": "24 Aralık 21:00'de yayınlandı",
+     "durum": "yayinda",
      "zaman": "24 Ara 21:00"
     },
     {
-     "baslik": "004 Rainy Forest Cabin YouTube'a yüklendi: 27 Ara 21:00 yayında",
-     "detay": "Kalite kontrolünden geçince bulut yükler",
-     "durum": "yayinda",
+     "baslik": "014 Siyah ekran, 3 saat delta tonları",
+     "detay": "24 Aralık'ta yayınlandı",
+     "zaman": "24 Ara 23:00",
+     "durum": "yayinda"
+    },
+    {
+     "baslik": "004 Yağmurlu orman kulübesi (1 saat)",
+     "detay": "YouTube'a yüklendi, yayın saatini bekliyor",
+     "durum": "hazir",
      "zaman": "27 Ara 21:00"
     },
     {
      "baslik": "005 Delta Waves deep sleep: nefes alan mandala, 6→2 Hz binaural (1 saat)",
-     "detay": "Kalite GEÇTİ, otomatik yükleniyor",
-     "durum": "hazirlaniyor",
+     "detay": "YouTube'a yüklendi, yayın saatini bekliyor",
+     "durum": "hazir",
      "zaman": "30 Ara 21:00"
     },
     {
      "baslik": "006 Alpha Waves deep focus: ipek ışık, geceden gün doğumuna, 10 Hz",
-     "detay": "",
-     "durum": "hazirlaniyor",
+     "detay": "YouTube'a yüklendi, yayın saatini bekliyor",
+     "durum": "hazir",
      "zaman": "2 Oca 21:00"
     },
     {
      "baslik": "007 432 Hz singing bowls: mum + tütsü dumanı, 6 Hz teta",
-     "detay": "Spiritüel",
-     "durum": "hazirlaniyor",
+     "detay": "YouTube'a yüklendi, yayın saatini bekliyor",
+     "durum": "hazir",
      "zaman": "5 Oca 21:00"
     },
     {
      "baslik": "Kulübe Shorts planlandı: şömine 25 Ara 20:00, pencere 28 Ara 20:00",
      "detay": "Oda içi yağmur hatası düzeltildi",
-     "durum": "yayinda",
+     "durum": "hazir",
      "zaman": ""
     },
     {
      "baslik": "008 Kuzey Işıkları donmuş göl (9 Oca 21:00) + 009 Ay ışığında deniz feneri (12 Oca 21:00)",
-     "detay": "Yeni sahneler (shader), yağmur yok; 009 için yeni dalga sesi",
-     "durum": "hazirlaniyor",
+     "detay": "YouTube'a yüklendi, yayın saatini bekliyor",
+     "durum": "hazir",
      "zaman": "9 Oca"
     },
     {
-     "baslik": "Saf frekans serisi: Delta (hazır olunca hemen), Teta 31 Ara, Alfa 7 Oca (21:00)",
-     "detay": "Eski delta videosunun sesi ölçülüp aynı yapıda yeniden yazıldı: sadece sıcak dron + yavaş vuran tonlar, doğa sesi yok. Seri olarak devam.",
-     "durum": "hazirlaniyor",
+     "baslik": "Saf frekans serisi: Teta 31 Ara, Alfa 7 Oca (21:00)",
+     "detay": "Delta 24 Aralık'ta yayınlandı; diğer ikisi yüklü",
+     "durum": "hazir",
      "zaman": "31 Ara"
     },
     {
      "baslik": "013 Bebek uyku sesi (3 Oca 20:00)",
-     "detay": "Eski delta videosu yorumlarından fikir: \"bebeğe dinlettim uyudu\". Saf sıcak ton, binaural yok, ani ses yok.",
-     "durum": "hazirlaniyor",
+     "detay": "YouTube'a yüklendi, yayın saatini bekliyor",
+     "durum": "hazir",
      "zaman": "3 Oca"
     },
     {
