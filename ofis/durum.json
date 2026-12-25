@@ -624,13 +624,7 @@
   }
  ],
  "nur": {
-  "senden": [
-   {
-    "id": "ati-portfoy",
-    "baslik": "İsteğe bağlı: atigamestudio'yu Meta portföyüne ekle",
-    "detay": "Instagram şifresi istediği için sende. business.facebook.com → Ayarlar → Hesaplar → Instagram hesapları → Ekle. Bitince \"Yaptım\"a bas, izlenme iznini ben alırım. Paylaşım, yorum ve mesaj bunsuz da çalışır."
-   }
-  ],
+  "senden": [],
   "claude": [
    {
     "id": "ase-uretim",

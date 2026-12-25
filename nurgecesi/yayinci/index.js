@@ -8,13 +8,13 @@ import { bekci } from './bekci.js';
 
 const G = 'https://graph.facebook.com/v27.0';
 const IG = '17841459733142856';
-// ikinci hesap: @atigamestudio (Asecko Studio videoları). Kuyruk kaydında hesap:'ati'; anahtar KAYIT ati:token; Facebook'a kopyalanmaz.
+// ikinci hesap: @atigamestudio (Asecko Studio videoları). Kuyruk kaydında hesap:'ati'; anahtar aynı ng:token; Facebook'a kopyalanmaz.
 const HESAP = { ng: { id: IG, istat: 'ng:istat' }, ati: { id: '17841477706975152', istat: 'ati:istat' } };
 const hsp = g => HESAP[g?.hesap] ? g.hesap : 'ng';
 const KOK = 'https://nur-gecesi.asckoala.workers.dev';
 
 async function token(env, h = 'ng') {
-  if (h === 'ati') return JSON.parse((await env.KAYIT.get('ati:token')) || 'null')?.token || null;
+  // iki hesap aynı portföyde: tek giriş (SECIM ng:token) ikisini de kapsar, h ayrımı gerekmiyor
   const t = JSON.parse((await env.SECIM.get('ng:token')) || 'null');
   return t?.token || null;
 }

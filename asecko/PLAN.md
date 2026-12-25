@@ -9,7 +9,7 @@
 
 ## INSTAGRAM: @atigamestudio (kullanıcı 25 Ara: Asecko'nun videoları burada da paylaşılsın)
 - Hesap kimliği 17841477706975152; "insta secim" dizisi 15 Aralık'taki finalle bitti. Her Short aynı saatte Reel olur: `python nurgecesi/ig.py ekle --hesap ati --tur reels --dosya x.mp4 --zaman ".." --baslik .. --metin-dosya ..` (≤25 MB; Facebook'a kopyalanmaz).
-- Anahtar bulut kasasında `ati:token`. Çalıştığı denenen: yorum ve mesaj okuma. İzni açık: yayın, yorum yazma, mesaj gönderme. EKSİK: izlenme sayısı (instagram_manage_insights); hesap Meta portföyünde olmadığı için giriş ekranında çıkmıyor.
+- 25 Ara: hesap Meta portföyüne eklendi; yayın, yorum, mesaj ve İZLENME izinleri tam. Tek giriş iki Instagram'ı da kapsar: SECIM kasasında `ng:token`; dizinin botu aynı anahtarın kopyasını SECIM `token` kaydından okur. Giriş yenilenirse İKİ hesabı da seç ve `token` kopyasını güncelle (`ati:token` eski ve geçersiz).
 - Dizinin yorum botu "devam", "merak" gibi yorumlara dizi bağlantısı yolluyordu; yayıncı her Asecko videosu için `rk:<medya>` = asecko yazar, bot o videoda susar.
 - **SADECE YENİ SERİ (kullanıcı 25 Ara):** kanalın 25 Aralık öncesi eski videoları burada paylaşılmaz; müdür videoları dahil yeni seri paylaşılır. Sırada: müdürden kaçmak 25 Ara 20:00, gel gel gel 26 Ara 18:30, müdür ve kahve 27 Ara 13:00, klasör 29 Ara 18:30, katman 1 Oca 19:00. Sonraki her yeni Short YouTube ile aynı saatte buraya da konur.
 - **YORUMDAN KONU (kullanıcı 25 Ara):** her videoda "sırada ne öğretelim?" diye sor; her oturumda YouTube ve Instagram yorumlarını oku, uygun olanı yenilik kapısından geçirip takvime al, sahibine cevap yaz. Yeni özel mesaj ancak bize yazana.

@@ -62,6 +62,7 @@ function senin() {
   $('#senin').innerHTML = isler.length ? isler.slice(0, 6).map(i => { const [t, c] = kalan(i.d); return `<div class="is">${i.html}<span class="son-gun ${c}">${t}</span></div>`; }).join('')
     + (isler.length > 6 ? `<div class="bos">+${isler.length - 6} iş daha (YouTube sekmesinde)</div>` : '')
     : '<div class="bos ok">✓ Şu an senin yapman gereken bir şey yok.</div>';
+  $('#senin-kutu').hidden = !isler.length;
   return isler.length;
 }
 
@@ -124,7 +125,7 @@ function komuta() {
   const ati = V.istatAti?.hesap, ma = V.istatAti?.medya || [], IGI = '<i class="nokta ig"></i>', top = (l, f) => n(l.reduce((a, x) => a + (f(x) || 0), 0));
   const nurIg = kart('ig', 'instagram', IGI, [[n(ig?.followers_count), 'takipçi'], [top(m, x => x.izlenme), 'izlenme'], [n(ig?.media_count), 'gönderi']], '', '@nur_gecesi');
   const nurFb = kart('fb', 'p-facebook', '<i class="nokta fb"></i>', [[n(fb.takipci), 'takipçi'], [n(V.fb?.ins28?.page_media_view), 'görüntülenme (28 gün)'], [n((V.fb?.gonderi || []).length), 'gönderi']], '', 'Facebook');
-  const atiIg = kart('ati', 'p-asecko-ig', IGI, [[n(ati?.followers_count), 'takipçi'], [top(ma, x => x.begeni), 'beğeni'], [n(ati?.media_count), 'gönderi']], '', '@atigamestudio');
+  const atiIg = kart('ati', 'p-asecko-ig', IGI, [[n(ati?.followers_count), 'takipçi'], ma.some(x => x.izlenme != null) ? [top(ma, x => x.izlenme), 'izlenme'] : [top(ma, x => x.begeni), 'beğeni'], [n(ati?.media_count), 'gönderi']], '', '@atigamestudio');
   const marka = (ikon, ad, alt, ic) => `<div class="marka-grup"><h3>${ikon} ${ad} <small>${alt}</small></h3><div class="kanallar">${ic}</div></div>`;
   $('#kanallar').innerHTML = marka('☾', 'Nur Gecesi', 'YouTube, Instagram, Facebook', yk.ng + nurIg + nurFb) + marka('🎬', 'Asecko Studio', 'YouTube, Instagram', yk.ase + atiIg)
     + `<div class="marka-sira">${marka('🌙', 'Noor at Night', 'İngilizce', yk.en)}${marka('🌆', 'Dusk Atlas', 'uyku ve odak', yk.da)}${marka('🔩', 'One Screw Left', 'İngilizce + Türkçe', yk.dv)}</div>`;
