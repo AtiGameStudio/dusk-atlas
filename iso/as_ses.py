@@ -64,6 +64,44 @@ def katman():
         if j%2==0: cal(b+j/30,max(0,i),.28)
     e=np.interp(m.r,[0,17.2,17.6,22.2,22.8,99],[0,0,.075,.05,0,0])[:,None]; m.a+=e*np.stack([sum(np.sin(2*np.pi*h*(1+c*.002)*m.r+h) for h in (110,164.8,220,277.2))/2 for c in(0,1)],1)
     osl_ses.Miks.bitir(m,hedef=.13)
+def terlik():
+    """Oyuncak org ve kontrbas; her yanlış tahminde çift bip, sonda terlik vuruşu"""
+    m=Miks(); r=np.random.default_rng(27); Y0,Y1=CFG['yig']; G,V0,S0=CFG['sal']
+    org=lambda h,d=.2:(lambda q:(np.sin(2*np.pi*h*q)+.45*np.sin(4*np.pi*h*q)+.3*np.sin(6*np.pi*h*q))*np.minimum(1,np.minimum(q/.008,(d-q)/.05)))(T(d))
+    ez=[0,1,4,5,7,5,4,1,0,4,7,8,7,4,5,1]; q=0.; i=0; adim=.235
+    while q<Y0-.1:  # tek kesit sayacı: tık + merak eden ezgi
+        m.koy(q,org(330*2**(ez[i%16]/12)),.11,.25*math.sin(i),.2); m.koy(q,V('saat_tik',i,1.3,.07),.35,0,.06)
+        if i%2==0: m.koy(q,bas(82.4*2**([0,0,5,1][(i//4)%4]/12),.42),.42,-.1,.1)
+        q+=adim; i+=1
+    for a,*_ in CFG['tahmin']: [m.koy(a+k*.09,nota_c(h,.12),.24,.3,.12) for k,h in ((0,880),(1,1318))]
+    n=26
+    for j in range(n): u=j/n; m.koy(Y0+u*(Y1-Y0),org(165*2**(ez[j%8]/12+u*1.6),.14),.13,.4*math.sin(j),.25); m.koy(Y0+u*(Y1-Y0),V('saat_tik',j,1+u,.07),.35,0,.08)
+    m.koy(Y1,gum(58,1.2),.9,0,.4); m.koy(Y1+.5,V('zil',0,1.2,1.2),.35,.1,.5)
+    for a in (18.7,19.1,19.5): m.koy(a,org(1046,.16),.2,0,.1); m.koy(a+.18,org(784,.16),.2,0,.1)
+    q=T(V0-G); m.koy(G,nrm(f(nz(V0-G),200,900))*(q/q[-1])**1.5,.03,0,.2)
+    q=T(S0-V0+.06); m.koy(V0-.04,nrm(f(nz(S0-V0+.06),700,4200))*np.sin(np.pi*q/q[-1]),.10,0,.1)
+    y=f(nz(.12),900,6000); m.koy(S0,y/abs(y).max()*np.exp(-T(.12)*45),1.2,0,.25); m.koy(S0,V('kapi_kapan',2,1.5,.25),1.2,0,.25); m.koy(S0,gum(75,.5),1.0,0,.2)
+    m.koy(S0+.75,nota_c(1760,.9),.12,.2,.5); m.bitir(hedef=.13)
+def halay():
+    """argv[3] = anlatım klasörü, argv[4] = adım olayları. Davul yok: ritim yalnızca simülasyondaki ayak seslerinden çıkar; zurna ancak en sonda girer"""
+    m=Miks(); r=np.random.default_rng(16); O=json.load(open(sys.argv[4])); A=CFG['anlat']; n=m.n
+    m.yatak(Y('salon',n),[(0,.012),(A[4],.02),(A[5],.012),(99,.012)],.15)
+    TON=[1.15,1.1,1.05,1.2,.72,1.1,1.15,1.7]
+    for v,i,k,kz in O:
+        p=.6-i*.17
+        if k=='a': m.koy(v,V('adim_tahta',i+int(v*7),TON[i]*(1+r.random()*.06),.2),(.62 if i==4 else .22 if i==7 else .36)*kz,p,.15)
+        else: m.koy(v,V('kapi_kapan',i,1.1,.3),.5*kz,p,.2); m.koy(v,homur(260 if i==7 else 105 if i==4 else 160,.25,.6),.16*kz,p,.15)
+    def zurna(h,d):
+        q=T(d); p=np.cumsum(h*(1+.012*np.sin(2*np.pi*6.2*q)*np.minimum(1,q/.15)))/SR; y=sum(np.sin(2*np.pi*k*p)*a for k,a in ((1,.5),(2,.9),(3,1),(4,.6),(5,.45),(6,.25))); return y*np.minimum(1,np.minimum(q/.012,(d-q)/.03))
+    def davul(k): q=T(.35); return np.sin(2*np.pi*(62*q+9*(1-np.exp(-q*30))))*np.exp(-q*9) if k else f(nz(.35),1800,6000)*np.exp(-q*40)*2
+    S0=A[11]+CFG['sur'][11]+.15; b=.405; ez=[(0,1),(1,.5),(3,.5),(4,1),(3,.5),(1,.5),(0,1),(1,.5),(3,.5),(1,.5),(0,.5),(-2,.5),(0,1.5)]; q=S0
+    for no,(d,u) in enumerate(ez):
+        if q>SURE-.4: break
+        m.koy(q,zurna(587*2**(d/12),min(u*b*1.02,SURE-q-.05)),.055,.15,.35); q+=u*b
+    q=S0
+    while q<SURE-.3: m.koy(q,davul(1),.8,-.1,.2); m.koy(q+b*.5,davul(0),.25,.1,.1); m.koy(q+b*.75,davul(0),.2,.1,.1); q+=b
+    for a in A[8:11]: m.koy(a+.1,nota_c(880,.3),.16,0,.2)
+    m.bitir()
 def ofis():
     """argv[4] = simülasyon olayları json: [[video sn, x 0-1, tur c/t], ...]"""
     m=Miks(); n=m.n; r=np.random.default_rng(9); O=json.load(open(sys.argv[4])); m.yatak(Y('salon',n),[(0,.02),(20,.03),(25,.012),(38,.004),(99,.004)],.2)
@@ -104,4 +142,4 @@ def gel():
     m.bitir()
 def sm(u): u=min(1,max(0,u)); return u*u*(3-2*u)
 from osl_ses import _FF,_oku
-{'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()
+{'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()

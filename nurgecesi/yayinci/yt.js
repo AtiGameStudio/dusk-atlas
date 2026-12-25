@@ -136,7 +136,6 @@ async function kaydet(env, g) {
 // Bir çalışmada en fazla bir iş, bir adım (parça). Dönüş: değişti mi.
 export async function ytCalis(env, log) {
   const s = JSON.parse((await env.KAYIT.get('yt:sira')) || '[]');
-  await env.KAYIT.put('yt:son', JSON.stringify({ t: Date.now(), n: s.length }));
   const g = s.find(x => ['yukleniyor', 'kapak', 'son'].includes(x.durum)) || s.filter(x => x.durum === 'bekliyor' && (!x.bekle || Date.parse(x.bekle) <= Date.now()))
     .sort((a, b) => Date.parse(a.yayin || 0) - Date.parse(b.yayin || 0))[0];
   if (!g) return false;

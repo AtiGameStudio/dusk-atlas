@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-25T16:30:00+03:00",
+   "kim": "Claude",
+   "ne": "Asecko Studio: “Bu ne? Terlik” (27 Ara 19:00) ve “Davulsuz halay” (28 Ara 19:30) YouTube ve Instagram'a planlandı. One Screw Left için göz yanılsaması, sesinden bil ve seviyeli test biçimleri onaylandı."
+  },
+  {
    "zaman": "2026-12-25T15:45:00+03:00",
    "kim": "Claude",
    "ne": "One Screw Left: 10 Ocak'a kadar 22 video yüklendi ve planlandı, Tahta Adamlar Ligi'nin 3 bölümü dahil. Türkçe ses ve altyazı eklendi. Dusk Atlas'ın 8 saatlik siyah ekranı (28 Ara) ve 3 saatlik 432 Hz videosu (4 Oca) bulutta hazırlanıyor."
@@ -633,8 +638,8 @@
   "claude": [
    {
     "id": "ase-uretim",
-    "baslik": "Asecko Studio: 26 Ara – 13 Oca arası 15 video",
-    "detay": "10 saçma eğitim + 5 “Bu ne? Tahmin et”. Konular takvimde, videolar sırayla üretilecek"
+    "baslik": "Asecko Studio: 30 Ara – 13 Oca arası 13 video",
+    "detay": "Sıradaki: dolmuşta para uzatmak (30 Ara), kedi mi müdür mü (31 Ara), klima kumandası (2 Oca)"
    },
    {
     "id": "uzun-ocak",
@@ -1460,15 +1465,15 @@
     },
     {
      "baslik": "Bu ne? Terlik",
-     "detay": "Acemi yapay zeka saçma tahminler yapıyor",
+     "detay": "Papatya, Satürn, yarım ekmek köfte… sonra anne terliği · yüklendi",
      "zaman": "27 Ara 19:00",
-     "durum": "sirada"
+     "durum": "hazir"
     },
     {
      "baslik": "Halay",
-     "detay": "Ritmi kim belirleyecek: halaybaşı mı, en ağır olan mı?",
+     "detay": "Davulsuz halay, kanaviçe görüntü. Ritmi en çok 130 kiloluk dayı belirledi · yüklendi",
      "zaman": "28 Ara 19:30",
-     "durum": "sirada"
+     "durum": "hazir"
     },
     {
      "baslik": "Dolmuşta para uzatmak",

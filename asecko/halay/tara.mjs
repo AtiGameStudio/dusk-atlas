@@ -1,0 +1,6 @@
+// Videoda kullanılacak denemeleri seçmek için: nesil başına kopma sayısı ve hızlandırma sınavının büyük örneği
+import fs from 'fs'; import * as S from './sim.mjs'; const D = JSON.parse(fs.readFileSync(process.argv[2])), o = v => Math.round(v * 100) / 100;
+for (const [q, N] of D.N) { const Z = N.map(g => S.dene(g, D.B[q])); console.log('nesil', q + 1, 'kopan', Z.filter(z => z.kop).length, '/', N.length, 'uyum en iyi', o(Math.max(...Z.map(z => z.uyum)))); }
+const g = D.N.at(-1)[1][0]; let en = []; for (let i = 0; i < 150; i++) { const z = S.dene(g, 500 + i); if (!z.kop) en.push([o(z.uyum), 500 + i, z.bas]); } console.log('uyumlu başlangıçlar', JSON.stringify(en.sort((a, b) => b[0] - a[0]).slice(0, 5)));
+const n = 150, ort = O => { const Z = Array.from({ length: n }, (_, i) => S.dene(g, 20000 + i, O)); return [S.TEMPO.map((_, i) => Z.reduce((a, z) => a + z.tempo[i], 0) / n), Z.filter(z => z.kop).length / n]; }, [N0] = ort({});
+console.log('normal', N0.map(o).join(' ')); for (const i of [0, 1, 2, 3, 4, 5, 6, 7]) { const [a, k] = ort({ sabit: { i, tempo: N0[i] * 1.12 } }), f = z => z.reduce((q, y, j) => q + (j === i ? 0 : y), 0) / 7; console.log(i, 'yalnız hızlanınca geçen pay', o((f(a) - f(N0)) / (N0[i] * .12)), 'kopma', o(k)); }

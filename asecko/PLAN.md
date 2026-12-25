@@ -57,8 +57,8 @@ Sistemi merak eden uzun videodan izlesin. 8–12 dk, yatay, anlatımlı. Akış:
 | tarih | tür | video | roller ve piramit | puan / ceza | bilmediğimiz |
 |---|---|---|---|---|---|
 | 26 Ara Cmt 18:30 | Short | **Gel gel gel** (as_gel) | değnekçi görür, şoför sürer | girip duran + / çarpan − | hangi kelime ne demek olacak |
-| 27 Ara Paz 19:00 | Bu ne? | Terlik | kesitler akar, acemi yapay zeka tahmin eder | | kaçıncı karede bilinir |
-| 28 Ara Pzt 19:30 | Short | **Halay** | halaybaşı, ortadakiler, sondaki çocuk; el ele | aynı adımda + / ayağa basan, kopan − | ritmi kim belirleyecek: baştaki mi, en ağır olan mı |
+| 27 Ara Paz 19:00 ✔ yüklendi | Bu ne? | Terlik | kesitler akar, acemi yapay zeka tahmin eder | | kaçıncı karede bilinir |
+| 28 Ara Pzt 19:30 ✔ yüklendi | Short | **Halay** | halaybaşı, ortadakiler, sondaki çocuk; el ele | aynı adımda + / ayağa basan, kopan − | ritmi kim belirleyecek: baştaki mi, en ağır olan mı |
 | 30 Ara Çar 18:30 | Short | **Dolmuşta para uzatmak** | arka yolcu, aradakiler, şoför; para ve para üstü ters yönde | yerine ulaşan + / düşen, kaybolan − | aradakiler parayı cebine atmayı öğrenir mi |
 | 31 Ara Per 19:00 | Bu ne? | Kediye benziyor | son 40 katmanda müdür kafası çıkar | | |
 | 2 Oca Cmt 18:30 | Short | Klima kumandası | üşüyen, terleyen, müdür; tek kumanda | rahat sıcaklık + / yakalanan − | ortak derece mi, gizli savaş mı |
@@ -81,6 +81,11 @@ Kullanıcının en sevdikleri: gel gel gel, halay, dolmuş, ofis. Görüntü her
 ### Gel gel gel nasıl üretilir
 `node asecko/gel/egit.mjs 7 300 e7.json` (~35 sn) → `node asecko/gel/bak.mjs e7.json` (sınav) → `python iso/as_anlat.py as_gel an` (sesler %8 hızlandırıldı: atempo 1.08, süreler an2/as_gel.json) → `node asecko/gel/pisir.mjs e7.json olay.json an2/as_gel.json` → `cd iso && python as_ses.py as_gel gel.wav an2 olay.json` → kaydet.js, üç parça paralel (`--bas/--son`), ffmpeg concat.
 Tohum 1–12, 300 nesil: 11'i park etmeyi öğrendi, 12 sözlüğün hiçbiri aynı değil. Videodaki 7 numara: 1000 denemede %90,6 park; Türkçe bilen şoförle 1000'de 0 hareket.
+
+### Halay nasıl üretilir
+`node asecko/halay/dene.mjs 2 160 h2.json` (~40 sn; eğitim + tempo sınavı) → `tara.mjs h2.json` (150 denemelik sınav) → `python iso/as_anlat.py as_halay ha` → `node asecko/halay/pisir.mjs h2.json ha/as_halay.json holay.json` → `cd iso && python as_ses.py as_halay halay.wav ha holay.json` → kaydet.js üç parça paralel.
+Ders: 30 denemelik ölçüm yanılttı (halaybaşı %3 çıktı, 150 denemede %23). Videoya girecek her oran en az 150 denemeyle ölçülür. Üç uzun eğitimde de çocuk en az, dayı ilk ikide.
+Stil: kanaviçe (`as_halay.js` içindeki `dik()`), başka videoda tekrar kullanma.
 
 ## İKİNCİ SERİ: "Bu ne? Tahmin et" (kullanıcı as_katman'ı çok beğendi; komikleşsin)
 Kurgu: kesitler akar, ekrandaki acemi yapay zeka yüksek güvenle saçma tahmin yapar ("%97 iki lahmacun"), son katmanlarda her şey değişir, sonra kareler üst üste konur. Nesne hep bizden: kimsenin baskısını almayacağı şeyler. İzleyici "kaçıncı karede bildin" yazar.

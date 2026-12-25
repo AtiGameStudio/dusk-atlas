@@ -74,6 +74,7 @@ Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone
 - Elenen: köprü tasarım testi (tek başına çok az izleniyor), "her abone kasabaya taşınır" (çok az), sıradan bilye yarışı.
 
 ### 25 Ara 2026, 3. tur (10 arama) — oyun, yanılsama, simülasyon
+**KULLANICI ONAYLADI (25 Ara): göz yanılsaması, sesinden bil, seviye seviye zorlaşan test ve benzerleri. İlerleyen videolarda yapılacak.**
 - Yanılsama en güçlü alan: "optical illusion you can't unsee" ortanca 2,2M, bir Short 1 ayda 17M; "Stare at the dot" 7,6M; 13 seviyeli yanılsama testi 3 ayda 3,2M.
 - Ses tahmini: ortanca 316B; "arabayı hızlanma sesinden bil" 3,4M.
 - Öğrenen yapay zeka hâlâ büyüyor: Code Bullet'ın uçan arabası 3 günde 2,4M. Asecko'nun halay, dolmuş, klima fikirlerinin aynısı ilk sonuçlarda yok.

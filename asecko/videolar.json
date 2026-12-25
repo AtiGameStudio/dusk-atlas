@@ -84,5 +84,42 @@
   "baslik_en": "I gave two AIs 6 words to park a car. STOP now means reverse #shorts",
   "aciklama_en": "One sees the car but can't drive. The other drives blindfolded and only hears words. They share 6 Turkish parking words, and nobody told them what the words mean.\n\n60 pairs try at once. Parking earns points, crashing loses points, the worst are dropped and the best are copied with small changes. After 300 generations this pair parks in 906 of 1000 tries, with its own dictionary: \"stop\" means reverse, \"left\" means right. With a driver who knows real Turkish, the car did not move once in 1000 tries.",
   "video": "xM_ggFQ2vnA"
+ },
+ "as_terlik": {
+  "baslik": "Yapay zeka %97 “yarım ekmek köfte” dedi. Sen bil #shorts",
+  "aciklama": "356 kare, 356 kesit. Her karede nesneyi 0,2 mm yukarıdan kesiyorum. Yapay zeka da her kesite emin emin bir isim veriyor.\n\nAcemi yapay zekanın tahminlerini şaka olsun diye biz yazdık. Kesitler gerçek: hepsi aynı 3B modelden çıkıyor ve üst üste gelince o şeyi oluşturuyor.\n\nKaçıncı karede bildin? Bir dahaki sefere neyi dilimleyelim?",
+  "etiketler": [
+   "bu ne",
+   "tahmin et",
+   "3d baskı",
+   "katman",
+   "yapay zeka",
+   "komik",
+   "asecko studio"
+  ],
+  "kategori": "23",
+  "yayin": "2026-12-27 19:00",
+  "baslik_en": "The AI is 97% sure this is a meatball sandwich. What is it? #shorts",
+  "aciklama_en": "356 frames, 356 slices. Each frame cuts the same 3D model 0.2 mm higher, and a very confident AI names every slice.\n\nWe wrote the AI's guesses as a joke. The slices are real: stack them and you get the object.\n\nWhich frame gave it away?",
+  "video": "6B6sL9a-fMI"
+ },
+ "as_halay": {
+  "baslik": "Yapay zekaya davulsuz halay öğrettim, ritmi dayı belirledi #shorts",
+  "aciklama": "8 kişi el ele, davul yok. Kimse kimseyi görmüyor, herkes sadece elindeki çekişi hissediyor. Adımları biliyorlar ama ne hızda atacaklarını bilmiyorlar.\n\nNasıl öğreniyorlar: 48 halay aynı anda deniyor. Aynı anda adım atan puan alıyor, el bırakan ve ayağa basan kaybediyor. Kötüler eleniyor, iyiler ufak değişikliklerle çoğalıyor. Buna bir nesil diyoruz. İlk nesilde 48 halayın 45'i koptu.\n\nSonra birini %12 hızlandırıp hızın ne kadarının diğerlerine geçtiğine baktım, 150'şer deneme: halaybaşı %23, çocuk %7, 130 kiloluk dayı %37. Eğitimi baştan yapınca sıralama biraz değişiyor, halaybaşının dayıya yetiştiği de oldu.\n\nVideodaki ayak sesleri simülasyondaki adımlardan geliyor. Zurna sonradan.\n\nSırada yapay zekaya hangi saçma şeyi öğretelim?",
+  "etiketler": [
+   "yapay zeka",
+   "halay",
+   "simülasyon",
+   "yapay zeka eğitimi",
+   "düğün",
+   "komik",
+   "kanaviçe",
+   "asecko studio"
+  ],
+  "kategori": "28",
+  "yayin": "2026-12-28 19:30",
+  "baslik_en": "I taught AI a Turkish line dance with no drum. The big uncle took over #shorts",
+  "aciklama_en": "8 dancers holding hands, no drum. Nobody sees anybody; each one only feels the pull in their hands. They know the steps but not how fast to take them.\n\n48 lines try at once. Stepping together earns points, letting go or treading on a foot loses them. The worst are dropped, the best are copied with small changes. In generation 1, 45 of 48 lines snapped.\n\nThen I sped up one dancer by 12% and measured how much of it reached the others, 150 runs each: the leader 23%, the child 7%, the 130 kg uncle 37%. Retraining changes the order a little; in some runs the leader matches the uncle.\n\nThe footsteps you hear are the simulation's own steps. The zurna was added later.",
+  "video": "1Ig4djTfO0w"
  }
 }
