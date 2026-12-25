@@ -32,6 +32,21 @@ Dil: İngilizce ana; başlık/açıklama + ses Türkçe ek. Durum: kullanıcı a
 7. DİKEY ŞEHİR: katman katman aşağı inen tek gün. → Derinkuyu
 8. SEN OLSAN: elde 4 eşya, tek çıkış. → Colditz planörü (sahte duvar ayrıntısı kaynakla doğrulanacak)
 
+## Yön (kullanıcı 25 Ara): deneysel ve etkileşimli
+- Kullanıcı: "dümdüz hikâye anlatan reels olmasın, algoritmaya uysun". 10 Ocak'a kadarki 22 videonun yaklaşık yarısı hikâye. YENİ düz hikâye videosu yapma; yenisi oyun, tahmin, yanılsama, fizik deneyi, simülasyon olsun.
+- 1 Ocak'ta bak: ortalama izlenen yüzde ve kaydırıp geçme oranı. Etkileşimli (göz, kulak, penaltı, trafik, lig) ile hikâyeyi karşılaştır, tutanı çoğalt.
+- Yapılan biçimler: örgü ses yanılsaması, piksel penaltı oyunu, sohbet ekranı, mantar ağı, trafik halkası, kuş gözü, virgül davası, yer altı kesiti, yaprak tabela, evrak, fizik ligi.
+
+## Tahta Adamlar Ligi (1. sezon bitti)
+- Fizik: `node dortvida/arac/lig_fizik.mjs <bölüm> <cannon-es.js yolu> --yaz` → `iso/sahneler/osl_lig<b>_iz.json`. Sonuç beğenilmedi diye yeniden çekilmez; metin sonuçtan sonra yazılır. Metinler `dortvida/arac/metin_lig.py`.
+- Deprem: Varnish. Yıkım topu: Oak FC. Köprü: Loose Nails. Kupa: Glue Club 20 puan (bölüm kazanmadan); Loose Nails ve Varnish 17.
+- 2. sezon parkuru 3. bölümün yorumlarından seçilecek (videoda söz verildi).
+
+## Türkçe ses ve altyazı
+- Konuşmalı video: `osl_anlat.py <sahne> <klasör> tr` → `dv_ses.py|osl_ses.py` → m4a. API ses parçası kabul etmiyor, Studio'dan: video → Diller → Türkçe → Ses Ekle → dosya → Yayınla → **Güncelle** (basılmazsa hiçbir şey kaydedilmez). Satırda sayfa yenilenince "Yayınlandı" yazmalı.
+- Konuşmasız video: `python nurgecesi/dv.py altyazi <ad> <srt>`.
+- `dortvida/arac/metin_ekle.py` yeniden çalıştırılırsa yayın tarihlerini eski hâline döndürür; çalıştırma.
+
 ## Karar kuralı
 İlk 8 video 8 ayrı biçim. Her biçime en az 2 şans. Bakılan: ilk 30 sn'de kalan, ortalama izlenen yüzde, tıklama oranı, abone. En iyi 2–3 biçim sürer, her 4 videodan 1'i yeni deneme kalır.
 

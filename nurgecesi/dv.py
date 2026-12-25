@@ -1,6 +1,6 @@
 """One Screw Left (kanal kodu dv) yerel yükleyici. Metinler dortvida/videolar.json: {ad:{baslik,aciklama,etiketler,baslik_tr,aciklama_tr,kategori?,yayin?,video?}}
   python nurgecesi/dv.py yukle <ad> <video.mp4> [--kapak x.jpg]   (yayin yoksa/geçmişse hemen herkese açık; id dosyaya yazılır)
-  python nurgecesi/dv.py liste | metin <ad> | tasi <ad> "YYYY-MM-DD HH:MM" | gizle <ad>
+  python nurgecesi/dv.py liste | metin <ad> | tasi <ad> "YYYY-MM-DD HH:MM" | gizle <ad> | altyazi <ad> <srt>
 """
 import json, os, sys, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone
@@ -40,6 +40,12 @@ elif k in ('metin', 'tasi'):
     istek('youtube/v3/videos?part=snippet,status,localizations', {'id': v['video'], **govde(v)}, 'PUT'); yaz(); print('güncellendi')
 elif k == 'gizle':  # planı kaldırır, videoyu gizli bırakır (silmez), kayıttan ayırır: gizle <ad>
     v = V[sys.argv[2]]; eski = v.pop('video'); r = istek('youtube/v3/videos?part=status', {'id': eski, 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}, 'PUT'); v.setdefault('bozuk', []).append(eski); yaz(); print('gizlendi', eski, r['status'])
+elif k == 'altyazi':  # Türkçe altyazı: altyazi <ad> <srt>  (konuşmasız videolar için; konuşanlara Studio'dan ses eklenir)
+    vid = V[sys.argv[2]]['video']; eski = [x['id'] for x in istek('youtube/v3/captions?part=snippet&videoId=' + vid)['items'] if x['snippet']['language'] == 'tr' and x['snippet']['trackKind'] != 'asr']
+    if eski: sys.exit('Türkçe altyazı zaten var: ' + eski[0])
+    m = json.dumps({'snippet': {'videoId': vid, 'language': 'tr', 'name': '', 'isDraft': False}}).encode(); S = b'--dvsinir'
+    g = S + b'\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n' + m + b'\r\n' + S + b'\r\nContent-Type: application/octet-stream\r\n\r\n' + open(sys.argv[3], 'rb').read() + b'\r\n' + S + b'--'
+    print('altyazı', vid, istek('upload/youtube/v3/captions?uploadType=multipart&part=snippet', g, 'POST', 'multipart/related; boundary=dvsinir')['id'])
 elif k == 'liste':
     ids = [v['video'] for v in V.values() if v.get('video')]
     for x in istek('youtube/v3/videos?part=snippet,status,statistics,processingDetails&id=' + ','.join(ids))['items'] if ids else []: print(x['id'], x['status']['privacyStatus'], x['status'].get('publishAt', ''), x['processingDetails']['processingStatus'], x['statistics'].get('viewCount'), x['snippet']['title'])

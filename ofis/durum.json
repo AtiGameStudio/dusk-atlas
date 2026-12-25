@@ -1,6 +1,6 @@
 {
- "guncellendi": "2026-12-25T15:20:00+03:00",
- "ozet": "One Screw Left'te bugün 4 video: göz testi yayında, göl 18:00, Burj Khalifa düşüşü 20:00, satranç makinesi 21:30. Senden beklenen iş yok.",
+ "guncellendi": "2026-12-25T15:45:00+03:00",
+ "ozet": "One Screw Left'te 10 Ocak'a kadar 22 video hazır, hepsinde Türkçe ses ya da altyazı var. Dusk Atlas'ın 8 ve 3 saatlik videoları bulutta hazırlanıyor.",
  "senden": [
   {
    "id": "nurgecesi-plan",
@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-25T15:45:00+03:00",
+   "kim": "Claude",
+   "ne": "One Screw Left: 10 Ocak'a kadar 22 video yüklendi ve planlandı, Tahta Adamlar Ligi'nin 3 bölümü dahil. Türkçe ses ve altyazı eklendi. Dusk Atlas'ın 8 saatlik siyah ekranı (28 Ara) ve 3 saatlik 432 Hz videosu (4 Oca) bulutta hazırlanıyor."
+  },
+  {
    "zaman": "2026-12-25T15:40:00+03:00",
    "kim": "Claude",
    "ne": "Asecko Studio: “Yapay zekaya müdürden kaçmayı öğrettim” yayında. Kanalın ana formatı saçma yapay zeka eğitimleri, ikinci seri “Bu ne? Tahmin et” oldu. Bu akşam 18:30 ve 21:00'de iki video daha var."
@@ -630,16 +635,6 @@
     "id": "ase-uretim",
     "baslik": "Asecko Studio: 26 Ara – 13 Oca arası 15 video",
     "detay": "10 saçma eğitim + 5 “Bu ne? Tahmin et”. Konular takvimde, videolar sırayla üretilecek"
-   },
-   {
-    "id": "dv-lig",
-    "baslik": "Tahta Adamlar Ligi: 3 bölüm",
-    "detay": "Deprem, yıkım topu, çöken köprü · 29 Ara, 2 ve 8 Oca"
-   },
-   {
-    "id": "dusk-3sa",
-    "baslik": "Dusk Atlas: 3 ve 8 saatlik saf frekans videoları",
-    "detay": "Para kazanmaya en yakın kanal; izlenme saati buradan gelecek"
    },
    {
     "id": "uzun-ocak",
@@ -1267,97 +1262,145 @@
    "ikon": "🔩",
    "kisa": "Deneme kanalı: her video ayrı biçim, tutan sürer",
    "durum": "hazirlaniyor",
-   "ozet": "İngilizce kanal, Türkçe başlık ve açıklamalı. Lig bölümleri dışında her video ayrı biçim, ayrı tarz, ayrı konu. Yönetim tamamen Claude'da.",
+   "ozet": "Ana dil İngilizce. Türkiye'den izleyene konuşmalı videolarda Türkçe ses, konuşmasızlarda Türkçe altyazı var. 25 Ara – 10 Oca arası 22 video yüklü ve planlı.",
    "adimlar": [
     {
-     "baslik": "Yeni ve farklı videolar",
-     "detay": "Her gün en az 1, olabilen günlerde 2–3; aynı gün aynı tarzda iki video yok",
-     "zaman": "10 Oca'ya kadar",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Göl: dibi delinen göl",
-     "detay": "Maket, anlatıcılı · yüklendi, saati gelince yayınlanır",
-     "zaman": "25 Ara 18:00",
-     "durum": "hazir"
-    },
-    {
-     "baslik": "Satranç makinesinde saklanan adam",
-     "detay": "Maket, bul bakalım · yüklendi, saati gelince yayınlanır",
-     "zaman": "25 Ara 21:30",
-     "durum": "hazir"
-    },
-    {
-     "baslik": "Göz testi",
-     "detay": "Üç yanılsama, siyah beyaz desen",
+     "baslik": "Ses yanılsaması: 13. saniyeye kadar anlaşılmayan cümle",
+     "detay": "Örgü deseni, dinleme oyunu · Türkçe sesli",
      "zaman": "25 Ara",
      "durum": "yayinda"
     },
     {
-     "baslik": "Bira seli, geriye doğru",
-     "detay": "Maket, ters zaman · yüklendi, saati gelince yayınlanır",
-     "zaman": "27 Ara 21:00",
+     "baslik": "Göz testi",
+     "detay": "Üç yanılsama · Türkçe sesli",
+     "zaman": "25 Ara",
+     "durum": "yayinda"
+    },
+    {
+     "baslik": "Dibi delinen göl",
+     "detay": "Maket · Türkçe sesli",
+     "zaman": "25 Ara 18:00",
      "durum": "hazir"
     },
     {
      "baslik": "Burj Khalifa'dan gerçek zamanlı düşüş",
-     "detay": "Afiş çizimi, tahmin oyunu · yüklendi, saati gelince yayınlanır",
+     "detay": "Tahmin oyunu · Türkçe sesli",
      "zaman": "25 Ara 20:00",
      "durum": "hazir"
     },
     {
-     "baslik": "Tahta Adamlar Ligi 1: Deprem",
-     "detay": "Gerçek fizik, 8 takım",
-     "zaman": "29 Ara",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Yeni yıl dünyayı 26 saatte dolaşır",
-     "detay": "Nokta küre · yüklendi, saati gelince yayınlanır",
-     "zaman": "30 Ara 20:00",
+     "baslik": "Satranç makinesinde saklanan adam",
+     "detay": "Maket, bul bakalım · Türkçe sesli",
+     "zaman": "25 Ara 21:30",
      "durum": "hazir"
     },
     {
-     "baslik": "100 mahkûm bilmecesi",
-     "detay": "Kibrit kutusu baskısı · yüklendi, saati gelince yayınlanır",
-     "zaman": "28 Ara 20:00",
+     "baslik": "Kaleci sensin",
+     "detay": "Piksel oyun, izleyici köşe seçer · Türkçe altyazılı",
+     "zaman": "26 Ara 17:00",
      "durum": "hazir"
-    },
-    {
-     "baslik": "Tahta Adamlar Ligi 2: Yıkım topu",
-     "detay": "",
-     "zaman": "2 Oca",
-     "durum": "sirada"
     },
     {
      "baslik": "11 deniz feneri",
-     "detay": "Konuşmasız, müzikli sonsuz döngü · yüklendi, saati gelince yayınlanır",
+     "detay": "Konuşmasız sonsuz döngü · Türkçe altyazılı",
      "zaman": "26 Ara 20:00",
      "durum": "hazir"
     },
     {
+     "baslik": "Tek fren 21 arabayı durduruyor",
+     "detay": "Gerçek hesapla trafik simülasyonu · Türkçe sesli",
+     "zaman": "27 Ara 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "100 mahkûm bilmecesi",
+     "detay": "Kibrit kutusu baskısı · Türkçe sesli",
+     "zaman": "28 Ara 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Tahta Adamlar Ligi 1: deprem",
+     "detay": "Gerçek fizik, 8 takım · Türkçe sesli",
+     "zaman": "29 Ara 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Yeni yıl dünyayı 26 saatte dolaşır",
+     "detay": "Nokta küre · Türkçe sesli",
+     "zaman": "30 Ara 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Titanic'in son mesajları",
+     "detay": "Telsiz konuşmaları grup sohbeti olarak · Türkçe altyazılı",
+     "zaman": "31 Ara 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Beyinsiz mantar Tokyo'nun rayını çiziyor",
+     "detay": "Simülasyon · Türkçe sesli",
+     "zaman": "1 Oca 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Tahta Adamlar Ligi 2: yıkım topu",
+     "detay": "Gerçek fizik · Türkçe sesli",
+     "zaman": "2 Oca 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Bira seli, geriye doğru",
+     "detay": "Maket, ters zaman · Türkçe sesli",
+     "zaman": "3 Oca 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Bombayı süren güvercin sensin",
+     "detay": "Kuşun gözünden · Türkçe sesli",
+     "zaman": "4 Oca 20:00",
+     "durum": "hazir"
+    },
+    {
      "baslik": "Halifax 1917: son telgraf",
-     "detay": "Mors sesi, anlatıcısız · yüklendi, saati gelince yayınlanır",
+     "detay": "Mors sesi · Türkçe altyazılı",
      "zaman": "5 Oca 20:00",
      "durum": "hazir"
     },
     {
-     "baslik": "Tahta Adamlar Ligi 3: Çöken köprü",
-     "detay": "",
-     "zaman": "8 Oca",
-     "durum": "sirada"
+     "baslik": "5 milyon dolarlık virgül",
+     "detay": "Yargıç sensin · Türkçe sesli",
+     "zaman": "6 Oca 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Bodrumun altındaki şehir: Derinkuyu",
+     "detay": "Aşağı inen kesit · Türkçe sesli",
+     "zaman": "7 Oca 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Tahta Adamlar Ligi 3: çöken köprü",
+     "detay": "Gerçek fizik, final · Türkçe sesli",
+     "zaman": "8 Oca 20:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Havalimanında 18 yıl",
+     "detay": "Yaprak tabela · Türkçe altyazılı",
+     "zaman": "9 Oca 20:00",
+     "durum": "hazir"
     },
     {
      "baslik": "Eyfel Kulesi'ni satan adam",
-     "detay": "Sadece evraklar",
-     "zaman": "10 Oca",
-     "durum": "sirada"
+     "detay": "Sadece evrak · Türkçe sesli",
+     "zaman": "10 Oca 20:00",
+     "durum": "hazir"
     },
     {
-     "baslik": "Kanal kimliği",
-     "detay": "Ad, logo, banner, açıklama yayında",
-     "zaman": "25 Ara",
-     "durum": "hazir"
+     "baslik": "10 Ocak sonrası: oyun, tahmin, yanılsama ve deney videoları",
+     "detay": "Düz hikâye anlatan yeni video yok. 1 Ocak'ta izlenme süresi ve kaydırıp geçme oranına bakılacak, tutan biçim çoğalacak",
+     "zaman": "1 Oca",
+     "durum": "sirada"
     },
     {
      "baslik": "Eski videolar",
@@ -1697,6 +1740,18 @@
      "detay": "Eski delta videosu yorumlarından fikir: \"bebeğe dinlettim uyudu\". Saf sıcak ton, binaural yok, ani ses yok.",
      "durum": "hazirlaniyor",
      "zaman": "3 Oca"
+    },
+    {
+     "baslik": "015 Siyah ekran, 8 saat delta tonları",
+     "detay": "Bulutta hazırlanıyor, kalite kontrolünden geçince kendi yüklenir",
+     "zaman": "28 Ara 21:00",
+     "durum": "hazirlaniyor"
+    },
+    {
+     "baslik": "016 432 Hz saf ton, 3 saat",
+     "detay": "Kehribar sekizgen tünel · bulutta hazırlanıyor",
+     "zaman": "4 Oca 21:00",
+     "durum": "hazirlaniyor"
     }
    ],
    "oncelik": 2
