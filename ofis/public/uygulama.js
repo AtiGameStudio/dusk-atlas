@@ -98,8 +98,8 @@ function benim() {
 // ---------- KOMUTA MERKEZİ ----------
 // YouTube 1 Şubat 2027'den sonra başvurana 8.000 saat istiyor (support.google.com/youtube/answer/12843009)
 const SAAT_HEDEF = () => Date.now() < Date.parse('2027-02-01T00:00:00+03:00') ? 4000 : 8000;
-const KANALLAR = [['ng', 'youtube', '☾'], ['en', 'p-ng-en', '🌙'], ['da', 'p-dusk', '🌆'], ['dv', 'p-dort-vida', '🔩']];
-const PLT = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ig: 'Instagram', fb: 'Facebook' };
+const KANALLAR = [['ng', 'youtube', '☾'], ['en', 'p-ng-en', '🌙'], ['da', 'p-dusk', '🌆'], ['dv', 'p-dort-vida', '🔩'], ['ase', 'p-asecko', '🎬']];
+const PLT = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio', ig: 'Instagram', fb: 'Facebook' };
 let takvimSuz = 'hepsi';
 function olaylar() {
   const ol = [];
@@ -253,7 +253,7 @@ function ytSira(k = 'ng', hedef = '#yt-sira') {
 }
 
 // ---------- PROJELER (sol menü kartları) ----------
-const KANAL_SAYFA = { 'ng-en': 'en', dusk: 'da', 'dort-vida': 'dv' };
+const KANAL_SAYFA = { 'ng-en': 'en', dusk: 'da', 'dort-vida': 'dv', asecko: 'ase' };
 const kanalBolum = k => `<div class="istat" id="k${k}-istat"></div>
   <details class="analiz" open><summary>📊 Detaylı analiz</summary><div id="k${k}-analiz"></div></details>
   <h3 class="ara">Planlanan videolar (kanalda)</h3><div id="k${k}-plan"></div>
@@ -380,7 +380,7 @@ async function yukle() {
   const a = senin(), b = benim();
   $('#selam-alt').textContent = a ? `Sende ${a} iş var. Benim listemde ${b} iş var.` : `Senden beklenen bir şey yok. Benim listemde ${b} iş var.`;
   youtube(); instagram(); planlar(); ytSira(); projeler(); promptlar(); uyarilar();
-  for (const k of ['en', 'da', 'dv']) { ytSira(k, `#k${k}-sira`); ytIstat(k, 'k' + k); }
+  for (const k of ['en', 'da', 'dv', 'ase']) { ytSira(k, `#k${k}-sira`); ytIstat(k, 'k' + k); }
   if (YSK.ng) ytIstat(); komuta();
   const hedef = aktif?.startsWith('s-p-') ? aktif.slice(2) : (ilkSekme.startsWith('p-') && !V._ilk ? ilkSekme : null); V._ilk = 1;
   if (hedef) sekme(hedef);
