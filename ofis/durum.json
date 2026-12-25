@@ -1253,45 +1253,51 @@
   },
   {
    "id": "dort-vida",
-   "ad": "Dört Vida (yeni Türkçe kanal)",
+   "ad": "One Screw Left / Dört Vida",
    "ikon": "🔩",
-   "kisa": "Gerçek firar ve soygunlar, kesit maketle",
+   "kisa": "Gerçek olaylar, elle tutulur maketle; her video ayrı biçimde",
    "durum": "hazirlaniyor",
-   "ozet": "Gerçek firar ve soygunları, duvarın ve kilidin içini açan 3B maketle anlatıyoruz. Aramada bu konunun uzun videoları 300–400 bin civarı izleniyor; kapı kilidi gibi düz anlatımlar çok daha az.",
+   "ozet": "İngilizce kanal, Türkçe başlık ve dublajlı. Gerçek olayları maket üstünde anlatıyoruz. İlk 8 video 8 farklı anlatım biçimi; tutan 2-3 tanesi sürecek.",
    "adimlar": [
     {
-     "baslik": "Konu araştırması",
-     "detay": "28 arama karşılaştırıldı: firar ve soygun önde",
-     "durum": "yayinda",
-     "zaman": "25 Ara"
-    },
-    {
-     "baslik": "Ad ve logo",
-     "detay": "Senin onayını bekliyor",
+     "baslik": "DÜZENLİ GÖREV: konu araştırması",
+     "detay": "Her oturumda en az 10 arama, 3 yeni konu, 1 yeni anlatım biçimi. Son: 25 Ara, 58 arama",
      "durum": "hazirlaniyor",
+     "zaman": "her oturum"
+    },
+    {
+     "baslik": "Logo",
+     "detay": "Onaylandı (25 Ara)",
+     "durum": "hazir",
      "zaman": "25 Ara"
     },
     {
-     "baslik": "Short 1: Alcatraz havalandırması",
-     "detay": "Hücre duvarının arkasını kesitle göster",
+     "baslik": "Deneme 1: Dibi delinen göl",
+     "detay": "Tek çekim kesit, konuşma yok: Lake Peigneur 1980",
      "durum": "sirada",
      "zaman": ""
     },
     {
-     "baslik": "Short 2: Kırşehir tüneli (1988)",
-     "detay": "Yerin altından kesit",
+     "baslik": "Deneme 2: Adam nerede saklı?",
+     "detay": "Satranç oynayan makine, kapak kapak açılır",
      "durum": "sirada",
      "zaman": ""
     },
     {
-     "baslik": "Short 3: Antwerp elmas kasası",
-     "detay": "Kasa kapısının içi",
+     "baslik": "Deneme 3: Bira seli, geriye doğru",
+     "detay": "Londra 1814: sokaktan tek demir çembere",
      "durum": "sirada",
      "zaman": ""
     },
     {
-     "baslik": "İlk uzun video",
-     "detay": "Üç Short içinde en çok izlenen konudan",
+     "baslik": "Sonraki biçimler",
+     "detay": "Boş duvarın anlattığı Mona Lisa, evrakla Eyfel satışı, mors sesiyle Halifax, Derinkuyu, Colditz",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "Kanal geçişi",
+     "detay": "Denemeler beğenilince ad, logo, Türkçe çeviri ve dublaj",
      "durum": "sirada",
      "zaman": ""
     }

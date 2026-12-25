@@ -1,0 +1,36 @@
+# One Screw Left / Dört Vida — kanal planı (25 Ara 2026)
+
+Dil: İngilizce ana; başlık/açıklama + ses Türkçe ek. Durum: kullanıcı anlatım istedi, ilk 3 deneme onay bekliyor.
+
+## Değişmeyen (bizi tanıtan) şeyler
+- Olay elle tutulur bir maketin üstünde geçer: tahta, metal, toprak, su. Yapay zeka resmi, stok görüntü, yapay yüz yok.
+- Ses önde: her malzemenin sesi var. Konuşma yalnız gerektiğinde.
+- Her videoda bir yere saklı tek kırmızı vida (izleyici arar).
+- Gerçek olay, en az 2 kaynak; kaynaklar açıklamada. Kaynaklar çelişiyorsa söyle.
+
+## Değişen: anlatım biçimi (aynı biçim art arda gelmez)
+1. TEK KESİT: kesintisiz tek çekim, konuşma yok, ekranda saat. → Lake Peigneur 1980
+2. NEREDE SAKLI?: izleyici tahmin eder, dolap kapak kapak açılır. → Mekanik Türk (satranç makinesi)
+3. GERİYE DOĞRU: felaketten başlar, geri sara sara tek küçük sebebe iner. → Londra bira seli 1814
+4. EŞYA ANLATIR: olayı orada duran eşya anlatır (kurgu anlatıcı olduğu belli). → Mona Lisa 1911, boş kalan duvar
+5. SADECE EVRAK: masa üstünde belge, mühür, daktilo. → Eyfel Kulesi'ni satan adam
+6. SADECE SES/MORS: karanlık ekran, telgraf ışığı. → Halifax 1917, Vince Coleman
+7. DİKEY ŞEHİR: katman katman aşağı inen tek gün. → Derinkuyu
+8. SEN OLSAN: elde 4 eşya, tek çıkış. → Colditz planörü (sahte duvar ayrıntısı kaynakla doğrulanacak)
+
+## Karar kuralı
+İlk 8 video 8 ayrı biçim. Her biçime en az 2 şans. Bakılan: ilk 30 sn'de kalan, ortalama izlenen yüzde, tıklama oranı, abone. En iyi 2–3 biçim sürer, her 4 videodan 1'i yeni deneme kalır.
+
+## Düzenli görev: konu araştırması (her oturum + "ne durumdayız" sorulunca)
+1. `python araclar/konu_ara.py US "..."` ile en az 10 yeni arama (kaçış/soygun dışına da çık).
+2. Tutan ama hep aynı anlatılmış konu + bizim biçimimizle ilk kez gösterilecek açı ara.
+3. En az 3 yeni konu, 1 yeni anlatım biçimi, 1 elenen konu (sebebiyle) aşağıya yaz.
+4. Kullanıcıya sonucu AÇIK anlat: ne buldum, neden, nasıl yapacağız.
+
+## Araştırma günlüğü
+### 25 Ara 2026 (YouTube araması, en çok izlenen sonuç)
+- Lake Peigneur 6,9M; Short 19M. Kesit için en uygun konu.
+- Mekanik Türk 8,6M. Londra bira seli Short 8,3M. Mona Lisa 4,9M; Short 18M. Eyfel satışı 1,4M; Short 2,8M. Derinkuyu 11M.
+- Colditz planörü 90B, ortadaki 9B: ilgi düşük, ilk video olmaz.
+- Halifax telgrafçısı: 1 dk'lık film 828B, diğerleri çok az. Boş alan ama ilgi belirsiz.
+- Elenen: Alcatraz, Emu Savaşı (çok yapılmış, bizim ekleyeceğimiz şey yok).

@@ -60,8 +60,10 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - **ARAÇLAR + YENİ TR KANAL DENEMESİ (25 Ara):**
   - Kullanıcı: logolar ve videolar "ben yapay zekayım" diyor. Kurulan beceriler (`.claude/skills/`, iki PC'de de çalışır): `antialgorithm` (logo/kapak/sahne/isim kararlarında ilk klasik fikri ele), `insan-gibi-yaz` (yayına çıkan HER metinde), `anatomy` (makine kesiti çizimi; örnekleri kısaltıldı, topluluğa yayınlama betiği bilerek alınmadı). claude-animated-shorts ve sprite-stacking kurulmadı; ilki "Gerçek olaylar" denemesinde değerlendirilir.
   - **SIRA DEĞİŞTİ (kullanıcı 25 Ara):** logolar → yeni TR kanal → diğerleri. RAMAZAN serisi DURDU: "yaklaşınca konuşuruz"; kullanıcı açmadan başlama (kuyruktaki en008 duruyor).
-  - Yeni TR kanal önerisi: ad **Dört Vida** (onay bekliyor), konu gerçek firar/soygun + kesit maket. 25 Ara YouTube araması (ilk sonuçların medyanı): soygun ~430B, hapishane kaçışı ~370B, gizem ~350B; düz "nasıl çalışır" Short'ları çoğu 1–5B, pazar kopya dolu. İlk 3 Short: Alcatraz havalandırması, Kırşehir tüneli 1988, Antwerp kasası; önce kullanıcıya göster. Gerçek olaylar kaynaklı yazılır. Hangi kanal: iş PC'sindeki özel hafızada (repo herkese açık, buraya yazma).
-  - Yeni logolar `brand/yeni/logolar.py` (karsilastirma.png); kullanıcı onaylamadan kanallara KOYMA. Nur Gecesi'nde ALEV/ATEŞ kullanma (nur ışık, nar ateş).
+  - **YENİ KANAL = One Screw Left (TR görünen ad: Dört Vida)**, plan ve araştırma günlüğü `dortvida/PLAN.md` (ÖNCE OKU). İngilizce + TR çeviri + TR dublaj. Kullanıcı (25 Ara, ısrarla): herkes gibi olma, AI slop olmasın, tek formatla gitme, konular çok çeşitli olsun, tutandan devam et.
+  - **DÜZENLİ GÖREV (kullanıcı istedi, IG yorum turu gibi):** her oturumda ve kullanıcı "ne durumdayız / ne işin var" deyince konu + video biçimi + hikâye araştır (`araclar/konu_ara.py`), PLAN.md günlüğüne yaz, sonucu kullanıcıya DETAYLI anlat. Kullanıcı kısa geçiştiren cevaba kızdı: plan anlatırken ne, nasıl, neden açık yazılır.
+  - Hangi YouTube kanalı: iş PC'sindeki özel hafızada (repo herkese açık, buraya yazma).
+  - Yeni logolar `brand/yeni/logolar.py` (karsilastirma.png); kullanıcı 25 Ara ONAYLADI, kanallara konacak (henüz konmadı). Nur Gecesi'nde ALEV/ATEŞ kullanma (nur ışık, nar ateş).
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
 - **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).
