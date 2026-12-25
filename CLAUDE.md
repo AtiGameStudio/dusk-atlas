@@ -64,7 +64,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - **DÜZENLİ GÖREV (kullanıcı istedi, IG yorum turu gibi):** her oturumda ve kullanıcı "ne durumdayız / ne işin var" deyince konu + video biçimi + hikâye araştır (`araclar/konu_ara.py`), PLAN.md günlüğüne yaz, sonucu kullanıcıya DETAYLI anlat. Kullanıcı kısa geçiştiren cevaba kızdı: plan anlatırken ne, nasıl, neden açık yazılır.
   - Hangi YouTube kanalı: iş PC'sindeki özel hafızada (repo herkese açık, buraya yazma).
   - Yeni logolar `brand/yeni/logolar.py` (karsilastirma.png); kullanıcı 25 Ara ONAYLADI; NG, Noor at Night ve Dusk Atlas YouTube'a KONDU (bannerlar, IG ve FB resmi eski).
-  - **ONE SCREW LEFT 3 DENEME (25 Ara):** göl / satranç makinesi / bira seli yapıldı, İndirilenler'de `DortVida_deneme_1..3.mp4`; kullanıcı onayı BEKLENİYOR. Görüntü dili ve komutlar: `dortvida/PLAN.md` "Görüntü dili". Onay gelmeden eski kanala dokunma. Nur Gecesi'nde ALEV/ATEŞ kullanma (nur ışık, nar ateş).
+  - **ONE SCREW LEFT 3 DENEME (25 Ara):** göl / satranç makinesi / bira seli yapıldı, İndirilenler'de `DortVida_deneme_1..3.mp4`; kullanıcı onayı BEKLENİYOR. Görüntü dili ve komutlar: `dortvida/PLAN.md` "Görüntü dili". Onay gelmeden eski kanala dokunma. Nur Gecesi'nde ALEV/ATEŞ kullanma (nur ışık, nar ateş). Kullanıcı görüntüyü beğendi; yazılar Shorts düğmelerinin üstüne alındı. Eski kanalın videoları GİZLENDİ (silinmedi). Kullanıcı: "izlerim ama abone olmam" → öneri **Tahta Adamlar Ligi** (PLAN.md 2. tur), yön onayı BEKLENİYOR; kanal adı/logosu yön netleşmeden değişmez.
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
 - **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).

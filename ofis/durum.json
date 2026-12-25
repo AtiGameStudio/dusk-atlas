@@ -1261,7 +1261,7 @@
    "adimlar": [
     {
      "baslik": "DÜZENLİ GÖREV: konu araştırması",
-     "detay": "Her oturumda en az 10 arama, 3 yeni konu, 1 yeni anlatım biçimi. Son: 25 Ara, 58 arama",
+     "detay": "Her oturumda en az 10 arama, 3 yeni konu, 1 yeni anlatım biçimi. Son: 25 Ara, 71 arama",
      "durum": "hazirlaniyor",
      "zaman": "her oturum"
     },
@@ -1273,7 +1273,7 @@
     },
     {
      "baslik": "Görüntü dili",
-     "detay": "Tahta maket + mürekkep kontur + anime gibi gökyüzü. Çok beğendin; titreme giderildi",
+     "detay": "Tahta maket + mürekkep kontur + anime gibi gökyüzü. Çok beğendin; titreme giderildi, yazılar yukarı alındı",
      "durum": "hazir",
      "zaman": "25 Ara"
     },
@@ -1293,6 +1293,18 @@
      "baslik": "Deneme 3: Bira seli, geriye doğru",
      "detay": "Londra 1814: sokaktan tek demir çembere · 2. sürüm: titremesiz, hızlı, gerçek sesli; onayını bekliyor",
      "durum": "deneme",
+     "zaman": "25 Ara"
+    },
+    {
+     "baslik": "Eski kanalın videoları",
+     "detay": "49 video ve 2 Short gizlendi, hiçbiri silinmedi; istenirse geri açılır",
+     "durum": "hazir",
+     "zaman": "25 Ara"
+    },
+    {
+     "baslik": "Yön kararı: Tahta Adamlar Ligi",
+     "detay": "Abone olma sebebi için devamlı yarış fikri; gerçek hikâyeler ara sıra özel bölüm olur. Onayını bekliyor",
+     "durum": "fikir",
      "zaman": "25 Ara"
     },
     {

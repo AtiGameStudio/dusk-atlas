@@ -15,6 +15,8 @@ Dil: İngilizce ana; başlık/açıklama + ses Türkçe ek. Durum: kullanıcı a
 - Her video kendi paletini alır: göl = turkuaz + toprak, Türk = bordo + mum, bira = mor akşam + kehribar.
 - Kod: `iso/sahneler/osl_kit.js` (`kur0({cizgi:{murek,golge,isik,ton,esik,kalin,tara}})`, `gokyuzu(S, renkler, tohum)`, `levhalar`), sahneler `osl_gol|osl_turk|osl_bira.js`, ses `python iso/osl_ses.py <sahne> x.wav`. Video yerelde ~5 dk: `node iso/kaydet.js osl_gol --v sahneler/osl_gol.json --ses x.wav --cikti x.mp4` (FFMPEG env). Yuvarlak parçalar en az 56 dilim olmalı, yoksa çizgi tel kafes çıkarır.
 
+- Shorts güvenli alanı (kullanıcı 25 Ara): yazı alttaki %25'e ve sağdaki ~140 px'e girmez; `levhalar` bunu kendisi yapar. Sahne yazının altında kalıyorsa `kur0({kay:.11})` ile görüntüyü yukarı al.
+
 ## Ses ve tempo (25 Ara)
 - Kullanıcı stili çok beğendi; titremeyi, sessizliği ve yavaşlığı eleştirdi. Süre 35–41 sn; `osl_X.json` içindeki `zaman` [[sahne, video]] hem görüntüyü hem sesi hızlandırır, `anlat` = anlatıcı cümlelerinin başlangıç saniyeleri.
 - Anlatıcı: `python iso/osl_anlat.py <sahne> <klasör>` (tek TTS çağrısı, whisper ile kesilir). Göl bilerek konuşmasız: hangisi tutuyor karşılaştır.
@@ -46,3 +48,12 @@ Dil: İngilizce ana; başlık/açıklama + ses Türkçe ek. Durum: kullanıcı a
 - Colditz planörü 90B, ortadaki 9B: ilgi düşük, ilk video olmaz.
 - Halifax telgrafçısı: 1 dk'lık film 828B, diğerleri çok az. Boş alan ama ilgi belirsiz.
 - Elenen: Alcatraz, Emu Savaşı (çok yapılmış, bizim ekleyeceğimiz şey yok).
+
+### 25 Ara 2026, 2. tur (13 arama) — "izlerim ama abone olmam" sorusu
+Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone = "sıradakini merak ediyorum" sebebi. Aranan: devamı olan, dili olmayan, sonucu önceden bilinmeyen biçimler.
+- Bilye ligi: Jelle's Marble League 2019 elemeleri 14,6M; Riley Marbles lig videosu 5,8M, diğerleri 0,8–2,2M. Ülke bilye yarışı ortanca 298B, tepe 15,6M. AMA sıradan "marble race league season" ortanca 1,4B: takımı/karakteri olmayan bilye tutmuyor.
+- Felaket benzetimi: "Simulating the Apocalypse for 100 Days" 19,5M; malzemeler 10 depremde 8,6M; BeamNG seli 7–25M; "100 Years to Prepare for Zombies" 9 günde 991B.
+- Kendi başına yaşayan dünya: 1000 yapay zekâ Minecraft'ta 6,4M; "Every Country Restarted as 1 Dot" 3 günde 183B.
+- YENİ BİÇİM ADAYI (öneri, kullanıcı onayı BEKLİYOR): **Tahta Adamlar Ligi**. Aynı mürekkepli maket dünyası, renkli/adlı 8 tahta takım, her bölüm başka parkur (sel, çöken köprü, deprem, dev top). Sonuç gerçek fizik hesabından çıkar, senaryo yok. Puan tablosu bölümden bölüme taşınır, sonraki parkuru yorumlar seçer. Gerçek hikâyeler aynı dünyada ara sıra özel bölüm olur.
+- Yeni konular: selde ayakta kalan ev (saman/tahta/taş), depremde 5 yapı, tek vida sökülünce çöken köprü.
+- Elenen: köprü tasarım testi (tek başına çok az izleniyor), "her abone kasabaya taşınır" (çok az), sıradan bilye yarışı.
