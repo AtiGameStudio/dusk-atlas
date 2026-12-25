@@ -37,7 +37,9 @@ Sıfırdan öğrenen gerçek simülasyon: ödül, ceza, nesil, canlı grafik. Sh
 - Anlatıcı: sahne json'unda `anlatim` {ses, satir[]} → `python iso/as_anlat.py <sahne> <klasör>` → süreleri `anlat`/`akis`a yaz → `as_ses.py <sahne> x.wav <klasör> [olay.json]`.
 
 ### Short fikirleri (sıra = takvim; 26 Ara'dan sonrası ÜRETİLMEDİ)
-25 Ara müdürden kaçmak (as_ofis) · 26 Ara batıl inanç: ödülü rastgele ver, kendi kendine tören uydursun · 28 Ara "gel gel gel": biri görüyor, biri sürüyor, park için ortak dil uydurmaları gerek · 30 Ara halay: el ele tutuşan gevşek bedenler aynı adıma girer mi · 1 Oca dolmuşta para uzatmak · 3 Oca kanepeyi merdivenden çıkarmak · 5 Oca son baklava: "yok sen ye" ısrar oyunu · 7 Oca bayramda el öpme kuyruğu · 9 Oca sandalye icat etmek (`asecko/fizik/sandalye.js`, test zorlaşacak) · 11 Oca kuyruğa kaynamak · 13 Oca yorumdan seçilen saçma görev · 15 Oca değerlendirme.
+25 Ara müdürden kaçmak (as_ofis) · 28 Ara batıl inanç: ödülü rastgele ver, kendi kendine tören uydursun · **26 Ara (SIRADAKİ İŞ, yeni sohbet buradan)** "gel gel gel": biri görüyor, biri sürüyor, park için ortak dil uydurmaları gerek · 30 Ara halay: el ele tutuşan gevşek bedenler aynı adıma girer mi · 1 Oca dolmuşta para uzatmak · 3 Oca kanepeyi merdivenden çıkarmak · 5 Oca son baklava: "yok sen ye" ısrar oyunu · 7 Oca bayramda el öpme kuyruğu · 9 Oca sandalye icat etmek (`asecko/fizik/sandalye.js`, test zorlaşacak) · 11 Oca kuyruğa kaynamak · 13 Oca yorumdan seçilen saçma görev · 15 Oca değerlendirme.
+
+Kullanıcının en çok beğendikleri (25 Ara): gel gel gel, halay, dolmuşta para uzatmak. Bunlara özen göster.
 
 ### Uzun, anlatımlı (8–12 dk; acil değil)
 1. İki yapay zeka park etmeyi öğreniyor ve kendi dillerini uyduruyor. 2. Ofis 2: çaycı, insan kaynakları ve zam eklenirse şirket yaşar mı. 3. Kanepeyi üçüncü kata çıkaran yapay zeka. 4. Bin nesil halay.
