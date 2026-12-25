@@ -1,0 +1,198 @@
+{
+ "okuyucu": "Saood_ash-Shuraym_128kbps",
+ "ses": "Charon",
+ "uslup": "",
+ "giris": 5,
+ "cikis": 14,
+ "bolum": [
+  {
+   "etiket": "Bir Ramazan günü",
+   "tts": "Ramazan'ın kendine has bir sessizliği vardır. Sahurdan önceki o karanlık saat. İftara kalan son dakikalar. Uzun, sakin geceler. Bu gece birlikte bir Ramazan gününün içinden geçeceğiz. Hilalden teravihe, her vaktin küçük duasını toplayacağız."
+  },
+  {
+   "bosluk": 5.0
+  },
+  {
+   "etiket": "Bir Ramazan günü",
+   "tts": "Ezberlemen gereken bir şey yok. Gözlerini kapat, nefesin yavaşlasın, sadece dinle."
+  },
+  {
+   "bosluk": 8.0
+  },
+  {
+   "etiket": "Hilal görününce",
+   "tts": "Ramazan, batı ufkunda incecik bir ışıkla başlar. Peygamber Efendimiz hilali görünce şöyle dua ederdi: Allah'ım, bu ayı bize bereket ve imanla, selamet ve İslam'la eriştir. Ey hilal, benim de senin de Rabbimiz Allah'tır. Bu duayı Tirmizî rivayet eder."
+  },
+  {
+   "bosluk": 5.0
+  },
+  {
+   "etiket": "Hilal görününce",
+   "tts": "Ne kadar yumuşak bir dua. Önce huzurlu bir ay istiyor. Sonra aya dönüp, ikimizin de Rabbi bir, diyor."
+  },
+  {
+   "bosluk": 8.0
+  },
+  {
+   "etiket": "Hilal görününce",
+   "tts": "Bakara Suresi'nde de Rabbimiz, Ramazan ayının Kur'an'ın indirildiği ay olduğunu bildirir ve şöyle buyurur: Allah sizin için kolaylık ister, zorluk istemez."
+  },
+  {
+   "bosluk": 10.0
+  },
+  {
+   "etiket": "Sahurun bereketi",
+   "tts": "Şimdi gecenin son saatleri. Sokaklar karanlık. Önce bir pencere aydınlanıyor, sonra bir başkası. Birileri çocukları uyandırmamaya çalışarak çayı demliyor."
+  },
+  {
+   "bosluk": 4.0
+  },
+  {
+   "etiket": "Sahurun bereketi",
+   "tts": "Peygamber Efendimiz buyurdu ki: Sahura kalkın, çünkü sahurda bereket vardır. Bu hadis Buhârî ve Müslim'dedir."
+  },
+  {
+   "bosluk": 4.0
+  },
+  {
+   "etiket": "Sahurun bereketi",
+   "tts": "Bu saat aynı zamanda duaların yükseldiği saattir. Gecenin son üçte birinde Rabbimiz şöyle buyurur: Bana dua eden yok mu, duasına karşılık vereyim. Benden isteyen yok mu, ona vereyim. Benden bağışlanma dileyen yok mu, onu bağışlayayım. Bu hadis de Buhârî ve Müslim'dedir."
+  },
+  {
+   "bosluk": 6.0
+  },
+  {
+   "etiket": "Sahurun bereketi",
+   "tts": "İlk ışık gelmeden önce sen de iste. Kendi cümlelerinle, içinden geldiği gibi. Kısacık bir dua bile yeter."
+  },
+  {
+   "bosluk": 10.0
+  },
+  {
+   "etiket": "Niyet",
+   "tts": "Sonra gökyüzü ağarır ve oruç başlar. Niyetin yeri kalptir. Yarın Allah rızası için oruç tutacağını bilmen, niyettir."
+  },
+  {
+   "bosluk": 4.0
+  },
+  {
+   "etiket": "Niyet",
+   "tts": "Peygamber Efendimiz buyurdu ki: Kim inanarak ve karşılığını Allah'tan umarak Ramazan orucunu tutarsa, geçmiş günahları bağışlanır."
+  },
+  {
+   "bosluk": 10.0
+  },
+  {
+   "etiket": "Dilin orucu",
+   "tts": "Gün uzundur, beden sessizleşir. Ama oruç sadece aç kalmak değildir. Peygamber Efendimiz oruca kalkan dedi. Biri sana sataşırsa, kavga etmek isterse, ona şöyle de, buyurdu: Ben oruçluyum."
+  },
+  {
+   "bosluk": 5.0
+  },
+  {
+   "etiket": "Dilin orucu",
+   "tts": "İki küçük kelime. Ben oruçluyum. Öfkenin kapısını kapatır, kalbi dinlendirir."
+  },
+  {
+   "bosluk": 8.0
+  },
+  {
+   "etiket": "Dilin orucu",
+   "tts": "Aynı hadiste şu müjde de var: Oruçlunun iki sevinci vardır. Biri iftar ettiği an, diğeri Rabbine kavuştuğu an."
+  },
+  {
+   "bosluk": 10.0
+  },
+  {
+   "etiket": "Ben çok yakınım",
+   "tts": "Bakara Suresi'nde oruç ayetlerinin tam ortasında bir dua ayeti durur. Bir odanın ortasında yanan kandil gibi."
+  },
+  {
+   "bosluk": 4.0
+  },
+  {
+   "etiket": "Ben çok yakınım",
+   "tts": "Kullarım sana beni sorarlarsa, ben çok yakınım. Bana dua edenin duasına karşılık veririm."
+  },
+  {
+   "bosluk": 6.0
+  },
+  {
+   "etiket": "Ben çok yakınım",
+   "tts": "Ben çok yakınım. Bu söz bir süre kalbinde kalsın."
+  },
+  {
+   "bosluk": 14.0
+  },
+  {
+   "etiket": "İftar vakti",
+   "tts": "Şimdi ışık önce altın rengine, sonra gül rengine dönüyor. Sofra hazır. Bir bardak su, birkaç hurma. Herkes aynı anı bekliyor."
+  },
+  {
+   "bosluk": 4.0
+  },
+  {
+   "etiket": "İftar vakti",
+   "tts": "Enes bin Mâlik anlatıyor: Peygamber Efendimiz akşam namazından önce birkaç taze hurmayla iftar ederdi. Taze hurma yoksa kuru hurmayla. O da yoksa birkaç yudum suyla."
+  },
+  {
+   "bosluk": 5.0
+  },
+  {
+   "etiket": "İftar vakti",
+   "tts": "Ve iftar ettiğinde şöyle derdi: Susuzluk gitti, damarlar ıslandı, inşallah sevabı da kesinleşti. Bu duayı Ebû Dâvûd rivayet eder."
+  },
+  {
+   "bosluk": 5.0
+  },
+  {
+   "etiket": "İftar vakti",
+   "tts": "Bir kez daha, yavaşça. Susuzluk gitti. Damarlar ıslandı. İnşallah sevabı da kesinleşti."
+  },
+  {
+   "bosluk": 10.0
+  },
+  {
+   "etiket": "Sofrasını açana dua",
+   "tts": "Birinin evinde iftar edersen, ona da bir dua var. Peygamber Efendimiz bir sahabinin evinde ekmek ve zeytinyağı yedi, sonra şöyle dua etti: Sofranızda oruçlular iftar etsin, yemeğinizi iyiler yesin, melekler size dua etsin."
+  },
+  {
+   "bosluk": 5.0
+  },
+  {
+   "etiket": "Sofrasını açana dua",
+   "tts": "Bir de şunu buyurdu: Kim bir oruçluya iftar verirse, onun kadar sevap kazanır. Oruçlunun sevabından da hiçbir şey eksilmez."
+  },
+  {
+   "bosluk": 10.0
+  },
+  {
+   "etiket": "Fenerler yanınca",
+   "tts": "Sonra fenerler yanar ve gece başlar. Abdullah bin Abbas der ki: Peygamber Efendimiz insanların en cömerdiydi. Ramazan'da daha da cömert olurdu. Cebrail her gece ona gelir, birlikte Kur'an okurlardı. O gecelerde, esen rüzgârdan bile daha cömertti."
+  },
+  {
+   "bosluk": 10.0
+  },
+  {
+   "etiket": "Her gece için bir dua",
+   "tts": "Bu geceden aklında tek bir dua kalacaksa, Peygamber Efendimizin en çok ettiği dua kalsın. Rabbimiz, bize dünyada da iyilik ver, ahirette de iyilik ver ve bizi ateşin azabından koru."
+  },
+  {
+   "bosluk": 6.0
+  },
+  {
+   "etiket": "Her gece için bir dua",
+   "tts": "Rabbimiz, bize dünyada da iyilik ver. Ahirette de iyilik ver. Ve bizi ateşin azabından koru."
+  },
+  {
+   "bosluk": 12.0
+  },
+  {
+   "etiket": "Her gece için bir dua",
+   "tts": "Gün tamamlandı. Sofra toplandı, fenerler kısıldı. Sahura kadar dinlenme vakti. Allah orucunu, duanı ve yorgun kalbini kabul etsin. Hayırlı geceler."
+  },
+  {
+   "bosluk": 25.0
+  }
+ ]
+}

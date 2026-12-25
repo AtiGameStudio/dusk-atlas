@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-24T22:00:00+03:00",
+ "guncellendi": "2026-12-25T10:30:00+03:00",
  "ozet": "Nur Gecesi: 12 uzun video + Shorts. 01-04 ve 07 yüklendi. 05,06,09,10,11,12 altyazılı/hareketli yeniden çiziliyor (bulutta). Plan: D:\\NurGecesi\\YAYIN_PLANI.html (kopyala düğmeleri, Yükledim işareti).",
  "senden": [
   {
@@ -512,6 +512,11 @@
   }
  ],
  "gunluk": [
+  {
+   "zaman": "2026-12-25T10:30:00+03:00",
+   "kim": "Claude",
+   "ne": "Ramazan serisi başladı: 2 yeni sahne çizildi, ilk İngilizce video 6 Ocak'a kondu, 3 video daha sırada. 18 Reel yenilendi, telefonda menü düğmesi düzeltildi. Yeni para fikirleri listeye yazıldı, başlanmadı."
+  },
   {
    "zaman": "2026-12-24T23:00:00+03:00",
    "kim": "Claude",
@@ -1155,7 +1160,7 @@
     "kanal": "yt"
    }
   ],
-  "ozet": "25 Ara: Reels yeni görünümle değişiyor, FB kartları 7 Ocak'a kadar hazır, telefonda menü düğmesi düzeltildi. Büyüme Planı (24 Ara): İngilizce öncelikli. Noor at Night + Dusk Atlas öne, Nur Gecesi kuyruğu kendi akıyor. Ürün tanıtımı/Pinterest 1 Mart'a kadar donduruldu."
+  "ozet": "25 Ara: Ramazan serisi başladı. İlk İngilizce video hazırlanıyor, 6 Ocak'ta yayında. Reels yeni görünümle değişti, FB kartları 7 Ocak'a kadar hazır. Acil bekleyen iş yok, senden beklenen bir şey de yok."
  },
  "projeler": [
   {
@@ -1167,10 +1172,16 @@
    "ozet": "Karar (24 Ara): para en hızlı İngilizceden gelir → Noor at Night %40, Dusk Atlas %35, Nur Gecesi (YT+IG+FB) %25. Bir hikâye → çok çıktı (TR+EN uzun, Shorts, IG, FB). Her pazartesi rakam raporu. 1 Mart'a kadar yeni ürün, ürün tanıtımı, Pinterest, dublaj DONDURULDU.",
    "adimlar": [
     {
-     "baslik": "Instagram izlenmesi: Reels yenileniyor",
-     "detay": "Hesapta ceza yok. Siyah açılan 18 Reel yeni görünümle değişiyor; izlenme sayısı artık panele geliyor. 1 Ocak'ta sonuca bakılacak",
+     "baslik": "Instagram izlenmesi: Reels yenilendi",
+     "detay": "Hesapta ceza yok. Siyah açılan 18 Reel yeni görünümle değiştirildi; izlenme sayısı panele geliyor. 1 Ocak'ta sonuca bakılacak",
      "durum": "hazirlaniyor",
      "zaman": "1 Oca"
+    },
+    {
+     "baslik": "Ramazan serisi (4 video)",
+     "detay": "İngilizce: Ramazan duaları (6 Ocak, hazırlanıyor), Kadir Gecesi (metni hazır, seslendirmesi yarıda). Türkçe: ikisinin metni hazır, seslendirme sırada",
+     "durum": "hazirlaniyor",
+     "zaman": "Ocak"
     },
     {
      "baslik": "Noor at Night: haftada 3 uzun + her gün 1 Short",
@@ -1219,6 +1230,24 @@
      "detay": "Kullanıcının fikri. Önce saf frekans serisi 1 saatlikler, sonra 3 saat (acil değil).",
      "durum": "fikir",
      "zaman": "Pazartesi"
+    },
+    {
+     "baslik": "30 gece 30 Short (Ramazan boyunca numaralı seri)",
+     "detay": "Onayladın. Ramazan videolarından sonra hazırlanacak",
+     "durum": "sirada",
+     "zaman": "8 Şub öncesi"
+    },
+    {
+     "baslik": "1 saatlik İngilizce uyku hikâyeleri",
+     "detay": "Onayladın. Hazır videolar + yeni geçişler",
+     "durum": "sirada",
+     "zaman": "Ocak"
+    },
+    {
+     "baslik": "Son 10 gece: 5 kısa video",
+     "detay": "Onayladın. Kadir Gecesi'nin aranacağı tek geceler için",
+     "durum": "sirada",
+     "zaman": "Ramazan"
     }
    ]
   },
@@ -1311,6 +1340,12 @@
      "detay": "E07–E15: kel papağan, Eyyûb, Mûsâ, Süleyman, Âdem, Âyetü'l-Kürsî bekçisi, İbrahim'in sözü, küçük karınca, mağara; art arda aynı kaynak yok",
      "durum": "sirada",
      "zaman": "28 Ara"
+    },
+    {
+     "baslik": "Ramadan Duas from Suhoor to Iftar (10,5 dk, yeni sahne)",
+     "detay": "Hazır olunca kendiliğinden yüklenir",
+     "durum": "hazirlaniyor",
+     "zaman": "6 Oca 03:00"
     }
    ],
    "oncelik": 1,
@@ -1583,6 +1618,24 @@
      "detay": "shopier.com/nurgecesi/54610211 · otomatik PDF teslimi bağlı",
      "durum": "yayinda",
      "zaman": "24 Ara"
+    },
+    {
+     "baslik": "FİKİR: Sahneleri stok video olarak satmak",
+     "detay": "Beklemede (25 Ara: şimdilik başlamıyoruz). Yan gelir; önce ödeme ve kabul şartları araştırılacak",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "FİKİR: Amazon'da basılı kitap (tek kitap denemesi)",
+     "detay": "Beklemede. Resimli çocuk uyku hikâyesi ya da 30 günlük Ramazan günlüğü",
+     "durum": "fikir",
+     "zaman": ""
+    },
+    {
+     "baslik": "FİKİR: Ramazan canlı duvar kâğıdı uygulaması",
+     "detay": "Beklemede. Gökyüzü gerçek saate göre değişir, iftarda fenerler yanar",
+     "durum": "fikir",
+     "zaman": ""
     }
    ],
    "oncelik": 7,
