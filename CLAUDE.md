@@ -81,6 +81,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
     - **YOUTUBE ŞARTI DEĞİŞİYOR (support.google.com/youtube/answer/12843009):** 1 Şubat 2027'den sonra başvurana 1000 abone + 8000 saat (ya da 90 günde 20M Shorts). Shorts saatleri sayılmaz → uzun videoya ağırlık. En yakın: Dusk Atlas (254 abone, 937 saat).
     - **DURUM 25 Ara 15:45, en yeni (YENİ SOHBET BURADAN):** Asecko as_terlik (27 Ara 19:00) ve as_halay (28 Ara 19:30) YT + IG'de planlı; sıradaki dolmuş 30 Ara, kedi 31 Ara, klima 2 Oca, UZUN 1 3 Oca. Kullanıcı One Screw Left için göz yanılsaması / sesinden bil / seviyeli test biçimlerini ONAYLADI (`dortvida/PLAN.md` 3. tur). Müdür-kahve Short'u iki saatten kısa sürede 900 izlenme aldı.
     - **CLOUDFLARE KOTA (25 Ara ölçüldü):** ofis ve yayıncı D1/R2 KULLANMIYOR, sadece KV. Dar boğaz KV yazma: ücretsiz günde 1.000, 24 Ara'da 679. Okunmayan `yt:son` yazması kaldırıldı (günde 144). Yeni düzenli KV yazması ekleme.
+    - **016 YENİDEN RENDER (25 Ara ~17:45):** kalite kapısı "0-3 sn siyah" diye durdurdu; shader sahneleri (tunel, aurora, fener, nefes) 6 sn'de sıfırdan açılıyordu → artık %65 ışıkla başlıyor. YT kuyruğu dosyayı kendisi bekler (4 Oca 21:00).
     - **TOKEN:** Chrome sekmesini iş biter bitmez kapat, önce API/curl. Büyük iş bitince yeni sohbet.
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU

@@ -89,7 +89,7 @@ void main(){
   function ciz(t) {
     if (cfg.kapak) t = th.t || 40;
     const br = 0.5 - 0.5 * Math.cos(2 * Math.PI * t / NEFES);
-    const giris = Math.min(1, t / 6);  // ilk saniyelerde mandala yavaşça belirir
+    const giris = Math.min(1, .65 + .35 * t / 3);  // ilk kare siyah olmasın (kalite kapısı: 3 sn siyah = KALDI)
     gl.uniform2f(uR, GW, GH); gl.uniform1f(uT, t); gl.uniform1f(uB, cfg.kapak ? .75 : br);
     gl.uniform1f(uD, cfg.kapak ? 1 : egri(INIS, t)); gl.uniform1f(uK, cfg.kapak ? 1.25 : giris); gl.uniform1f(uS, cfg.kapak ? .8 : 1);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
