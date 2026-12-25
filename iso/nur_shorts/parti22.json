@@ -1,0 +1,37 @@
+[
+ {
+  "ad": "s21_papaganin_kacisi",
+  "kaynak": "y08_mesnevi_papagan_v2",
+  "bas": 132.6,
+  "son": 187.6,
+  "kx": 0.4,
+  "ust": [
+   "Kafesteki papağan",
+   "haberi duyunca yere düştü…"
+  ],
+  "gor": {
+   "font": "Noto Sans",
+   "yazi": "&H00FFFFFF",
+   "kenar": "&H004A6B1E",
+   "zemin": null,
+   "kutu": 3,
+   "kalin": 16
+  },
+  "etiket": "S21",
+  "dosya": "S21",
+  "title": "Papağan Kafesten Nasıl Kurtuldu? | Mevlânâ #shorts",
+  "description": "Tüccar haberi anlatınca kafesteki papağan da yere düştü. Meğer bu bir mesajmış.\n\nMevlânâ, Mesnevî, 1. defter: Tüccar ile papağan hikâyesi",
+  "tags": [
+   "mevlana",
+   "mesnevi",
+   "kıssadan hisse",
+   "dini hikayeler",
+   "papağan hikayesi"
+  ],
+  "tarih": "",
+  "gun": "",
+  "saat": "",
+  "uzun_no": 0,
+  "sabit": true
+ }
+]
