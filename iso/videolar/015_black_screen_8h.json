@@ -1,0 +1,169 @@
+{
+ "ad": "tunel",
+ "sahne": "tunel",
+ "ortam": "pad",
+ "sure": 28800,
+ "fps": 30,
+ "buyut": "yumusak",
+ "nefes": 10,
+ "inis": [
+  [
+   0,
+   0.6
+  ],
+  [
+   3000,
+   0.45
+  ],
+  [
+   28800,
+   0.4
+  ]
+ ],
+ "pad": {
+  "akorlar": [
+   [
+    36,
+    48,
+    55,
+    62,
+    64
+   ],
+   [
+    41,
+    53,
+    60,
+    64,
+    67
+   ],
+   [
+    33,
+    45,
+    52,
+    55,
+    60
+   ],
+   [
+    38,
+    50,
+    57,
+    60,
+    65
+   ],
+   [
+    31,
+    43,
+    50,
+    57,
+    62
+   ],
+   [
+    36,
+    48,
+    55,
+    59,
+    64
+   ],
+   [
+    29,
+    41,
+    48,
+    55,
+    57
+   ]
+  ],
+  "akor_sn": 420,
+  "gecis": 120,
+  "lp": 850,
+  "binaural": [
+   [
+    0,
+    3
+   ],
+   [
+    1200,
+    2
+   ],
+   [
+    3600,
+    1.5
+   ],
+   [
+    28800,
+    1.5
+   ]
+  ],
+  "tasiyici": 130.8,
+  "binaural_kaz": 0.02,
+  "detune_l": [
+   -1.05,
+   -0.3,
+   0.4,
+   1.2
+  ],
+  "detune_r": [
+   -1.35,
+   -0.5,
+   0.28,
+   0.9
+  ]
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 1500,
+  "badge": "8 HOURS",
+  "lines": [
+   {
+    "text": "BLACK SCREEN",
+    "size": 34,
+    "bold": true,
+    "spacing": 7,
+    "y": 54
+   },
+   {
+    "text": "all night · delta tones · dark screen",
+    "size": 15,
+    "y": 330,
+    "color": "#ffd2cc"
+   }
+  ]
+ },
+ "yt": {
+  "title": "8 Hours Black Screen Sleep Music | Deep Delta Tones All Night, No Nature Sounds",
+  "title_tr": "8 Saat Siyah Ekran Uyku Müziği | Gece Boyu Derin Delta Tonları, Doğa Sesi Yok",
+  "description": "Eight hours of low, warm tones over a black screen. The chords change every seven minutes, each one fading into the next over two minutes, so there is nothing to wake you. A quiet binaural layer goes from 3 Hz down to 1.5 Hz in the first hour and stays there until morning. No rain, no birds, no piano.\n\nKeep the volume low. The binaural part only works with headphones; the rest is fine on a speaker.\n\nThe screen stays black for the full 8 hours.\n\nThis is relaxation music and is not a medical treatment.\n\nOriginal sound, made for Dusk Atlas.",
+  "description_tr": "Siyah ekran üstünde sekiz saat alçak, sıcak ton. Akorlar yedi dakikada bir değişiyor ve iki dakikada birbirine karışıyor; uyandıracak bir şey yok. Kısık binaural katman ilk bir saatte 3 Hz'ten 1,5 Hz'e iniyor, sabaha kadar orada kalıyor. Yağmur yok, kuş yok, piyano yok.\n\nSesi kısık tutun. Binaural kısım sadece kulaklıkla duyulur, gerisi hoparlörde de olur.\n\nEkran 8 saat boyunca siyah.\n\nBu bir rahatlama müziğidir, tıbbi tedavi değildir.",
+  "tags": [
+   "8 hours sleep music",
+   "black screen sleep music",
+   "black screen",
+   "delta waves 8 hours",
+   "deep sleep music",
+   "sleep frequency",
+   "binaural beats sleep",
+   "dark screen sleep",
+   "sleep music no nature sounds",
+   "dusk atlas"
+  ]
+ },
+ "siyah": true,
+ "kenar": 0,
+ "yon": 1,
+ "renk": [
+  [
+   0.7,
+   0.16,
+   0.3
+  ],
+  [
+   1,
+   0.42,
+   0.25
+  ],
+  [
+   0.6,
+   0.12,
+   0.5
+  ]
+ ]
+}
