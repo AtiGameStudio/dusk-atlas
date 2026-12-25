@@ -70,7 +70,7 @@ function claudeIsleri() {
   const bosReels = [], bosKart = [];
   for (let i = 0; i < 7; i++) {
     const gk = gunKey(new Date(+bugun + i * 864e5));
-    for (const s of slotlar(gk)) if (new Date(gk + 'T' + s.saat + ':00+03:00') > bugun && !V.sira.some(g => !fbMi(g) && g.tur === s.tur && gunKey(new Date(g.zaman)) === gk)) (s.tur === 'reels' ? bosReels : bosKart).push(gk);
+    for (const s of slotlar(gk)) if (new Date(gk + 'T' + s.saat + ':00+03:00') > bugun && !V.sira.some(g => !fbMi(g) && !atiMi(g) && g.tur === s.tur && gunKey(new Date(g.zaman)) === gk)) (s.tur === 'reels' ? bosReels : bosKart).push(gk);
   }
   const tarihler = a => a.map(g => kisaGun(new Date(g + 'T12:00:00+03:00'))).join(', ');
   if (bosReels.length) l.push({ d: new Date(bosReels[0] + 'T18:00:00+03:00'), b: `Instagram Reels hazırla (${bosReels.length} gün boş)`, s: tarihler(bosReels), p: `Reels hazırla: ${tarihler(bosReels)}` });
@@ -99,12 +99,12 @@ function benim() {
 // YouTube 1 Şubat 2027'den sonra başvurana 8.000 saat istiyor (support.google.com/youtube/answer/12843009)
 const SAAT_HEDEF = () => Date.now() < Date.parse('2027-02-01T00:00:00+03:00') ? 4000 : 8000;
 const KANALLAR = [['ng', 'youtube', '☾'], ['en', 'p-ng-en', '🌙'], ['da', 'p-dusk', '🌆'], ['dv', 'p-dort-vida', '🔩'], ['ase', 'p-asecko', '🎬']];
-const PLT = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio', ig: 'Instagram', fb: 'Facebook' };
+const PLT = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio', ig: '@nur_gecesi', fb: 'Facebook', ati: '@atigamestudio' };
 let takvimSuz = 'hepsi';
 function olaylar() {
   const ol = [];
   for (const [k] of KANALLAR) for (const x of YSK[k]?.videolar || []) if (x.planli || (x.durum ?? 'public') === 'public') ol.push({ d: new Date(x.tarih), p: k, tur: kisaMi(x) ? 'Short' : 'Uzun', ad: (x.baslik || '').replace(/ ?#shorts/i, ''), s: x.planli ? ['Planlı', 'mavi'] : ['Yayında ✓', 'yesil'], link: x.planli ? `https://studio.youtube.com/video/${x.id}/edit` : `https://www.youtube.com/watch?v=${x.id}` });
-  for (const g of V.sira) ol.push({ d: new Date(g.zaman), p: fbMi(g) ? 'fb' : 'ig', tur: IG_TUR[g.tur] || '', ad: temizAd(g), s: IG_DURUM[g.durum] || IG_DURUM.bekliyor, link: g.link });
+  for (const g of V.sira) ol.push({ d: new Date(g.zaman), p: fbMi(g) ? 'fb' : atiMi(g) ? 'ati' : 'ig', tur: IG_TUR[g.tur] || '', ad: temizAd(g), s: IG_DURUM[g.durum] || IG_DURUM.bekliyor, link: g.link });
   return ol.sort((a, b) => a.d - b.d);
 }
 const olaySatir = o => `<div class="olay"><span class="saat kisa">${saat(o.d)}</span><span class="rozet r-${o.p}">${PLT[o.p]}</span><span class="tur-k">${esc(o.tur)}</span><span class="yazi">${o.link ? `<a href="${esc(o.link)}" target="_blank" rel="noopener">${esc(o.ad)}</a>` : esc(o.ad)}</span><span class="durum d-${o.s[1]}">${o.s[0]}</span></div>`;
@@ -113,16 +113,21 @@ function komuta() {
   const ig = V.istat?.hesap, fb = V.fb?.hesap || {};
   const sonraki = p => { const o = ol.find(x => x.p === p && +x.d > simdi); return o ? `Sıradaki: ${kisaGun(o.d)} ${saat(o.d)}` : 'Planlı paylaşım yok'; };
   const bitis = p => { const l = ol.filter(x => x.p === p && +x.d > simdi); return l.length; };
-  const kart = (p, git, ikon, sayilar, cubuk) => `<button class="kanal k-${p}" data-git="${git}"><span class="k-ad">${ikon} ${PLT[p]}</span><span class="k-sayi">${sayilar.map(([a, b]) => `<span><b>${a}</b>${b}</span>`).join('')}</span>${cubuk || ''}<span class="k-alt">${sonraki(p)} · ${bitis(p)} planlı</span></button>`;
+  const kart = (p, git, ikon, sayilar, cubuk, ad) => `<button class="kanal k-${p}" data-git="${git}"><span class="k-ad">${ikon} ${ad || PLT[p]}</span><span class="k-sayi">${sayilar.map(([a, b]) => `<span><b>${a}</b>${b}</span>`).join('')}</span>${cubuk || ''}<span class="k-alt">${sonraki(p)} · ${bitis(p)} planlı</span></button>`;
   let saatT = 0;
-  const yk = KANALLAR.map(([k, git, ikon]) => { const Y = YSK[k], R = Y?.resmi && !Y.resmi.hata ? Y.resmi : null, v = (Y?.videolar || []).filter(x => !x.planli && (x.durum ?? 'public') === 'public');
+  const yk = Object.fromEntries(KANALLAR.map(([k, git, ikon]) => { const Y = YSK[k], R = Y?.resmi && !Y.resmi.hata ? Y.resmi : null, v = (Y?.videolar || []).filter(x => !x.planli && (x.durum ?? 'public') === 'public');
     const h = !R ? null : k === 'dv' ? Math.round(v.reduce((a, x) => a + (x.dakika || 0), 0) / 6) / 10 : R.yil.saat, H = SAAT_HEDEF(); saatT += h || 0;
     const son7 = v.filter(x => simdi - new Date(x.tarih) < 7 * 864e5).reduce((a, x) => a + x.izlenme, 0);
-    return kart(k, git, ikon, [[Y ? sayi(Y.abone) : '…', 'abone'], [Y ? sayi(son7) : '…', 'yeni izlenme (7 gün)'], [h == null ? '–' : sayi(Math.round(h)), 'izlenme saati']],
-      `<span class="hedef"><i style="width:${Math.min(100, (Y?.abone || 0) / 10)}%"></i></span><span class="hedef-y">abone ${sayi(Y?.abone ?? 0)} / 1.000</span><span class="hedef saat-h"><i style="width:${Math.min(100, 100 * (h || 0) / H)}%"></i></span><span class="hedef-y">saat ${sayi(Math.round(h ?? 0))} / ${sayi(H)}</span>`); }).join('');
+    return [k, kart(k, git, '<i class="nokta yt"></i>', [[Y ? sayi(Y.abone) : '…', 'abone'], [Y ? sayi(son7) : '…', 'yeni izlenme (7 gün)'], [h == null ? '–' : sayi(Math.round(h)), 'izlenme saati']],
+      `<span class="hedef"><i style="width:${Math.min(100, (Y?.abone || 0) / 10)}%"></i></span><span class="hedef-y">abone ${sayi(Y?.abone ?? 0)} / 1.000</span><span class="hedef saat-h"><i style="width:${Math.min(100, 100 * (h || 0) / H)}%"></i></span><span class="hedef-y">saat ${sayi(Math.round(h ?? 0))} / ${sayi(H)}</span>`, 'YouTube')]; }));
   const m = V.istat?.medya || [];
-  $('#kanallar').innerHTML = yk + kart('ig', 'instagram', '◎', [[n(ig?.followers_count), 'takipçi'], [n(m.reduce((a, x) => a + (x.izlenme || 0), 0)), 'izlenme'], [n(ig?.media_count), 'gönderi']])
-    + kart('fb', 'p-facebook', 'f', [[n(fb.takipci), 'takipçi'], [n(V.fb?.ins28?.page_media_view), 'görüntülenme (28 gün)'], [n((V.fb?.gonderi || []).length), 'gönderi']]);
+  const ati = V.istatAti?.hesap, ma = V.istatAti?.medya || [], IGI = '<i class="nokta ig"></i>', top = (l, f) => n(l.reduce((a, x) => a + (f(x) || 0), 0));
+  const nurIg = kart('ig', 'instagram', IGI, [[n(ig?.followers_count), 'takipçi'], [top(m, x => x.izlenme), 'izlenme'], [n(ig?.media_count), 'gönderi']], '', '@nur_gecesi');
+  const nurFb = kart('fb', 'p-facebook', '<i class="nokta fb"></i>', [[n(fb.takipci), 'takipçi'], [n(V.fb?.ins28?.page_media_view), 'görüntülenme (28 gün)'], [n((V.fb?.gonderi || []).length), 'gönderi']], '', 'Facebook');
+  const atiIg = kart('ati', 'p-asecko-ig', IGI, [[n(ati?.followers_count), 'takipçi'], [top(ma, x => x.begeni), 'beğeni'], [n(ati?.media_count), 'gönderi']], '', '@atigamestudio');
+  const marka = (ikon, ad, alt, ic) => `<div class="marka-grup"><h3>${ikon} ${ad} <small>${alt}</small></h3><div class="kanallar">${ic}</div></div>`;
+  $('#kanallar').innerHTML = marka('☾', 'Nur Gecesi', 'YouTube, Instagram, Facebook', yk.ng + nurIg + nurFb) + marka('🎬', 'Asecko Studio', 'YouTube, Instagram', yk.ase + atiIg)
+    + `<div class="marka-sira">${marka('🌙', 'Noor at Night', 'İngilizce', yk.en)}${marka('🌆', 'Dusk Atlas', 'uyku ve odak', yk.da)}${marka('🔩', 'One Screw Left', 'İngilizce + Türkçe', yk.dv)}</div>`;
   const S = V.shopier, para = S && !S.hata ? S.ciro || 0 : 0;
   $('#para').innerHTML = `<div><b>${sayi(para)} TL</b><span>ürün satışı (toplam)</span></div><div><b>$0</b><span>YouTube geliri (henüz açılmadı)</span></div><div><b>$1.000 / ay</b><span>hedef</span></div>
     <p>YouTube reklam geliri için bir kanalda 1.000 abone ve ${sayi(SAAT_HEDEF())} saat uzun video izlenmesi gerekiyor. 1 Şubat'tan sonra başvurana 8.000 saat istenecek.</p>`;
@@ -216,7 +221,7 @@ function igAnaliz(m, h) {
 const YSK = {};
 async function ytIstat(k = 'ng', on = 'yt') {
   if (!YSK[k]) { try { YSK[k] = await fetch('/api/ytistat?k=' + k).then(r => r.json()); } catch (e) { return; } }
-  komuta(); const YS = YSK[k], el = id => document.getElementById(on + '-' + id); if (!el('istat')) return;
+  if (!V) return; komuta(); const YS = YSK[k], el = id => document.getElementById(on + '-' + id); if (!el('istat')) return;
   const R = YS.resmi && !YS.resmi.hata ? YS.resmi : null;
   const hepsi = YS.videolar || [], v = hepsi.filter(x => !x.planli && (x.durum ?? 'public') === 'public'), izl = v.reduce((a, x) => a + x.izlenme, 0), beg = v.reduce((a, x) => a + x.begeni, 0);
   el('istat').innerHTML = `<div class="kutu"><b>${n(YS.abone)}</b><span>abone</span></div><div class="kutu"><b>${n(v.length ? izl : null)}</b><span>toplam izlenme (${v.length} video)</span></div>
@@ -238,7 +243,7 @@ async function ytIstat(k = 'ng', on = 'yt') {
 
 // ---------- BULUT YÜKLEME (YouTube) ----------
 const YT_DURUM = { bekliyor: ['Sırada', 'mavi'], yukleniyor: ['Yükleniyor…', 'altin'], kapak: ['Kapak konuyor…', 'altin'], son: ['Bitiriliyor…', 'altin'], tamam: ['Yüklendi ✓', 'yesil'], hata: ['Hata', 'kirmizi'] };
-const KANAL_AD = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left' };
+const KANAL_AD = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio' };
 function ytSira(k = 'ng', hedef = '#yt-sira') {
   const l = [...(V.ytsira || [])].filter(g => (g.kanal || 'ng') === k).sort((a, b) => (b.eklendi || 0) - (a.eklendi || 0)).slice(0, 25);
   if (!$(hedef)) return;
@@ -279,18 +284,33 @@ function shopierBolum() {
     <h3 class="ara">Son siparişler</h3>${(S.son || []).map(x => `<div class="olay"><span class="saat">${esc(String(x.zaman || '').slice(0, 10))}</span><span class="yazi"><b>${esc(x.urun || x.id)}</b><br><small style="color:var(--soluk)">${sayi(x.tutar)} TL · ${esc(x.durum)} · PDF: ${esc(x.teslim || 'bekliyor')}</small></span></div>`).join('') || '<div class="bos">Henüz sipariş yok.</div>'}`;
 }
 const OZEL_BOLUM = { facebook: fbBolum, gelir: shopierBolum };
+// Her marka kendi kutusunda, alt sayfalar aynı sırada: YouTube, Instagram, Facebook, Planlar. Kanalı olmayan projeler "Genel" kutusunda.
+const MARKA = [['asecko', 'TR', 1], ['ng-en', 'EN'], ['dusk', 'EN'], ['dort-vida', 'EN + TR']];
+function igHesap(I, suz, ad) {  // Nur Gecesi dışındaki Instagram hesabı: sayılar, 14 gün, son gönderiler
+  const h = I?.hesap, m = I?.medya || []; if (!h) return '<div class="bos">İstatistik bekleniyor (saatte bir güncellenir).</div>';
+  let t = ''; for (let i = 0; i < 14; i++) { const gk = gunKey(new Date(Date.now() + i * 864e5)), l = V.sira.filter(g => suz(g) && gunKey(new Date(g.zaman)) === gk).sort((a, b) => new Date(a.zaman) - new Date(b.zaman)); if (l.length || i < 2) t += gunKutu(i, new Date(gk + 'T12:00:00+03:00'), l.map(g => gonderiSatir(g)).join('') || '<div class="slot bos-slot bosgun">Paylaşım yok</div>'); }
+  const izlenmeVar = m.some(x => x.izlenme != null);
+  return `<div class="istat"><div class="kutu"><b>${n(h.followers_count)}</b><span>takipçi</span></div><div class="kutu"><b>${n(h.media_count)}</b><span>gönderi</span></div>
+      ${izlenmeVar ? `<div class="kutu"><b>${n(m.reduce((a, x) => a + (x.izlenme || 0), 0))}</b><span>toplam izlenme</span></div>` : ''}<div class="kutu"><b>${n(m.reduce((a, x) => a + x.begeni, 0))}</b><span>toplam beğeni</span></div><div class="kutu"><b>${n(m.reduce((a, x) => a + x.yorum, 0))}</b><span>toplam yorum</span></div></div>
+    <details class="analiz"><summary>📊 Detaylı analiz</summary>${igAnaliz(m, h)}</details>
+    ${izlenmeVar ? '' : '<p class="ipucu">İzlenme sayısı için ek izin gerekiyor; beğeni ve yorumlar güncel.</p>'}
+    <h3 class="ara">Önümüzdeki 14 gün</h3><div class="ig-takvim">${t}</div>
+    <h3 class="ara">Son gönderiler</h3><div class="izgara">${m.slice(0, 12).map(x => `<a class="medya" href="${esc(x.link)}" target="_blank" rel="noopener">${x.resim ? `<img loading="lazy" src="${esc(x.resim)}" alt="">` : '<img alt="">'}<div>${x.izlenme != null ? `<span>▶ ${n(x.izlenme)}</span>` : ''}<span>♥ ${n(x.begeni)}</span><span>💬 ${n(x.yorum)}</span></div></a>`).join('')}</div>`;
+}
 function projeler() {
-  const P = V.projeler || [];
-  $('#proje-menu').innerHTML = P.map(p => `<div class="kg"><div class="kg-bas">${esc(p.ikon || '•')} ${esc(p.ad)}</div>
-    ${p.kisa ? `<div class="alt">${esc(p.kisa)}</div>` : ''}<button data-s="p-${esc(p.id)}">Detay →</button></div>`).join('');
-  $('#proje-sayfalar').innerHTML = P.map(p => { const d = PLAN_DURUM[p.durum] || PLAN_DURUM.fikir;
-    return `<section id="s-p-${esc(p.id)}" class="sayfa ${location.hash === '#p-' + p.id ? 'aktif' : ''}"><div class="sayfa-bas"><h1>${esc(p.ikon || '')} ${esc(p.ad)} <span class="durum d-${d[1]}">${d[0]}</span></h1></div>
-      <div class="proje-ozet">${esc(p.ozet || '')}</div>
-      ${(p.linkler || []).length ? `<div class="linkler">${p.linkler.map(l => `<a class="btn kucuk" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.ad)} ↗</a>`).join('')}</div>` : ''}
-      ${KANAL_SAYFA[p.id] ? kanalBolum(KANAL_SAYFA[p.id]) : OZEL_BOLUM[p.id] ? ((p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : '') + OZEL_BOLUM[p.id]() : (p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : ''}
-      <h3 class="ara">Adımlar</h3>${(p.adimlar || []).map(a => { const ad = PLAN_DURUM[a.durum] || PLAN_DURUM.fikir;
-        return `<div class="olay"><span class="saat">${esc(a.zaman || '')}</span><span class="yazi"><b>${esc(a.baslik)}</b>${a.detay ? `<br><small style="color:var(--soluk)">${esc(a.detay)}</small>` : ''}</span><span class="durum d-${ad[1]}">${ad[0]}</span></div>`; }).join('') || '<div class="bos">Henüz adım yok.</div>'}
-    </section>`; }).join('');
+  const P = V.projeler || [], bul = id => P.find(p => p.id === id), dg = (s, ic) => `<button data-s="${s}">${ic}</button>`;
+  const Y = '<i class="nokta yt"></i>YouTube', I = '<i class="nokta ig"></i>Instagram';
+  const markali = new Set([...MARKA.map(m => m[0]), 'facebook']), genel = P.filter(p => !markali.has(p.id));
+  $('#proje-menu').innerHTML = MARKA.filter(([id]) => bul(id)).map(([id, dil, ig]) => { const p = bul(id); return `<div class="kg"><div class="kg-bas"><span>${esc(p.ikon || '•')} ${esc(p.ad.split(' / ')[0])}</span> <small>${dil}</small></div>${dg('p-' + id, Y)}${ig ? dg(`p-${id}-ig`, I) : ''}${dg(`p-${id}-plan`, '📋 Planlar')}</div>`; }).join('')
+    + (genel.length ? `<div class="kg"><div class="kg-bas"><span>🗂 Genel</span></div>${genel.map(p => dg('p-' + p.id, `${esc(p.ikon || '•')} ${esc(p.ad.replace(/ \(.*/, ''))}`)).join('')}</div>` : '');
+  const say = (id, bas, ic) => `<section id="s-p-${id}" class="sayfa ${location.hash === '#p-' + id ? 'aktif' : ''}"><div class="sayfa-bas"><h1>${bas}</h1></div>${ic}</section>`;
+  const adimlar = p => (p.adimlar || []).map(a => { const ad = PLAN_DURUM[a.durum] || PLAN_DURUM.fikir; return `<div class="olay"><span class="saat">${esc(a.zaman || '')}</span><span class="yazi"><b>${esc(a.baslik)}</b>${a.detay ? `<br><small style="color:var(--soluk)">${esc(a.detay)}</small>` : ''}</span><span class="durum d-${ad[1]}">${ad[0]}</span></div>`; }).join('') || '<div class="bos">Henüz adım yok.</div>';
+  const link = p => (p.linkler || []).length ? `<div class="linkler">${p.linkler.map(l => `<a class="btn kucuk" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.ad)} ↗</a>`).join('')}</div>` : '';
+  const ozet = p => p.ozet ? `<div class="proje-ozet">${esc(p.ozet)}</div>` : '';
+  const kut = p => (p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : '';
+  $('#proje-sayfalar').innerHTML = P.map(p => { const m = MARKA.find(x => x[0] === p.id), ad = esc(p.ad), d = PLAN_DURUM[p.durum] || PLAN_DURUM.fikir;
+    if (m) return say(p.id, `YouTube · ${ad}`, link(p) + kanalBolum(KANAL_SAYFA[p.id])) + (m[2] ? say(p.id + '-ig', 'Instagram <a class="hesap" href="https://www.instagram.com/atigamestudio/" target="_blank" rel="noopener">@atigamestudio ↗</a>', igHesap(V.istatAti, atiMi)) : '') + say(p.id + '-plan', `Planlar · ${ad}`, ozet(p) + kut(p) + adimlar(p));
+    return say(p.id, `${esc(p.ikon || '')} ${ad} <span class="durum d-${d[1]}">${d[0]}</span>`, ozet(p) + link(p) + kut(p) + (OZEL_BOLUM[p.id] ? OZEL_BOLUM[p.id]() : '') + '<h3 class="ara">Adımlar</h3>' + adimlar(p)); }).join('');
 }
 function uyarilar() {
   const U = V.uyarilar;
@@ -328,6 +348,7 @@ function planlar() {
 }
 
 // ---------- INSTAGRAM ----------
+const atiMi = g => g.hesap === 'ati';  // @atigamestudio (Asecko Studio)
 const fbMi = g => g.kanal === 'fb' || /^FB:/.test(g.baslik || '');
 const temizAd = g => String(g.baslik || '').replace(/^FB:\s*/, '');
 const gonderiSatir = (g, tur) => { const d = IG_DURUM[g.durum] || IG_DURUM.bekliyor; return `<div class="slot" data-id="${esc(g.id)}"><span class="tur">${tur || IG_TUR[g.tur] || ''}</span><span class="s-saat">${saat(new Date(g.zaman))}</span><span class="s-yazi">${esc(temizAd(g))}</span>
@@ -340,7 +361,7 @@ const gonderiSatir = (g, tur) => { const d = IG_DURUM[g.durum] || IG_DURUM.bekli
 function fbTakvim() {
   let h = ''; for (let i = 0; i < 14; i++) {
     const gk = gunKey(new Date(Date.now() + i * 864e5)), d = new Date(gk + 'T12:00:00+03:00');
-    const l = V.sira.filter(g => gunKey(new Date(g.zaman)) === gk && g.tur !== 'hikaye').sort((a, b) => new Date(a.zaman) - new Date(b.zaman));
+    const l = V.sira.filter(g => gunKey(new Date(g.zaman)) === gk && g.tur !== 'hikaye' && !atiMi(g)).sort((a, b) => new Date(a.zaman) - new Date(b.zaman));
     h += gunKutu(i, d, l.map(g => fbMi(g) ? gonderiSatir(g, 'Sayfaya özel') : `<div class="slot"><span class="tur">IG'den</span><span class="s-saat">${saat(new Date(g.zaman))}</span><span class="s-yazi">${esc(temizAd(g))}</span><span class="durum d-soluk">otomatik kopya</span></div>`).join('') || '<div class="slot bos-slot bosgun">Paylaşım yok</div>');
   } return `<div class="ig-takvim">${h}</div>`;
 }
@@ -354,7 +375,7 @@ function instagram() {
   const bu = gunKey(new Date()); let html = '';
   for (let i = 0; i < 14; i++) {
     const gk = gunKey(new Date(Date.now() + i * 864e5)), d = new Date(gk + 'T12:00:00+03:00');
-    const gunun = V.sira.filter(g => !fbMi(g) && gunKey(new Date(g.zaman)) === gk), kullanilan = new Set(), satir = [];
+    const gunun = V.sira.filter(g => !fbMi(g) && !atiMi(g) && gunKey(new Date(g.zaman)) === gk), kullanilan = new Set(), satir = [];
     for (const s of slotlar(gk)) {
       const g = gunun.find(x => x.tur === s.tur && !kullanilan.has(x));
       if (g) kullanilan.add(g); else if (new Date(gk + 'T' + s.saat + ':00+03:00') > new Date()) satir.push({ bos: true, ...s });

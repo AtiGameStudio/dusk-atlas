@@ -8,15 +8,19 @@ import { bekci } from './bekci.js';
 
 const G = 'https://graph.facebook.com/v27.0';
 const IG = '17841459733142856';
+// ikinci hesap: @atigamestudio (Asecko Studio videoları). Kuyruk kaydında hesap:'ati'; anahtar KAYIT ati:token; Facebook'a kopyalanmaz.
+const HESAP = { ng: { id: IG, istat: 'ng:istat' }, ati: { id: '17841477706975152', istat: 'ati:istat' } };
+const hsp = g => HESAP[g?.hesap] ? g.hesap : 'ng';
 const KOK = 'https://nur-gecesi.asckoala.workers.dev';
 
-async function token(env) {
+async function token(env, h = 'ng') {
+  if (h === 'ati') return JSON.parse((await env.KAYIT.get('ati:token')) || 'null')?.token || null;
   const t = JSON.parse((await env.SECIM.get('ng:token')) || 'null');
   return t?.token || null;
 }
 
-async function api(env, yol, params = {}, method = 'GET') {
-  const tok = await token(env);
+async function api(env, yol, params = {}, method = 'GET', h = 'ng') {
+  const tok = await token(env, h);
   if (!tok) return { error: { message: 'Instagram bağlı değil (token yok)' } };
   const q = new URLSearchParams({ ...params, access_token: tok });
   const r = method === 'GET' ? await fetch(`${G}${yol}?${q}`) : await fetch(`${G}${yol}`, { method, body: q });
@@ -33,7 +37,7 @@ async function log(env, s) {
 
 // Bir gönderiyi bir adım ilerlet. Dönüş: değişti mi.
 async function ilerlet(env, g) {
-  const now = Date.now();
+  const now = Date.now(), hs = hsp(g), IGH = HESAP[hs].id, ap = (yol, p, m) => api(env, yol, p, m, hs);
   if (g.durum === 'bekliyor' && Date.parse(g.zaman) <= now && g.kanal === 'fb') {  // sadece Facebook sayfası (IG'ye gitmez)
     g.fb = await fbPaylas(env, g).catch(e => ({ hata: String(e.message || e) }));
     if (g.fb.id) { Object.assign(g, { durum: 'yayinda', yayin: now, link: 'https://www.facebook.com/' + g.fb.id, silZaman: now + 3 * 3600e3 }); await log(env, `${g.baslik}: Facebook (yalnız FB) yayında`); }
@@ -46,26 +50,26 @@ async function ilerlet(env, g) {
     if (tur === 'reels') {
       const p = { media_type: 'REELS', video_url: medyaUrl(g, g.dosyalar[0]), caption: g.metin || '', share_to_feed: 'true' };
       if (g.kapak) p.cover_url = medyaUrl(g, g.kapak);
-      k = await api(env, `/${IG}/media`, p, 'POST');
+      k = await ap(`/${IGH}/media`, p, 'POST');
     } else if (tur === 'gorsel') {
-      k = await api(env, `/${IG}/media`, { image_url: medyaUrl(g, g.dosyalar[0]), caption: g.metin || '' }, 'POST');
+      k = await ap(`/${IGH}/media`, { image_url: medyaUrl(g, g.dosyalar[0]), caption: g.metin || '' }, 'POST');
     } else if (tur === 'kaydirmali') {
       // sayfalar: jpg/png → IMAGE, mp4 → VIDEO (müzikli). Videolar işlenince karusel kurulur (durum 'cocuk').
       g.cocuklar = [];
       for (const d of g.dosyalar) {
         const v = /\.mp4$/i.test(d);
-        const c = await api(env, `/${IG}/media`, v ? { media_type: 'VIDEO', video_url: medyaUrl(g, d), is_carousel_item: 'true' } : { image_url: medyaUrl(g, d), is_carousel_item: 'true' }, 'POST');
+        const c = await ap(`/${IGH}/media`, v ? { media_type: 'VIDEO', video_url: medyaUrl(g, d), is_carousel_item: 'true' } : { image_url: medyaUrl(g, d), is_carousel_item: 'true' }, 'POST');
         if (!c.id) { k = c; break; }
         g.cocuklar.push(c.id);
       }
       if (!k) { g.durum = 'cocuk'; g.bas = now; return true; }
     } else if (tur === 'hikaye') {
       const d = g.dosyalar[0], v = /\.mp4$/i.test(d);
-      k = await api(env, `/${IG}/media`, { media_type: 'STORIES', [v ? 'video_url' : 'image_url']: medyaUrl(g, d) }, 'POST');
+      k = await ap(`/${IGH}/media`, { media_type: 'STORIES', [v ? 'video_url' : 'image_url']: medyaUrl(g, d) }, 'POST');
     }
     if (k?.id) {
       g.kap = k.id; g.durum = 'isleniyor'; g.bas = now;
-      for (let i = 0; i < 8; i++) { await new Promise(r => setTimeout(r, 5000)); const s = await api(env, `/${g.kap}`, { fields: 'status_code' }); if (s.status_code !== 'IN_PROGRESS') break; }
+      for (let i = 0; i < 8; i++) { await new Promise(r => setTimeout(r, 5000)); const s = await ap(`/${g.kap}`, { fields: 'status_code' }); if (s.status_code !== 'IN_PROGRESS') break; }
       await ilerlet(env, g);
     }
     else { g.durum = 'hata'; g.hata = k?.error?.message || 'bilinmeyen hata'; await log(env, `${g.baslik}: ${g.hata}`); }
@@ -74,25 +78,27 @@ async function ilerlet(env, g) {
   if (g.durum === 'cocuk') {
     let hazir = true;
     for (const c of g.cocuklar) {
-      const st = await api(env, `/${c}`, { fields: 'status_code' });
+      const st = await ap(`/${c}`, { fields: 'status_code' });
       if (st.status_code === 'ERROR') { g.durum = 'hata'; g.hata = 'sayfa işlenemedi'; await log(env, `${g.baslik}: ${g.hata}`); return true; }
       if (st.status_code && st.status_code !== 'FINISHED') hazir = false;
     }
     if (!hazir) { if (now - g.bas > 3600e3) { g.durum = 'hata'; g.hata = 'sayfalar zaman aşımı'; return true; } return false; }
-    const k = await api(env, `/${IG}/media`, { media_type: 'CAROUSEL', children: g.cocuklar.join(','), caption: g.metin || '' }, 'POST');
+    const k = await ap(`/${IGH}/media`, { media_type: 'CAROUSEL', children: g.cocuklar.join(','), caption: g.metin || '' }, 'POST');
     if (!k.id) { g.durum = 'hata'; g.hata = k.error?.message || 'karusel hatası'; await log(env, `${g.baslik}: ${g.hata}`); return true; }
     g.kap = k.id; g.durum = 'isleniyor'; g.bas = now; return true;
   }
   if (g.durum === 'isleniyor') {
-    const s = await api(env, `/${g.kap}`, { fields: 'status_code,status' });
+    const s = await ap(`/${g.kap}`, { fields: 'status_code,status' });
     if (s.status_code === 'FINISHED') {
-      const y = await api(env, `/${IG}/media_publish`, { creation_id: g.kap }, 'POST');
+      const y = await ap(`/${IGH}/media_publish`, { creation_id: g.kap }, 'POST');
       if (y.id) {
-        const p = await api(env, `/${y.id}`, { fields: 'permalink' });
+        const p = await ap(`/${y.id}`, { fields: 'permalink' });
         Object.assign(g, { durum: 'yayinda', medya: y.id, link: p.permalink || null, yayin: Date.now() });
         await log(env, `${g.baslik}: yayında`);
+        // hikâye botu (insta-secim) 'devam', 'merak' gibi yorumlara dizi bağlantısı yollar: bu video dizinin değil, 'rk' kaydı botu susturur
+        if (hs === 'ati') await env.SECIM.put('rk:' + y.id, 'asecko').catch(() => {});
         // Facebook sayfasına da paylaş (hata IG akışını bozmaz). Medya Facebook çekebilsin diye 3 saat sonra silinir.
-        if (g.tur !== 'hikaye' && !g.fb) { g.fb = await fbPaylas(env, g).catch(e => ({ hata: String(e.message || e) })); await log(env, `${g.baslik}: Facebook ${g.fb.id ? 'yayında' : 'hata: ' + g.fb.hata}`); }
+        if (hs === 'ng' && g.tur !== 'hikaye' && !g.fb) { g.fb = await fbPaylas(env, g).catch(e => ({ hata: String(e.message || e) })); await log(env, `${g.baslik}: Facebook ${g.fb.id ? 'yayında' : 'hata: ' + g.fb.hata}`); }
         g.silZaman = Date.now() + 3 * 3600e3;
       } else { g.durum = 'hata'; g.hata = y.error?.message || 'yayın hatası'; await log(env, `${g.baslik}: ${g.hata}`); }
       return true;
@@ -218,15 +224,16 @@ async function shopierIstat(env) {
   return o;
 }
 
-async function istatistik(env) {
+async function istatistik(env, hs = 'ng') {
+  const IGH = HESAP[hs].id, ap = (yol, p, m) => api(env, yol, p, m, hs);
   // Hesabın TÜM gönderileri (sayfalı). Workers'ta çağrı başına ~50 alt istek sınırı var: insights'ı her turda
   // en yeni 12 + en eski güncellenmiş 15 gönderi için yenile, diğerlerinin önceki değeri korunur.
-  const h = await api(env, `/${IG}`, { fields: 'username,followers_count,follows_count,media_count,profile_picture_url' });
+  const h = await ap(`/${IGH}`, { fields: 'username,followers_count,follows_count,media_count,profile_picture_url' });
   if (h.error) return { hata: h.error };
-  const eski = JSON.parse((await env.KAYIT.get('ng:istat')) || '{}'), onceki = Object.fromEntries((eski.medya || []).map(x => [x.id, x]));
+  const eski = JSON.parse((await env.KAYIT.get(HESAP[hs].istat)) || '{}'), onceki = Object.fromEntries((eski.medya || []).map(x => [x.id, x]));
   const ham = []; let sayfa = { fields: 'id,caption,media_type,media_product_type,permalink,timestamp,like_count,comments_count,thumbnail_url,media_url', limit: '100' };
   for (let k = 0; k < 5; k++) {
-    const m = await api(env, `/${IG}/media`, sayfa); ham.push(...(m.data || []));
+    const m = await ap(`/${IGH}/media`, sayfa); ham.push(...(m.data || []));
     const sonraki = m.paging?.cursors?.after; if (!m.paging?.next || !sonraki) break; sayfa = { ...sayfa, after: sonraki };
   }
   const yenile = new Set([...ham.slice(0, 12).map(x => x.id), ...ham.slice(12).sort((a, b) => (onceki[a.id]?.it || 0) - (onceki[b.id]?.it || 0)).slice(0, 15).map(x => x.id)]);
@@ -234,8 +241,8 @@ async function istatistik(env) {
   for (const x of ham) {
     const o = onceki[x.id] || {}; let { izlenme = null, erisim = null, kaydetme = null, paylasim = null, it = 0 } = o;
     if (yenile.has(x.id)) {
-      let i = await api(env, `/${x.id}/insights`, { metric: 'views,reach,saved,shares' });
-      if (i.error) i = await api(env, `/${x.id}/insights`, { metric: 'views' });
+      let i = await ap(`/${x.id}/insights`, { metric: 'views,reach,saved,shares' });
+      if (i.error && hs === 'ng') i = await ap(`/${x.id}/insights`, { metric: 'views' });
       const d = Object.fromEntries((i.data || []).map(q => [q.name, q.values?.[0]?.value ?? q.total_value?.value ?? null]));
       izlenme = d.views ?? izlenme; erisim = d.reach ?? erisim; kaydetme = d.saved ?? kaydetme; paylasim = d.shares ?? paylasim; it = Date.now();
     }
@@ -243,7 +250,7 @@ async function istatistik(env) {
       metin: (x.caption || '').split('\n')[0].slice(0, 90), begeni: x.like_count ?? 0, yorum: x.comments_count ?? 0, izlenme, erisim, kaydetme, paylasim, it, resim: x.thumbnail_url || x.media_url || null });
   }
   const o = { t: Date.now(), hesap: h, medya };
-  await env.KAYIT.put('ng:istat', JSON.stringify(o));
+  await env.KAYIT.put(HESAP[hs].istat, JSON.stringify(o));
   return o;
 }
 
@@ -266,6 +273,7 @@ async function calis(env, zorla) {
   const d = new Date();
   let ist = null;
   if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
+  if (zorla || d.getUTCMinutes() >= 10 && d.getUTCMinutes() < 20 || degisti && s.some(g => hsp(g) === 'ati' && Date.now() - (g.yayin || 0) < 6e5)) await istatistik(env, 'ati').catch(() => null);
   let fbi = null;
   if (zorla || (d.getUTCMinutes() >= 30 && d.getUTCMinutes() < 40)) fbi = await fbIstat(env).catch(e => ({ hata: String(e) }));
   let shp = null;

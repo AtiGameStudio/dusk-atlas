@@ -77,5 +77,31 @@ def ofis():
     while q<25.4: m.koy(q,bas(49*2**(dizi[i%8]/12),.4),.42,-.1,.1); m.koy(q+.24,f(nz(.05),5000)*np.exp(-T(.05)*80),.10,.3,.1); q+=.48-.10*min(1,q/25); i+=1
     m.koy(25.62,V('gong_vur',0,.8,2.4,1600),.6,0,.6); [m.koy(27.9+i*.95,V('saat_tik',i,.8,.1),.4,0,.5) for i in range(11)]; m.koy(37.9,nota_c(1760,1.2),.2,.1,.6); m.bitir()
 def nota_c(h,d=.18): q=T(d); return (np.sin(2*np.pi*h*q)+.4*np.sin(2*np.pi*h*2.7*q))*np.exp(-q*(30 if d<.5 else 5))
-from osl_ses import _FF
-{'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()
+def gel():
+    """argv[4] = çarpma olayları. Bağırışlar tek TTS kaydından kesilir; hangi kelime ne zaman, sahne json'undaki "bagir" listesinden"""
+    m=Miks(); r=np.random.default_rng(12); O=json.load(open(sys.argv[4])); A=CFG['anlat']; SN=CFG['son']; x=_oku(os.path.join(os.path.dirname(os.path.abspath(__file__)),'dua/ses/as_gel_bagir.ogg')).mean(1)
+    KES={5:[.18,.87,1.61,2.56,3.6,4.68],2:[5.83,6.49,7.39,8.33,9.3],1:[10.18,11.03,11.82,12.78,13.73],3:[14.62,15.38,16.19,17.14,18.09]}; UZ={5:.36,2:.38,1:.38,3:.44}
+    for i,(v,k) in enumerate(CFG['bagir']):
+        if k not in KES: continue
+        y=x[int(KES[k][i%5]*SR):][:int(UZ[k]*SR)].copy(); y[-2400:]*=np.linspace(1,0,2400); y=f(y,140); y*=.42/abs(y).max(); g=1-.35*sm(max(0,(v-SN-3)/9)); m.koy(v,y,1.9*g,.35,.22)
+    son=-9; n=0
+    for v,p,k in O:
+        if k=='c': m.koy(v,V('kapi_kapan',2,1.1,.4),1.1,-.2,.2); m.koy(v,metal(1300,.5,9),.10,-.2,.2); continue
+        if v-son<.055: continue
+        son=v; n+=1; m.koy(v,V('kapi_kapan',n,1.5+r.random()*.7,.22),.34,(p-.5)*1.4,.15); m.koy(v,metal(1500+r.random()*1500,.3,14),.05,(p-.5)*1.4,.15)
+    def teker(a,b,k):  # plastik tekerin halıda sürtmesi
+        q=T(b-a); y=nrm(f(nz(b-a),160,900))*(1+.35*np.sin(2*np.pi*11*q))*np.minimum(1,np.minimum(q/.15,(b-a-q)/.15)); m.koy(a,y,k,-.2,.1)
+    P=CFG['parti']; B=CFG['bir']['t']; teker(.35,2.1,.03); [teker(a,b,.035) for a,b,*_ in P]; teker(B,B+5.3,.035); [teker(a,b-.1,.02) for a,b,i in CFG['tekrar'][:3]]; teker(A[9],A[9]+1.4,.035)
+    m.koy(B+5.55,V('zil',0,1.4,1),.4,.2,.4)
+    for i in range(6): m.koy(A[2]+.3+i*.17,nota_c(520*2**([0,2,4,7,9,12][i]/12),.3),.16,(i%2-.5)*.6,.2)
+    m.koy(A[3]+1,nota_c(1040,.6),.2,0,.3); m.koy(A[3]+2.6,bas(82,.5),.5,0,.2)
+    # oyuncak piyano: Türkçe bilen şoför gelince susar
+    piy=lambda h,d=.5:(lambda q:(np.sin(2*np.pi*h*q)+.5*np.sin(2*np.pi*h*2.01*q)*np.exp(-q*9)+.25*np.sin(2*np.pi*h*5.4*q)*np.exp(-q*30))*np.exp(-q*7)*np.minimum(1,q/.002))(T(d))
+    ez=[0,4,7,4,2,5,9,5,0,4,7,12,11,7,5,2]; q=.2; i=0
+    while q<A[9]-.2:
+        if not B-.1<q<B+5.6: m.koy(q,piy(392*2**(ez[i%16]/12)),.13,.25,.25); (m.koy(q,bas(98*2**([0,-3,-5,-7][(i//4)%4]/12),.4),.3,-.1,.1) if i%2==0 else 0)
+        q+=.27; i+=1
+    m.bitir()
+def sm(u): u=min(1,max(0,u)); return u*u*(3-2*u)
+from osl_ses import _FF,_oku
+{'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()

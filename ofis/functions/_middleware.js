@@ -55,7 +55,7 @@ export async function onRequest({ request, env, next, waitUntil }) {
       uyarilar: await kv(env, 'uyarilar', null),
       ytsira: (await kv(env, 'yt:sira', [])).map(({ yer, aciklama, etiketler, ...g }) => g),
       tamamlar: await kv(env, 'tamamlar', {}), yuklendi: await kv(env, 'yt:yuklendi', {}),
-      sira, istat: await kv(env, 'ng:istat', null), fb: await kv(env, 'fb:istat', null), shopier: await kv(env, 'shopier:istat', null), log: await kv(env, 'ng:log', []),
+      sira, istat: await kv(env, 'ng:istat', null), istatAti: await kv(env, 'ati:istat', null), fb: await kv(env, 'fb:istat', null), shopier: await kv(env, 'shopier:istat', null), log: await kv(env, 'ng:log', []),
       ig: { bagli: !!tok?.token, zaman: tok?.zaman || null, sure: tok?.sure || null, anahtar: !!(await env.SECIM.get('ng:fbsecret')) },
     });
   }

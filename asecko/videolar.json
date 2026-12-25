@@ -65,5 +65,24 @@
   "baslik_en": "I taught AI office workers to escape their boss #shorts",
   "aciklama_en": "50 workers, 5 bosses. Workers multiply by drinking tea. Bosses drag whoever they catch into a meeting. Every brain is a tiny 14-weight network, and nobody coded the escaping: it was selected over generations. The graph and the numbers come straight from the simulation.",
   "video": "cUP0WARqmKQ"
+ },
+ "as_gel": {
+  "baslik": "Yapay zekaya “gel gel gel” öğrettim, DUR deyince geri bastı #shorts",
+  "aciklama": "Değnekçi arabayı görüyor ama süremiyor. Şoförün gözü bağlı, sadece duyduğunu yapıyor. Aralarında 6 kelime var: gel, sağ, sol, topla, ileri, dur. Ne demek olduklarını söylemedim.\n\nNasıl öğreniyorlar: 60 çift aynı anda deniyor. Boşluğa girip duran puan alıyor, çarpan kaybediyor. Kötüler eleniyor, iyiler ufak değişikliklerle çoğalıyor. Buna bir nesil diyoruz, burada 300 nesil var.\n\nEğitimi 12 kere baştan yaptım, 11'inde park etmeyi öğrendiler ve her seferinde başka bir sözlük çıktı. Videodaki onlardan biri: 1000 denemenin 906'sında park ediyor. Aynı değnekçiyi Türkçe bilen bir şoförle de 1000 kere denedim, araba hiç kımıldamadı.\n\nSırada yapay zekaya hangi saçma şeyi öğretelim?",
+  "etiketler": [
+   "yapay zeka",
+   "simülasyon",
+   "yapay zeka eğitimi",
+   "park etme",
+   "değnekçi",
+   "gel gel gel",
+   "komik",
+   "asecko studio"
+  ],
+  "kategori": "28",
+  "yayin": "2026-12-26 18:30",
+  "baslik_en": "I gave two AIs 6 words to park a car. STOP now means reverse #shorts",
+  "aciklama_en": "One sees the car but can't drive. The other drives blindfolded and only hears words. They share 6 Turkish parking words, and nobody told them what the words mean.\n\n60 pairs try at once. Parking earns points, crashing loses points, the worst are dropped and the best are copied with small changes. After 300 generations this pair parks in 906 of 1000 tries, with its own dictionary: \"stop\" means reverse, \"left\" means right. With a driver who knows real Turkish, the car did not move once in 1000 tries.",
+  "video": "xM_ggFQ2vnA"
  }
 }

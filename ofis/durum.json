@@ -624,7 +624,13 @@
   }
  ],
  "nur": {
-  "senden": [],
+  "senden": [
+   {
+    "id": "ati-portfoy",
+    "baslik": "İsteğe bağlı: atigamestudio'yu Meta portföyüne ekle",
+    "detay": "Instagram şifresi istediği için sende. business.facebook.com → Ayarlar → Hesaplar → Instagram hesapları → Ekle. Bitince \"Yaptım\"a bas, izlenme iznini ben alırım. Paylaşım, yorum ve mesaj bunsuz da çalışır."
+   }
+  ],
   "claude": [
    {
     "id": "ase-uretim",
@@ -1373,11 +1379,15 @@
    "ikon": "🎬",
    "kisa": "Yapay zekaya saçma sapan şeyler öğreten kanal",
    "durum": "hazirlaniyor",
-   "ozet": "Ana format: sıfırdan öğrenen gerçek simülasyonlar. Ödül, ceza, nesiller, canlı grafik; Short ve anlatımlı uzun video. İkinci seri: “Bu ne? Tahmin et”, her kare bir 3D baskı katmanı. Logo ve eski videolar aynı kalır. Kişisel hesabın olduğu için habersiz abonelik, beğeni ve başkasına yorum yok.",
+   "ozet": "Ana format: sıfırdan öğrenen gerçek simülasyonlar. Ödül, ceza, nesiller, canlı grafik; Short ve anlatımlı uzun video. Her video önce kimin ne yaptığını, piramidi ve puanı gösterir. Her Short'un, sistemi baştan sona anlatan uzun hali de gelecek. İkinci seri: “Bu ne? Tahmin et”, her kare bir 3D baskı katmanı. Logo ve eski videolar aynı kalır. Kişisel hesabın olduğu için habersiz abonelik, beğeni ve başkasına yorum yok.",
    "linkler": [
     {
      "ad": "Kanalı aç",
      "url": "https://www.youtube.com/@aseckostudio"
+    },
+    {
+     "ad": "Instagram",
+     "url": "https://www.instagram.com/atigamestudio/"
     }
    ],
    "adimlar": [
@@ -1407,92 +1417,98 @@
     },
     {
      "baslik": "Gel gel gel",
-     "detay": "Biri görüyor, biri sürüyor; park etmek için ortak dil bulmaları gerek",
-     "zaman": "26 Ara",
-     "durum": "sirada"
+     "detay": "Biri görür, biri sürer, 6 kelime. “Dur” geri bas demek oldu",
+     "zaman": "26 Ara 18:30",
+     "durum": "hazir"
     },
     {
-     "baslik": "Bu ne? 2: terlik",
-     "detay": "Acemi yapay zeka saçma tahminler yapıyor, sonunda anne eli çıkıyor",
-     "zaman": "27 Ara",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Batıl inanç",
-     "detay": "Ödülü rastgele veriyoruz; yapay zeka kendi törenini uyduracak mı?",
-     "zaman": "28 Ara",
+     "baslik": "Bu ne? Terlik",
+     "detay": "Acemi yapay zeka saçma tahminler yapıyor",
+     "zaman": "27 Ara 19:00",
      "durum": "sirada"
     },
     {
      "baslik": "Halay",
-     "detay": "El ele tutuşanlar aynı adıma girebilecek mi?",
-     "zaman": "30 Ara",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Bu ne? 3: kedi mi?",
-     "detay": "Kediye benziyor, son katmanlarda müdür çıkıyor",
-     "zaman": "31 Ara",
+     "detay": "Ritmi kim belirleyecek: halaybaşı mı, en ağır olan mı?",
+     "zaman": "28 Ara 19:30",
      "durum": "sirada"
     },
     {
      "baslik": "Dolmuşta para uzatmak",
-     "detay": "Elden ele, düşürmeden",
-     "zaman": "1 Oca",
+     "detay": "Aradakiler parayı cebine atmayı öğrenir mi?",
+     "zaman": "30 Ara 18:30",
      "durum": "sirada"
     },
     {
-     "baslik": "Kanepeyi merdivenden çıkarmak",
-     "detay": "İki taşıyıcı, dar merdiven",
-     "zaman": "3 Oca",
+     "baslik": "Bu ne? Kedi mi?",
+     "detay": "Kediye benziyor, son katmanlarda müdür çıkıyor",
+     "zaman": "31 Ara 19:00",
      "durum": "sirada"
     },
     {
-     "baslik": "Bu ne? 4: döner",
-     "detay": "Katman katman dönen kesit",
-     "zaman": "4 Oca",
+     "baslik": "Klima kumandası",
+     "detay": "Üşüyen, terleyen, müdür ve tek kumanda",
+     "zaman": "2 Oca 18:30",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "UZUN 1: Gel gel gel",
+     "detay": "Kendi dillerini nasıl uydurdular; değnekçileri takas edersek ne olur?",
+     "zaman": "3 Oca 14:00",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Bu ne? Döner",
+     "detay": "Kesit döndükçe inceliyor",
+     "zaman": "4 Oca 19:00",
      "durum": "sirada"
     },
     {
      "baslik": "Son baklava",
-     "detay": "“Yok sen ye” ısrarını kim kazanır?",
-     "zaman": "5 Oca",
+     "detay": "Ev sahibi, misafir, çocuk: ısrar kaç tur sürer?",
+     "zaman": "5 Oca 19:30",
      "durum": "sirada"
     },
     {
-     "baslik": "Bayramda el öpme kuyruğu",
-     "detay": "Sırayı bozmadan herkesin elini öpmek",
-     "zaman": "7 Oca",
+     "baslik": "Aidat piramidi",
+     "detay": "Yönetici, kapıcı, ödeyen, ödemeyen: asansörü kim ayakta tutar?",
+     "zaman": "7 Oca 18:30",
      "durum": "sirada"
     },
     {
-     "baslik": "Bu ne? 5: kaza",
+     "baslik": "Bu ne? Kaza",
      "detay": "180. katmanda kedi yazıcıya çarpıyor",
-     "zaman": "8 Oca",
+     "zaman": "8 Oca 19:00",
      "durum": "sirada"
     },
     {
      "baslik": "Sandalye icat etmek",
      "detay": "Sandalyenin ne olduğunu söylemeden",
-     "zaman": "9 Oca",
+     "zaman": "9 Oca 18:30",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "UZUN 2: Ofis piramidi",
+     "detay": "Çay, çalışan, müdür; çaycı ve insan kaynakları gelirse?",
+     "zaman": "10 Oca 14:00",
      "durum": "sirada"
     },
     {
      "baslik": "Kuyruğa kaynamak",
-     "detay": "Yakalanmadan öne geçmek",
-     "zaman": "11 Oca",
+     "detay": "İtiraz etmek öğrenilir mi?",
+     "zaman": "11 Oca 19:30",
      "durum": "sirada"
     },
     {
-     "baslik": "Bu ne? 6: senin nesnen",
+     "baslik": "Bu ne? Senin nesnen",
      "detay": "Yorumdan seçilen nesne",
-     "zaman": "12 Oca",
+     "zaman": "12 Oca 19:00",
      "durum": "sirada"
     },
     {
      "baslik": "Senin seçtiğin saçma görev",
      "detay": "Yorumlardan biri",
-     "zaman": "13 Oca",
+     "zaman": "13 Oca 18:30",
      "durum": "sirada"
     },
     {
@@ -1502,21 +1518,9 @@
      "durum": "sirada"
     },
     {
-     "baslik": "Uzun video: kendi dillerini uydurdular",
-     "detay": "Park etmeyi öğrenen iki yapay zeka, anlatımlı",
-     "zaman": "Ocak ortası",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Uzun video: Ofis 2",
-     "detay": "Çaycı ve insan kaynakları eklenirse şirket yaşar mı?",
-     "zaman": "Sonra",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Uzun video: kanepe üçüncü katta",
-     "detay": "Anlatımlı eğitim",
-     "zaman": "Sonra",
+     "baslik": "UZUN 3: en çok izlenen",
+     "detay": "O güne kadar en çok izlenen Short'un uzun hali",
+     "zaman": "17 Oca 14:00",
      "durum": "sirada"
     }
    ]
