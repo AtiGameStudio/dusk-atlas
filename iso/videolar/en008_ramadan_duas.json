@@ -1,0 +1,803 @@
+{
+"sahne": "ramazan",
+"buyut": "yumusak",
+"fps": 24,
+"altyazi": false,
+"ortam": "gece",
+"sure": 627.7,
+"thumb": {
+"hazir": true,
+"t": 100,
+"yazi": [
+{
+"m": "RAMADAN DUAS",
+"b": 92,
+"y": 296
+},
+{
+"m": "from suhoor to iftar",
+"b": 46,
+"y": 362,
+"k": 1,
+"w": 400
+},
+{
+"m": "NEW MOON  ·  SUHOOR  ·  IFTAR  ·  NIGHT",
+"b": 34,
+"y": 658,
+"w": 600,
+"renk": "#ffd48a"
+}
+]
+},
+"dil": "en",
+"fazlar": [
+[
+0,
+"gece"
+],
+[
+45.7,
+"aksam"
+],
+[
+116.0,
+"sahur"
+],
+[
+205.7,
+"seher"
+],
+[
+243.2,
+"gunduz"
+],
+[
+302.5,
+"ikindi"
+],
+[
+349.5,
+"iftar"
+],
+[
+476.5,
+"fener"
+],
+[
+528.4,
+"son"
+]
+],
+"tilavet": {
+"okuyucu": "Saood_ash-Shuraym_128kbps",
+"meal": "tur-elmalilihamdiya",
+"sure": 627.7,
+"segment": [
+[
+"tts",
+"iso/dua/ses/a3643959f981.ogg",
+5
+],
+[
+"tts",
+"iso/dua/ses/ee12e7967f85.ogg",
+29.51
+],
+[
+"tts",
+"iso/dua/ses/fa6c7d53c1ba.ogg",
+45.72
+],
+[
+"tts",
+"iso/dua/ses/73ed813f79e3.ogg",
+71.25
+],
+[
+"tts",
+"iso/dua/ses/e73a808b8b0d.ogg",
+91.13
+],
+[
+"tts",
+"iso/dua/ses/7d394c924b21.ogg",
+116.0
+],
+[
+"tts",
+"iso/dua/ses/565c9480aac1.ogg",
+132.29
+],
+[
+"tts",
+"iso/dua/ses/44e0502f6787.ogg",
+146.27
+],
+[
+"tts",
+"iso/dua/ses/14c6b29de0bf.ogg",
+159.9
+],
+[
+"tts",
+"iso/dua/ses/433ffdd65182.ogg",
+188.17
+],
+[
+"tts",
+"iso/dua/ses/b756b928d926.ogg",
+205.69
+],
+[
+"tts",
+"iso/dua/ses/3c216974190c.ogg",
+219.78
+],
+[
+"tts",
+"iso/dua/ses/bf2ba0ec3f8a.ogg",
+243.25
+],
+[
+"tts",
+"iso/dua/ses/0d6532042326.ogg",
+267.08
+],
+[
+"tts",
+"iso/dua/ses/09695f7f336e.ogg",
+283.52
+],
+[
+"tts",
+"iso/dua/ses/15c18a3d303d.ogg",
+302.47
+],
+[
+"tts",
+"iso/dua/ses/2375ae8e138a.ogg",
+314.55
+],
+[
+"tts",
+"iso/dua/ses/6bb0990ebca4.ogg",
+330.48
+],
+[
+"tts",
+"iso/dua/ses/d0ac5064ce31.ogg",
+349.49
+],
+[
+"tts",
+"iso/dua/ses/162a662489ae.ogg",
+364.0
+],
+[
+"tts",
+"iso/dua/ses/7ac694eabb28.ogg",
+386.75
+],
+[
+"tts",
+"iso/dua/ses/e6991b5b34ac.ogg",
+405.03
+],
+[
+"tts",
+"iso/dua/ses/fe5460be88f7.ogg",
+428.58
+],
+[
+"tts",
+"iso/dua/ses/8f2063f760e4.ogg",
+452.45
+],
+[
+"tts",
+"iso/dua/ses/b18b0c7edb7d.ogg",
+476.52
+],
+[
+"tts",
+"iso/dua/ses/b6d0578b84f1.ogg",
+498.61
+],
+[
+"tts",
+"iso/dua/ses/3bc671b442bf.ogg",
+528.39
+],
+[
+"tts",
+"iso/dua/ses/24cdd4507304.ogg",
+551.22
+],
+[
+"tts",
+"iso/dua/ses/0511bbaae3cc.ogg",
+572.58
+]
+],
+"altyazi": [
+[
+5.0,
+8.4,
+"Ramadan Night",
+"Ramadan is a month with its own kind of silence."
+],
+[
+8.4,
+10.12,
+"Ramadan Night",
+"The hour before dawn."
+],
+[
+10.12,
+12.41,
+"Ramadan Night",
+"The last minutes before sunset."
+],
+[
+12.41,
+14.83,
+"Ramadan Night",
+"The long, quiet nights."
+],
+[
+14.83,
+23.31,
+"Ramadan Night",
+"Tonight we will walk through one day of Ramadan, from the new moon to the night prayer, and gather its small prayers along the way."
+],
+[
+29.51,
+31.82,
+"Ramadan Night",
+"There is nothing you need to memorize."
+],
+[
+31.82,
+36.52,
+"Ramadan Night",
+"Close your eyes, let your breath grow slow, and just listen."
+],
+[
+45.72,
+49.54,
+"When the new moon appears",
+"The month begins with a thin line of light in the western sky."
+],
+[
+49.54,
+59.82,
+"When the new moon appears",
+"When the Prophet, peace be upon him, saw a new moon, he would say: O Allah, bring it over us with blessing and faith, with safety and Islam."
+],
+[
+59.82,
+62.8,
+"When the new moon appears",
+"My Lord and your Lord is Allah."
+],
+[
+62.8,
+66.05,
+"When the new moon appears",
+"Jami at-Tirmidhi, three thousand four hundred fifty-one."
+],
+[
+71.25,
+73.31,
+"When the new moon appears",
+"Notice how gentle this prayer is."
+],
+[
+73.31,
+76.39,
+"When the new moon appears",
+"He looked at the moon, and asked for a peaceful month."
+],
+[
+76.39,
+81.93,
+"When the new moon appears",
+"And then he spoke to the moon itself, and reminded it, and us, that we share the same Lord."
+],
+[
+91.13,
+98.56,
+"When the new moon appears",
+"And in the Quran we read: The month of Ramadan is the one in which the Quran was sent down, a guidance for people."
+],
+[
+98.56,
+102.59,
+"When the new moon appears",
+"Allah wants ease for you, and He does not want hardship for you."
+],
+[
+102.59,
+104.8,
+"When the new moon appears",
+"Chapter two, verse one hundred eighty-five."
+],
+[
+116.0,
+118.84,
+"The blessing of suhoor",
+"Now it is the last part of the night."
+],
+[
+118.84,
+120.68,
+"The blessing of suhoor",
+"The streets are still dark."
+],
+[
+120.68,
+123.59,
+"The blessing of suhoor",
+"One window lights up, and then another."
+],
+[
+123.59,
+128.09,
+"The blessing of suhoor",
+"Somewhere, someone is warming bread, and trying not to wake the children."
+],
+[
+132.29,
+138.68,
+"The blessing of suhoor",
+"The Prophet, peace be upon him, said: Eat the meal before dawn, for there is blessing in it."
+],
+[
+138.68,
+142.07,
+"The blessing of suhoor",
+"Sahih al-Bukhari, one thousand nine hundred twenty-three."
+],
+[
+146.27,
+151.0,
+"The blessing of suhoor",
+"And he said: How good are dates, as the believer's meal before dawn."
+],
+[
+151.0,
+154.7,
+"The blessing of suhoor",
+"Sunan Abu Dawud, two thousand three hundred forty-five."
+],
+[
+159.9,
+163.19,
+"The blessing of suhoor",
+"This is also the hour when prayers rise."
+],
+[
+163.19,
+172.1,
+"The blessing of suhoor",
+"The Prophet, peace be upon him, told us that in the last third of every night, our Lord says: Who is calling upon Me, that I may answer him?"
+],
+[
+172.1,
+174.84,
+"The blessing of suhoor",
+"Who is asking of Me, that I may give to him?"
+],
+[
+174.84,
+178.51,
+"The blessing of suhoor",
+"Who is seeking My forgiveness, that I may forgive him?"
+],
+[
+178.51,
+181.97,
+"The blessing of suhoor",
+"Sahih al-Bukhari, one thousand one hundred forty-five."
+],
+[
+188.17,
+190.72,
+"The blessing of suhoor",
+"So before the first light, ask."
+],
+[
+190.72,
+193.2,
+"The blessing of suhoor",
+"In your own words, in your own language."
+],
+[
+193.2,
+194.49,
+"The blessing of suhoor",
+"A short prayer is enough."
+],
+[
+205.69,
+209.34,
+"The intention",
+"Then the sky turns pale, and the fast begins."
+],
+[
+209.34,
+211.7,
+"The intention",
+"The intention lives in the heart."
+],
+[
+211.7,
+215.58,
+"The intention",
+"It is simply knowing that tomorrow, you will fast for the sake of Allah."
+],
+[
+219.78,
+228.69,
+"The intention",
+"The Prophet, peace be upon him, said: Whoever fasts the month of Ramadan with faith, and hoping for reward, his past sins will be forgiven."
+],
+[
+228.69,
+232.05,
+"The intention",
+"Sahih al-Bukhari, one thousand nine hundred one."
+],
+[
+243.25,
+246.29,
+"A fast of the tongue",
+"The day is long, and the body grows quiet."
+],
+[
+246.29,
+248.58,
+"A fast of the tongue",
+"But the fast is more than hunger."
+],
+[
+248.58,
+252.57,
+"A fast of the tongue",
+"The Prophet, peace be upon him, called fasting a shield."
+],
+[
+252.57,
+258.61,
+"A fast of the tongue",
+"And he taught us that if someone insults us, or wants to quarrel, we should answer: I am fasting."
+],
+[
+258.61,
+261.88,
+"A fast of the tongue",
+"Sahih al-Bukhari, one thousand nine hundred four."
+],
+[
+267.08,
+268.83,
+"A fast of the tongue",
+"Three small words."
+],
+[
+268.83,
+270.61,
+"A fast of the tongue",
+"I am fasting."
+],
+[
+270.61,
+274.32,
+"A fast of the tongue",
+"They close the door on anger, and they leave the heart at rest."
+],
+[
+283.52,
+287.72,
+"A fast of the tongue",
+"In the same hadith he said: The fasting person has two moments of joy."
+],
+[
+287.72,
+291.27,
+"A fast of the tongue",
+"One when he breaks his fast, and one when he meets his Lord."
+],
+[
+302.47,
+306.3,
+"I am near",
+"Among the verses about Ramadan, there is one verse about prayer."
+],
+[
+306.3,
+310.35,
+"I am near",
+"It sits right in the middle of them, like a lamp in the middle of a room."
+],
+[
+314.55,
+317.62,
+"I am near",
+"When My servants ask you about Me, I am near."
+],
+[
+317.62,
+321.7,
+"I am near",
+"I answer the prayer of the one who calls, when he calls upon Me."
+],
+[
+321.7,
+324.28,
+"I am near",
+"Chapter two, verse one hundred eighty-six."
+],
+[
+330.48,
+332.01,
+"I am near",
+"I am near."
+],
+[
+332.01,
+334.29,
+"I am near",
+"Let those words stay with you for a moment."
+],
+[
+349.49,
+352.92,
+"At sunset",
+"Now the light turns gold, and then rose."
+],
+[
+352.92,
+354.53,
+"At sunset",
+"The table is ready."
+],
+[
+354.53,
+355.82,
+"At sunset",
+"A glass of water."
+],
+[
+355.82,
+357.14,
+"At sunset",
+"A few dates."
+],
+[
+357.14,
+359.8,
+"At sunset",
+"And everyone is waiting for the same moment."
+],
+[
+364.0,
+371.2,
+"At sunset",
+"Anas said: The Prophet, peace be upon him, used to break his fast with a few fresh dates before he prayed."
+],
+[
+371.2,
+374.32,
+"At sunset",
+"If there were no fresh dates, then with dried dates."
+],
+[
+374.32,
+377.72,
+"At sunset",
+"And if there were none of those, then with a few sips of water."
+],
+[
+377.72,
+381.55,
+"At sunset",
+"Sunan Abu Dawud, two thousand three hundred fifty-six."
+],
+[
+386.75,
+395.91,
+"At sunset",
+"And when he broke his fast, he would say: The thirst has gone, the veins are moist, and the reward is certain, if Allah wills."
+],
+[
+395.91,
+399.83,
+"At sunset",
+"Sunan Abu Dawud, two thousand three hundred fifty-seven."
+],
+[
+405.03,
+407.54,
+"At sunset",
+"Listen to it once more, slowly."
+],
+[
+407.54,
+410.03,
+"At sunset",
+"The thirst has gone."
+],
+[
+410.03,
+412.82,
+"At sunset",
+"The veins are moist."
+],
+[
+412.82,
+417.38,
+"At sunset",
+"And the reward is certain, if Allah wills."
+],
+[
+428.58,
+432.09,
+"For the one who feeds you",
+"If you break your fast in someone's home, there is a prayer for them too."
+],
+[
+432.09,
+440.8,
+"For the one who feeds you",
+"The Prophet, peace be upon him, ate bread and olive oil in the house of a companion, and then he said: May those who fast break their fast with you."
+],
+[
+440.8,
+442.73,
+"For the one who feeds you",
+"May the righteous eat your food."
+],
+[
+442.73,
+444.72,
+"For the one who feeds you",
+"And may the angels pray for you."
+],
+[
+444.72,
+447.25,
+"For the one who feeds you",
+"Sunan Abu Dawud, three thousand eight hundred fifty-four."
+],
+[
+452.45,
+462.47,
+"For the one who feeds you",
+"And he said: Whoever gives a fasting person food to break his fast, will have a reward like his, and nothing will be taken away from the reward of the one who fasted."
+],
+[
+462.47,
+465.32,
+"For the one who feeds you",
+"Jami at-Tirmidhi, eight hundred seven."
+],
+[
+476.52,
+479.99,
+"The night prayer",
+"Then the lanterns are lit, and the night opens."
+],
+[
+479.99,
+490.74,
+"The night prayer",
+"The Prophet, peace be upon him, said: Whoever stands in prayer in the nights of Ramadan with faith, and hoping for reward, his past sins will be forgiven."
+],
+[
+490.74,
+493.41,
+"The night prayer",
+"Sahih al-Bukhari, thirty-seven."
+],
+[
+498.61,
+510.04,
+"The night prayer",
+"Ibn Abbas said that the Prophet was the most generous of people, and that he was even more generous in Ramadan, when the angel Gabriel met him every night and went through the Quran with him."
+],
+[
+510.04,
+514.63,
+"The night prayer",
+"In those nights, he was more generous than the freely blowing wind."
+],
+[
+514.63,
+517.19,
+"The night prayer",
+"Sahih al-Bukhari, six."
+],
+[
+528.39,
+533.81,
+"One prayer for every night",
+"And if you remember only one prayer tonight, let it be the one the Prophet made more than any other."
+],
+[
+533.81,
+540.83,
+"One prayer for every night",
+"Our Lord, give us good in this world, and good in the hereafter, and protect us from the punishment of the fire."
+],
+[
+540.83,
+544.02,
+"One prayer for every night",
+"Sahih al-Bukhari, six thousand three hundred eighty-nine."
+],
+[
+551.22,
+554.29,
+"One prayer for every night",
+"Our Lord, give us good in this world."
+],
+[
+554.29,
+556.55,
+"One prayer for every night",
+"And good in the hereafter."
+],
+[
+556.55,
+559.38,
+"One prayer for every night",
+"And protect us from the punishment of the fire."
+],
+[
+572.58,
+573.99,
+"One prayer for every night",
+"The day is complete."
+],
+[
+573.99,
+580.8,
+"One prayer for every night",
+"The table is cleared, the lanterns are burning low, and there is time to rest before the next suhoor."
+],
+[
+580.8,
+586.69,
+"One prayer for every night",
+"May Allah accept your fast, your prayers, and your tired, quiet heart."
+],
+[
+586.69,
+587.54,
+"One prayer for every night",
+"Good night."
+]
+]
+},
+"yt": {
+"dil": "en",
+"title": "Ramadan Duas from Suhoor to Iftar | The Prophet's ﷺ Prayers for Every Part of the Day · Calm English",
+"description": "One day of Ramadan, from the new moon to the night prayer: the dua for the crescent, the blessing of suhoor, the hour when prayers rise, the dua for breaking the fast, and the prayer for those who feed you. Read slowly, above the rooftops of an old city, as the light changes from night to dawn to sunset.\n\n00:00 Ramadan Night\n00:45 When the new moon appears\n01:56 The blessing of suhoor\n03:25 The intention\n04:03 A fast of the tongue\n05:02 I am near\n05:49 At sunset\n07:08 For the one who feeds you\n07:56 The night prayer\n08:48 One prayer for every night\n\nEnglish meanings of the Quran and hadith in our own simple words, each with its source. Narration is voiced with an AI voice. No recitation, no sudden sounds.\nThe prophets are never depicted.\n\nGood night, and peace be upon you.\n#ramadan #dua #iftar",
+"tags": [
+"ramadan dua",
+"ramadan duas",
+"dua for iftar",
+"dua for breaking fast",
+"suhoor dua",
+"iftar dua in english",
+"ramadan 2027",
+"dua for fasting",
+"new moon dua",
+"ramadan sleep",
+"islamic sleep",
+"noor at night"
+]
+}
+}
