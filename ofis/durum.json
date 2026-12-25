@@ -1,6 +1,6 @@
 {
  "guncellendi": "2026-12-25T14:00:00+03:00",
- "ozet": "One Screw Left açıldı: ilk video bugün 18:00, ikincisi 21:30. 10 Ocak'a kadar dolduruluyor. Diğer kanalların kuyrukları 11–16 Ocak'a kadar dolu. Senden beklenen iş yok.",
+ "ozet": "One Screw Left'te bugün 4 video: göz testi yayında, göl 18:00, Burj Khalifa düşüşü 20:00, satranç makinesi 21:30. Senden beklenen iş yok.",
  "senden": [
   {
    "id": "nurgecesi-plan",
@@ -1155,7 +1155,7 @@
     "kanal": "yt"
    }
   ],
-  "ozet": "One Screw Left açıldı: ilk video bugün 18:00, ikincisi 21:30. 10 Ocak'a kadar dolduruluyor. Diğer kanalların kuyrukları 11–16 Ocak'a kadar dolu. Senden beklenen iş yok."
+  "ozet": "One Screw Left'te bugün 4 video: göz testi yayında, göl 18:00, Burj Khalifa düşüşü 20:00, satranç makinesi 21:30. Senden beklenen iş yok."
  },
  "projeler": [
   {
@@ -1255,6 +1255,12 @@
    "ozet": "İngilizce kanal, Türkçe başlık ve açıklamalı. Lig bölümleri dışında her video ayrı biçim, ayrı tarz, ayrı konu. Yönetim tamamen Claude'da.",
    "adimlar": [
     {
+     "baslik": "Yeni ve farklı videolar",
+     "detay": "Her gün en az 1, olabilen günlerde 2–3; aynı gün aynı tarzda iki video yok",
+     "zaman": "10 Oca'ya kadar",
+     "durum": "sirada"
+    },
+    {
      "baslik": "Göl: dibi delinen göl",
      "detay": "Maket, anlatıcılı · yüklendi, saati gelince yayınlanır",
      "zaman": "25 Ara 18:00",
@@ -1268,9 +1274,9 @@
     },
     {
      "baslik": "Göz testi",
-     "detay": "Üç yanılsama, siyah beyaz desen · yüklendi, saati gelince yayınlanır",
-     "zaman": "26 Ara 20:00",
-     "durum": "hazir"
+     "detay": "Üç yanılsama, siyah beyaz desen",
+     "zaman": "25 Ara",
+     "durum": "yayinda"
     },
     {
      "baslik": "Bira seli, geriye doğru",
@@ -1281,7 +1287,7 @@
     {
      "baslik": "Burj Khalifa'dan gerçek zamanlı düşüş",
      "detay": "Afiş çizimi, tahmin oyunu · yüklendi, saati gelince yayınlanır",
-     "zaman": "28 Ara 20:00",
+     "zaman": "25 Ara 20:00",
      "durum": "hazir"
     },
     {
@@ -1299,7 +1305,7 @@
     {
      "baslik": "100 mahkûm bilmecesi",
      "detay": "Kibrit kutusu baskısı · yüklendi, saati gelince yayınlanır",
-     "zaman": "1 Oca 20:00",
+     "zaman": "28 Ara 20:00",
      "durum": "hazir"
     },
     {
@@ -1311,7 +1317,7 @@
     {
      "baslik": "11 deniz feneri",
      "detay": "Konuşmasız, müzikli sonsuz döngü · yüklendi, saati gelince yayınlanır",
-     "zaman": "3 Oca 20:00",
+     "zaman": "26 Ara 20:00",
      "durum": "hazir"
     },
     {
@@ -1815,9 +1821,9 @@
  ],
  "promptlar": [
   {
-   "id": "devam-lig",
+   "id": "devam-lig2",
    "baslik": "Yeni sohbet: kaldığımız yerden",
-   "metin": "Kanka kaldığımız yerden devam. CLAUDE.md'deki \"ONE SCREW LEFT AÇILDI\" bölümünü oku ve sıradaki işi yap: Tahta Adamlar Ligi'nin 3 bölümünü (deprem, yıkım topu, çöken köprü) gerçek fizikle hazırla, kontrol et, 29 Aralık, 2 ve 8 Ocak'a planla. Sonra 10 Ocak için Eyfel Kulesi'ni satan adam videosu, ardından Dusk Atlas'ın 3 ve 8 saatlik saf frekans videoları. Onay bekleme, videoları İndirilenler'e koyma, Chrome sekmelerini iş bitince kapat, ofis sitesini güncelle."
+   "metin": "Kanka kaldığımız yerden devam. CLAUDE.md'deki \"ONE SCREW LEFT AÇILDI\" bölümünü oku, Dört Vida'ya devam et.\n1) Önce Dört Vida için birbirinden tamamen farklı YENİ videolar yap: her biri ayrı biçim, ayrı çizim tarzı, ayrı konu. Maket ya da şimdiye kadar yaptıklarının benzeri olmasın. Her gün en az 1, olabilen günlerde 2-3 farklı video çıksın; hazır olanın bir kısmını aynı gün hemen paylaş, kalanını 10 Ocak'a kadar planla. Aynı gün aynı tarzda iki video koyma.\n2) Tahta Adamlar Ligi'nin 3 bölümünü (deprem, yıkım topu, çöken köprü) gerçek fizikle yap: 29 Aralık, 2 ve 8 Ocak.\n3) Eyfel Kulesi'ni satan adam: 10 Ocak.\n4) Dusk Atlas'ın 3 ve 8 saatlik saf frekans videoları.\nBugün yayınlananların izlenmesine bak, tutana ağırlık ver. Onay bekleme, videoları İndirilenler'e koyma, Chrome sekmelerini iş bitince kapat, ofis sitesini güncelle."
   }
  ],
  "raf": [
