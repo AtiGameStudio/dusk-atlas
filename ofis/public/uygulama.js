@@ -371,6 +371,7 @@ document.addEventListener('click', async e => {
     if (b.dataset.uyari) { await navigator.clipboard.writeText(V._uyariMetin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     if (b.dataset.prompt) { await navigator.clipboard.writeText(V.promptlar.find(p => p.id === b.dataset.prompt).metin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
     if (b.id === 'hatirlat') { await navigator.clipboard.writeText(b.dataset.metin); return bildir('Kopyalandı — Claude sohbetine yapıştır'); }
+    if (!(b.dataset.yt || b.dataset.ytGeri || b.dataset.tamam || b.dataset.ig)) return;  // menü (☰) gibi düğmeler kilitlenmesin
     b.disabled = true;
     if (b.dataset.yt || b.dataset.ytGeri) {
       await post('/api/yt', { id: b.dataset.yt || b.dataset.ytGeri, yuklendi: !!b.dataset.yt });

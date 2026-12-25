@@ -185,7 +185,7 @@ main{max-width:1040px;width:100%}
  .uyari-kutu .olay .yazi small{word-break:break-all}
  .prompt .ust-s{flex-wrap:wrap}
  .sayfa-bas{align-items:flex-start}.secici{width:100%}.secici button{flex:1;padding:7px 6px}
- .analiz-izgara{grid-template-columns:1fr}.analiz-ozet{grid-template-columns:1fr 1fr}
+ .analiz-izgara{grid-template-columns:minmax(0,1fr)}.analiz-kutu{min-width:0}.analiz-ozet{grid-template-columns:1fr 1fr}
  .izgara{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
  .is{flex-wrap:wrap}
  .btn{min-height:36px}
