@@ -1,0 +1,67 @@
+[
+ {
+  "ad": "k_ig_s12_mulk",
+  "kaynak": "y01_mulk_kapadokya",
+  "bas": 20,
+  "ust": [
+   "Kabirde koruyan",
+   "sure: Mülk"
+  ],
+  "title": "Kabirde Koruyan Sure: Mülk Suresi #shorts",
+  "description": "O, hanginizin daha güzel iş yapacağını denemek için ölümü ve hayatı yarattı… Mülk Suresi ve Türkçe meali, Kapadokya'da bir gece, kanalımızda.",
+  "tags": [
+   "mülk suresi",
+   "tebareke",
+   "kabir",
+   "kuran",
+   "uyumadan önce",
+   "shorts"
+  ],
+  "tilavet_ok": true,
+  "gor": {
+   "font": "Noto Serif",
+   "yazi": "&H00E0D9FF",
+   "kenar": "&H0038144A",
+   "zemin": "0x4A1438"
+  },
+  "son_yazi": "Her gece yenisi ▸ @nur_gecesi",
+  "kirp": [
+   0.76,
+   0
+  ],
+  "kx": 0.75
+ },
+ {
+  "ad": "k_ig_s06_mirac",
+  "kaynak": "y06_mirac_isra",
+  "bas": 13,
+  "ust": [
+   "Miraç gecesini",
+   "anlatan ayet"
+  ],
+  "title": "Miraç Gecesini Anlatan Ayet: İsrâ Suresi 1 #shorts",
+  "description": "Kulunu bir gece Mescid-i Harâm'dan Mescid-i Aksâ'ya götüren Allah… Miraç Kandili için İsrâ Suresi ve Türkçe meali kanalımızda.",
+  "tags": [
+   "miraç kandili",
+   "isra suresi",
+   "miraç",
+   "kandil",
+   "kuran",
+   "shorts"
+  ],
+  "tilavet_ok": true,
+  "gor": {
+   "font": "Noto Serif",
+   "yazi": "&H008AE0FF",
+   "kenar": "&H003F2A0A",
+   "zemin": "0x0A2A3F",
+   "italik": 1
+  },
+  "son_yazi": "Her gece yenisi ▸ @nur_gecesi",
+  "kirp": [
+   0.78,
+   0.2
+  ],
+  "kx": 0.5
+ }
+]
