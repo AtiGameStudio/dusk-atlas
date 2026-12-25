@@ -10,9 +10,15 @@ Dil: İngilizce ana; başlık/açıklama + ses Türkçe ek. Durum: kullanıcı a
 
 ## Görüntü dili (25 Ara, kullanıcının iki isteği)
 - "Alex Vede gibi dış kontur" + "ortamlar anime gibi, karakterler değil". Kopya yok; ilke alınır: kopan/kalınlaşan mürekkep çizgisi, tek parça gölge lekesi, 2–3 renk, kuru fırça tarama; boyanmış kümülüs gökyüzü, yanan pencere, ışık huzmesi.
+- Çizgi ve tarama TİTREMEZ (kullanıcı 25 Ara): desen modele yapışık, saniyede yeniden çizim yok, mum/ışık titremesi en az.
 - Figürler yüzsüz torna tahtası kalır. Yazılar fırça lekesi üstünde; altın çerçeveli kutu yok.
 - Her video kendi paletini alır: göl = turkuaz + toprak, Türk = bordo + mum, bira = mor akşam + kehribar.
 - Kod: `iso/sahneler/osl_kit.js` (`kur0({cizgi:{murek,golge,isik,ton,esik,kalin,tara}})`, `gokyuzu(S, renkler, tohum)`, `levhalar`), sahneler `osl_gol|osl_turk|osl_bira.js`, ses `python iso/osl_ses.py <sahne> x.wav`. Video yerelde ~5 dk: `node iso/kaydet.js osl_gol --v sahneler/osl_gol.json --ses x.wav --cikti x.mp4` (FFMPEG env). Yuvarlak parçalar en az 56 dilim olmalı, yoksa çizgi tel kafes çıkarır.
+
+## Ses ve tempo (25 Ara)
+- Kullanıcı stili çok beğendi; titremeyi, sessizliği ve yavaşlığı eleştirdi. Süre 35–41 sn; `osl_X.json` içindeki `zaman` [[sahne, video]] hem görüntüyü hem sesi hızlandırır, `anlat` = anlatıcı cümlelerinin başlangıç saniyeleri.
+- Anlatıcı: `python iso/osl_anlat.py <sahne> <klasör>` (tek TTS çağrısı, whisper ile kesilir). Göl bilerek konuşmasız: hangisi tutuyor karşılaştır.
+- Efektler `iso/osl_sesler/` (CC0 Freesound kayıtları + Earshot; kaynak.json). Yeni ses: `araclar/ses_bul.py` (Openverse, sadece CC0, anahtarsız günlük sınır var; 429 gelirse ertesi gün) ya da `earshot make "..."` (`%APPDATA%/uv/tools/earshot/Scripts/earshot.exe`, iş PC'sinde kurulu). Claude duyamaz: seçimi `araclar/ses_sec.py`, karışım kontrolünü Earshot `match` + whisper ile yap. ffmpeg PATH'te olmalı.
 
 ## Değişen: anlatım biçimi (aynı biçim art arda gelmez)
 1. TEK KESİT: kesintisiz tek çekim, konuşma yok, ekranda saat. → Lake Peigneur 1980

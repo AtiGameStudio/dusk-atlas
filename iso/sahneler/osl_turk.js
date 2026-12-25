@@ -1,5 +1,5 @@
 // Satranç Oynayan Türk, 1770. Tahmin oyunu: bütün kapılar açılır, adam nerede? Mum ışığı, tek dolap.
-import { THREE, PI, rnd, sm, lin, mix, egri, tuval, ahsap, mat, kutu, sil, kure, figur, vida, kur0 } from './osl_kit.js';
+import { THREE, PI, rnd, sm, lin, mix, egri, tuval, ahsap, mat, kutu, sil, kure, figur, vida, kur0, hizla } from './osl_kit.js';
 const E = k => t => egri(k, t);
 // 0 kapalı, 1 açık
 const ON1 = E([[5.6, 0], [6.7, 1], [36, 1], [36.9, 0]]), ARKA = E([[7.2, 0], [7.9, 1], [10.6, 1], [11.2, 0], [30.7, 0], [31.2, 1], [32, 1], [32.4, 0]]), CEK = E([[11.5, 0], [12.4, 1], [13.6, 1], [14.2, 0]]),
@@ -75,10 +75,10 @@ export async function kur(cfg) {
     cbM.forEach(m => m.visible = oyn > .5); const w = [x + eh[0], ad.position.y + eh[1], ad.position.z + eh[2]], o2 = [.45, 1.95 + (ee[1] - .5) * .2, -.5]; cb[0](w, o2); cb[1](o2, [.42, 2.62, -.85]); cb[2](w, [.85, 1.35, -.35]); ipl.forEach((m, i) => { m.visible = t > 37; if (!(i & 1)) { const j = i >> 1; m.position.y = 2.32 + ((j === 5 && t > 41.8 && t < 47) ? -.09 : 0) + ((j === 3 && t > 43) ? .07 : 0); } });
     // mum: ziyaretçinin elinde dolaşan ışık
     const P = [[0, 2.7, 1.3, 2.6], [5, 1.6, 1.2, 3], [7.4, -3.3, 1.7, .6], [8.3, -1.9, 1.35, -2.1], [9.3, -1.1, 1.35, -2.1], [10.5, -1.7, 1.35, -2.1], [11.4, -3.2, 1.4, .8], [12.4, -1.4, 1.3, 3], [15.2, 2.9, 1.1, 2.8], [16.4, .7, 1.1, 2.3], [17.8, 2.9, .9, 2.4], [30, 3.2, .6, 1.6], [48, 3.2, .6, 1.6]]; el.position.set(...[1, 2, 3].map(i => egri(P.map(a => [a[0], a[i]]), t))); el.position.y -= .75; el.visible = t < 23.6 && t > 5;
-    const tit = i => 1 + .07 * Math.sin(t * 11 + i * 4) + .05 * Math.sin(t * 17.3 + i) + .04 * Math.sin(t * 29 + i * 2); mumlar.forEach(([a, l], i) => { l.intensity = (i === 2 ? egri([[5, 0], [5.6, 9], [8, 16], [10.4, 16], [11.4, 7], [16, 10], [18, 5], [23.4, 5]], t) : 13) * tit(i); a.scale.set(1, 2.3 * tit(i * 3), 1); a.rotation.z = Math.sin(t * 5 + i) * .08; });
+    const tit = i => 1 + .015 * Math.sin(t * 3 + i * 4); mumlar.forEach(([a, l], i) => { l.intensity = (i === 2 ? egri([[5, 0], [5.6, 9], [8, 16], [10.4, 16], [11.4, 7], [16, 10], [18, 5], [23.4, 5]], t) : 13) * tit(i); a.scale.set(1, 2.3 * tit(i * 3), 1); a.rotation.z = Math.sin(t * 5 + i) * .08; });
     tepe.intensity = egri([[0, 330], [5, 330], [7.6, 90], [10.6, 90], [12, 300], [17, 260], [23.6, 260], [25.4, 480], [36, 480], [39, 170], [48, 260]], t); icI.position.set(.95, 1.6, -.9); icI.intensity = 7 * sm(38.4, 39.4, t) * tit(7);
-    LV(t); const sv = t > 18.2 && t < 23.3; sayac.visible = sv; if (sv) { const kal = 23.2 - t, n = Math.max(1, Math.ceil(kal)), fr = n - kal; sg.clearRect(0, 0, 256, 256); sg.fillStyle = 'rgba(21,17,13,.94)'; sg.beginPath(); sg.arc(128, 128, 116, 0, 7); sg.fill(); sg.lineWidth = 14; sg.strokeStyle = '#5a452a'; sg.beginPath(); sg.arc(128, 128, 106, 0, 7); sg.stroke(); sg.strokeStyle = '#e2ac4e'; sg.beginPath(); sg.arc(128, 128, 106, -PI / 2, -PI / 2 + PI * 2 * Math.max(0, kal / 5)); sg.stroke(); sg.fillStyle = '#fff1d0'; sg.font = `600 ${Math.round(140 + 26 * (1 - sm(0, .25, fr)))}px Bahnschrift, sans-serif`; sg.textAlign = 'center'; sg.textBaseline = 'middle'; sg.fillText(n, 128, 136); stx.needsUpdate = true; }
+    LV(t); const sv = t > 20.2 && t < 23.2; sayac.visible = sv; if (sv) { const kal = (23.2 - t) * .999, n = Math.max(1, Math.ceil(kal)), fr = n - kal; sg.clearRect(0, 0, 256, 256); sg.fillStyle = 'rgba(21,17,13,.94)'; sg.beginPath(); sg.arc(128, 128, 116, 0, 7); sg.fill(); sg.lineWidth = 14; sg.strokeStyle = '#5a452a'; sg.beginPath(); sg.arc(128, 128, 106, 0, 7); sg.stroke(); sg.strokeStyle = '#e2ac4e'; sg.beginPath(); sg.arc(128, 128, 106, -PI / 2, -PI / 2 + PI * 2 * Math.max(0, kal / 3)); sg.stroke(); sg.fillStyle = '#fff1d0'; sg.font = `600 ${Math.round(140 + 26 * (1 - sm(0, .25, fr)))}px Bahnschrift, sans-serif`; sg.textAlign = 'center'; sg.textBaseline = 'middle'; sg.fillText(n, 128, 136); stx.needsUpdate = true; }
     S.kamera(KAM, t, t > 18 ? 0 : -.6); S.ciz(t, .75);
   };
-  return { canvas: S.canvas, ciz };
+  return { canvas: S.canvas, ciz: (Z => v => ciz(Z(v)))(hizla(cfg.zaman)) };
 }

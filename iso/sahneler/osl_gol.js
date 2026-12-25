@@ -1,5 +1,5 @@
 // Lake Peigneur, 20 Kasım 1980. Tek çekim, konuşma yok. Dünya: x -5..5, y 0..16 (göl yüzeyi 14), levhalar z 0..-2.6
-import { THREE, PI, rnd, sm, lin, mix, egri, tuval, ahsap, mat, kutu, sil, kure, figur, vida, firca, gokyuzu, kur0 } from './osl_kit.js';
+import { THREE, PI, rnd, sm, lin, mix, egri, tuval, ahsap, mat, kutu, sil, kure, figur, vida, firca, gokyuzu, kur0, hizla } from './osl_kit.js';
 export const Z = { delme: 9, iplik: 10.2, kule: 15.2, girdap: 18, sel: 20, sonKabin: 37, bos: 38, dolus: 40.5, patla: 43 };
 const MW = 640, MH = 1024, X = x => (x + 5) / 10 * MW, Y = y => (16 - y) / 16 * MH; // maske tuvali
 const GX = -.9, SX = 3.55; // sondaj ve asansör x'i
@@ -90,7 +90,7 @@ export async function kur(cfg) {
   const sayac = (n, z) => { const key = n + '|' + Math.round(z * 20); if (key === son) return; son = key; cg.clearRect(0, 0, 512, 200); firca(cg, 6, 6, 500, 188); cg.fillStyle = '#c99a48'; cg.font = '600 40px Bahnschrift, "Barlow Condensed", "DejaVu Sans Condensed", sans-serif'; cg.textBaseline = 'middle'; cg.fillText('MEN', 62, 76); cg.fillText('BELOW', 62, 124); const o = z * 40; cg.save(); cg.beginPath(); cg.rect(230, 16, 260, 168); cg.clip(); cg.fillStyle = n ? '#fff1d0' : '#8fe0a0'; cg.font = '700 170px Bahnschrift, "Barlow Condensed", "DejaVu Sans Condensed", sans-serif'; cg.textAlign = 'center'; cg.fillText(String(n), 365, 108 - o); cg.restore(); cg.textAlign = 'left'; ct.needsUpdate = true; };
   const KAM = [[0, 0, 8.4, -1, 45, 16, 9], [1, 0, 8.4, -1, 44.5, 15, 9], [3, -.9, 14.3, -1.1, 11.5, 20, 13], [4, -.9, 13.2, -.4, 10, 14, 8], [8.4, -.8, 7.75, -.7, 7.8, 8, 4], [11.4, -.9, 7.7, -.7, 7, 3, 3], [13.4, -.6, 7.75, -.7, 9, 5, 4], [16, .3, 11.6, -.9, 24, 13, 8], [19.5, 0, 8.4, -1, 46, 13, 9], [28, .1, 8.4, -1, 45, -8, 10], [33.4, 2.1, 9.4, -1, 30, -8, 9], [37.6, 3.0, 13.2, -1, 24, -5, 13], [40.5, 1.4, 12.2, -1.2, 38, 8, 16], [43, .8, 12.6, -1.2, 45, 5, 17], [50, .6, 12.6, -1.2, 45, -6, 14]];
   const GOK = gokyuzu(S, { ust: '#1f6fae', orta: '#5fb0d6', alt: '#f4e3bf', bulut: '#fffaf0', golge: '#8fb4d2', kenar: '#ffffff' }, 5);
-  const LV = S.levhalar([[.2, 3.4, -.74, 'LAKE PEIGNEUR, LOUISIANA', '20 NOVEMBER 1980'], [38.2, 41, -.74, 'EVERYONE GOT OUT.'], [46.6, 50.2, -.74, '9 OF THE 11 BARGES', 'CAME BACK UP.']]);
+  const LV = S.levhalar([[.1, 3.3, -.74, 'THIS DRILL IS ABOUT TO', 'DRAIN A WHOLE LAKE'], [3.9, 7.4, -.74, 'LOUISIANA, 1980', '55 miners are down there'], [38.2, 41, -.74, 'EVERYONE GOT OUT.'], [46.6, 50.2, -.74, '9 OF THE 11 BARGES', 'CAME BACK UP.']]);
   function ciz(t) {
     maske(t); su(t); const ys = golY(t), my = madenY(t);
     for (let i = 0; i < yp.count; i++) { const x = y0[i * 3] - 1.02, z = y0[i * 3 + 2] - D / 2; yp.array[i * 3 + 1] = ys - cukur2(x, z, t) + Math.sin(x * 5 + t * 5) * .025 + Math.sin(z * 9 - t * 6 + x * 3) * .015 * (1 + 2 * sm(18, 25, t)); } yp.needsUpdate = true; yg.computeVertexNormals(); yuzey.visible = !(t > 36.5 && t < 40.9);
@@ -126,7 +126,7 @@ export async function kur(cfg) {
       if (t > Z.dolus && t < 48.5 && i % 2 === 0) { const f = (t * 1.1 + a) % 1; x = mix(-4.95, -3.7, f) + (b - .5) * .3; y = mix(14.3, ys, f * f); z = -.4 - c * 1.7; r = .025 + q * .045; } // kanaldan dönen şelale
       M4.makeScale(r, r, r); M4.setPosition(x, y, z); kop.setMatrixAt(i, M4); } kop.instanceMatrix.needsUpdate = true;
     let n = asagida(t), z = 0; const vv = SEFER.find(q => t >= q[1] && t < q[1] + .2); if (vv) z = (1 - (t - vv[1]) / .2); sayac(n, z); LV(t);
-    S.kamera(KAM, t, 0, (t > 14.5 && t < 20 ? .02 : 0) + (t > 20 && t < 36 ? .025 : 0)); GOK(t, S.kamera.yaw, S.kamera.pitch); S.ciz(t, egri([[0, 1.1], [14, 1.1], [20, .55], [34, .6], [38, .9], [50, .9]], t));
+    S.kamera(KAM, t, 0, 0); GOK(t, S.kamera.yaw, S.kamera.pitch); S.ciz(t, egri([[0, 1.1], [14, 1.1], [20, .55], [34, .6], [38, .9], [50, .9]], t));
   }
-  return { canvas: S.canvas, ciz };
+  return { canvas: S.canvas, ciz: (Z => v => ciz(Z(v)))(hizla(cfg.zaman)) };
 }
