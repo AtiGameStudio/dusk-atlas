@@ -10,6 +10,7 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - İki PC var:
   - İş PC'si: zayıf CPU, kasmasın. Ağır render yok, gereksiz tarayıcı yok. Hafif önizleme serbest.
   - Ev PC'si.
+- **CHROME KURALI (kalıcı, kullanıcı 2 kez uyardı):** sekmeyle iş biter bitmez, başka işe geçmeden ÖNCE sekmeyi kapat (`tabs_close_mcp`). Tekrar lazım olursa yeniden aç.
 - Kullanıcı terminal komutu çalıştırmak istemez. Sadece GitHub-Al / GitHub-Gonder .bat dosyalarını kullanır. "Ne durumdayız" derse bekleyen adımları Claude kendisi yapar.
 - Görsel stil: kısıt YOK. Kullanıcı (2026-12-03): "insta secim'deki beğenilerim o iş içindi, sen istediğin her şeyi kullanabilirsin." Stil kararını Claude bu nişte en çok işe yarayana göre verir. Tek genel kural: amatör görüntü gösterme; göstermeden önce kareleri kendin eleştirel kontrol et.
 - Ağır işler (render, ffmpeg, headless Chrome) yerelde çalışacaksa düşük öncelikte çalıştır (`start /low`). İş PC'sinde aynı anda SolidWorks açık olabilir.

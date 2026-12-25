@@ -13,6 +13,11 @@ def f(x,lo=None,hi=None,o=2):
     else: s=butter(o,hi,'lowpass',fs=SR,output='sos')
     return sosfilt(s,x)
 nz=lambda d: G.standard_normal(int(d*SR)); T=lambda d: np.arange(int(d*SR))/SR
+def sigdir(y,yer,i):  # dublaj cümlesi yuvasına sığmıyorsa en fazla %22 hızlandır
+    k=len(y)/SR/yer
+    if k<=1: return y
+    print(f'  cümle {i}: {len(y)/SR:.2f} sn, yer {yer:.2f} sn, hız {min(k,1.22):.2f}'+(' TAŞIYOR' if k>1.22 else ''))
+    return np.frombuffer(subprocess.run([_FF,'-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af',f'atempo={min(k,1.22):.3f}','-f','f32le','-'],input=y.astype(np.float32).tobytes(),capture_output=True,check=True).stdout,np.float32).astype(float)
 class Miks:
     def __init__(s,ters=0): s.n=int(SURE*SR); s.a=np.zeros((s.n,2)); s.w=np.zeros((s.n,2)); s.r=np.arange(s.n)/SR; son=_K[-1,0]; s.t=(son-np.interp(SURE-s.r,_v,_s)) if ters else np.interp(s.r,_v,_s); s.z=(lambda q: SURE-Z(son-q)) if ters else Z
     def koy(s,t,x,k=1,pan=0,yanki=.15,v=0):
@@ -28,11 +33,13 @@ class Miks:
         hedef=.105 if ANLAT else hedef
         t=T(ir_s); ir=np.stack([f(nz(ir_s),120,5200)*np.exp(-t*4.2/ir_s*1.4) for _ in 'LR'],1); ir/=np.sqrt((ir**2).sum(0))
         w=np.stack([fftconvolve(s.w[:,c],ir[:,c])[:s.n] for c in (0,1)],1); x=s.a+w; x=np.stack([f(x[:,c],28) for c in (0,1)],1)
-        rms=np.sqrt(np.convolve((x**2).mean(1),np.ones(SR//2)/(SR//2),'same')); x*=hedef/np.percentile(rms,92)
+        rms=np.sqrt(np.maximum(0,fftconvolve((x**2).mean(1),np.ones(SR//2)/(SR//2),'same'))); x*=hedef/np.percentile(rms,92)
         if ANLAT:
             duk=np.ones(s.n); ses=np.zeros(s.n)
-            for i,b in enumerate(CFG['anlat']):
-                y=wavfile.read(f'{ANLAT}/{ad}_{i}.wav')[1].astype(float); y=f(y,85); y*=.16/np.sqrt((y[abs(y)>.02]**2).mean()); j=int(b*SR); y=y[:s.n-j]; ses[j:j+len(y)]+=y; duk[max(0,j-4800):j+len(y)+4800]=.42
+            AN=CFG.get('anlat_tr' if os.path.basename(ANLAT.rstrip('/'))=='tr' else 'anlat',CFG['anlat'])
+            for i,b in enumerate(AN):
+                if b is None: continue
+                y=wavfile.read(f'{ANLAT}/{ad}_{i}.wav')[1].astype(float); y=sigdir(y,min([a for a in AN[i+1:]+CFG.get('boguk_bas',[]) if a and a>b]+[SURE-.1])-b-.04,i); y=f(y,85); y*=.16/np.sqrt((y[abs(y)>.02]**2).mean()); j=int(b*SR); y=y[:s.n-j]; ses[j:j+len(y)]+=y; duk[max(0,j-4800):j+len(y)+4800]=.42
             w=np.hanning(9600); duk=fftconvolve(np.pad(duk,4800,mode='edge'),w/w.sum(),'same')[4800:-4800]; x=x*duk[:,None]+ses[:,None]
         x=np.tanh(x*1.15)/1.05
         fo=np.minimum(1,np.minimum(s.r/.03,(s.n/SR-s.r)/.5))[:,None]; x*=fo; wavfile.write(out,SR,(np.clip(x,-.97,.97)*32767).astype('<i2')); print('ses',round(s.n/SR,1),'sn tepe',round(abs(x).max(),2))
@@ -125,5 +132,47 @@ def bira():
     m.a=m.a[::-1].copy(); m.w=m.w[::-1].copy(); m.z=Z
     for i,q in enumerate(np.concatenate([np.arange(.4,Z(18),.5),np.arange(Z(18.5),Z(38),.25)])): m.koy(q,V('saat_tik',i,1.1+.12*(i%2),.12),.16 if q<Z(18) else .22,0,.3,v=1)
     m.koy(44.42,V('cember',1,.42),1.2,0,.6); m.koy(44.42,V('kapi_kapan',0,.5),.7,0,.3); m.bitir()
-SAHNE={'osl_gol':gol,'osl_turk':turk,'osl_bira':bira}
+def lig():
+    import base64
+    m=Miks(); n=m.n; b=CFG['bolum']; O=CFG['bas']; z=json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),'sahneler',f'osl_lig{b}_iz.json'))); D=np.frombuffer(base64.b64decode(z['veri']),'<i2').reshape(-1,z['cisim'],7)[:,:,:3]/1500; h=np.diff(D,axis=0)*30; iv=np.linalg.norm(np.diff(h,axis=0),axis=2); r=np.random.default_rng(b)
+    # her cismin ani hız değişimi = gerçek çarpma sesi, tam o karede
+    L=[]
+    for i in range(z['cisim']):
+        if (b==2 and 24<=i<28) or (b==1 and i==24): continue
+        son=-9
+        for k in np.nonzero(iv[:,i]>(1.6 if i<24 else 2.2))[0]:
+            if k-son>4: L.append((iv[k,i],k/30+O,i)); son=k
+    L=sorted(L,reverse=True)[:260]
+    for g,t,i in L: x=float(np.clip(D[int((t-O)*30),i,2 if b==1 else 0]/7,-.8,.8)); m.koy(t,V('tas_kon',i,(1.3 if i<24 else .75)+.3*r.random(),.25),.12+.05*min(6,g),x,.25)
+    TK=[tuple(q) for q in z['adam']]
+    for tk,d in TK:
+        if d is not None: m.koy(d+O,V('mantar',tk,.8+.05*tk),.35,0,.3)
+    for tk in range(8):
+        d=[q for k,q in TK if k==tk]
+        if None not in d: m.koy(max(d)+O,V('zil',0,.62),.32,0,.5)
+    if b==1:
+        g=np.zeros(n); tt=m.r-O
+        for a,k in z['sarsinti']: u=np.clip((tt-a)/1.5,0,1); g+=np.sin(np.pi*u)**2*k/.1
+        y=st(n,28,140); m.a+=nrm(y)*g[:,None]*.16; m.w+=nrm(y)*g[:,None]*.03; y=Y('fici_gicir',n,0,.8); m.a+=y*g[:,None]*.05
+        for j,(a,k) in enumerate(z['sarsinti']): a+O<CFG['tablo'] and m.koy(a+O+.2,V('metal_bukul',j,1.2,.6),.1+k*1.4,.4*(-1)**j,.3)
+    if b==2:
+        p=D[:,27]; v=np.interp(m.r-O,np.arange(len(h))/30,np.linalg.norm(h[:,27],axis=1)); w=nrm(st(n,120,700)); e=(np.clip(v,0,14)/14)**2; e[m.r>CFG['tablo']]=0; m.a+=w*e[:,None]*.09
+        for j in range(14): t=O+1.2+j*2.7; t<CFG['tablo'] and m.koy(t,V('cember',j,.5,.7),.3,.4*(-1)**j,.4)
+        
+        for j in range(12):
+            k=[i for i in range(24) if any(iv[int(max(0,(1.2+j*2.7+.9)*30)):int((1.2+j*2.7+1.9)*30),i]>5)]
+            if k: m.koy(O+1.2+j*2.7+1.35,gum(58,.6),.6); m.koy(O+1.2+j*2.7+1.35,V('patlama_tahta',j,.9,.5),.5,0,.3)
+    if b==3:
+        m.yatak(Y('gol_dalga',n,0,.8),[(0,.03),(40,.03)],.2)
+        for j in range(int((CFG['tablo']-O)/.75)): m.koy(O+1+j*.75,V('fici_gicir',j,.6+.2*r.random(),.6),.05+.006*j,.6*math.sin(j),.3)
+        for a,k,*_ in z['kop']:
+            if a+O<CFG['tablo']: m.koy(a+O,V('patlama_tahta',k,1.1,.35),.5,(k-13)/16,.3); m.koy(a+O+.95,V('su_carp',k,.8,.9),.28,(k-13)/16,.4)
+    # tempo: takım sayısı azaldıkça sıklaşan tahta vuruş
+    e=[max(q for k,q in TK if k==tk) if None not in [q for k,q in TK if k==tk] else 99 for tk in range(8)]; t=.2; j=0
+    while t<CFG['tablo']-.3:
+        k=sum(q>t-O for q in e); m.koy(t,V('tas_kon',0,.5 if j%4 else .38,.2,700),.16 if j%4 else .26,0,.1); (j%2) and m.koy(t,V('saat_tik',j,1.6,.06),.08,.3,.1); t+=.42-.018*(8-k); j+=1
+    T0=CFG['tablo']
+    for i in range(8): m.koy(T0+.4+i*.16,V('mantar',0,.72*2**([0,2,4,5,7,9,11,12][i]/12)),.5,-.4+i*.1,.3)
+    m.koy(T0+1.75,V('zil',0,1.1),.4,0,.5); m.koy(CFG['sure']-1.2,V('gong_vur',0,1.1,1.0),.3,0,.3); m.bitir()
+SAHNE={'osl_lig1':lig,'osl_lig2':lig,'osl_lig3':lig,'osl_gol':gol,'osl_turk':turk,'osl_bira':bira}
 if __name__=='__main__': SAHNE[ad]()

@@ -1,0 +1,23 @@
+// Sebepsiz trafik: üstten bakılan çember, düz afiş renkleri. Arabalar gerçekten hesaplanır (dv_trafik_sim.js).
+import { W, H, PI, kl, lin, sm, mix, rnd, yeni, yazi, vida, daire } from './dv_2d.js';
+import { sim, N, L } from './dv_trafik_sim.js';
+export async function kur(cfg) {
+  const [cv, g] = yeni(), A = cfg.anlat, K = sim({ sure: cfg.sure }), CX = 495, CY = 850, RR = 366, M = RR * 2 * PI / L, F = '"Franklin Gothic Medium", "Arial Narrow"', SA = '#ffcf1f', KO = '#23211d', KI = '#e3301c', MA = '#1c5bd9';
+  const [ark, a] = yeni(); a.fillStyle = SA; a.fillRect(0, 0, W, H); a.fillStyle = '#f7c200'; for (let i = -20; i < 30; i++) { a.save(); a.translate(i * 110, 0); a.rotate(.5); a.fillRect(0, -900, 46, 4200); a.restore(); } daire(a, CX, CY, RR + 62, KO); daire(a, CX, CY, RR + 52, '#fff'); daire(a, CX, CY, RR + 46, KO); daire(a, CX, CY, RR - 46, '#fff'); daire(a, CX, CY, RR - 52, KO); daire(a, CX, CY, RR - 60, SA); vida(a, 905, 1372, 14);
+  const [oda] = [0]; const durum = t => { const f = kl(t * 30, 0, K.length - 1.001), i = Math.floor(f), u = f - i; return [K[i][0].map((x, j) => mix(x, K[i + 1][0][j], u)), K[i][1].map((v, j) => mix(v, K[i + 1][1][j], u)), K[i][1].map((v, j) => K[Math.max(0, i - 4)][1][j] - v)]; };
+  const ac = x => x / L * 2 * PI - PI / 2;
+  function araba(x, v, fr, i, t) { const q = ac(x); g.save(); g.translate(CX + Math.cos(q) * RR, CY + Math.sin(q) * RR); g.rotate(q + PI / 2); const u = 3.9 * M, e = 31, ma = i === 11 && t > A[6] - .3, renk = i === 0 ? KI : ma ? MA : '#fff'; if (fr || v < 1) { g.fillStyle = 'rgba(255,60,30,.38)'; g.beginPath(); g.moveTo(-u / 2, -e / 2); g.lineTo(-u / 2 - 26, -e * .8); g.lineTo(-u / 2 - 26, e * .8); g.lineTo(-u / 2, e / 2); g.fill(); }
+    if (ma || (i === 0 && t > A[1] - .2 && t < A[2] + 1)) { const s = 1 + .12 * Math.sin(t * 9); g.strokeStyle = ma ? '#7fb0ff' : '#ffd9d0'; g.lineWidth = 6; g.beginPath(); g.roundRect(-u / 2 * s - 9, -e / 2 * s - 9, u * s + 18, e * s + 18, 16); g.stroke(); }
+    g.fillStyle = renk; g.beginPath(); g.roundRect(-u / 2, -e / 2, u, e, 9); g.fill(); g.fillStyle = KO; g.beginPath(); g.roundRect(u * .08, -e / 2 + 4, u * .17, e - 8, 3); g.fill(); g.beginPath(); g.roundRect(-u * .36, -e / 2 + 5, u * .1, e - 10, 3); g.fill(); g.fillStyle = fr || v < 1 ? '#ff2a10' : '#8f2318'; g.fillRect(-u / 2, -e / 2 + 2, 5, 8); g.fillRect(-u / 2, e / 2 - 10, 5, 8); g.restore(); }
+  let sonAci = null; const jam = t => { const [x, v] = durum(t); let sx = 0, sy = 0, n = 0; x.forEach((q, i) => { if (v[i] < 1.6) { sx += Math.cos(ac(q)); sy += Math.sin(ac(q)); n++; } }); return [n, Math.atan2(sy, sx)]; };
+  function ciz(t) {
+    g.drawImage(ark, 0, 0); const [x, v, d] = durum(t), [n, q] = jam(t);
+    if (t > A[3] - .3 && t < A[8] && n > 1) { const o = sm(A[3] - .3, A[3] + .3, t) * kl((n - 1) / 2); g.globalAlpha = o; g.strokeStyle = KI; g.lineWidth = 24; const y = .09 * n + .1; g.beginPath(); g.arc(CX, CY, RR + 84, q - y, q + y); g.stroke(); const uc = q - y; g.fillStyle = KI; g.save(); g.translate(CX + Math.cos(uc) * (RR + 84), CY + Math.sin(uc) * (RR + 84)); g.rotate(uc - PI / 2); g.beginPath(); g.moveTo(-0, -32); g.lineTo(46, 0); g.lineTo(0, 32); g.fill(); g.restore(); g.globalAlpha = 1; }
+    if (t > A[4] && t < A[5]) { g.globalAlpha = sm(A[4], A[4] + .4, t) * (1 - sm(A[5] - .4, A[5], t)); g.strokeStyle = KO; g.lineWidth = 14; const b = t * 1.1; g.beginPath(); g.arc(CX, CY, RR - 104, b, b + 1.2); g.stroke(); g.fillStyle = KO; g.save(); g.translate(CX + Math.cos(b + 1.2) * (RR - 104), CY + Math.sin(b + 1.2) * (RR - 104)); g.rotate(b + 1.2 + PI / 2); g.beginPath(); g.moveTo(0, -26); g.lineTo(38, 0); g.lineTo(0, 26); g.fill(); g.restore(); g.globalAlpha = 1; }
+    x.forEach((q, i) => araba(q, v[i], d[i] > .25, i, t));
+    const yv = Math.round(Math.min(...v) * 3.6); g.textAlign = 'center'; g.fillStyle = yv < 4 ? KI : KO; g.font = `400 210px ${F}`; g.fillText(yv, CX, CY + 40); g.fillStyle = KO; g.font = `400 38px ${F}`; g.fillText('km/h, slowest car', CX, CY + 96);
+    g.fillStyle = 'rgba(35,33,29,.7)'; g.font = `400 30px ${F}`; g.fillText(t < 6.6 ? '' : 'shown 6x faster', CX, CY + 142);
+    yazi(g, t, [[-1, A[1] - .1, 'WHO CAUSES THIS JAM?'], [A[1], A[2] - .1, 'RED TAPS THE BRAKE. ONCE.'], [A[2], A[3] - .1, 'EACH ONE BRAKES HARDER'], [A[3], A[4] - .1, 'NOW SOMEBODY IS STOPPED'], [A[4], A[5] - .1, 'THE JAM ROLLS BACKWARDS'], [A[5], A[6] - .1, 'TESTED WITH REAL DRIVERS, JAPAN 2008'], [A[6], A[7] - .1, 'NOW BLUE STAYS CALM'], [A[7], A[8] - .1, 'THE JAM RUNS OUT'], [A[8], 60, '1 DRIVER OUT OF 22']], { font: F, boy: 80, kalin: 400, renk: KO, x: 66, y: 250, en: 800, hiza: 'left', ara: 1.0 });
+  }
+  return { canvas: cv, ciz };
+}

@@ -1,6 +1,6 @@
 """One Screw Left (kanal kodu dv) yerel yükleyici. Metinler dortvida/videolar.json: {ad:{baslik,aciklama,etiketler,baslik_tr,aciklama_tr,kategori?,yayin?,video?}}
   python nurgecesi/dv.py yukle <ad> <video.mp4> [--kapak x.jpg]   (yayin yoksa/geçmişse hemen herkese açık; id dosyaya yazılır)
-  python nurgecesi/dv.py liste | metin <ad> | tasi <ad> "YYYY-MM-DD HH:MM"
+  python nurgecesi/dv.py liste | metin <ad> | tasi <ad> "YYYY-MM-DD HH:MM" | gizle <ad>
 """
 import json, os, sys, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone
@@ -30,6 +30,7 @@ if k == 'yukle':
     ad, yol = sys.argv[2:4]; v = V[ad]
     if v.get('video'): sys.exit('zaten yüklü: ' + v['video'])
     ham = open(yol, 'rb').read()
+    if b'moov' not in ham: sys.exit('dosya yarım (render bitmemiş): ' + yol)
     r = istek('upload/youtube/v3/videos?uploadType=resumable&part=snippet,status,localizations', govde(v), 'POST', ek={'X-Upload-Content-Length': str(len(ham)), 'X-Upload-Content-Type': 'video/mp4'}, ham=True)
     v['video'] = istek(r.headers['Location'], ham, 'PUT', 'video/mp4')['id']; yaz(); print('yüklendi', v['video'], v['baslik'], v.get('yayin') or 'HEMEN')
     if '--kapak' in sys.argv: istek('upload/youtube/v3/thumbnails/set?videoId=' + v['video'], open(sys.argv[sys.argv.index('--kapak') + 1], 'rb').read(), 'POST', 'image/jpeg'); print('kapak tamam')
@@ -37,6 +38,8 @@ elif k in ('metin', 'tasi'):
     v = V[sys.argv[2]]
     if k == 'tasi': v['yayin'] = sys.argv[3]
     istek('youtube/v3/videos?part=snippet,status,localizations', {'id': v['video'], **govde(v)}, 'PUT'); yaz(); print('güncellendi')
+elif k == 'gizle':  # planı kaldırır, videoyu gizli bırakır (silmez), kayıttan ayırır: gizle <ad>
+    v = V[sys.argv[2]]; eski = v.pop('video'); r = istek('youtube/v3/videos?part=status', {'id': eski, 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}, 'PUT'); v.setdefault('bozuk', []).append(eski); yaz(); print('gizlendi', eski, r['status'])
 elif k == 'liste':
     ids = [v['video'] for v in V.values() if v.get('video')]
     for x in istek('youtube/v3/videos?part=snippet,status,statistics,processingDetails&id=' + ','.join(ids))['items'] if ids else []: print(x['id'], x['status']['privacyStatus'], x['status'].get('publishAt', ''), x['processingDetails']['processingStatus'], x['statistics'].get('viewCount'), x['snippet']['title'])

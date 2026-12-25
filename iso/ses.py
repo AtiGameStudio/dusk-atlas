@@ -365,5 +365,10 @@ f = int(min(1.5, SURE / 4) * SR)
 son[:f] = (son[:f] * np.linspace(0, 1, f)[:, None]).astype(np.int16)
 son[-f:] = (son[-f:] * np.linspace(1, 0, f)[:, None]).astype(np.int16)
 os.makedirs(os.path.dirname(sys.argv[2]) or ".", exist_ok=True)
-wavfile.write(sys.argv[2], SR, son)
+if son.nbytes < float(os.environ.get('WAV_SINIR', 3.9e9)): wavfile.write(sys.argv[2], SR, son)
+else:  # WAV 4 GB sınırı (~6 saat üstü): aynı ada FLAC yazılır, ffmpeg içerikten tanır
+    import subprocess
+    q = subprocess.Popen([os.environ.get("FFMPEG", "ffmpeg"), "-v", "error", "-y", "-f", "s16le", "-ar", str(SR), "-ac", "2", "-i", "-", "-f", "flac", sys.argv[2]], stdin=subprocess.PIPE)
+    for i in range(0, NT, SR * 60): q.stdin.write(son[i:i + SR * 60].tobytes())
+    q.stdin.close(); assert q.wait() == 0, "ffmpeg flac"
 print("ses:", sys.argv[2], f"{SURE} sn")

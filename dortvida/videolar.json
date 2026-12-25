@@ -49,7 +49,7 @@
   ],
   "baslik_tr": "Bir demir çember kaydı, bir saat sonra Londra'yı bira bastı #shorts",
   "aciklama_tr": "17 Ekim 1814, Londra, Meux bira fabrikası. Bu video geriye doğru akıyor: su basmış sokaktan, fıçıdan kayan çembere. Sekiz kişi öldü.\n\nKaynaklar: London Beer Flood, Wikipedia; Martyn Cornell, Zythophile. Sokak ve fıçı sadeleştirilmiş makettir.",
-  "yayin": "2026-12-27 21:00",
+  "yayin": "2027-01-03 20:00",
   "video": "dfHMDjSLoYQ"
  },
  "dv_goz": {
@@ -137,5 +137,221 @@
   "aciklama_tr": "Halifax, 6 Aralık 1917. Tren memuru Vince Coleman trenleri uyarmak için telgrafın başına döndü. Yanan gemi birkaç dakika sonra patladı.\n\nDuyduğun mors, mesajın harfi harfine kendisi. Mesajın sözleri kaynaktan kaynağa değişiyor; 10 numaralı treni durduranın bu telgraf olup olmadığını tarihçiler hâlâ tartışıyor.\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
   "yayin": "2027-01-05 20:00",
   "video": "E7LNksbXqw8"
+ },
+ "dv_kulak": {
+  "baslik": "You won't understand this sentence until second 13 #shorts",
+  "aciklama": "The first sound is a real sentence squeezed into five bands of noise. Once you've heard the clear version, your brain fills in the rest and the noise turns into words.\n\nWrite what the last one says. No replaying it ten times.\n\nThe knitting shows the actual sound. Noise-vocoded speech: Shannon et al., Science, 1995; Davis et al., 2005.\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "audio illusion",
+   "can you hear it",
+   "brain test",
+   "sound illusion",
+   "hearing test"
+  ],
+  "baslik_tr": "Bu cümleyi 13. saniyeye kadar anlamayacaksın #shorts",
+  "aciklama_tr": "İlk ses gerçek bir cümle, beş banta sıkıştırılmış hâli. Net kaydı bir kez duyunca beynin kalanını tamamlıyor ve gürültü kelimeye dönüşüyor.\n\nSondaki ne diyor, yoruma yaz. On kere başa sarmak yok.\n\nÖrgüdeki desen sesin kendisi. Kaynak: Shannon ve ark., Science, 1995; Davis ve ark., 2005.\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2026-12-25 00:01",
+  "kategori": "27",
+  "video": "a71jjGGxslw"
+ },
+ "dv_penalti": {
+  "baslik": "You're the goalkeeper. Left, middle or right? #shorts",
+  "aciklama": "Pick before the counter hits zero.\n\nIn a study of 286 penalties, keepers dived 94% of the time. They saved 14% going left, 13% going right and 33% when they stood still.\n\nSource: Bar-Eli, Azar, Ritov, Keidar-Levin and Schein, Journal of Economic Psychology, 2007.\n\nDid you save the last one?\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "penalty",
+   "goalkeeper",
+   "football",
+   "soccer",
+   "pixel game",
+   "penalty kick"
+  ],
+  "baslik_tr": "Kaleci sensin. Sol mu, orta mı, sağ mı? #shorts",
+  "aciklama_tr": "Sayaç bitmeden seç.\n\n286 penaltılık bir araştırmada kaleciler %94 oranında atladı. Sola atlayan %14, sağa atlayan %13, yerinde duran %33 kurtardı.\n\nKaynak: Bar-Eli ve ark., Journal of Economic Psychology, 2007.\n\nSon penaltıyı kurtardın mı?\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2026-12-26 17:00",
+  "kategori": "17",
+  "video": "uTgJJdpOJkk"
+ },
+ "dv_titanik": {
+  "baslik": "You were the closest ship to the Titanic. And you were asleep. #shorts",
+  "aciklama": "The Titanic's last radio messages as a group chat. You're the operator on the Californian, who warned them about ice and was told to keep out.\n\nThe messages come from sworn testimony at the 1912 inquiries: Cyril Evans (Californian), Harold Cottam (Carpathia) and John Durrant (Mount Temple). A few are shortened, and clocks differed between ships.\n\nSource: British Wreck Commissioner's Inquiry, days 8 and 15, titanicinquiry.org\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "titanic",
+   "titanic messages",
+   "californian",
+   "carpathia",
+   "wireless",
+   "history"
+  ],
+  "baslik_tr": "Titanic'e en yakın gemi sendin. Ve uyuyordun. #shorts",
+  "aciklama_tr": "Titanic'in son telsiz mesajları, grup sohbeti hâlinde. Sen Californian'ın telsizcisisin: buz uyarısı yaptın, sana karışma dediler, sen de yattın.\n\nMesajlar 1912 soruşturmasındaki yeminli ifadelerden: Cyril Evans, Harold Cottam, John Durrant. Birkaçı kısaltıldı; gemilerin saatleri de birbirini tutmuyordu.\n\nTürkçe altyazıyı açabilirsin.\n\nKaynak: İngiliz soruşturması, 8. ve 15. gün, titanicinquiry.org\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2026-12-31 20:00",
+  "kategori": "27",
+  "video": "ksgf55N-b1I"
+ },
+ "dv_kuf": {
+  "baslik": "This slime has no brain. It redrew Tokyo's railway. #shorts",
+  "aciklama": "In 2010 a team in Japan put oat flakes where the cities around Tokyo are and let a slime mould find them. 26 hours later its network was about as good as the real railway on cost, distance and surviving a broken line.\n\nThe mould here is a simulation. It runs the flow model from the same paper on a random mesh, so nobody drew the final network. The railway is simplified.\n\nSource: Tero et al., Rules for Biologically Inspired Adaptive Network Design, Science, 2010.\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "slime mold",
+   "tokyo railway",
+   "physarum",
+   "simulation",
+   "biology",
+   "network"
+  ],
+  "baslik_tr": "Bu mantarın beyni yok. Tokyo'nun demiryolunu yeniden çizdi. #shorts",
+  "aciklama_tr": "2010'da Japonya'da bir ekip, Tokyo çevresindeki şehirlerin yerine yulaf tanesi koyup cıvık mantarı serbest bıraktı. 26 saat sonra ortaya çıkan ağ maliyette, mesafede ve hat kopmasına dayanmada gerçek demiryoluyla başa baştı.\n\nBuradaki mantar bir benzetim: aynı makaledeki akış modeli rastgele bir ağda çalışıyor, son hâlini kimse çizmedi. Demiryolu sadeleştirildi.\n\nKaynak: Tero ve ark., Science, 2010.\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2027-01-01 20:00",
+  "kategori": "28",
+  "video": "TyC-nT14Wf8"
+ },
+ "dv_trafik": {
+  "baslik": "One driver taps the brake. Watch what it does to the other 21. #shorts",
+  "aciklama": "22 cars on a 230 metre circle, no lights and no accident. A jam still appears, and it rolls backwards.\n\nThe cars are calculated one by one. The idea was tested with real drivers by Yuki Sugiyama's team in 2008, and a later experiment showed one steady car can calm the whole ring (Stern et al., 2018).\n\nWhich car are you?\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "traffic jam",
+   "phantom traffic jam",
+   "simulation",
+   "driving",
+   "physics"
+  ],
+  "baslik_tr": "Bir sürücü frene dokunuyor. Öteki 21 arabaya bak. #shorts",
+  "aciklama_tr": "230 metrelik çemberde 22 araba. Işık yok, kaza yok. Yine de tıkanıyor, üstelik tıkanıklık geriye doğru gidiyor.\n\nArabalar tek tek hesaplanıyor. Sugiyama'nın ekibi bunu 2008'de gerçek sürücülerle denedi; sonraki bir deney de sakin giden tek arabanın çemberi rahatlattığını gösterdi (Stern ve ark., 2018).\n\nSen hangi arabasın?\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2026-12-27 20:00",
+  "kategori": "28",
+  "video": "25feNKXiM58"
+ },
+ "dv_guvercin": {
+  "baslik": "You are a pigeon. It's 1943 and you're steering a bomb. #shorts",
+  "aciklama": "Project Pigeon was real. B. F. Skinner trained pigeons to peck at a ship on a screen, and the pecks steered the bomb. Three birds sat in the nose and two had to agree. It was cancelled on 8 October 1944 without ever being used in combat.\n\nSources: National Museum of American History (Skinner's nose cone); Smithsonian Magazine.\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "project pigeon",
+   "skinner",
+   "ww2",
+   "weird history",
+   "pigeon"
+  ],
+  "baslik_tr": "Sen bir güvercinsin. Yıl 1943, bombayı sen yönlendiriyorsun. #shorts",
+  "aciklama_tr": "Güvercin Projesi gerçekti. B. F. Skinner güvercinlere ekrandaki gemiyi gagalamayı öğretti, bombayı da bu gagalar yönlendiriyordu. Burunda üç kuş vardı, ikisinin anlaşması gerekiyordu. 8 Ekim 1944'te, savaşta hiç kullanılmadan iptal edildi.\n\nKaynaklar: National Museum of American History; Smithsonian Magazine.\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2027-01-04 20:00",
+  "kategori": "27",
+  "video": "WRQH-BWzFzc"
+ },
+ "dv_virgul": {
+  "baslik": "A dairy lost $5,000,000 because nobody typed this comma #shorts",
+  "aciklama": "You be the judge: is \"packing for shipment or distribution\" one job or two?\n\nO'Connor v. Oakhurst Dairy, US Court of Appeals, First Circuit, 2017. The judge's opinion opens with \"For want of a comma, we have this case.\" The dairy settled for $5 million.\n\nWould you have paid the drivers?\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "oxford comma",
+   "grammar",
+   "lawsuit",
+   "english",
+   "oakhurst dairy"
+  ],
+  "baslik_tr": "Kimse şu virgülü koymadığı için bir süt şirketi 5 milyon dolar kaybetti #shorts",
+  "aciklama_tr": "Yargıç sensin: \"sevkiyat veya dağıtım için paketleme\" tek iş mi, iki iş mi?\n\nO'Connor - Oakhurst Dairy davası, ABD 1. Bölge İstinaf Mahkemesi, 2017. Şirket 5 milyon dolara anlaştı. İngilizcede \"or\" kelimesinden önce virgül olsaydı dava açılmayacaktı.\n\nSen olsan şoförlere öder miydin?\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2027-01-06 20:00",
+  "kategori": "27",
+  "video": "1aYLj8CcdNE"
+ },
+ "dv_derin": {
+  "baslik": "He knocked down a basement wall and found a city for 20,000 people #shorts",
+  "aciklama": "Derinkuyu, Turkey. 18 levels cut into soft volcanic rock, with stables, kitchens, wine presses, a school and stone doors that close from the inside. It was lost after 1923 and found again in 1963.\n\nThe layout here is a sketch, not a survey map. Sources disagree on the exact depth (about 76 to 85 metres).\n\nSources: History.com; Atlas Obscura; Derinkuyu underground city, Wikipedia.\n\nHow many levels down would you live?\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "derinkuyu",
+   "underground city",
+   "cappadocia",
+   "turkey",
+   "history"
+  ],
+  "baslik_tr": "Bodrumunun duvarını yıktı, arkasından 20.000 kişilik şehir çıktı #shorts",
+  "aciklama_tr": "Derinkuyu, Nevşehir. Yumuşak volkanik kayaya oyulmuş 18 kat: ahırlar, mutfaklar, şıra yerleri, okul, içeriden kapanan taş kapılar. 1923'ten sonra unutuldu, 1963'te yeniden bulundu.\n\nÇizim bir taslak, ölçülü plan değil. Kaynaklar derinlikte anlaşamıyor (76 ile 85 metre arası).\n\nKaynaklar: History.com; Atlas Obscura; Wikipedia.\n\nSen kaçıncı katta yaşardın?\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2027-01-07 20:00",
+  "kategori": "27",
+  "video": "qDLbs2_m6uM"
+ },
+ "dv_tabela": {
+  "baslik": "He missed his flight in 1988. He left in 2006. #shorts",
+  "aciklama": "Mehran Karimi Nasseri lived in Terminal 1 of Charles de Gaulle airport from 26 August 1988 until July 2006, first without papers and later by choice. He came back in 2022 and died in Terminal 2F.\n\nHis story helped inspire The Terminal (2004).\n\nSources: Associated Press, November 2022; Mehran Karimi Nasseri, Wikipedia.\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "the terminal",
+   "mehran nasseri",
+   "airport",
+   "paris",
+   "true story",
+   "split flap"
+  ],
+  "baslik_tr": "1988'de uçağa binemedi. Havalimanından 2006'da çıktı. #shorts",
+  "aciklama_tr": "Mehran Karimi Nasseri, 26 Ağustos 1988'den Temmuz 2006'ya kadar Paris Charles de Gaulle'ün 1 numaralı terminalinde yaşadı. Önce belgesi yoktu, sonra kendi istedi. 2022'de geri döndü ve 2F terminalinde öldü.\n\nTerminal (2004) filminin esin kaynaklarından biri.\n\nTürkçe altyazıyı açabilirsin.\n\nKaynaklar: Associated Press, Kasım 2022; Wikipedia.\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2027-01-09 20:00",
+  "kategori": "27",
+  "video": "E1nQhRghX_4"
+ },
+ "dv_eyfel": {
+  "baslik": "He sold the Eiffel Tower. Then he tried to sell it again. #shorts",
+  "aciklama": "Paris, 1925. Victor Lustig invited scrap dealers to the Hôtel de Crillon, posing as a ministry official, and told them the Eiffel Tower was too expensive to keep. André Poisson paid. Lustig left for Austria, waited for the scandal, found nothing in the papers and came back for a second try. That time someone went to the police.\n\nThe documents here are reconstructions, made for this video.\n\nSource: Victor Lustig, Wikipedia; Smithsonian Magazine, \"The Smoothest Con Man That Ever Lived\".\n\nWould the letter have fooled you?\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "eiffel tower",
+   "victor lustig",
+   "con man",
+   "true story",
+   "paris",
+   "history"
+  ],
+  "baslik_tr": "Eyfel Kulesi'ni sattı. Sonra bir daha satmaya kalktı. #shorts",
+  "aciklama_tr": "Paris, 1925. Victor Lustig kendini bakanlık memuru diye tanıtıp hurdacıları Hôtel de Crillon'a çağırdı, kulenin bakımının pahalıya geldiğini söyledi. André Poisson parayı ödedi. Lustig Avusturya'ya gitti, gazetelerde haber çıkmasını bekledi, çıkmayınca ikinci kez denemeye döndü. Bu sefer biri polise gitti.\n\nGörüntüdeki evraklar bu video için yapılmış canlandırmadır.\n\nKaynak: Victor Lustig, Wikipedia; Smithsonian Magazine.\n\nMektup seni kandırır mıydı?\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2027-01-10 20:00",
+  "kategori": "27",
+  "bozuk": [
+   "c3GqgttzUBQ"
+  ],
+  "video": "nEBr7tm8IQo"
+ },
+ "osl_lig1": {
+  "baslik": "24 wooden men, one earthquake. Pick a team before it starts. #shorts",
+  "aciklama": "Round 1 of 3. Eight teams of three stand on a shaking table, and each quake is stronger than the last. Fall off and you're out.\n\nNext round, 2 January: a wrecking ball. Which team are you taking?\n\nEvery wooden man here is a physics simulation. The voice-over was written after the result. Points per round: 10, 8, 6, 5, 4, 3, 2, 1.\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "marble league",
+   "physics simulation",
+   "wooden men",
+   "elimination",
+   "satisfying",
+   "simulation race"
+  ],
+  "baslik_tr": "24 tahta adam, bir deprem. Başlamadan takımını seç. #shorts",
+  "aciklama_tr": "3 bölümün ilki. Üçer kişilik sekiz takım sallanan bir masada duruyor, her sarsıntı bir öncekinden sert. Düşen eleniyor.\n\nSonraki bölüm 2 Ocak'ta: yıkım topu. Sen hangi takımdansın?\n\nBuradaki bütün tahta adamlar fizik simülasyonu. Metin sonuç belli olduktan sonra yazıldı. Bölüm puanları: 10, 8, 6, 5, 4, 3, 2, 1.\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2026-12-29 20:00",
+  "kategori": "24"
+ },
+ "osl_lig2": {
+  "baslik": "This wrecking ball aims at whoever is still standing #shorts",
+  "aciklama": "Round 2 of 3. The same eight teams, and Varnish won the earthquake. Now a wrecking ball swings at the men who are left.\n\nThe final is on 8 January, on a rope bridge that comes apart. Who takes the cup?\n\nEvery wooden man here is a physics simulation. The voice-over was written after the result. Points per round: 10, 8, 6, 5, 4, 3, 2, 1.\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "marble league",
+   "physics simulation",
+   "wooden men",
+   "elimination",
+   "satisfying",
+   "simulation race"
+  ],
+  "baslik_tr": "Bu yıkım topu ayakta kim kaldıysa ona nişan alıyor #shorts",
+  "aciklama_tr": "3 bölümün ikincisi. Aynı sekiz takım; depremi Varnish kazanmıştı. Şimdi top, kalan adamların üstüne sallanıyor.\n\nFinal 8 Ocak'ta, kopan bir ip köprüde. Kupayı kim alır?\n\nBuradaki bütün tahta adamlar fizik simülasyonu. Metin sonuç belli olduktan sonra yazıldı. Bölüm puanları: 10, 8, 6, 5, 4, 3, 2, 1.\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2027-01-02 20:00",
+  "kategori": "24"
+ },
+ "osl_lig3": {
+  "baslik": "24 men on a rope bridge that is losing its planks. The final. #shorts",
+  "aciklama": "Round 3 of 3. Woodworm United lead by one point, and the planks start to go.\n\nWhat should the next season's course be? The comment we like most gets built.\n\nEvery wooden man here is a physics simulation. The voice-over was written after the result. Points per round: 10, 8, 6, 5, 4, 3, 2, 1.\n\nThere is one red screw hidden in the picture. Found it?",
+  "etiketler": [
+   "marble league",
+   "physics simulation",
+   "wooden men",
+   "elimination",
+   "satisfying",
+   "simulation race"
+  ],
+  "baslik_tr": "Tahtaları kopan ip köprüde 24 adam. Final. #shorts",
+  "aciklama_tr": "3 bölümün sonuncusu. Woodworm United bir puan önde, köprünün tahtaları kopmaya başlıyor.\n\nYeni sezonun parkuru ne olsun? En beğendiğimiz yorumu yapacağız.\n\nBuradaki bütün tahta adamlar fizik simülasyonu. Metin sonuç belli olduktan sonra yazıldı. Bölüm puanları: 10, 8, 6, 5, 4, 3, 2, 1.\n\nGörüntüde bir tane kırmızı vida saklı. Buldun mu?",
+  "yayin": "2027-01-08 20:00",
+  "kategori": "24"
  }
 }
