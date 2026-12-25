@@ -1,5 +1,5 @@
 {
- "guncellendi": "2026-12-25T14:50:00+03:00",
+ "guncellendi": "2026-12-25T15:20:00+03:00",
  "ozet": "One Screw Left'te bugün 4 video: göz testi yayında, göl 18:00, Burj Khalifa düşüşü 20:00, satranç makinesi 21:30. Senden beklenen iş yok.",
  "senden": [
   {
@@ -513,6 +513,11 @@
  ],
  "gunluk": [
   {
+   "zaman": "2026-12-25T15:40:00+03:00",
+   "kim": "Claude",
+   "ne": "Asecko Studio: “Yapay zekaya müdürden kaçmayı öğrettim” yayında. Kanalın ana formatı saçma yapay zeka eğitimleri, ikinci seri “Bu ne? Tahmin et” oldu. Bu akşam 18:30 ve 21:00'de iki video daha var."
+  },
+  {
    "zaman": "2026-12-25T14:50:00+03:00",
    "kim": "Claude",
    "ne": "Asecko Studio sisteme girdi. İlk video yayında, ikincisi 18:30'a planlı, üçüncüsü bu akşam. 15 Ocak'a kadar konu takvimi hazır."
@@ -623,8 +628,8 @@
   "claude": [
    {
     "id": "ase-uretim",
-    "baslik": "Asecko Studio: 26 Ara – 13 Oca arası 10 deneysel video",
-    "detay": "Fikirler takvimde; videolar sırayla üretilecek"
+    "baslik": "Asecko Studio: 26 Ara – 13 Oca arası 15 video",
+    "detay": "10 saçma eğitim + 5 “Bu ne? Tahmin et”. Konular takvimde, videolar sırayla üretilecek"
    },
    {
     "id": "dv-lig",
@@ -1366,9 +1371,9 @@
    "id": "asecko",
    "ad": "Asecko Studio",
    "ikon": "🎬",
-   "kisa": "Deney kanalı: her video ayrı biçim, ayrı tarz",
+   "kisa": "Yapay zekaya saçma sapan şeyler öğreten kanal",
    "durum": "hazirlaniyor",
-   "ozet": "Türkçe deneysel kanal. Kural: bilinen konu süslenip konmaz; videonun kendisi bir deney olur. Logo ve eski videolar aynı kalır. Senin kişisel hesabın olduğu için habersiz abonelik, beğeni ve başkasına yorum yok.",
+   "ozet": "Ana format: sıfırdan öğrenen gerçek simülasyonlar. Ödül, ceza, nesiller, canlı grafik; Short ve anlatımlı uzun video. İkinci seri: “Bu ne? Tahmin et”, her kare bir 3D baskı katmanı. Logo ve eski videolar aynı kalır. Kişisel hesabın olduğu için habersiz abonelik, beğeni ve başkasına yorum yok.",
    "linkler": [
     {
      "ad": "Kanalı aç",
@@ -1383,6 +1388,12 @@
      "durum": "yayinda"
     },
     {
+     "baslik": "Müdürden kaçmak",
+     "detay": "50 çalışan, 5 müdür, küçük beyinler ve nüfus grafiği. Sonuç: 74 müdür, 0 çalışan",
+     "zaman": "25 Ara",
+     "durum": "yayinda"
+    },
+    {
      "baslik": "sunum_son_degil.pptx",
      "detay": "Bütün kavga dosya adında geçiyor · yüklendi",
      "zaman": "25 Ara 18:30",
@@ -1390,74 +1401,122 @@
     },
     {
      "baslik": "Her kare bir katman",
-     "detay": "330 kare üst üste konunca 3D baskı çıkıyor",
+     "detay": "330 kare üst üste konunca 3D baskı çıkıyor · yüklendi",
      "zaman": "25 Ara 21:00",
-     "durum": "hazirlaniyor"
+     "durum": "hazir"
     },
     {
-     "baslik": "28 karelik film",
-     "detay": "Bütün film 28 renkli kareden oluşuyor; ne olduğunu ses anlatıyor",
+     "baslik": "Batıl inanç",
+     "detay": "Ödülü rastgele veriyoruz; yapay zeka kendi törenini uyduracak mı?",
      "zaman": "26 Ara",
      "durum": "sirada"
     },
     {
-     "baslik": "Bilgisayara sandalye yaptırdım",
-     "detay": "Ne olduğunu söylemeden, tek kuralla. Hesap denendi, testi zorlaştırılacak",
+     "baslik": "Bu ne? 2: terlik",
+     "detay": "Acemi yapay zeka saçma tahminler yapıyor, sonunda anne eli çıkıyor",
+     "zaman": "27 Ara",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Gel gel gel",
+     "detay": "Biri görüyor, biri sürüyor; park etmek için ortak dil bulmaları gerek",
      "zaman": "28 Ara",
      "durum": "sirada"
     },
     {
-     "baslik": "Müdür kapıdan çıkar",
-     "detay": "Fizik oyuncusunun ikinci sahnesi",
+     "baslik": "Halay",
+     "detay": "El ele tutuşanlar aynı adıma girebilecek mi?",
      "zaman": "30 Ara",
      "durum": "sirada"
     },
     {
-     "baslik": "Kendini bozan video",
-     "detay": "Her cümlede video kendini yeniden kaydediyor, yazılar gerçekten eriyor",
+     "baslik": "Bu ne? 3: kedi mi?",
+     "detay": "Kediye benziyor, son katmanlarda müdür çıkıyor",
+     "zaman": "31 Ara",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Dolmuşta para uzatmak",
+     "detay": "Elden ele, düşürmeden",
      "zaman": "1 Oca",
      "durum": "sirada"
     },
     {
-     "baslik": "Tersten izle",
-     "detay": "Düz izleyince istifa, ters izleyince işe alınma",
+     "baslik": "Kanepeyi merdivenden çıkarmak",
+     "detay": "İki taşıyıcı, dar merdiven",
      "zaman": "3 Oca",
      "durum": "sirada"
     },
     {
-     "baslik": "Destek koymadan bastım",
-     "detay": "3D baskıda havada kalan yerin yerçekimiyle hesabı",
+     "baslik": "Bu ne? 4: döner",
+     "detay": "Katman katman dönen kesit",
+     "zaman": "4 Oca",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Son baklava",
+     "detay": "“Yok sen ye” ısrarını kim kazanır?",
      "zaman": "5 Oca",
      "durum": "sirada"
     },
     {
-     "baslik": "Her beş saniyede bir harf ölüyor",
-     "detay": "Ölen harf bir daha hiçbir cümlede kullanılamıyor",
+     "baslik": "Bayramda el öpme kuyruğu",
+     "detay": "Sırayı bozmadan herkesin elini öpmek",
      "zaman": "7 Oca",
      "durum": "sirada"
     },
     {
-     "baslik": "Bir ayarı yanlış yaptım, bul",
-     "detay": "Dilimleyici ayarları: hatayı baskının yolundan sen buluyorsun",
+     "baslik": "Bu ne? 5: kaza",
+     "detay": "180. katmanda kedi yazıcıya çarpıyor",
+     "zaman": "8 Oca",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Sandalye icat etmek",
+     "detay": "Sandalyenin ne olduğunu söylemeden",
      "zaman": "9 Oca",
      "durum": "sirada"
     },
     {
-     "baslik": "Ağır kelimeler",
-     "detay": "Her kelimenin ağırlığı var; cümle köprüyü taşıyor mu?",
+     "baslik": "Kuyruğa kaynamak",
+     "detay": "Yakalanmadan öne geçmek",
      "zaman": "11 Oca",
      "durum": "sirada"
     },
     {
-     "baslik": "Senin yazdığın sahne",
-     "detay": "Müdür, yorumdan seçilen tek cümlelik senaryoyu oynuyor",
+     "baslik": "Bu ne? 6: senin nesnen",
+     "detay": "Yorumdan seçilen nesne",
+     "zaman": "12 Oca",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Senin seçtiğin saçma görev",
+     "detay": "Yorumlardan biri",
      "zaman": "13 Oca",
      "durum": "sirada"
     },
     {
      "baslik": "Değerlendirme",
-     "detay": "En çok izlenen iki biçim haftalık olur",
+     "detay": "Hangi eğitim tuttu, neye devam",
      "zaman": "15 Oca",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Uzun video: kendi dillerini uydurdular",
+     "detay": "Park etmeyi öğrenen iki yapay zeka, anlatımlı",
+     "zaman": "Ocak ortası",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Uzun video: Ofis 2",
+     "detay": "Çaycı ve insan kaynakları eklenirse şirket yaşar mı?",
+     "zaman": "Sonra",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Uzun video: kanepe üçüncü katta",
+     "detay": "Anlatımlı eğitim",
+     "zaman": "Sonra",
      "durum": "sirada"
     }
    ]

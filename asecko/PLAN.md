@@ -26,11 +26,28 @@ Bilgi videosu (3D baskı, dilimleyici, teknoloji, köken, tarih) aynı kapıdan 
 | Fizik Oyuncular: senaryoyu oynamayı deneyerek öğrenen müdür | as_kahve | yayında |
 | Paylaşılan Klasör: bütün diyalog dosya adında | as_klasor | planlı |
 | Her Kare Bir Katman: video = 3D baskı | as_katman | planlı |
+| **Saçma Eğitim (ana format)** | as_ofis | yayında |
 
 ## Karar kuralı
 Her biçime ilk video; 7 gün sonra izlenme + izlenen yüzde. En iyi 2 biçim haftalık olur, haftada en az 1 yeni deneme sürer.
 
-## Takvim (25 Ara 2026 – 15 Oca 2027) — 26 Ara'dan sonrası ÜRETİLMEDİ, sadece fikir
-25 Ara as_kahve (yayında), as_klasor 18:30, as_katman 21:00 · 26 Ara 28 karelik film (4x7 renkli kare + ses) · 28 Ara sandalye evrimi (`asecko/fizik/sandalye.js`; şimdiki test çok kolay, iki çubukla dengede kalıp hile yapıyor: tekme/sarsıntı ekle) · 30 Ara müdür kapıdan çıkar · 1 Oca kendini bozan video (her cümlede gerçek JPEG yeniden kayıt) · 3 Oca tersten izle · 5 Oca desteksiz baskı (yerçekimi hesabı) · 7 Oca her 5 sn'de bir harf ölür · 9 Oca yanlış dilimleyici ayarını bul · 11 Oca ağır kelimeler köprüsü · 13 Oca yorumdan gelen senaryo · 15 Oca değerlendirme.
+## ANA FORMAT (kullanıcı 25 Ara): "Yapay zekaya komik, saçma sapan şeyler öğreten kanal"
+Sıfırdan öğrenen gerçek simülasyon: ödül, ceza, nesil, canlı grafik. Short + anlatımlı uzun. Yürümek ve sıradan av-yırtıcı gibi çok yapılmış konular yetmez; konu tuhaf, sonucu merak edilir olacak. "Basit bilinç koyduk" şakası serbest, ama hesap gerçek, sayılar uydurulmaz ve açıklamada ne yaptığımız yazar. Her videoda konu ve görüntü farklı (siyah konturlu çizim, 3B maket, başkaları).
+- Teknik ders: hesap Node'da BİR KEZ çalışır, dosyaya yazılır, çizim oradan okur (`asecko/ofis_pisir.mjs`). Chrome'da yeniden hesaplanınca sonuç değişti (74 yerine 69 müdür).
+- Anlatıcı: sahne json'unda `anlatim` {ses, satir[]} → `python iso/as_anlat.py <sahne> <klasör>` → süreleri `anlat`/`akis`a yaz → `as_ses.py <sahne> x.wav <klasör> [olay.json]`.
+
+### Short fikirleri (sıra = takvim; 26 Ara'dan sonrası ÜRETİLMEDİ)
+25 Ara müdürden kaçmak (as_ofis) · 26 Ara batıl inanç: ödülü rastgele ver, kendi kendine tören uydursun · 28 Ara "gel gel gel": biri görüyor, biri sürüyor, park için ortak dil uydurmaları gerek · 30 Ara halay: el ele tutuşan gevşek bedenler aynı adıma girer mi · 1 Oca dolmuşta para uzatmak · 3 Oca kanepeyi merdivenden çıkarmak · 5 Oca son baklava: "yok sen ye" ısrar oyunu · 7 Oca bayramda el öpme kuyruğu · 9 Oca sandalye icat etmek (`asecko/fizik/sandalye.js`, test zorlaşacak) · 11 Oca kuyruğa kaynamak · 13 Oca yorumdan seçilen saçma görev · 15 Oca değerlendirme.
+
+### Uzun, anlatımlı (8–12 dk; acil değil)
+1. İki yapay zeka park etmeyi öğreniyor ve kendi dillerini uyduruyor. 2. Ofis 2: çaycı, insan kaynakları ve zam eklenirse şirket yaşar mı. 3. Kanepeyi üçüncü kata çıkaran yapay zeka. 4. Bin nesil halay.
+
+## İKİNCİ SERİ: "Bu ne? Tahmin et" (kullanıcı as_katman'ı çok beğendi; komikleşsin)
+Kurgu: kesitler akar, ekrandaki acemi yapay zeka yüksek güvenle saçma tahmin yapar ("%97 iki lahmacun"), son katmanlarda her şey değişir, sonra kareler üst üste konur. Nesne hep bizden: kimsenin baskısını almayacağı şeyler. İzleyici "kaçıncı karede bildin" yazar.
+27 Ara terlik (sonunda anne eli çıkar) · 31 Ara kediye benziyor, son 40 katmanda müdür kafası · 4 Oca döner (kesit döndükçe incelir) · 8 Oca 180. katmanda kedi yazıcıya çarpar, müdür ikiye kayar · 12 Oca izleyicinin istediği nesne.
+Tahminler şaka olarak yazılırsa açıklamada "tahminleri biz yazdık" de; gerçek sınıflandırıcı eğitilirse onu söyle.
+
+### Yedek fikirler
+28 karelik film, kendini bozan video, tersten izle, her 5 sn'de bir harf ölür, yanlış dilimleyici ayarını bul, desteksiz baskı.
 Elenen: Bluetooth adı (ezbere biliniyor), duvar mı dolgu mu (çok yapılmış), Excel 1900 (yapılmış).
 Her fikir üretimden önce yenilik kapısından yeniden geçer.

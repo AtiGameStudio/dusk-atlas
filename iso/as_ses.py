@@ -64,5 +64,18 @@ def katman():
         if j%2==0: cal(b+j/30,max(0,i),.28)
     e=np.interp(m.r,[0,17.2,17.6,22.2,22.8,99],[0,0,.075,.05,0,0])[:,None]; m.a+=e*np.stack([sum(np.sin(2*np.pi*h*(1+c*.002)*m.r+h) for h in (110,164.8,220,277.2))/2 for c in(0,1)],1)
     osl_ses.Miks.bitir(m,hedef=.13)
+def ofis():
+    """argv[4] = simülasyon olayları json: [[video sn, x 0-1, tur c/t], ...]"""
+    m=Miks(); n=m.n; r=np.random.default_rng(9); O=json.load(open(sys.argv[4])); m.yatak(Y('salon',n),[(0,.02),(20,.03),(25,.012),(38,.004),(99,.004)],.2)
+    son={}
+    for v,x,k in O:
+        if v-son.get(k,-9)<(.07 if k=='c' else .12): continue
+        son[k]=v; p=(x-.5)*1.3
+        if k=='c': m.koy(v,nota_c(1500+r.random()*900),.07,p,.2)
+        else: m.koy(v,V('kapi_kapan',int(v*7),1.5+r.random()*.3,.18),.42,p,.2); m.koy(v,homur(150+r.random()*70,.16,.85),.10,p,.1)
+    dizi=[0,0,7,5,3,3,5,7]; q=.2; i=0
+    while q<25.4: m.koy(q,bas(49*2**(dizi[i%8]/12),.4),.42,-.1,.1); m.koy(q+.24,f(nz(.05),5000)*np.exp(-T(.05)*80),.10,.3,.1); q+=.48-.10*min(1,q/25); i+=1
+    m.koy(25.62,V('gong_vur',0,.8,2.4,1600),.6,0,.6); [m.koy(27.9+i*.95,V('saat_tik',i,.8,.1),.4,0,.5) for i in range(11)]; m.koy(37.9,nota_c(1760,1.2),.2,.1,.6); m.bitir()
+def nota_c(h,d=.18): q=T(d); return (np.sin(2*np.pi*h*q)+.4*np.sin(2*np.pi*h*2.7*q))*np.exp(-q*(30 if d<.5 else 5))
 from osl_ses import _FF
-{'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()
+{'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()
