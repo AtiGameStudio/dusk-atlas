@@ -1,6 +1,6 @@
 {
- "guncellendi": "2026-12-25T10:30:00+03:00",
- "ozet": "Nur Gecesi: 12 uzun video + Shorts. 01-04 ve 07 yüklendi. 05,06,09,10,11,12 altyazılı/hareketli yeniden çiziliyor (bulutta). Plan: D:\\NurGecesi\\YAYIN_PLANI.html (kopyala düğmeleri, Yükledim işareti).",
+ "guncellendi": "2026-12-25T14:00:00+03:00",
+ "ozet": "One Screw Left açıldı: ilk video bugün 18:00, ikincisi 21:30. 10 Ocak'a kadar dolduruluyor. Diğer kanalların kuyrukları 11–16 Ocak'a kadar dolu. Senden beklenen iş yok.",
  "senden": [
   {
    "id": "nurgecesi-plan",
@@ -617,24 +617,19 @@
   "senden": [],
   "claude": [
    {
-    "id": "ng-uzun-ocak",
-    "baslik": "Nur Gecesi: 15 Oca sonrası yeni uzun videolar",
-    "detay": "Berat Kandili (~22 Oca), lofi tasavvuf, soru-cevap formatı"
+    "id": "dv-lig",
+    "baslik": "Tahta Adamlar Ligi: 3 bölüm",
+    "detay": "Deprem, yıkım topu, çöken köprü · 29 Ara, 2 ve 8 Oca"
    },
    {
-    "id": "dusk-008",
-    "baslik": "Dusk Atlas 008+: yeni frekans/spiritüel fikirler + her uzun videodan Short",
-    "detay": "005–007 bulutta; sıradaki: teta meditasyon, 40 Hz odak, kozmik okyanus"
+    "id": "dusk-3sa",
+    "baslik": "Dusk Atlas: 3 ve 8 saatlik saf frekans videoları",
+    "detay": "Para kazanmaya en yakın kanal; izlenme saati buradan gelecek"
    },
    {
-    "id": "en-yeni",
-    "baslik": "Noor at Night: 31 Ara sonrası yeni uzun videolar + Shorts",
-    "detay": "Shorts 1 Oca'ya kadar planlı"
-   },
-   {
-    "id": "pinterest",
-    "baslik": "Pinterest işletme hesabı + otomatik pin",
-    "detay": "sonra"
+    "id": "uzun-ocak",
+    "baslik": "16 Ocak sonrası için yeni uzun videolar",
+    "detay": "Noor at Night uyku hikâyeleri, Nur Gecesi, Dusk Atlas"
    }
   ],
   "youtube": [
@@ -1160,7 +1155,7 @@
     "kanal": "yt"
    }
   ],
-  "ozet": "25 Ara: Ramazan serisi başladı. İlk İngilizce video hazırlanıyor, 6 Ocak'ta yayında. Reels yeni görünümle değişti, FB kartları 7 Ocak'a kadar hazır. Acil bekleyen iş yok, senden beklenen bir şey de yok."
+  "ozet": "One Screw Left açıldı: ilk video bugün 18:00, ikincisi 21:30. 10 Ocak'a kadar dolduruluyor. Diğer kanalların kuyrukları 11–16 Ocak'a kadar dolu. Senden beklenen iş yok."
  },
  "projeler": [
   {
@@ -1257,67 +1252,97 @@
    "ikon": "🔩",
    "kisa": "Deneme kanalı: her video ayrı biçim, tutan sürer",
    "durum": "hazirlaniyor",
-   "ozet": "İngilizce kanal, Türkçe başlık ve dublajlı. Gerçek olayları maket üstünde anlatıyoruz. İlk 8 video 8 farklı anlatım biçimi; tutan 2-3 tanesi sürecek.",
+   "ozet": "İngilizce kanal, Türkçe başlık ve açıklamalı. Lig bölümleri dışında her video ayrı biçim, ayrı tarz, ayrı konu. Yönetim tamamen Claude'da.",
    "adimlar": [
     {
-     "baslik": "DÜZENLİ GÖREV: konu araştırması",
-     "detay": "Her oturumda en az 10 arama, 3 yeni konu, 1 yeni anlatım biçimi. Son: 25 Ara, 71 arama",
-     "durum": "hazirlaniyor",
-     "zaman": "her oturum"
+     "baslik": "Göl: dibi delinen göl",
+     "detay": "Maket, anlatıcılı",
+     "zaman": "25 Ara 18:00",
+     "durum": "sirada"
     },
     {
-     "baslik": "Logo",
-     "detay": "Nur Gecesi, Noor at Night ve Dusk Atlas kanallarına kondu; Dört Vida logosu geçişte konacak",
-     "durum": "hazir",
-     "zaman": "25 Ara"
+     "baslik": "Satranç makinesinde saklanan adam",
+     "detay": "Maket, bul bakalım",
+     "zaman": "25 Ara 21:30",
+     "durum": "sirada"
     },
     {
-     "baslik": "Görüntü dili",
-     "detay": "Tahta maket + mürekkep kontur + anime gibi gökyüzü. Çok beğendin; titreme giderildi, yazılar yukarı alındı",
-     "durum": "hazir",
-     "zaman": "25 Ara"
+     "baslik": "Göz testi",
+     "detay": "Üç yanılsama, siyah beyaz desen",
+     "zaman": "26 Ara 20:00",
+     "durum": "hazirlaniyor"
     },
     {
-     "baslik": "Deneme 1: Dibi delinen göl",
-     "detay": "Tek çekim kesit, konuşma yok: Lake Peigneur 1980 · 2. sürüm: titremesiz, hızlı, gerçek sesli; onayını bekliyor",
-     "durum": "deneme",
-     "zaman": "25 Ara"
+     "baslik": "Bira seli, geriye doğru",
+     "detay": "Maket, ters zaman",
+     "zaman": "27 Ara 21:00",
+     "durum": "sirada"
     },
     {
-     "baslik": "Deneme 2: Adam nerede saklı?",
-     "detay": "Satranç oynayan makine, kapak kapak açılır · 2. sürüm: titremesiz, hızlı, gerçek sesli; onayını bekliyor",
-     "durum": "deneme",
-     "zaman": "25 Ara"
+     "baslik": "Burj Khalifa'dan gerçek zamanlı düşüş",
+     "detay": "Afiş çizimi, tahmin oyunu",
+     "zaman": "28 Ara 20:00",
+     "durum": "hazirlaniyor"
     },
     {
-     "baslik": "Deneme 3: Bira seli, geriye doğru",
-     "detay": "Londra 1814: sokaktan tek demir çembere · 2. sürüm: titremesiz, hızlı, gerçek sesli; onayını bekliyor",
-     "durum": "deneme",
-     "zaman": "25 Ara"
+     "baslik": "Tahta Adamlar Ligi 1: Deprem",
+     "detay": "Gerçek fizik, 8 takım",
+     "zaman": "29 Ara",
+     "durum": "sirada"
     },
     {
-     "baslik": "Eski kanalın videoları",
-     "detay": "49 video ve 2 Short gizlendi, hiçbiri silinmedi; istenirse geri açılır",
-     "durum": "hazir",
-     "zaman": "25 Ara"
+     "baslik": "Yeni yıl dünyayı 26 saatte dolaşır",
+     "detay": "Nokta küre",
+     "zaman": "30 Ara 20:00",
+     "durum": "hazirlaniyor"
     },
     {
-     "baslik": "Yön kararı: Tahta Adamlar Ligi",
-     "detay": "Abone olma sebebi için devamlı yarış fikri; gerçek hikâyeler ara sıra özel bölüm olur. Onayını bekliyor",
-     "durum": "fikir",
-     "zaman": "25 Ara"
+     "baslik": "100 mahkûm bilmecesi",
+     "detay": "Kibrit kutusu baskısı",
+     "zaman": "1 Oca 20:00",
+     "durum": "hazirlaniyor"
     },
     {
-     "baslik": "Sonraki biçimler",
-     "detay": "Boş duvarın anlattığı Mona Lisa, evrakla Eyfel satışı, mors sesiyle Halifax, Derinkuyu, Colditz",
-     "durum": "fikir",
-     "zaman": ""
+     "baslik": "Tahta Adamlar Ligi 2: Yıkım topu",
+     "detay": "",
+     "zaman": "2 Oca",
+     "durum": "sirada"
     },
     {
-     "baslik": "Kanal geçişi",
-     "detay": "Denemeler beğenilince ad, logo, Türkçe çeviri ve dublaj",
-     "durum": "sirada",
-     "zaman": ""
+     "baslik": "11 deniz feneri",
+     "detay": "Konuşmasız, müzikli sonsuz döngü",
+     "zaman": "3 Oca 20:00",
+     "durum": "hazirlaniyor"
+    },
+    {
+     "baslik": "Halifax 1917: son telgraf",
+     "detay": "Mors sesi, anlatıcısız",
+     "zaman": "5 Oca 20:00",
+     "durum": "hazirlaniyor"
+    },
+    {
+     "baslik": "Tahta Adamlar Ligi 3: Çöken köprü",
+     "detay": "",
+     "zaman": "8 Oca",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Eyfel Kulesi'ni satan adam",
+     "detay": "Sadece evraklar",
+     "zaman": "10 Oca",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Kanal kimliği",
+     "detay": "Ad, logo, banner, açıklama yayında",
+     "zaman": "25 Ara",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Eski videolar",
+     "detay": "49 video ve 2 Short gizlendi, silinmedi",
+     "zaman": "25 Ara",
+     "durum": "hazir"
     }
    ]
   },

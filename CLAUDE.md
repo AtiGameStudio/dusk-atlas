@@ -65,6 +65,16 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
   - Hangi YouTube kanalı: iş PC'sindeki özel hafızada (repo herkese açık, buraya yazma).
   - Yeni logolar `brand/yeni/logolar.py` (karsilastirma.png); kullanıcı 25 Ara ONAYLADI; NG, Noor at Night ve Dusk Atlas YouTube'a KONDU (bannerlar, IG ve FB resmi eski).
   - **ONE SCREW LEFT 3 DENEME (25 Ara):** göl / satranç makinesi / bira seli yapıldı, İndirilenler'de `DortVida_deneme_1..3.mp4`; kullanıcı onayı BEKLENİYOR. Görüntü dili ve komutlar: `dortvida/PLAN.md` "Görüntü dili". Onay gelmeden eski kanala dokunma. Nur Gecesi'nde ALEV/ATEŞ kullanma (nur ışık, nar ateş). Kullanıcı görüntüyü beğendi; yazılar Shorts düğmelerinin üstüne alındı. Eski kanalın videoları GİZLENDİ (silinmedi). Kullanıcı: "izlerim ama abone olmam" → öneri **Tahta Adamlar Ligi** (PLAN.md 2. tur), yön onayı BEKLENİYOR; kanal adı/logosu yön netleşmeden değişmez.
+  - **YENİ SOHBET BURADAN (25 Ara ~14:00) — ONE SCREW LEFT AÇILDI, TÜM YÖNETİM CLAUDE'DA:**
+    - Kullanıcı yönetimi tamamen devretti: onay sorma, deneme gösterme, **İndirilenler'e video koyma**. Kullanıcı sadece "ne durumdayız" der. Hedef: tüm kanallar + IG + FB toplam ayda en az $1000. **Ofis sitesi her iş sonrası güncel** (durum.json push; js/css değişirse deploy + ?v artır).
+    - Kanal kimliği yayında (ad, logo, banner, açıklama; @onescrewleftclub). Eksik: kanal adının TR çevirisi "Dört Vida".
+    - Kural: lig hariç her video ayrı biçim + tarz + konu. Her videoda bir kırmızı vida. Yazı güvenli alanı x 60–930, y 190–1420.
+    - Yükleme: `python nurgecesi/dv.py yukle <ad> <mp4>`; metin + tarih + video id `dortvida/videolar.json`; `dv.py liste` ile kontrol. Kota günde ~6 yükleme. "video" alanı boş olan yüklenmemiştir.
+    - 2B sahneler `iso/sahneler/dv_*.js` (yardımcı `dv_2d.js`); anlatım `iso/osl_anlat.py <sahne> <klasör>`; ses `iso/dv_ses.py <sahne> <wav> [anlatım klasörü]`; render `node iso/kaydet.js <sahne> --v sahneler/<sahne>.json --ses x.wav --cikti x.mp4`. 3B maket: `osl_*.js` + `osl_ses.py`.
+    - Takvim: 25 göl+satranç · 26 göz · 27 bira · 28 düşüş · 29 LİG 1 · 30 yeni yıl · 1 Oca mahkûm · 2 LİG 2 · 3 fener · 5 Halifax · 8 LİG 3 · 10 Eyfel'i satan adam (Lustig, evrak üstünde).
+    - **SIRADAKİ İŞ:** Tahta Adamlar Ligi 3 bölüm: cannon-es ile gerçek fizik (JSON'a pişir), osl_kit görünümü; deprem / yıkım topu / çöken köprü; 8 takım × 3 adam (The Splinters, Oak FC, Loose Nails, Varnish, Sawdust, Crooked Nine, Glue Club, Woodworm United), puan tablosu, yorum metni sonuç çıktıktan sonra yazılır, sonraki parkuru izleyici seçer. Sonra evrak. Sonra Dusk 3 sa / 8 sa saf frekans.
+    - **YOUTUBE ŞARTI DEĞİŞİYOR (support.google.com/youtube/answer/12843009):** 1 Şubat 2027'den sonra başvurana 1000 abone + 8000 saat (ya da 90 günde 20M Shorts). Shorts saatleri sayılmaz → uzun videoya ağırlık. En yakın: Dusk Atlas (254 abone, 937 saat).
+    - **TOKEN:** Chrome sekmesini iş biter bitmez kapat, önce API/curl. Büyük iş bitince yeni sohbet.
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
 - **1. Nur Gecesi YouTube** (büyüt; kullanıcı yükler, Claude üretir + tarih/saat verir).
