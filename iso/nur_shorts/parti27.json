@@ -1,0 +1,81 @@
+[
+ {
+  "ad": "e16b_hoopoe_news",
+  "kaynak": "en006_kids_ant_hoopoe",
+  "bas": 165.0,
+  "son": 213.2,
+  "ust": [
+   "A little bird told a king",
+   "what he did not know"
+  ],
+  "gor": {
+   "font": "Noto Sans",
+   "yazi": "&H00FFFFFF",
+   "kenar": "&H006A6E1C",
+   "zemin": null,
+   "kutu": 3,
+   "kalin": 16
+  },
+  "title": "A Little Bird Brought News to a King | Sulayman and the Hoopoe #shorts",
+  "description": "The hoopoe was missing. When it came back, it had seen something King Sulayman did not know. He did not believe at once, and he did not shout either.\n\nQuran 27:20-28",
+  "tags": [
+   "quran stories",
+   "prophet sulayman",
+   "hoopoe",
+   "islamic stories for kids",
+   "solomon"
+  ],
+  "tarih": "",
+  "gun": "",
+  "saat": "",
+  "uzun_no": 0,
+  "sabit": true,
+  "dil": "en",
+  "etiket": "E16",
+  "dosya": "e16b_hoopoe_news",
+  "kirp": [
+   0.77,
+   0.23
+  ],
+  "kx": 0.88
+ },
+ {
+  "ad": "e18b_fatimah_tasbih",
+  "kaynak": "en004_sleep_protection",
+  "bas": 354.2,
+  "son": 401.1,
+  "ust": [
+   "His daughter was exhausted.",
+   "He gave her this instead"
+  ],
+  "gor": {
+   "font": "Noto Serif",
+   "yazi": "&H0012243A",
+   "kenar": "&H00C0E3F3",
+   "zemin": "0xF3E3C0",
+   "kalin": 3
+  },
+  "title": "Fatimah Asked for a Servant. Her Father Gave Her This #shorts",
+  "description": "33 Subhan Allah, 33 Alhamdulillah, 34 Allahu Akbar before sleep.\n\nSahih al-Bukhari 3705",
+  "tags": [
+   "tasbih fatimah",
+   "dhikr before sleep",
+   "fatimah",
+   "sunnah before sleeping",
+   "islamic reminders"
+  ],
+  "tarih": "",
+  "gun": "",
+  "saat": "",
+  "uzun_no": 0,
+  "sabit": true,
+  "dil": "en",
+  "etiket": "E18",
+  "dosya": "e18b_fatimah_tasbih",
+  "kirp": [
+   1,
+   0
+  ],
+  "kx": 0.45
+ }
+]
