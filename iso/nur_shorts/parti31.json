@@ -1,0 +1,78 @@
+[
+ {
+  "ad": "ig_d01_musa_sinav",
+  "bas": 244.4,
+  "son": 260.0,
+  "ust": [
+   "Sınavdan, zor konuşmadan",
+   "önce bu duayı oku"
+  ],
+  "title": "Sınavdan ve Zor Konuşmadan Önce Oku: Hz. Mûsâ'nın Duası #shorts",
+  "description": "Hz. Mûsâ Firavun'un karşısına çıkmadan önce bu duayı etti. (Tâhâ 25-28)",
+  "tags": [
+   "sınav duası",
+   "rabbişrahli sadri",
+   "dua"
+  ],
+  "gor": {
+   "yazi": "&H00FFFFFF",
+   "kenar": "&H00503A12",
+   "zemin": "0x123A50",
+   "kutu": 3,
+   "kalin": 10
+  },
+  "kaynak": "y09_peygamber_dualari_v2",
+  "sabit": true,
+  "son_yazi": "Her gece yenisi ▸ @nur_gecesi"
+ },
+ {
+  "ad": "ig_d02_eyyub_hasta",
+  "bas": 190.9,
+  "son": 209.4,
+  "ust": [
+   "Hastaysan, hastan varsa:",
+   "Hz. Eyyûb'un duası"
+  ],
+  "title": "Hz. Eyyûb'un Hastalıkta Ettiği Dua #shorts",
+  "description": "Hz. Eyyûb yıllarca hastalıkla sınandı ve Rabbine böyle yalvardı. (Enbiyâ 83-84)",
+  "tags": [
+   "hasta duası",
+   "hz eyyub",
+   "dua"
+  ],
+  "gor": {
+   "yazi": "&H00203048",
+   "kenar": "&H00CFE6F2",
+   "zemin": "0x3B5B4A",
+   "kutu": 3,
+   "kalin": 10
+  },
+  "kaynak": "y09_peygamber_dualari_v2",
+  "sabit": true,
+  "son_yazi": "Her gece yenisi ▸ @nur_gecesi"
+ },
+ {
+  "ad": "ig_d03_yunus_keder",
+  "bas": 121.8,
+  "son": 142.0,
+  "ust": [
+   "İçin daraldığında oku:",
+   "Hz. Yûnus'un duası"
+  ],
+  "title": "İçin Daraldığında Oku: Hz. Yûnus'un Duası #shorts",
+  "description": "Hz. Yûnus balığın karnında bu duayı etti. (Enbiyâ 87-88)",
+  "tags": [
+   "sıkıntı duası",
+   "hz yunus",
+   "dua"
+  ],
+  "gor": {
+   "yazi": "&H00A8E6FF",
+   "kenar": "&H00100804",
+   "zemin": "0x2A1B45"
+  },
+  "kaynak": "y09_peygamber_dualari_v2",
+  "sabit": true,
+  "son_yazi": "Her gece yenisi ▸ @nur_gecesi"
+ }
+]

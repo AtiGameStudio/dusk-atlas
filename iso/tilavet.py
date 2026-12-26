@@ -97,16 +97,20 @@ def hazirla(a):
 # ---------- dua planı: tilavet + Gemini TTS (Türkçe dua) + sessiz boşluk ----------
 # plan: {"okuyucu":..., "ses":"Algieba", "uslup":"...", "bolum":[{"tilavet":"2:255"}, {"tts":"metin", "etiket":"Uyku Duası"}, {"bosluk":8}]}
 DEV = os.path.join(KOK, "..", "..", "..")
+# iki PC'de klasörler farklı: iş PC'si DEV/DİĞER/Claude Sesli Kitap + DEV/OYUN/GoJump, diğeri repo yanında sesli-kitap + GoJump
+_ilk = lambda *y: next((p for p in y if os.path.exists(p)), y[0])
+KITAP = _ilk(os.path.join(DEV, "DİĞER", "Claude Sesli Kitap", "cikti"), os.path.join(KOK, "..", "..", "sesli-kitap", "cikti"))
+GEMINI = _ilk(os.path.join(DEV, "OYUN", "GoJump", "imza", "google", "gemini_key.txt"), os.path.join(KOK, "..", "..", "GoJump", "imza", "google", "gemini_key.txt"))
 
 
 def anahtar_listesi():  # sadece ÜCRETSİZ anahtarlar (Sesli Kitap) + GoJump anahtarı; ücretli asla
     out = []
     try:
-        d = json.load(open(os.path.join(DEV, "DİĞER", "Claude Sesli Kitap", "cikti", "_anahtarlar.json"), encoding="utf-8"))
+        d = json.load(open(os.path.join(KITAP, "_anahtarlar.json"), encoding="utf-8"))
         out += [a["anahtar"] for a in d["gemini"] if not a.get("ucretli")]
     except OSError:
         pass
-    g = os.path.join(DEV, "OYUN", "GoJump", "imza", "google", "gemini_key.txt")
+    g = GEMINI
     if os.path.exists(g):
         out.append(open(g).read().strip())
     if not out:
@@ -114,13 +118,13 @@ def anahtar_listesi():  # sadece ÜCRETSİZ anahtarlar (Sesli Kitap) + GoJump an
     return out
 def ucretli_anahtar():  # kullanıcı izni (22 Ara + 24 Ara): ücretsizler tükenince, günde EN FAZLA 20 TL
     try:
-        d = json.load(open(os.path.join(DEV, "DİĞER", "Claude Sesli Kitap", "cikti", "_anahtarlar.json"), encoding="utf-8"))
+        d = json.load(open(os.path.join(KITAP, "_anahtarlar.json"), encoding="utf-8"))
         return next((a["anahtar"] for a in d["gemini"] if a.get("ucretli")), None)
     except OSError:
         return None
 
 
-UCRET_DOSYA = os.path.join(DEV, "DİĞER", "Claude Sesli Kitap", "cikti", "_ucretli_gunluk.json")
+UCRET_DOSYA = os.path.join(KITAP, "_ucretli_gunluk.json")
 UCRET_SINIR_TL, TL_DK = 20.0, 0.67  # ~30 dk ses = 20 TL
 
 

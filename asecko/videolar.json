@@ -121,5 +121,23 @@
   "baslik_en": "I taught AI a Turkish line dance with no drum. The big uncle took over #shorts",
   "aciklama_en": "8 dancers holding hands, no drum. Nobody sees anybody; each one only feels the pull in their hands. They know the steps but not how fast to take them.\n\n48 lines try at once. Stepping together earns points, letting go or treading on a foot loses them. The worst are dropped, the best are copied with small changes. In generation 1, 45 of 48 lines snapped.\n\nThen I sped up one dancer by 12% and measured how much of it reached the others, 150 runs each: the leader 23%, the child 7%, the 130 kg uncle 37%. Retraining changes the order a little; in some runs the leader matches the uncle.\n\nThe footsteps you hear are the simulation's own steps. The zurna was added later.",
   "video": "1Ig4djTfO0w"
+ },
+ "as_dolmus": {
+  "baslik": "Yapay zekaya dolmuşta para uzatmayı öğrettim, çukurda çalmayı öğrendi #shorts",
+  "aciklama": "Arkadaki 100 lira yolluyor, dört kişi elden ele şoföre taşıyor, 70 lira üstü aynı yoldan dönüyor. Aradakiler parayı tutabilir, uzatabilir ya da cebine atabilir. Neyi ne zaman yapacaklarını ben yazmadım.\n\nArkadaki de öğreniyor. Para kaybolunca kimde kaybolduğunu ve yolun o an sarsıp sarsmadığını biliyor, düştü mü çalındı mı bilmiyor. Birini suçluyor ya da susuyor.\n\n1. nesilde 100 paranın 93'ü cebe gitti. 400. nesilde 32'si gidiyor ve 20.000 yolculukta çalınanların %99,9'u çukurda. Aynı ekip asfalta çıkınca oran %0,1.\n\nEğitimi 24 kez baştan yaptım. 14'ünde hırsızlık çukura saklandı. Birinde herkes çaldı, şoföre tek kuruş ulaşmadı. Videodaki 13 numaralı eğitim.\n\nSırada yapay zekaya hangi saçma şeyi öğretelim?",
+  "etiketler": [
+   "yapay zeka",
+   "dolmuş",
+   "para uzatmak",
+   "simülasyon",
+   "yapay zeka eğitimi",
+   "minibüs",
+   "komik",
+   "asecko studio"
+  ],
+  "kategori": "28",
+  "yayin": "2026-12-30 18:30",
+  "baslik_en": "I taught AI to pass money down a Turkish minibus. It learned to steal on potholes #shorts",
+  "aciklama_en": "In a Turkish dolmuş you pay by handing cash forward, person to person, and the change comes back the same way. Here the sender hands over 100 lira and four passengers can hold it, pass it on or pocket it. I never told them when to do which.\n\nThe sender learns too. When money vanishes, they know who had it and whether the road was shaking, but not whether it was dropped or stolen.\n\nIn generation 1, 93 of 100 payments were pocketed. In generation 400 it is 32, and over 20,000 trips 99.9% of the thefts happen on a pothole. The same passengers on smooth asphalt steal 0.1% of the time.\n\nI ran the training 24 times. In 14 runs the theft hid in the potholes. In one run everybody stole and the driver never got paid. The video shows run 13."
  }
 }

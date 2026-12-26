@@ -140,6 +140,28 @@ def gel():
         if not B-.1<q<B+5.6: m.koy(q,piy(392*2**(ez[i%16]/12)),.13,.25,.25); (m.koy(q,bas(98*2**([0,-3,-5,-7][(i//4)%4]/12),.4),.3,-.1,.1) if i%2==0 else 0)
         q+=.27; i+=1
     m.bitir()
+def dolmus():
+    """argv[4] = tur olayları: g uzatma, c cebe, b çukur, k ulaştı. Motor çukurda sarsılır, asfaltta incelir"""
+    m=Miks(); r=np.random.default_rng(34); O=json.load(open(sys.argv[4])); A=CFG['anlat']; n=m.n
+    m.yatak(Y('motor',n),[(0,.03),(A[2]-.1,.03),(A[2]+.2,.006),(A[7]-.2,.006),(A[7]+.1,.03),(A[9]-.1,.03),(A[9]+.2,.006),(A[10]-.1,.006),(A[10]+.1,.018),(A[11],.018),(A[11]+.3,.004),(99,.004)],.1)
+    def hisir(): y=nrm(f(nz(.13),1800,7500)); q=T(.13); return y*np.sin(np.pi*q/.13)*(1+.6*np.sin(2*np.pi*46*q))
+    for i,(v,k) in enumerate(O):
+        if k=='g': m.koy(v,hisir(),.05,(i%5-2)*.2,.1)
+        elif k=='c': m.koy(v,V('kapi_kapan',i,1.5,.2),.7,.1,.2); m.koy(v+.05,homur(95,.3,.55),.3,.1,.2)
+        elif k=='b': m.koy(v,gum(52,.7),1.2,0,.2); [m.koy(v+q,V('metal_yikil',i,1.6,.35),.32,.3,.2) for q in (.04,.3)]; m.koy(v+.32,gum(64,.5),.8,0,.2)
+        else: [m.koy(v+j*.09,nota_c(h,.5),.2,.2,.3) for j,h in enumerate((1047,1568))]
+    for i in range(20): m.koy(A[5]+.05+i*CFG['sur'][5]*.65/20,V('saat_tik',i,1.4,.06),.4,(i%10-5)*.1,.05)
+    for a in (A[2]+.94,A[2]+1.79,A[2]+2.64,A[4]+.1,A[4]+2.5,A[4]+3.9): m.koy(a,V('tas_kon',0,1.6,.12),.4,0,.1)
+    # saz: her notası telin kendi titreşimi (Karplus). Çukurda ve finalde susar
+    def tel(h,d=.7):
+        k=int(SR/h); b=r.uniform(-1,1,k); o=np.zeros(int(d*SR)); 
+        for j in range(0,len(o),k): z=min(k,len(o)-j); o[j:j+z]=b[:z]; b=.497*(b+np.roll(b,1))
+        return f(o,140,4200)
+    ez=[0,3,5,7,5,3,2,0,-2,0,3,2,0,0,7,5]; q=.1; i=0
+    while q<A[11]-.3:
+        if not (A[8]-.2<q<A[9]): m.koy(q,tel(220*2**(ez[i%16]/12)),.16,-.25,.2); (m.koy(q,tel(110,.9),.14,.2,.2) if i%4==0 else 0)
+        q+=.24 if i%4 else .30; i+=1
+    m.koy(A[11]+CFG['sur'][11]+.1,gum(50,1.2),1.0,0,.4); [m.koy(A[11]+CFG['sur'][11]+.15+j*.13,tel(220*2**(h/12),1.4),.3,0,.4) for j,h in enumerate((7,3,0,-5))]; m.bitir()
 def sm(u): u=min(1,max(0,u)); return u*u*(3-2*u)
 from osl_ses import _FF,_oku
-{'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()
+{'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()

@@ -6,7 +6,7 @@ from scipy.io import wavfile
 from faster_whisper import WhisperModel
 sys.stdout.reconfigure(encoding="utf-8"); ad, cik = sys.argv[1:3]; A0 = json.load(open(f"{K}/sahneler/{ad}.json", encoding="utf-8"))["anlatim"]; S = A0["satir"]; os.makedirs(cik, exist_ok=True)
 yol = f"{K}/dua/ses/{ad}_tr.ogg"; tv.tts("\n\n".join(S), A0["ses"], "", yol); x = tv.coz(yol)
-w = [k for p in WhisperModel("small", compute_type="int8").transcribe(sg.resample_poly(x.mean(1), 1, 3).astype("float32"), language="tr", word_timestamps=True)[0] for k in p.words]
+w = [k for p in WhisperModel("small", device="cpu", compute_type="int8").transcribe(sg.resample_poly(x.mean(1), 1, 3).astype("float32"), language="tr", word_timestamps=True)[0] for k in p.words]
 print(" ".join(k.word.strip() for k in w)); nr = lambda t: re.sub(r"[^a-z0-9çğıöşü]", "", t.replace("I", "ı").replace("İ", "i").lower())
 A = [nr(k.word) for k in w]; H = []; sinir = []
 for c in S: sinir.append(len(H)); H += [nr(q) for q in c.split()]
