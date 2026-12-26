@@ -82,6 +82,8 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
     - **DURUM 25 Ara 15:45, en yeni (YENİ SOHBET BURADAN):** Asecko as_terlik (27 Ara 19:00) ve as_halay (28 Ara 19:30) YT + IG'de planlı; sıradaki dolmuş 30 Ara, kedi 31 Ara, klima 2 Oca, UZUN 1 3 Oca. Kullanıcı One Screw Left için göz yanılsaması / sesinden bil / seviyeli test biçimlerini ONAYLADI (`dortvida/PLAN.md` 3. tur). Müdür-kahve Short'u iki saatten kısa sürede 900 izlenme aldı.
     - **CLOUDFLARE KOTA (25 Ara ölçüldü):** ofis ve yayıncı D1/R2 KULLANMIYOR, sadece KV. Dar boğaz KV yazma: ücretsiz günde 1.000, 24 Ara'da 679. Okunmayan `yt:son` yazması kaldırıldı (günde 144). Yeni düzenli KV yazması ekleme.
     - **016 YENİDEN RENDER (25 Ara ~17:45):** kalite kapısı "0-3 sn siyah" diye durdurdu; shader sahneleri (tunel, aurora, fener, nefes) 6 sn'de sıfırdan açılıyordu → artık %65 ışıkla başlıyor. YT kuyruğu dosyayı kendisi bekler (4 Oca 21:00).
+    - **DURUM 26 Ara 14:00, en yeni:** Tüm kuyruklar sağlam, 016 dahil hepsi yüklü. **IG'de ilk tutan Reel:** "Çocuğun uyurken bu duayı oku" 1667 izlenme, 64 beğeni, 34 kaydetme (önceki 6 gönderi 0–8; yeni kadraj + uygulanabilir dua, sebep tek örnekle kesin değil). Deneme: Anne baba duası 27 Ara 20:00'ye alındı, Cüleybib 30 Ara 19:00'a. 28 Ara'da karşılaştır; dua yine tutarsa Reels ağırlığı duaya. Göl Short'u 1607, Asecko 1,1–1,8 bin. Uzunlar hâlâ 0–44. Sıradaki üretim: Asecko dolmuş (30 Ara 18:30).
+    - `yt_liste.py` `--kanal` seçeneğini TANIMAZ, hep Nur Gecesi'ni gösterir; diğer kanallar için `yt:oauth:<k>` ile API'den oku.
     - **TOKEN:** Chrome sekmesini iş biter bitmez kapat, önce API/curl. Büyük iş bitince yeni sohbet.
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU

@@ -81,3 +81,11 @@ Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone
 - YENİ KONULAR (yenilik araması üretimden önce ayrıca yapılacak): (1) 15 sn akan suya bak, sonra duran duvar akıyor gibi görünsün; (2) sen bakarken sahnede 7 şey yavaşça değişir, sonda geri sarılıp gösterilir; (3) karanlık ekran, düşen eşyayı sesinden bil.
 - YENİ BİÇİM: seviye seviye zorlaşan tek test (Short 5 seviye, uzun hali 13+).
 - Elenen: "kim kazanır" top arenası (Short'lar 1–6B izlenme, çok benzeri var).
+
+### 26 Ara 2026 (6 arama)
+- Seviyeli yanılsama testi hâlâ en güçlüsü: 13 seviyeli test 3 ayda 3,2M; "11 Optical Illusions" 34,5M.
+- Sesinden bil: ortanca 229B, 20 seslik oyun 6,5M. İlk sonuçlar çocuk kanalı ağırlıklı.
+- YENİ KONULAR: (1) düşen eşyayı sesinden bil, 5 seviye; (2) sen bakarken yavaşça değişen oda (Simons testi 681B, yeni denemeler az izleniyor, riskli); (3) hangi çizgi uzun, ama cevap her seviyede tersine dönüyor.
+- YENİ BİÇİM: göz ve kulak testi tek videoda, seviye seviye sırayla.
+- Elenen: tek başına "ortaya bak, duvar aksın" (ortanca 86B, eski ve çok yapılmış; ancak test içinde bir seviye olur).
+- Asecko için: "dolmuşta para uzatma" Short'ları son günlerde çıkıyor (yaklaşık 1B izlenme), öğrenen yapay zeka hâli ilk sonuçlarda yok.
