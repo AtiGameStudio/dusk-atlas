@@ -92,10 +92,11 @@ export async function kur(cfg) {
       if (k === 2) {
         const cx = CADIR - o; if (cx > -200 && cx < W + 200) { const cy = tepe(CADIR, 2) + 4;
           // ateş ışığı
-          const ates = .75 + .15 * Math.sin(t * 7) + .1 * Math.sin(t * 13.3);
+          const ates = cfg.fener ? .8 : .75 + .15 * Math.sin(t * 7) + .1 * Math.sin(t * 13.3);
           g = c.createRadialGradient(cx + 95, cy - 6, 2, cx + 95, cy - 6, 150 * ates); g.addColorStop(0, 'rgba(255,170,80,.42)'); g.addColorStop(1, 'rgba(255,140,60,0)'); c.fillStyle = g; c.fillRect(cx - 80, cy - 160, 340, 260);
           c.fillStyle = '#05070f'; c.beginPath(); c.moveTo(cx - 70, cy); c.lineTo(cx - 20, cy - 58); c.lineTo(cx + 40, cy - 62); c.lineTo(cx + 70, cy); c.fill();
           c.fillStyle = `rgba(255,170,90,${.55 * ates})`; c.beginPath(); c.moveTo(cx - 6, cy); c.lineTo(cx + 6, cy - 34); c.lineTo(cx + 22, cy); c.fill();
+          if (cfg.fener) { c.fillStyle = '#05070f'; c.fillRect(cx + 88, cy - 20, 14, 20); c.fillRect(cx + 91, cy - 25, 8, 5); c.fillStyle = 'rgba(255,205,120,.95)'; c.fillRect(cx + 91, cy - 16, 8, 11); return; } // ateş yerine fener
           c.fillStyle = `rgba(255,${180 + 40 * Math.sin(t * 9)},90,.95)`; c.beginPath(); c.moveTo(cx + 88, cy); c.quadraticCurveTo(cx + 95 + Math.sin(t * 6) * 3, cy - 22 * ates, cx + 102, cy); c.fill();
           c.fillStyle = '#05070f'; c.fillRect(cx + 82, cy - 2, 26, 4);
           for (const [f, v] of DUMAN) { const u = (t * .05 * (.6 + v) + f) % 1; c.fillStyle = `rgba(150,150,170,${.12 * (1 - u)})`; c.beginPath(); c.arc(cx + 95 + Math.sin(u * 6 + f * 9) * 14 * u + u * 30, cy - 20 - u * 120, 4 + u * 14, 0, 7); c.fill(); }

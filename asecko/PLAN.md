@@ -59,7 +59,7 @@ Sistemi merak eden uzun videodan izlesin. 8–12 dk, yatay, anlatımlı. Akış:
 | 26 Ara Cmt 18:30 | Short | **Gel gel gel** (as_gel) | değnekçi görür, şoför sürer | girip duran + / çarpan − | hangi kelime ne demek olacak |
 | 27 Ara Paz 19:00 ✔ yüklendi | Bu ne? | Terlik | kesitler akar, acemi yapay zeka tahmin eder | | kaçıncı karede bilinir |
 | 28 Ara Pzt 19:30 ✔ yüklendi | Short | **Halay** | halaybaşı, ortadakiler, sondaki çocuk; el ele | aynı adımda + / ayağa basan, kopan − | ritmi kim belirleyecek: baştaki mi, en ağır olan mı |
-| 30 Ara Çar 18:30 | Short | **Dolmuşta para uzatmak** | arka yolcu, aradakiler, şoför; para ve para üstü ters yönde | yerine ulaşan + / düşen, kaybolan − | aradakiler parayı cebine atmayı öğrenir mi |
+| 30 Ara Çar 18:30 ✔ yüklendi | Short | **Dolmuşta para uzatmak** | arka yolcu, aradakiler, şoför; para ve para üstü ters yönde | yerine ulaşan + / düşen, kaybolan − | aradakiler parayı cebine atmayı öğrenir mi |
 | 31 Ara Per 19:00 | Bu ne? | Kediye benziyor | son 40 katmanda müdür kafası çıkar | | |
 | 2 Oca Cmt 18:30 | Short | Klima kumandası | üşüyen, terleyen, müdür; tek kumanda | rahat sıcaklık + / yakalanan − | ortak derece mi, gizli savaş mı |
 | **3 Oca Paz 14:00** | **UZUN 1** | Gel gel gel: kendi dilini uyduran ikili | aynı roller | aynı | yeni: değnekçileri takas et; 12 eğitimin sözlükleri; 2 kelimeyle park; şoför de konuşursa |
@@ -86,6 +86,11 @@ Tohum 1–12, 300 nesil: 11'i park etmeyi öğrendi, 12 sözlüğün hiçbiri ay
 `node asecko/halay/dene.mjs 2 160 h2.json` (~40 sn; eğitim + tempo sınavı) → `tara.mjs h2.json` (150 denemelik sınav) → `python iso/as_anlat.py as_halay ha` → `node asecko/halay/pisir.mjs h2.json ha/as_halay.json holay.json` → `cd iso && python as_ses.py as_halay halay.wav ha holay.json` → kaydet.js üç parça paralel.
 Ders: 30 denemelik ölçüm yanılttı (halaybaşı %3 çıktı, 150 denemede %23). Videoya girecek her oran en az 150 denemeyle ölçülür. Üç uzun eğitimde de çocuk en az, dayı ilk ikide.
 Stil: kanaviçe (`as_halay.js` içindeki `dik()`), başka videoda tekrar kullanma.
+
+### Dolmuş nasıl üretildi (26 Ara)
+`node asecko/dolmus/tara.mjs 1 24` (24 eğitim) → `python iso/as_anlat.py as_dolmus do` → `node asecko/dolmus/pisir.mjs do/as_dolmus.json olay.json` → `cd iso && python as_ses.py as_dolmus x.wav do olay.json` → kaydet.js beş parça paralel (~40 sn).
+İki kalabalık birlikte öğrenir (çalan ve suçlayan). Sonuç: 13. eğitimde 1. nesil %93 cebe, 400. nesil %32 ve %99,9'u çukurda, asfaltta %0,1. 24 eğitimin 14'ünde hırsızlık çukura saklandı, 2 numaralıda herkes çaldı ve düzen çöktü (uzun video için iyi malzeme).
+Stil: uçak emniyet kartı (`as_dolmus.js`), başka videoda tekrar kullanma. Uzun hali için yeni deney fikri: arkadaki parayı kimin aldığını da görse; şoför de para üstünü eksik verebilse.
 
 ## İKİNCİ SERİ: "Bu ne? Tahmin et" (kullanıcı as_katman'ı çok beğendi; komikleşsin)
 Kurgu: kesitler akar, ekrandaki acemi yapay zeka yüksek güvenle saçma tahmin yapar ("%97 iki lahmacun"), son katmanlarda her şey değişir, sonra kareler üst üste konur. Nesne hep bizden: kimsenin baskısını almayacağı şeyler. İzleyici "kaçıncı karede bildin" yazar.
