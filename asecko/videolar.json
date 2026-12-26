@@ -138,6 +138,7 @@
   "kategori": "28",
   "yayin": "2026-12-30 18:30",
   "baslik_en": "I taught AI to pass money down a Turkish minibus. It learned to steal on potholes #shorts",
-  "aciklama_en": "In a Turkish dolmuş you pay by handing cash forward, person to person, and the change comes back the same way. Here the sender hands over 100 lira and four passengers can hold it, pass it on or pocket it. I never told them when to do which.\n\nThe sender learns too. When money vanishes, they know who had it and whether the road was shaking, but not whether it was dropped or stolen.\n\nIn generation 1, 93 of 100 payments were pocketed. In generation 400 it is 32, and over 20,000 trips 99.9% of the thefts happen on a pothole. The same passengers on smooth asphalt steal 0.1% of the time.\n\nI ran the training 24 times. In 14 runs the theft hid in the potholes. In one run everybody stole and the driver never got paid. The video shows run 13."
+  "aciklama_en": "In a Turkish dolmuş you pay by handing cash forward, person to person, and the change comes back the same way. Here the sender hands over 100 lira and four passengers can hold it, pass it on or pocket it. I never told them when to do which.\n\nThe sender learns too. When money vanishes, they know who had it and whether the road was shaking, but not whether it was dropped or stolen.\n\nIn generation 1, 93 of 100 payments were pocketed. In generation 400 it is 32, and over 20,000 trips 99.9% of the thefts happen on a pothole. The same passengers on smooth asphalt steal 0.1% of the time.\n\nI ran the training 24 times. In 14 runs the theft hid in the potholes. In one run everybody stole and the driver never got paid. The video shows run 13.",
+  "video": "8etejF1Maxs"
  }
 }
