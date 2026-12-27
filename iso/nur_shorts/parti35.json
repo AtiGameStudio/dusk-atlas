@@ -1,0 +1,62 @@
+[
+ {
+  "ad": "ig_d04b_suleyman_annebaba",
+  "bas": 369.0,
+  "son": 384.0,
+  "ust": [
+   "Annen ve baban için",
+   "şükrederken oku"
+  ],
+  "title": "Annen ve Baban İçin Şükür Duası: Hz. Süleymân'ın Duası #shorts",
+  "description": "Hz. Süleymân'ın şükür duası. (Neml 19)",
+  "tags": [
+   "anne baba duası",
+   "şükür duası",
+   "dua"
+  ],
+  "gor": {
+   "yazi": "&H00FFFFFF",
+   "kenar": "&H001C2A4A",
+   "zemin": "0x4A2A1C",
+   "kutu": 3,
+   "kalin": 10
+  },
+  "kaynak": "y09_peygamber_dualari_v3",
+  "sabit": true,
+  "son_yazi": "Her gece yenisi ▸ @nur_gecesi",
+  "kirp": [
+   0.85,
+   0
+  ]
+ },
+ {
+  "ad": "ig_d06b_rabbena",
+  "bas": 406.2,
+  "son": 421.2,
+  "ust": [
+   "Peygamberimizin",
+   "en çok ettiği dua"
+  ],
+  "title": "Peygamberimizin En Çok Ettiği Dua: Rabbenâ Âtinâ #shorts",
+  "description": "Bakara 201. Enes b. Mâlik, Peygamberimizin en çok bu duayı ettiğini bildiriyor. (Buhârî, Müslim)",
+  "tags": [
+   "rabbena atina",
+   "dua",
+   "peygamber duası"
+  ],
+  "gor": {
+   "yazi": "&H00A8E6FF",
+   "kenar": "&H00100804",
+   "zemin": "0x10302A",
+   "kutu": 3,
+   "kalin": 10
+  },
+  "kaynak": "y09_peygamber_dualari_v3",
+  "sabit": true,
+  "son_yazi": "Her gece yenisi ▸ @nur_gecesi",
+  "kirp": [
+   0.85,
+   0
+  ]
+ }
+]
