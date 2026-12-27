@@ -1,7 +1,7 @@
 // Tünel: saf frekans serisi; halkalar nefesle (cfg.frekans.nefes || cfg.nefes sn).
 // 960x540 WebGL → 1280x720; cfg.frekans yoksa cfg.inis [[t,1..0]] alacakaranlık→gece; thumb.hazir kapak yazısı sahnede.
 export async function kur(cfg) {
-  const W = 1280, H = 720, GW = 960, GH = 540;
+  const W = cfg.dikey ? 720 : 1280, H = cfg.dikey ? 1280 : 720, GW = cfg.dikey ? 540 : 960, GH = cfg.dikey ? 960 : 540;
   const out = document.createElement('canvas'); out.width = W; out.height = H;
   const c = out.getContext('2d');
   const gc = document.createElement('canvas'); gc.width = GW; gc.height = GH;
