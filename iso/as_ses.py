@@ -423,9 +423,34 @@ def kuyruk():
     for x in (.0,A[1],A[2],A[3]-.1,A[4]-.1,A[4]+3.4,A[5],A[6],A[7],A[8],A[9],A[10],A[11],A[12]): d=.3; m.koy(x,f(nz(d),1200,9000)*np.sin(np.pi*T(d)/d)**2,.14,.4,.1); m.koy(x+.26,tahta(180,.1,1),.22,.4,.1)
     m.koy(A[8]+.1,gum(60,.5),.4,.2,.1); [m.koy(A[11]+j*.08,nota_c(h,.7),.13,.2,.3) for j,h in enumerate((523,659,784,1047))]
     m.bitir(hedef=.13)
+def hesap():
+    """8 bit: kare dalga ezgi + üçgen bas + gürültü davul; her ısrarda yumruk, sonda jeton sayacı. Dünürlerde ton düşer, hızlanır"""
+    m=Miks(); A=CFG['anlat']; r=np.random.default_rng(3); BB=A[7]; m.yatak(st(m.n,100,3000),[(0,.0015),(99,.0015)],0)
+    kare=lambda h,d,w=.5: ((h*T(d))%1<w)*2.-1; ucgen=lambda h,d: 4*abs((h*T(d))%1-.5)-1; z8=lambda d,n=6: np.repeat(r.standard_normal(int(d*SR/n)+1),n)[:int(d*SR)]
+    don=lambda x: x*np.minimum(1,np.minimum(np.arange(len(x))/60,(len(x)-np.arange(len(x)))/400))
+    E1=[0,3,7,12,10,7,3,7, 0,3,8,12,10,8,3,8, -2,2,5,10,9,5,2,5, 0,3,7,12,15,14,12,7]; B1=[0,0,-4,-4,-2,-2,0,0]; q=.1; i=0
+    sus=[(A[5]+1.5,A[7]-.05),(A[10]-.1,A[11]+.0)]
+    while q<SURE-.5:
+        bs=q>=BB; b=60/(150 if bs else 128)/2; k=262*(.5**(5/12) if bs else 1)
+        if not any(a<q<e for a,e in sus):
+            m.koy(q,don(kare(k*2*2**(E1[i%32]/12),b*.8,.25))*np.exp(-T(b*.8)*5),.028,.25,.05); m.koy(q,don(ucgen(k/2*2**(B1[(i//4)%8]/12),b*.9)),.10,0,0)
+            if i%4==0: e=T(.12); m.koy(q,np.sin(2*np.pi*(150*e-400*e*e))*np.exp(-e*25),.24,0,0)
+            if i%4==2: m.koy(q,z8(.09)*np.exp(-T(.09)[:len(z8(.09))]*35),.07,0,0)
+        q+=b; i+=1
+    for j,(t,k) in enumerate(CFG['vur']):
+        e=T(.16); m.koy(t,z8(.16,9)*np.exp(-e*24),.22,-.4 if k==0 else .4,.05); m.koy(t,np.sign(np.sin(2*np.pi*np.cumsum(np.interp(e,[0,.16],[330,70]))/SR))*np.exp(-e*18),.11,0,0)
+        n=[a for a in CFG['mac'] if a[0]<=t<=a[1]]; l=sum(1 for x in CFG['vur'] if n and n[0][0]<=x[0]<=t); m.koy(t+.04,don(kare(392*2**(l/12),.07)),.05,0,.05)
+    ar=lambda t,N,d=.09,g=.08,w=.5: [m.koy(t+j*d,don(kare(h,d*1.4,w)),g,0,.1) for j,h in enumerate(N)]
+    ar(.05,(523,659,784,1047),.08); ar(2.62,(392,392,784),.1); ar(A[1],(784,988),.07); ar(A[1]+CFG['sur'][1]*.5,(784,988),.07); ar(A[5]+1.6,(523,523,523,659,784,1047),.1,.09); ar(A[6]+.1,(784,1047,1319,1568,2093),.08,.09)
+    ar(A[7],(196,185,175,165,156,147),.13,.12); m.koy(A[7],z8(.9,14)*np.exp(-T(.9)*4),.22,0,.1)
+    for j in range(3): m.koy(A[10]+.1+j*.6,don(kare(110,.05)),.05,0,.3)
+    for j in range(8):
+        if A[11]+j/2.4<SURE-.2: m.koy(A[11]+j/2.4,don(kare(659-30*j,.09)),.07,0,.1)
+    for t in [A[2],A[3]+CFG['sur'][3]*.0]+[A[4],A[8],A[9]]: [m.koy(t+j*.045,don(kare(880+j*60,.03)),.03,.3,0) for j in range(9)]
+    m.bitir(hedef=.13)
 V_=V
 def _var(ad): import glob; return bool(glob.glob(f'{K0}/osl_sesler/{ad}_*.ogg'))
 K0=os.path.dirname(os.path.abspath(__file__))
 def sm(u): u=min(1,max(0,u)); return u*u*(3-2*u)
 from osl_ses import _FF,_oku
-{'as_kuyruk':kuyruk,'as_dilkursu':dilkursu,'as_aidat':aidat,'as_kazi':kazi,'as_anne':anne,'as_cay':cay,'as_baklava':baklava,'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()
+{'as_hesap':hesap,'as_kuyruk':kuyruk,'as_dilkursu':dilkursu,'as_aidat':aidat,'as_kazi':kazi,'as_anne':anne,'as_cay':cay,'as_baklava':baklava,'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()

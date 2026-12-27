@@ -101,6 +101,9 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
       - UZUN 1 = as_halay_uzun (4 dk, deney defteri biçimi, as_dugun.js cfg.defter), 30 Ara 19:00. Kapak: 1. nesil / 800. nesil yan yana.
       - Yayıncı worker düzeltildi: "TITLE (EN):" biçimli Dusk Short metinleri buluttan yüklenirken "metinde başlık yok" hatası veriyordu.
       - Deploy ön planda takılırsa arka planda çalıştır (cevap beklememesi için < /dev/null).
+    - **DURUM 27 Ara 13:30, EN YENİ (YENİ SOHBET BURADAN):** Dört Vida hariç bütün kanallar Ocak ortasına kadar DOLU (Asecko 14 Oca, Dusk 15 Oca, Noor 16 Oca, NG 16 Oca). Asecko takvimi, kullanılmış görünümler ve üretim hattı: `asecko/PLAN.md` "GÜNCEL TAKVİM". Kullanıcı: "tüm kanallar senin, yapman gerekenleri yap". Kullanıcı sadece Asecko'ya çalışıldığını sanınca sordu: her oturumda BÜTÜN kanalları kontrol et ve anlat.
+      - Sıradaki: IG yorum turu (@nur_gecesi), 28 Ara'da dua Reel'i karşılaştırması, 3 Oca toplu değerlendirme, 10 Oca Dört Vida formatı, 16 Oca sonrası üretim (önce Dusk Türkçe arama videoları).
+      - Short'un kadrajını yüklenmeden önce karelerden kontrol et: Noor papağan Short'unda papağan dışarıda kalmıştı (e21 → e21b, `kirp` [.8,0] `kx` .97).
     - **TOKEN:** Chrome sekmesini iş biter bitmez kapat, önce API/curl. Büyük iş bitince yeni sohbet.
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU

@@ -53,7 +53,24 @@ Short'ta toplam ~15 sn. Örnek: as_gel.js (`etk` etiketleri, puan kartı).
 ### HER SHORT'UN UZUN HALİ (kullanıcı 25 Ara, format fikri)
 Sistemi merak eden uzun videodan izlesin. 8–12 dk, yatay, anlatımlı. Akış: roller ve piramit → beyin ne görüyor, ne karar veriyor → puan → ilk nesillerin rezaleti → öğrenme eğrisi → Short'ta olmayan yeni deneyler (kural değiştir, tekrar çalıştır) → sonuç. Short'un açıklamasına uzun videonun linki konur. Short'u uzatıp doldurmak yok: her uzun videoda en az iki yeni deney olur.
 
-### TAKVİM (25 Ara'da yenilendi)
+### GÜNCEL TAKVİM (27 Ara 13:30, aşağıdaki eski tabloyu ezer) — hepsi YT, Short'lar IG'de de
+| yayın | ad | görünüm (TEKRAR KULLANMA) | sonuç |
+|---|---|---|---|
+| 31 Ara 19:00 | as_baklava | kuşbakışı masa, fısıldayan belgesel | son baklavayı kim yedi |
+| 2 Oca 18:30 | as_cay | spor kupası yayını, MuJoCo | 825. nesil, tepsi başın üstünden |
+| 5 Oca 19:00 | as_kazi | kazı kazan kartı, izleyici yarışır | tavuğa %99 "kedi" |
+| 7 Oca 18:30 | as_aidat | WhatsApp grubu | kuralsız %63, liste %83, kart %60 |
+| 9 Oca 18:30 | as_anne | terlik, ev kesiti | 400. nesil iki duvardan sektirme |
+| 10 Oca 14:00 | as_dilkursu (UZUN 2) | 80'ler televizyon dil dersi, 2:52 | 132 yabancı çift, 26.400 denemede 0 park |
+| 12 Oca 18:30 | as_kuyruk | ahşap masada kutu oyunu | kuyruk ensesine yapışmayı buldu; eski kaynakçı geri gelince 1.000/1.000 |
+| 14 Oca 18:30 | as_hesap | 360x640 piksel atari dövüşü | arkadaşta ısrar 10→0 (Alman usulü), dünürde 20'ye dayandı |
+
+15 Oca değerlendirme, 17 Oca UZUN 3 (en çok izlenen). Yorumdan görev önerisi gelirse sıradaki Short o.
+
+**Üretim hattı:** simülasyon → `iso/sahneler/<ad>.json` `anlatim` → `as_anlat.py <ad> <klasör>` → `asecko/<konu>/pisir.py` (uzun: `gel/uzun_kur.py`, `uzun_pisir.mjs`) → `cd iso && python as_ses.py <ad> <wav> <klasör>` → `araclar/onizle.sh` → `araclar/parca_kaydet.sh ... 4` → `araclar/teslim.sh` → `videolar.json` → `ase.py yukle` (uzunda `ase.py kapak <ad> <jpg>`) → `ig.py ekle --hesap ati`.
+**Dersler:** `nice` KULLANMA (Windows 8 kat yavaşlatıyor), eğitimde tamhiz. Puan hep tam 0 ise önce simülasyonu elle sına. Kayıtla aynı anda ağır eğitim çalıştırma (Chrome düşüyor). Metindeki her nesil/sayı ekrandaki sayaçla aynı mı bak. Yazı tipinde Ğ Ş İ var mı fontTools ile kontrol et (Corben, Bree Serif, Press Start 2P tam; Cooper Black, Caprasimo EKSİK). Halı pazarlığı denendi, altı eğitim altı ayrı sonuç verdi, bırakıldı.
+
+### ESKİ TAKVİM (25 Ara)
 | tarih | tür | video | roller ve piramit | puan / ceza | bilmediğimiz |
 |---|---|---|---|---|---|
 | 26 Ara Cmt 18:30 | Short | **Gel gel gel** (as_gel) | değnekçi görür, şoför sürer | girip duran + / çarpan − | hangi kelime ne demek olacak |

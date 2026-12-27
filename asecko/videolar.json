@@ -334,5 +334,24 @@
   "baslik_en": "I taught an AI to cut in line. Then the line learned too #shorts",
   "aciklama_en": "Ten people in a queue and one AI in 11th place that wants to cut in. If anyone looks up from their phone and sees it, it goes to the back.\n\nOut of 1,000 tries each: the first generation got caught 64% of the time. By generation 300 it got ahead 95% of the time, hiding between people whenever a head came up.\n\nThen I let the queue learn. 40 generations later nobody looked up at all. They just stood too close to leave a gap, and nobody got in. The cutter gave up, the queue relaxed, and I brought the old cutter back: 1,000 out of 1,000.\n\nThe pawns move exactly as they did in the simulation.",
   "video": "FeJhBV-_LoE"
+ },
+ "as_hesap": {
+  "baslik": "Yapay zekalar “hesabı ben ödeyeceğim” kavgasını öğrendi, dünürler pes etmedi #shorts",
+  "yayin": "2027-01-14 18:30",
+  "kategori": "28",
+  "aciklama": "200 yapay zeka her akşam ikişer ikişer yemeğe çıkıyor. Hesap 1.000 TL. Çok ısrar eden ödüyor ama itibar kazanıyor, az ısrar eden bedava yiyor ama mahcup oluyor.\n\nArkadaş sofrası, ortalama ısrar:\n1. akşam 10\n200. akşam 6\n400. akşam 3\n1.500. akşam 0, hesap ortadan bölünüyor\n\nDünür sofrası, az ısrar etmek 16 kat daha ayıp:\n70. akşam 17\n200. akşam 20 (oyunun sınırı)\n\nMahcubiyetin puanını ben koydum, kaç kere ısrar edeceklerini kendileri buldu. İki sofrayı da üçer kere baştan çalıştırdım, aynı yere vardılar. Anlatım sesi yapay zeka.\n\nSiz kaçıncı ısrarda pes ediyorsunuz?",
+  "etiketler": [
+   "yapay zeka",
+   "hesap ödeme kavgası",
+   "hesabı ben ödeyeceğim",
+   "dünür",
+   "alman usulü",
+   "yapay zeka öğreniyor",
+   "oyun teorisi",
+   "piksel"
+  ],
+  "baslik_en": "AIs learned to fight over the restaurant bill. The in-laws never gave up #shorts",
+  "aciklama_en": "In Turkey, friends fight to pay the bill. Here 200 AIs go out to dinner in pairs every night. Whoever insists more pays and earns respect. Whoever insists less eats for free and feels embarrassed.\n\nAmong friends, the average went from 10 rounds of insisting to 6 by night 200, 3 by night 400 and 0 by night 1,500. They ended up splitting the bill.\n\nThen I made backing down 16 times more embarrassing, as it is between in-laws. By night 200 every one of them was at 20, the limit of the game.\n\nI set the points. How many times to insist, they worked out themselves.",
+  "video": "7jjHDLqSK9I"
  }
 }

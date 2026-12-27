@@ -1,6 +1,6 @@
 {
- "guncellendi": "2026-12-27T11:10:00+03:00",
- "ozet": "Yarın 19:30'da damat halay öğreniyor, bu akşam 21:00'de 16 kameralı otopark. Instagram'da dualar tuttu, ağırlık onlarda. Dusk Atlas artık Türkçe uyku aramalarına da çalışıyor. Senden beklenen iş yok.",
+ "guncellendi": "2026-12-27T13:30:00+03:00",
+ "ozet": "Dört Vida hariç bütün kanallar Ocak ortasına kadar dolu. Bu akşam 21:00’de Asecko’da 16 kameralı otopark, yarın 19:30’da halay öğrenen damat var. Senden beklenen iş yok.",
  "senden": [
   {
    "id": "nurgecesi-plan",
@@ -636,25 +636,30 @@
    "zaman": "2026-12-27T11:10:00+03:00",
    "kim": "Claude",
    "ne": "Bütün kanallar gözden geçirildi, yol haritası değişti. Damat halayı baştan ve gerçekten öğrendi (28 Ara 19:30). Dua Reel'leri çoğaltıldı ve YouTube'a da kondu. Dusk Atlas için ilk Türkçe arama videosu hazırlandı: Hipnoz Müziği (29 Ara 21:00)."
+  },
+  {
+   "zaman": "2026-12-27T13:30:00+03:00",
+   "kim": "Claude",
+   "ne": "Asecko 14 Ocak’a kadar doldu: 7 kısa ve 1 uzun video hazırlandı, YouTube ve Instagram’a planlandı. Dusk’ın 3 saatlik uyku hipnozu yüklendi. Noor at Night’ta papağanı kadraj dışında kalan Short yeniden kesildi."
   }
  ],
  "nur": {
   "senden": [],
   "claude": [
    {
-    "id": "ase-uretim",
-    "baslik": "Asecko: 31 Aralık - 15 Ocak arasını doldurmak",
-    "detay": "Gerçek öğrenme, net sonuç, her video ayrı görünüm"
+    "id": "degerlendirme",
+    "baslik": "3 Ocak: bütün kanallara toplu bakış",
+    "detay": "Tutan biçim çoğalır, tutmayan bırakılır"
    },
    {
-    "id": "dusk-tr",
-    "baslik": "Dusk Atlas: Türkçe arama videoları",
-    "detay": "Hipnoz müziği hazırlandı; uyku hipnozu bulutta"
+    "id": "dortvida",
+    "baslik": "10 Ocak: Dört Vida’nın yeni biçimi",
+    "detay": "Kanal kapanmıyor, gerekirse format değişiyor"
    },
    {
     "id": "uzun-ocak",
-    "baslik": "Ocak ortası sonrası için yeni uzun videolar",
-    "detay": "Nur Gecesi 16 Ocak, Dusk 12 Ocak, Noor 12 Ocak sonrası"
+    "baslik": "16 Ocak sonrası için yeni videolar",
+    "detay": "Önce Dusk Atlas’ın Türkçe arama videoları, sonra Asecko"
    }
   ],
   "youtube": [
@@ -1455,7 +1460,7 @@
    "ikon": "🎬",
    "kisa": "Yapay zekaya saçma sapan şeyler öğreten kanal",
    "durum": "hazirlaniyor",
-   "ozet": "Kural: izleyici \"öğrendi mi, kaçıncı nesilde?\" diye gelir. Her video soruyla başlar, nesil nesil gösterir, net sonuçla biter. Her videonun görünümü ve tonu ayrı. Gel gel videosu Instagram'da 12 bin izlendi.",
+   "ozet": "Kural: izleyici \"öğrendi mi, kaçıncı nesilde?\" diye gelir. Her video soruyla başlar, net sonuçla biter; görünümü ve tonu ayrıdır. 14 Ocak’a kadar dolu.",
    "linkler": [
     {
      "ad": "Kanalı aç",
@@ -1486,15 +1491,69 @@
      "durum": "hazir"
     },
     {
-     "baslik": "Askılı tepsiyle çay taşımak",
-     "detay": "Yapay zeka önce yürümeyi, sonra çayı dökmemeyi öğreniyor",
-     "zaman": "2 Oca 18:30",
-     "durum": "hazirlaniyor"
+     "baslik": "Son baklava",
+     "detay": "Fısıldayan belgesel · YouTube + Instagram",
+     "zaman": "31 Ara 19:00",
+     "durum": "hazir"
     },
     {
-     "baslik": "Ocak ortasına kadar yeni denemeler",
-     "detay": "Kediye benziyor 31 Ara, son baklava 5 Oca, aidat 7 Oca, gel gel gel uzun 10 Oca, kuyruğa kaynamak 12 Oca, yorumdan seçilen görev 14 Oca",
-     "zaman": "31 Ara - 14 Oca",
+     "baslik": "Çaycılar Kupası",
+     "detay": "825. nesilde öğrendi, tepsiyi başının üstünden çeviriyor · YouTube + Instagram",
+     "zaman": "2 Oca 18:30",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Kazı kazan: kedi mi tavuk mu",
+     "detay": "İzleyici yapay zekadan önce bilmeye çalışıyor · YouTube + Instagram",
+     "zaman": "5 Oca 19:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Aidat",
+     "detay": "10 yapay zeka, 1 asansör, hepsi sohbet grubunda · YouTube + Instagram",
+     "zaman": "7 Oca 18:30",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Anne terliği",
+     "detay": "Terliği iki duvardan sektirmeyi öğrendi · YouTube + Instagram",
+     "zaman": "9 Oca 18:30",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "UZUN 2: Değnekçice",
+     "detay": "12 çift kendi park dilini uydurdu, eşlerini değiştirince 26.400 denemede 0 park. 80’lerin televizyon dersi görünümü",
+     "zaman": "10 Oca 14:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Kuyruğa kaynamak",
+     "detay": "Kutu oyunu görünümü. Kuyruk çözümü buldu: öndekinin ensesine yapışmak · YouTube + Instagram",
+     "zaman": "12 Oca 18:30",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Hesap kavgası",
+     "detay": "Atari dövüş oyunu. Arkadaşlar Alman usulünü buluyor, dünürler 20 ısrara dayanıyor · YouTube + Instagram",
+     "zaman": "14 Oca 18:30",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Değerlendirme",
+     "detay": "Hangi eğitim tuttu, neye devam",
+     "zaman": "15 Oca",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "UZUN 3: en çok izlenen",
+     "detay": "O güne kadar en çok izlenen Short’un uzun hali",
+     "zaman": "17 Oca 14:00",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Yorumdan gelen görev",
+     "detay": "Henüz görev öneren yorum yok. İyi bir öneri gelirse sıradaki video o olur",
+     "zaman": "16 Oca sonrası",
      "durum": "sirada"
     },
     {
@@ -1538,84 +1597,6 @@
      "detay": "Papatya, Satürn, yarım ekmek köfte… sonra anne terliği · yüklendi",
      "zaman": "27 Ara 19:00",
      "durum": "hazir"
-    },
-    {
-     "baslik": "Bu ne? Kedi mi?",
-     "detay": "Kediye benziyor, son katmanlarda müdür çıkıyor",
-     "zaman": "31 Ara 19:00",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "UZUN 1: Gel gel gel",
-     "detay": "Kendi dillerini nasıl uydurdular; değnekçileri takas edersek ne olur?",
-     "zaman": "3 Oca 14:00",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Bu ne? Döner",
-     "detay": "Kesit döndükçe inceliyor",
-     "zaman": "4 Oca 19:00",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Son baklava",
-     "detay": "Ev sahibi, misafir, çocuk: ısrar kaç tur sürer?",
-     "zaman": "5 Oca 19:30",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Aidat piramidi",
-     "detay": "Yönetici, kapıcı, ödeyen, ödemeyen: asansörü kim ayakta tutar?",
-     "zaman": "7 Oca 18:30",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Bu ne? Kaza",
-     "detay": "180. katmanda kedi yazıcıya çarpıyor",
-     "zaman": "8 Oca 19:00",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Sandalye icat etmek",
-     "detay": "Sandalyenin ne olduğunu söylemeden",
-     "zaman": "9 Oca 18:30",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "UZUN 2: Ofis piramidi",
-     "detay": "Çay, çalışan, müdür; çaycı ve insan kaynakları gelirse?",
-     "zaman": "10 Oca 14:00",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Kuyruğa kaynamak",
-     "detay": "İtiraz etmek öğrenilir mi?",
-     "zaman": "11 Oca 19:30",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Bu ne? Senin nesnen",
-     "detay": "Yorumdan seçilen nesne",
-     "zaman": "12 Oca 19:00",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Senin seçtiğin saçma görev",
-     "detay": "Yorumlardan biri",
-     "zaman": "13 Oca 18:30",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Değerlendirme",
-     "detay": "Hangi eğitim tuttu, neye devam",
-     "zaman": "15 Oca",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "UZUN 3: en çok izlenen",
-     "detay": "O güne kadar en çok izlenen Short'un uzun hali",
-     "zaman": "17 Oca 14:00",
-     "durum": "sirada"
     }
    ]
   },
@@ -1752,9 +1733,9 @@
     },
     {
      "baslik": "018 Uyku Hipnozu (Türkçe, 3 saat)",
-     "detay": "Gece suyunda yayılan halkalar, damlaların arası gittikçe açılıyor",
+     "detay": "3 saat, suda yavaşlayan halkalar · YouTube’a yüklendi",
      "zaman": "15 Oca 21:00",
-     "durum": "hazirlaniyor"
+     "durum": "hazir"
     },
     {
      "baslik": "Türkçe başlıklar aramaya göre yenilendi",
