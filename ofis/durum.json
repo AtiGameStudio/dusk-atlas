@@ -644,7 +644,13 @@
   }
  ],
  "nur": {
-  "senden": [],
+  "senden": [
+   {
+    "id": "ng-ig-giris",
+    "baslik": "Chrome'da Instagram'a nur_gecesi olarak gir",
+    "detay": "Şu an sadece atigamestudio açık. Instagram → Daha fazla → Profil değiştir → nur_gecesi ile giriş yap, \"Giriş bilgilerini kaydet\"i işaretle. Yorum turunu bunun üstünden ben yapacağım. Planlı paylaşımlar bundan etkilenmiyor."
+   }
+  ],
   "claude": [
    {
     "id": "degerlendirme",
