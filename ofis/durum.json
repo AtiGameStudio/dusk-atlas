@@ -1,6 +1,6 @@
 {
- "guncellendi": "2026-12-26T14:15:00+03:00",
- "ozet": "Instagram'da dualar öne alındı, Hasan-Hüseyin duası bugün paylaşıldı. Asecko'nun dolmuş videosu 30 Aralık 18:30'a planlandı.",
+ "guncellendi": "2026-12-27T11:10:00+03:00",
+ "ozet": "Yarın 19:30'da damat halay öğreniyor, bu akşam 21:00'de 16 kameralı otopark. Instagram'da dualar tuttu, ağırlık onlarda. Dusk Atlas artık Türkçe uyku aramalarına da çalışıyor. Senden beklenen iş yok.",
  "senden": [
   {
    "id": "nurgecesi-plan",
@@ -631,6 +631,11 @@
    "zaman": "2026-12-04T09:00:00+03:00",
    "kim": "Shorts Ustası",
    "ne": "2 Short hazırlandı."
+  },
+  {
+   "zaman": "2026-12-27T11:10:00+03:00",
+   "kim": "Claude",
+   "ne": "Bütün kanallar gözden geçirildi, yol haritası değişti. Damat halayı baştan ve gerçekten öğrendi (28 Ara 19:30). Dua Reel'leri çoğaltıldı ve YouTube'a da kondu. Dusk Atlas için ilk Türkçe arama videosu hazırlandı: Hipnoz Müziği (29 Ara 21:00)."
   }
  ],
  "nur": {
@@ -638,13 +643,18 @@
   "claude": [
    {
     "id": "ase-uretim",
-    "baslik": "Asecko Studio: 30 Ara – 13 Oca arası 13 video",
-    "detay": "Sıradaki: dolmuşta para uzatmak (30 Ara), kedi mi müdür mü (31 Ara), klima kumandası (2 Oca)"
+    "baslik": "Asecko: 31 Aralık - 15 Ocak arasını doldurmak",
+    "detay": "Gerçek öğrenme, net sonuç, her video ayrı görünüm"
+   },
+   {
+    "id": "dusk-tr",
+    "baslik": "Dusk Atlas: Türkçe arama videoları",
+    "detay": "Hipnoz müziği hazırlandı; uyku hipnozu bulutta"
    },
    {
     "id": "uzun-ocak",
-    "baslik": "16 Ocak sonrası için yeni uzun videolar",
-    "detay": "Noor at Night uyku hikâyeleri, Nur Gecesi, Dusk Atlas"
+    "baslik": "Ocak ortası sonrası için yeni uzun videolar",
+    "detay": "Nur Gecesi 16 Ocak, Dusk 12 Ocak, Noor 12 Ocak sonrası"
    }
   ],
   "youtube": [
@@ -1170,7 +1180,7 @@
     "kanal": "yt"
    }
   ],
-  "ozet": "Bu akşam One Screw Left: göl 18:00, Burj Khalifa 20:00, satranç makinesi 21:30. Asecko: dosya adı kavgası 18:30, katman 21:00. Yeni hazır olanlar: terlik (27 Ara) ve davulsuz halay (28 Ara). Senden beklenen iş yok."
+  "ozet": "Son üç dua Reel'i 2023, 1709 ve 1302 izlendi; önceki altı gönderi toplam 10. Üç yeni dua daha kuyrukta (3, 5, 6 Ocak). Aynı dualar artık YouTube'a Short olarak da giriyor, ilki bu gece 22:30."
  },
  "projeler": [
   {
@@ -1179,8 +1189,26 @@
    "ikon": "🧭",
    "kisa": "İngilizce öncelikli: Noor at Night + Dusk Atlas",
    "durum": "hazirlaniyor",
-   "ozet": "Karar (24 Ara): para en hızlı İngilizceden gelir → Noor at Night %40, Dusk Atlas %35, Nur Gecesi (YT+IG+FB) %25. Bir hikâye → çok çıktı (TR+EN uzun, Shorts, IG, FB). Her pazartesi rakam raporu. 1 Mart'a kadar yeni ürün, ürün tanıtımı, Pinterest, dublaj DONDURULDU.",
+   "ozet": "Karar (27 Ara): saat en çok Dusk Atlas'ta birikiyor, izleyicisi Türkçe aramadan geliyor. Kısa videolar tanıtır, uzun videolar para şartını doldurur. Tutmayan biçim iki haftada bırakılır.",
    "adimlar": [
+    {
+     "baslik": "Yol haritası yenilendi (27 Ara)",
+     "detay": "Rakamlara bakıldı. Ağırlık: Dusk Atlas %40, Asecko Studio %25, Nur Gecesi %25 (Instagram duaları + YouTube Short), Noor at Night %10. Dört Vida yeni üretim durdu",
+     "zaman": "27 Ara",
+     "durum": "yayinda"
+    },
+    {
+     "baslik": "YouTube para şartı",
+     "detay": "1 Şubat 2027 sonrası başvurular için 1000 abone + 8000 saat. Dusk son 1 yılda 936 saatte, en yakın kanal o. Short izlenmesi saate sayılmıyor",
+     "zaman": "",
+     "durum": "hazirlaniyor"
+    },
+    {
+     "baslik": "Kontrol günü",
+     "detay": "Hipnoz müziği aramadan izleyici alıyor mu, halay Short'u ve uzunu ne yaptı, dua Reel'leri sürüyor mu",
+     "zaman": "3 Oca",
+     "durum": "sirada"
+    },
     {
      "baslik": "Instagram izlenmesi: Reels yenilendi",
      "detay": "Hesapta ceza yok. Siyah açılan 18 Reel yeni görünümle değiştirildi; izlenme sayısı panele geliyor. 1 Ocak'ta sonuca bakılacak",
@@ -1269,6 +1297,12 @@
    "durum": "hazirlaniyor",
    "ozet": "Ana dil İngilizce. Türkiye'den izleyene konuşmalı videolarda Türkçe ses, konuşmasızlarda Türkçe altyazı var. 25 Ara – 10 Oca arası 22 video yüklü ve planlı.",
    "adimlar": [
+    {
+     "baslik": "Yeni üretim durdu",
+     "detay": "10 Ocak'a kadar her şey yüklü. En çok izlenen: göl 2275. 10 Ocak'ta rakama bakıp devam ya da kapat kararı",
+     "zaman": "10 Oca",
+     "durum": "sirada"
+    },
     {
      "baslik": "Ses yanılsaması: 13. saniyeye kadar anlaşılmayan cümle",
      "detay": "Örgü deseni, dinleme oyunu · Türkçe sesli",
@@ -1421,7 +1455,7 @@
    "ikon": "🎬",
    "kisa": "Yapay zekaya saçma sapan şeyler öğreten kanal",
    "durum": "hazirlaniyor",
-   "ozet": "Ana format: sıfırdan öğrenen gerçek simülasyonlar. Ödül, ceza, nesiller, canlı grafik; Short ve anlatımlı uzun video. Her video önce kimin ne yaptığını, piramidi ve puanı gösterir. Her Short'un, sistemi baştan sona anlatan uzun hali de gelecek. İkinci seri: “Bu ne? Tahmin et”, her kare bir 3D baskı katmanı. Logo ve eski videolar aynı kalır. Kişisel hesabın olduğu için habersiz abonelik, beğeni ve başkasına yorum yok.",
+   "ozet": "Kural: izleyici \"öğrendi mi, kaçıncı nesilde?\" diye gelir. Her video soruyla başlar, nesil nesil gösterir, net sonuçla biter. Her videonun görünümü ve tonu ayrı. Gel gel videosu Instagram'da 12 bin izlendi.",
    "linkler": [
     {
      "ad": "Kanalı aç",
@@ -1433,6 +1467,42 @@
     }
    ],
    "adimlar": [
+    {
+     "baslik": "Otopark: iki yapay zeka kaçıncı nesilde park etti?",
+     "detay": "16 güvenlik kamerası görünümü · YouTube + Instagram",
+     "zaman": "27 Ara 21:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Damat halay öğreniyor",
+     "detay": "Gerçek fizik ve ödül/ceza. 250. nesilde düşmüyor ama ayağını kaldırmayarak hile yapıyor; 800. nesilde gerçek tekme · YouTube + Instagram",
+     "zaman": "28 Ara 19:30",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "UZUN 1: Halayın deney defteri",
+     "detay": "Eğitimin tamamı + hızlı davul ve omuz atma deneyleri. Kareli defter görünümü · 4 dakika",
+     "zaman": "30 Ara 19:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Askılı tepsiyle çay taşımak",
+     "detay": "Yapay zeka önce yürümeyi, sonra çayı dökmemeyi öğreniyor",
+     "zaman": "2 Oca 18:30",
+     "durum": "hazirlaniyor"
+    },
+    {
+     "baslik": "Ocak ortasına kadar yeni denemeler",
+     "detay": "Kediye benziyor 31 Ara, son baklava 5 Oca, aidat 7 Oca, gel gel gel uzun 10 Oca, kuyruğa kaynamak 12 Oca, yorumdan seçilen görev 14 Oca",
+     "zaman": "31 Ara - 14 Oca",
+     "durum": "sirada"
+    },
+    {
+     "baslik": "Eski halay, dolmuş ve dosya adı videoları",
+     "detay": "Silinmedi. Halay ve dolmuş şubat sonuna ertelendi",
+     "zaman": "",
+     "durum": "yayinda"
+    },
     {
      "baslik": "Müdür kahveyi masaya koyar",
      "detay": "Fizik deneyi: müdür yürümeyi 441 denemede öğrendi",
@@ -1470,27 +1540,9 @@
      "durum": "hazir"
     },
     {
-     "baslik": "Halay",
-     "detay": "Davulsuz halay, kanaviçe görüntü. Ritmi en çok 130 kiloluk dayı belirledi · yüklendi",
-     "zaman": "28 Ara 19:30",
-     "durum": "hazir"
-    },
-    {
-     "baslik": "Dolmuşta para uzatmak",
-     "detay": "Aradakiler parayı cebine atmayı öğrenir mi?",
-     "zaman": "30 Ara 18:30",
-     "durum": "sirada"
-    },
-    {
      "baslik": "Bu ne? Kedi mi?",
      "detay": "Kediye benziyor, son katmanlarda müdür çıkıyor",
      "zaman": "31 Ara 19:00",
-     "durum": "sirada"
-    },
-    {
-     "baslik": "Klima kumandası",
-     "detay": "Üşüyen, terleyen, müdür ve tek kumanda",
-     "zaman": "2 Oca 18:30",
      "durum": "sirada"
     },
     {
@@ -1575,6 +1627,12 @@
    "durum": "hazirlaniyor",
    "ozet": "Türkçe kanalın İngilizce uyarlaması: \"Islamic bedtime stories / duas before sleep\". Birebir çeviri değil, İngilizce izleyiciye uyarlanmış anlatım. İngilizce izleyicide reklam geliri Türkçenin 3–5 katı.",
    "adimlar": [
+    {
+     "baslik": "Ağırlık azaltıldı",
+     "detay": "3 abone, tek tutan Short küçük çocuğun kuşu (238). 16 Ocak'a kadar Short'lar sırada; yeni üretimde hayvan kıssaları öne alınacak",
+     "zaman": "27 Ara",
+     "durum": "yayinda"
+    },
     {
      "baslik": "Kanal açıldı: Noor at Night (@nooratnight)",
      "detay": "Senin Google hesabında marka kanalı",
@@ -1678,7 +1736,7 @@
    "ikon": "🌆",
    "kisa": "İngilizce uyku/ambiyans kanalı",
    "durum": "hazirlaniyor",
-   "ozet": "İngilizce uyku/odak kanalı. İki kol: piksel izometrik gece maketleri + frekans/meditasyon serisi (binaural, kâse; yağmursuz). Haftada 2 uzun + Shorts.",
+   "ozet": "Son 1 yıldaki 936 saatin 916'sı eski Türkçe delta videosundan, izleyicisinin %85'i YouTube aramasından geldi. Bu yüzden haftada 2 uzundan biri Türkçe arama videosu, diğeri İngilizce gece manzarası.",
    "linkler": [
     {
      "ad": "Kanal",
@@ -1686,6 +1744,36 @@
     }
    ],
    "adimlar": [
+    {
+     "baslik": "017 Hipnoz Müziği (Türkçe, 1 saat)",
+     "detay": "Dönen sarmal. Eski videoya gelenlerin en çok yazdığı arama: \"hipnoz müzikleri\"",
+     "zaman": "29 Ara 21:00",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "018 Uyku Hipnozu (Türkçe, 3 saat)",
+     "detay": "Gece suyunda yayılan halkalar, damlaların arası gittikçe açılıyor",
+     "zaman": "15 Oca 21:00",
+     "durum": "hazirlaniyor"
+    },
+    {
+     "baslik": "Türkçe başlıklar aramaya göre yenilendi",
+     "detay": "Delta, siyah ekran (3 ve 8 saat) ve 432 Hz videoları",
+     "zaman": "27 Ara",
+     "durum": "yayinda"
+    },
+    {
+     "baslik": "İki yeni Short",
+     "detay": "Nefes halkaları 29 Ara 20:00, kuzey ışıkları 10 Oca 20:00",
+     "zaman": "29 Ara",
+     "durum": "hazir"
+    },
+    {
+     "baslik": "Sıradaki Türkçe arama videoları",
+     "detay": "Delta dalgaları, uyku getiren müzik",
+     "zaman": "Ocak",
+     "durum": "sirada"
+    },
     {
      "baslik": "Buluttan otomatik yükleme bağlandı",
      "detay": "\"Uyku ve Meditasyon\" hesabı",
@@ -1988,6 +2076,12 @@
    "durum": "yayinda",
    "ozet": "Nur Gecesi Facebook sayfası açık, @nur_gecesi bağlı, süresiz sayfa API anahtarı alındı. Instagram'a giden her Reels ve dua kartı sayfaya da otomatik gidiyor. İstatistik saatte bir yenilenir. Kişisel profilde HİÇBİR paylaşım yok.",
    "adimlar": [
+    {
+     "baslik": "Ayrı emek harcanmıyor",
+     "detay": "0 takipçi. Instagram'a giden her şey otomatik gitmeye devam ediyor",
+     "zaman": "27 Ara",
+     "durum": "yayinda"
+    },
     {
      "baslik": "Facebook sayfası açıldı (facebook.com/nurgecesi)",
      "detay": "Logo, kapak, biyografi; arkadaş daveti atlandı",

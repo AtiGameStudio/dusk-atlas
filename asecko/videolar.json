@@ -117,7 +117,7 @@
    "asecko studio"
   ],
   "kategori": "28",
-  "yayin": "2026-12-28 19:30",
+  "yayin": "2027-02-24 19:30",
   "baslik_en": "I taught AI a Turkish line dance with no drum. The big uncle took over #shorts",
   "aciklama_en": "8 dancers holding hands, no drum. Nobody sees anybody; each one only feels the pull in their hands. They know the steps but not how fast to take them.\n\n48 lines try at once. Stepping together earns points, letting go or treading on a foot loses them. The worst are dropped, the best are copied with small changes. In generation 1, 45 of 48 lines snapped.\n\nThen I sped up one dancer by 12% and measured how much of it reached the others, 150 runs each: the leader 23%, the child 7%, the 130 kg uncle 37%. Retraining changes the order a little; in some runs the leader matches the uncle.\n\nThe footsteps you hear are the simulation's own steps. The zurna was added later.",
   "video": "1Ig4djTfO0w"
@@ -136,9 +136,68 @@
    "asecko studio"
   ],
   "kategori": "28",
-  "yayin": "2026-12-30 18:30",
+  "yayin": "2027-02-27 18:30",
   "baslik_en": "I taught AI to pass money down a Turkish minibus. It learned to steal on potholes #shorts",
   "aciklama_en": "In a Turkish dolmuş you pay by handing cash forward, person to person, and the change comes back the same way. Here the sender hands over 100 lira and four passengers can hold it, pass it on or pocket it. I never told them when to do which.\n\nThe sender learns too. When money vanishes, they know who had it and whether the road was shaking, but not whether it was dropped or stolen.\n\nIn generation 1, 93 of 100 payments were pocketed. In generation 400 it is 32, and over 20,000 trips 99.9% of the thefts happen on a pothole. The same passengers on smooth asphalt steal 0.1% of the time.\n\nI ran the training 24 times. In 14 runs the theft hid in the potholes. In one run everybody stole and the driver never got paid. The video shows run 13.",
   "video": "8etejF1Maxs"
+ },
+ "as_otopark": {
+  "baslik": "İki yapay zeka kaçıncı nesilde park edebildi? 16 kamerayla izledim #shorts",
+  "aciklama": "Değnekçi arabayı görüyor ama süremiyor. Şoför sürüyor ama hiçbir şey görmüyor. Aralarında altı kelime var: gel, sağ, sol, topla, ileri, dur. Ne anlama geldiklerini kendileri bulacak.\n\n160 çift aynı anda deniyor. Boşluğa girip duran puan alıyor, çarpan kaybediyor. İyiler ufak değişikliklerle çoğalıyor, kötüler eleniyor. Bu bir nesil.\n\n1. nesil: 1280 denemede 0 park.\n2. nesil: 1 park, o da şans.\n50. nesil: %14.\n200. nesil: %48. Bundan sonra yeri 6,7 metreden 5,6 metreye kadar daralttım.\n800. nesil: en iyi çift, 4,2 metrelik arabayı 5,6 metrelik yere 1000 denemede 924 kere soktu.\n\nEkranda her nesilden 16 çift var, son bölümde en iyi çiftin 16 ayrı denemesi.\n\nSırada ne öğretelim?",
+  "etiketler": [
+   "yapay zeka",
+   "park etme",
+   "paralel park",
+   "yapay zeka eğitimi",
+   "simülasyon",
+   "değnekçi",
+   "otopark",
+   "asecko studio"
+  ],
+  "kategori": "28",
+  "yayin": "2026-12-27 21:00",
+  "baslik_en": "Two AIs learn to parallel park. Which generation finally makes it? #shorts",
+  "aciklama_en": "One AI sees the car but can't drive. The other drives but sees nothing. They share six Turkish parking words and have to work out what each one means.\n\n160 pairs try at once. Parking scores, crashing loses, the best are copied with small changes. That is one generation.\n\nGeneration 1: 0 out of 1280. Generation 50: 14%. Generation 200: 48%, then I shrank the gap from 6.7 m to 5.6 m. By generation 800 the best pair fits a 4.2 m car into a 5.6 m gap 924 times out of 1000.",
+  "video": "3MLG7bssuKw"
+ },
+ "as_halay2": {
+  "baslik": "Yapay zekaya halay öğrettim, 250. nesilde hile yaptı #shorts",
+  "yayin": "2026-12-28 19:30",
+  "kategori": "28",
+  "aciklama": "Damat fizik motorunun içinde yaşıyor: 20 eklem, 20 kas, gerçek yerçekimi. Adımı tutturdukça puan alıyor, düşünce ceza yiyor.\n\n1. nesil: 0,7 saniye.\n100. nesil: ortalama 8 saniye.\n250. nesil: 160 denemede hiç düşmedi. Ama ayağını da kaldırmadı, çünkü ayağı yerdeyken düşmüyor.\n800. nesil: tekmeye ayrı ödül koyunca iki ayağı da 35 santim kalktı.\n\nSonra aynı beyni beş kişiye kopyalayıp el ele tutuşturdum. İki saniyede yıkıldılar. El ele durmayı ayrıca öğrenmeleri gerekti.\n\nFigürü bir kez gösterdim, dengeyi ve kasları kendisi çözdü. Hareketlerin hepsi fizik simülasyonundan, elle canlandırma yok.\n\nSırada ne öğretelim?",
+  "etiketler": [
+   "yapay zeka",
+   "halay",
+   "pekiştirmeli öğrenme",
+   "reinforcement learning",
+   "fizik simülasyonu",
+   "düğün",
+   "mujoco",
+   "yapay zeka öğreniyor"
+  ],
+  "baslik_en": "I taught an AI a wedding dance. At generation 250 it cheated #shorts",
+  "aciklama_en": "The groom lives in a physics engine: 20 joints, 20 muscles, real gravity. He scores for matching the step and loses points for falling.\n\nBy generation 250 he never fell in 160 tries, but he had stopped lifting his feet. A separate reward for the kick fixed that around generation 800. Then I copied the brain to five people holding hands, and they collapsed in two seconds.\n\nAll motion comes from the simulation. Nothing is hand animated.",
+  "video": "8tba9RGClZE"
+ },
+ "as_halay_uzun": {
+  "baslik": "Yapay zekaya halay öğrettim: 800 nesil, 160 saat, 1 hile",
+  "yayin": "2026-12-30 19:00",
+  "kategori": "28",
+  "aciklama": "Düğünü yarın olan bir damat, halay bilmiyor. Ayakta durmayı da bilmiyor. Adımı bir kez gösterdim, düşmemeyi ödül ve cezayla kendisi buldu.\n\n00:00 Düğün yarın\n00:13 Gövde: 68 kilo, 20 kas\n00:46 Nesiller\n01:29 Kurnazlık\n02:04 Halaysız damat\n02:21 El ele\n03:01 Davulcu delirdi\n03:23 Omuz\n03:44 Sonuç\n\nDeneyde ne var\nDamat 68 kilo, 20 eklemi ve 20 kası var. Fizik motorunda (MuJoCo) yaşıyor, saniyede 33 kez karar veriyor. Aynı anda 1024 damat deniyor, hepsinin yaşadığı tek bir beyinde toplanıyor. Bir turu bir nesil sayıyorum.\n\nSayılar\n1. nesil: ortalama 0,7 saniye ayakta\n100. nesil: 8 saniye\n200. nesil: 160 denemenin 160'ında düştü\n250. nesil: 160 denemede hiç düşmedi, ama tekmeyi atmıyordu\n800. nesil: iki ayak da 35 santim\nBeş kişi el ele: önce 2 saniye, 20 nesil sonra 160 denemenin 157'si ayakta\n\nHareketlerin hepsi simülasyondan geliyor, elle canlandırma yok. Eğitim normal bir bilgisayarın işlemcisinde yapıldı. Anlatım sesi yapay zeka.\n\nKısa hali: https://youtube.com/shorts/8tba9RGClZE\n\nSırada ne öğretelim?",
+  "etiketler": [
+   "yapay zeka",
+   "yapay zeka öğreniyor",
+   "halay",
+   "pekiştirmeli öğrenme",
+   "reinforcement learning",
+   "fizik simülasyonu",
+   "mujoco",
+   "yapay zeka deneyi",
+   "düğün",
+   "asecko studio"
+  ],
+  "baslik_en": "I taught an AI a Turkish wedding dance: 800 generations, 160 hours, 1 cheat",
+  "aciklama_en": "The groom gets married tomorrow and can't dance halay, the Turkish line dance. He can't stand up either. I showed him the step once. Staying on his feet he had to work out from rewards and penalties.\n\nHe weighs 68 kg, has 20 joints and 20 muscles, and lives in a physics engine (MuJoCo). 1024 grooms practise at once and share one brain.\n\nGeneration 1: 0.7 seconds on his feet. Generation 100: 8 seconds. Generation 200: fell in 160 out of 160 tries. Generation 250: never fell, but he had quietly dropped the kick. Generation 800: both feet reach 35 cm. Then five of them had to hold hands.\n\nAll motion comes from the simulation. The narration is an AI voice, in Turkish.",
+  "video": "jWndPfKMtaA"
  }
 }

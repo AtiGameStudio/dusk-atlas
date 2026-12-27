@@ -162,6 +162,69 @@ def dolmus():
         if not (A[8]-.2<q<A[9]): m.koy(q,tel(220*2**(ez[i%16]/12)),.16,-.25,.2); (m.koy(q,tel(110,.9),.14,.2,.2) if i%4==0 else 0)
         q+=.24 if i%4 else .30; i+=1
     m.koy(A[11]+CFG['sur'][11]+.1,gum(50,1.2),1.0,0,.4); [m.koy(A[11]+CFG['sur'][11]+.15+j*.13,tel(220*2**(h/12),1.4),.3,0,.4) for j,h in enumerate((7,3,0,-5))]; m.bitir()
+def dugun():
+    """Sokak düğünü. argv[3] anlatım klasörü. cfg.muzik [[v0,v1,s0,'davul'|'tam',hız]]: vuruşlar simülasyonun davuluyla aynı saatte (0,5 sn). cfg.ses_olay [[v,tür,şiddet,pan]]"""
+    m=Miks(); n=m.n; r=np.random.default_rng(21); VU=.5; gun=Y('sokak',n) if _var('sokak') else Y('salon',n); m.yatak(gun,[(0,.012),(99999,.012)],.05)
+    def zurna(h,d,on=0):
+        q=T(d); g=np.interp(q,[0,.05],[on*.06,0]); p=np.cumsum(h*2**g*(1+.011*np.sin(2*np.pi*5.8*q)*np.minimum(1,q/.2)))/SR; y=sum(np.sin(2*np.pi*k*p)*a for k,a in ((1,.45),(2,.85),(3,1),(4,.7),(5,.5),(6,.3),(7,.18))); return f(y,500,5200)*np.minimum(1,np.minimum(q/.012,np.maximum(0,d-q)/.03))
+    def dum(): q=T(.5); return np.sin(2*np.pi*(58*q+14*(1-np.exp(-q*26))))*np.exp(-q*7.5)+.25*f(nz(.5),200,900)*np.exp(-q*60)*3
+    def tek(): q=T(.12); return f(nz(.12),1700,6500)*np.exp(-q*48)*2.2
+    EZ=[[(0,1),(1,.5),(4,.5),(5,1),(4,.5),(1,.5),(0,1),(1,.5),(4,.5),(1,1),(0,1)],[(7,1),(8,.5),(7,.5),(5,1),(4,.5),(5,.5),(7,.5),(5,.5),(4,.5),(1,.5),(0,2)],[(12,1),(10,.5),(8,.5),(7,1),(8,.5),(7,.5),(5,.5),(4,.5),(5,.5),(7,.5),(4,.5),(1,.5),(0,1)],[(7,.5),(7,.5),(8,.5),(7,.5),(5,.5),(5,.5),(7,.5),(5,.5),(4,.5),(4,.5),(5,.5),(4,.5),(1,.5),(-2,.5),(0,1)]]
+    for v0,v1,s0,tur,hz in CFG.get('muzik',[]):
+        k0=int(np.ceil(s0/VU-1e-6)); k=k0
+        while (v:=v0+(k*VU-s0)/hz)<v1-.02:
+            b=VU/hz; kz=1 if tur=='tam' else .75; m.koy(v,dum(),(.95 if k%2==0 else .55)*kz,-.1,.18)
+            for o,g in ((.5,.32),(.75,.24)) if k%2==0 else ((.25,.2),(.5,.34)): 
+                if v+o*b<v1: m.koy(v+o*b,tek(),g*kz,.15,.12)
+            if tur=='tam' and k%8==0:
+                q=v
+                for j,(d,u) in enumerate(EZ[(k//8)%4]):
+                    L=min(u*b*1.01,v1-q)
+                    if L>.05: m.koy(q,zurna(440*2**(d/12),L,on=-1 if j%3==0 else 0),.085,.2,.35)
+                    q+=u*b
+                L=min(8*b,v1-v); m.koy(v,zurna(220,L),.035,-.3,.3)
+            k+=1
+    son=-9
+    for v,t,g,p in sorted(CFG.get('ses_olay',[])):
+        if t=='a': m.koy(v,V('adim_tahta',int(v*37),.95+r.random()*.25,.2),.34*g,p,.12)
+        elif t=='d': 
+            m.koy(v,V('kapi_kapan',int(v*3),.85+r.random()*.2,.35),.85*g,p,.2); m.koy(v,gum(60,.5),.7*g,p,.1)
+            if v-son>.25: m.koy(v-.12,homur(140+r.random()*90,.3,.55),.24*g,p,.15); son=v
+        elif t=='rozet': m.koy(v,V('tas_kon',1,1.5,.12),.35*g,0,.1)
+        elif t=='iyi': [m.koy(v+j*.07,nota_c(h,.5),.2*g,0,.25) for j,h in enumerate((659,880,1175))]
+        elif t=='kotu': q=T(.4); m.koy(v,f(np.sign(np.sin(2*np.pi*(170*q-120*q*q))),80,1500)*np.exp(-q*5),.22*g,0,.1)
+        elif t=='cizik': q=T(.35); m.koy(v,f(nz(.35),500,4500)*np.sin(np.pi*np.minimum(1,q/.35))*np.sin(2*np.pi*(14*q-18*q*q)),.5*g,0,.05)
+        elif t=='kalem': [m.koy(v+j*.085+r.random()*.02,f(nz(.07),2200,7000)*np.hanning(int(SR*.07))[:len(T(.07))],.085*g,0,.05) for j in range(5)]
+        elif t=='sayfa': q=T(.45); m.koy(v,f(nz(.45),700,6000)*np.sin(np.pi*q/.45)**2*(1+.6*np.sin(2*np.pi*23*q)),.16*g,0,.1)
+        elif t=='vur': m.koy(v,V('metal_bukul',int(v*3),1.25,.6),.7*g,p,.2); m.koy(v,gum(70,.4),.6*g,p,.1)
+        elif t=='korna': q=T(.28); m.koy(v,f(sum(np.sign(np.sin(2*np.pi*h*q)) for h in (415,523)),200,3000)*np.minimum(1,np.minimum(q/.01,(.28-q)/.02)),.12*g,p,.2)
+        elif t=='alkis': q=T(3.2); m.koy(v,sum(np.convolve((r.random(len(q))<.0011)*r.uniform(.4,1,len(q)),np.exp(-np.arange(700)/110)*r.standard_normal(700))[:len(q)] for _ in range(3))*np.interp(q,[0,.3,2,3.2],[0,1,.8,0]),.12*g,0,.3)
+    if CFG.get('defter'):  # davul çalmayan yerlerde kısık kontrbas yürüyüşü (hicaz)
+        L=[(a-.3,b+.6) for a,b,*_ in CFG['muzik']]; D=[0,7,12,7,5,4,1,4,0,7,10,8,7,5,4,1]; q=.4; i=0
+        while q<SURE-16:
+            if not any(a<q<b for a,b in L): m.koy(q,bas(65.4*2**(D[i%16]/12),.6),.13 if i%2==0 else .09,-.1,.15)
+            q+=.55; i+=1
+    m.bitir()
+def otopark():
+    """Güvenlik odası: telsizden değnekçi bağırışı (iki kayıttan kesik), çarpınca karıncalanma, girince onay sesi. Müzik yok, alttan tek nota gerilim."""
+    m=Miks(); n=m.n; r=np.random.default_rng(31); O=json.load(open(f'{K0}/sahneler/as_otopark_olay.json')); X=[_oku(f'{K0}/dua/ses/{a}.ogg').mean(1) for a in ('as_gel_bagir','as_oto_bagir')]
+    KES={5:(0,[.18,.87,1.61,2.56,3.6,4.68],.36),2:(0,[5.83,6.49,7.39,8.33,9.3],.38),1:(0,[10.18,11.03,11.82,12.78,13.73],.38),3:(0,[14.62,15.38,16.19,17.14,18.09],.44),0:(1,[0,.92,1.82,2.7,3.58],.27),4:(1,[4.48,5.42,6.34,7.26,8.17],.33)}
+    q=m.r; ug=np.sin(2*np.pi*50*q)*.6+np.sin(2*np.pi*100*q)*.4+np.sin(2*np.pi*150*q)*.15; m.a+=(ug*.012+f(nz(SURE),200,1800)[:n]*.006)[:,None]
+    B=O['sinir']+[O['sure']]
+    for a,b in zip(B,B[1:]):  # bölüm boyunca yükselen gerilim
+        d=b-a; t=T(d); h=np.interp(t,[0,d],[55,82]); y=np.sin(2*np.pi*np.cumsum(h)/SR); y=(y+.4*np.sign(y)*abs(y)**.5)*np.interp(t,[0,.3,d-.4,d],[0,.35,1,0]); vur=.55+.45*np.maximum(0,np.sin(2*np.pi*(2 if d<8 else 2.5)*t))**3; m.koy(a,y*vur,.13,0,.1); m.koy(a-.02,V('saat_tik',0,.6,.1),.7,0,.1); m.koy(a,f(nz(.12),1500,7000)*np.exp(-T(.12)*30),.12)
+    i=0; son=-9; sc=-9
+    for v,k,p,w in O['olay']:
+        if k=='w':
+            if v-son<.36: continue
+            son=v; i+=1; z,L,U=KES[w]; y=X[z][int(L[i%len(L)]*SR):][:int(U*SR)].copy(); y[-1800:]*=np.linspace(1,0,1800); y/=abs(y).max(); y=np.tanh(f(y,480,2700)*3.2); y+=f(nz(len(y)/SR),900,3000)[:len(y)]*.05; m.koy(v,y,.42,0,.12); m.koy(v+len(y)/SR,f(nz(.05),1200,4000),.10)
+        elif k=='ok': [m.koy(v+j*.075,nota_c(h,.6),.26*(1 if w==1 else .8),p,.2) for j,h in enumerate((784,1175))]
+        elif k=='c':
+            gz=w*(1 if v-sc>.12 else .5); sc=v; m.koy(v,V('kapi_kapan',int(v*9),1.1+r.random()*.5,.3),.9*gz,p,.15); m.koy(v,metal(700+r.random()*600,.4,12),.10*gz,p,.15); q=T(.45); m.koy(v+.1,f(nz(.45),700,8000)*np.exp(-q*5),.20*gz,p,.05)
+        else: q=T(.5); m.koy(v,np.sign(np.sin(2*np.pi*160*q))*np.minimum(1,(.5-q)/.05)*.5,.10*w,p,.1)
+    m.bitir(hedef=.13)
+def _var(ad): import glob; return bool(glob.glob(f'{K0}/osl_sesler/{ad}_*.ogg'))
+K0=os.path.dirname(os.path.abspath(__file__))
 def sm(u): u=min(1,max(0,u)); return u*u*(3-2*u)
 from osl_ses import _FF,_oku
-{'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}[ad]()
+{'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()

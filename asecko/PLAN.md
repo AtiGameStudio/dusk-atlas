@@ -58,17 +58,20 @@ Sistemi merak eden uzun videodan izlesin. 8–12 dk, yatay, anlatımlı. Akış:
 |---|---|---|---|---|---|
 | 26 Ara Cmt 18:30 | Short | **Gel gel gel** (as_gel) | değnekçi görür, şoför sürer | girip duran + / çarpan − | hangi kelime ne demek olacak |
 | 27 Ara Paz 19:00 ✔ yüklendi | Bu ne? | Terlik | kesitler akar, acemi yapay zeka tahmin eder | | kaçıncı karede bilinir |
-| 28 Ara Pzt 19:30 ✔ yüklendi | Short | **Halay** | halaybaşı, ortadakiler, sondaki çocuk; el ele | aynı adımda + / ayağa basan, kopan − | ritmi kim belirleyecek: baştaki mi, en ağır olan mı |
-| 30 Ara Çar 18:30 ✔ yüklendi | Short | **Dolmuşta para uzatmak** | arka yolcu, aradakiler, şoför; para ve para üstü ters yönde | yerine ulaşan + / düşen, kaybolan − | aradakiler parayı cebine atmayı öğrenir mi |
+| 27 Ara Paz 21:00 ✔ | Short | **Otopark, 16 kamera** | değnekçi + şoför | park + / çarpma − | kaçıncı nesilde park eder |
+| 28 Ara Pzt 19:30 | Short | **Halay 2** | damat, sonra beş kişi el ele | figür + / düşme − / tekme + | halayı öğrenecek mi, kaçıncı nesilde |
+| 30 Ara Çar 19:00 | **UZUN 1** | Halay deney defteri | aynı | + üç deney | ödülsüz halay, hızlı davul, omuz |
+| 27 Şub'a ertelendi | Short | **Dolmuşta para uzatmak** | arka yolcu, aradakiler, şoför; para ve para üstü ters yönde | yerine ulaşan + / düşen, kaybolan − | aradakiler parayı cebine atmayı öğrenir mi |
 | 31 Ara Per 19:00 | Bu ne? | Kediye benziyor | son 40 katmanda müdür kafası çıkar | | |
-| 2 Oca Cmt 18:30 | Short | Klima kumandası | üşüyen, terleyen, müdür; tek kumanda | rahat sıcaklık + / yakalanan − | ortak derece mi, gizli savaş mı |
-| **3 Oca Paz 14:00** | **UZUN 1** | Gel gel gel: kendi dilini uyduran ikili | aynı roller | aynı | yeni: değnekçileri takas et; 12 eğitimin sözlükleri; 2 kelimeyle park; şoför de konuşursa |
+| **2 Oca Cmt 18:30** | Short | **Askılı tepsiyle çay** (`asecko/rl/cay_egit.py`) | yürüyen beyin + zincirli tepsi, 6 bardak | yol alan + / dökülen çay − / düşen − | kaçıncı nesilde çayı dökmeden getirir |
+| sonra | Short | Klima kumandası | üşüyen, terleyen, müdür; tek kumanda | rahat sıcaklık + / yakalanan − | ortak derece mi, gizli savaş mı |
+| **10 Oca Paz 14:00** | **UZUN 2** | Gel gel gel: kendi dilini uyduran ikili | aynı roller | aynı | yeni: değnekçileri takas et; 12 eğitimin sözlükleri; 2 kelimeyle park; şoför de konuşursa |
 | 4 Oca Pzt 19:00 | Bu ne? | Döner | kesit döndükçe incelir | | |
 | 5 Oca Sal 19:30 | Short | Son baklava | ev sahibi, misafir, çocuk | yiyen + / ilk isteyen ayıplanır − | ısrar kaç tur sürer, çocuk ne yapar |
 | 7 Oca Per 18:30 | Short | Aidat piramidi | yönetici, kapıcı, ödeyen, ödemeyen; asansör ortak | çalışan asansör + / ödenen aidat − | asansörü kim ayakta tutar, kaç kaçak apartmanı batırır |
 | 8 Oca Cum 19:00 | Bu ne? | 180. katmanda kaza | kedi yazıcıya çarpar | | |
-| 9 Oca Cmt 18:30 | Short | Sandalye icat etmek | tasarlayan ve oturan | ayakta kalan + / devrilen − | sandalyeye benzeyecek mi (`asecko/fizik/sandalye.js`, test zorlaşacak) |
-| **10 Oca Paz 14:00** | **UZUN 2** | Ofis: piramit nasıl çöker | çay → çalışan → müdür; yeni: çaycı, insan kaynakları | yaşayan çoğalır | yeni: zam, uzaktan çalışma, tek müdür |
+| 9 Oca Cmt 18:30 | Short | BOŞ: yeni fikir gerek | | | sandalye elendi |
+| sonra | uzun | Ofis: piramit nasıl çöker | çay → çalışan → müdür; yeni: çaycı, insan kaynakları | yaşayan çoğalır | yeni: zam, uzaktan çalışma, tek müdür |
 | 11 Oca Pzt 19:30 | Short | Kuyruğa kaynamak | sıradaki, kaynayan, "sıra burada" diyen | erken varan + / yakalanan − | itiraz etmek öğrenilir mi |
 | 12 Oca Sal 19:00 | Bu ne? | İzleyicinin nesnesi | yorumdan | | |
 | 13 Oca Çar 18:30 | Short | Yorumdan seçilen görev | | | |
@@ -76,6 +79,7 @@ Sistemi merak eden uzun videodan izlesin. 8–12 dk, yatay, anlatımlı. Akış:
 | **17 Oca Paz 14:00** | **UZUN 3** | O güne kadar en çok izlenen Short'un uzunu (veri yoksa Halay) | | | |
 
 Kullanıcının en sevdikleri: gel gel gel, halay, dolmuş, ofis. Görüntü her videoda değişir: gel = halı ve oyuncak araba; ofis = mürekkep; halay, dolmuş, klima için yeni stil seç. Simülasyonun sonucu takvimdeki beklentiye uymazsa sonuç neyse o anlatılır.
+**Elenenler (27 Ara, konu_ara):** sandalye icat etmek ("I Asked AI to Invent a Chair Without Showing It One", 6 saat önce), düz yürüme yarışı (Türkçede bu hafta 3 tane). Yürüme beyinleri çaycı eğitiminin başlangıcı oldu.
 **Elenenler (25 Ara, konu_ara):** batıl inanç ("We Rewarded 200 AIs for Nothing", 11 gün önce; güvercin deneyi de çok), kanepeyi merdivenden çıkarmak ("I Made Two AIs Move a Couch Upstairs", 4 gün önce), kulaktan kulağa (yapılmış). Bayramda el öpme kuyruğu → Ramazan Bayramı haftasına.
 
 ### Gel gel gel nasıl üretilir
@@ -86,6 +90,13 @@ Tohum 1–12, 300 nesil: 11'i park etmeyi öğrendi, 12 sözlüğün hiçbiri ay
 `node asecko/halay/dene.mjs 2 160 h2.json` (~40 sn; eğitim + tempo sınavı) → `tara.mjs h2.json` (150 denemelik sınav) → `python iso/as_anlat.py as_halay ha` → `node asecko/halay/pisir.mjs h2.json ha/as_halay.json holay.json` → `cd iso && python as_ses.py as_halay halay.wav ha holay.json` → kaydet.js üç parça paralel.
 Ders: 30 denemelik ölçüm yanılttı (halaybaşı %3 çıktı, 150 denemede %23). Videoya girecek her oran en az 150 denemeyle ölçülür. Üç uzun eğitimde de çocuk en az, dayı ilk ikide.
 Stil: kanaviçe (`as_halay.js` içindeki `dik()`), başka videoda tekrar kullanma.
+
+### Halay 2 (27 Ara, gerçek öğrenme) nasıl üretilir
+`asecko/rl/halay_egit.py` PPO. Sıra: tek kişi 367 nesil (`TEKME=0`) → `TEKME=1` 125 nesil (tekme ödülü; yalnız sol ayak kalktı) → tekme ödülü genişletildi 310 nesil (iki ayak 34–35 cm, 48/48 ayakta) → beşli zincir (`5`, el ele). Ölçümler: `halay_kos.py`, `halay_deney.py` (hızlı davul, omuz).
+Kurnazlık: ilk beyin düşmemeyi ayağını kaldırmayarak öğrenmişti (en fazla 7 cm). Ödülde neyi ayrıca ölçmezsen onu atlar; her eğitimden sonra hareketin kendisini ölç.
+Çizim: `halay_video.py <senaryo> tek.pt zincir.pt <anlatım> t2=.. t3=..` → `as_ses.py` → `araclar/parca_kaydet.sh`. Short = sokak düğünü (`as_dugun.js`); uzun = deney defteri (`cfg.defter`). İki stil de başka videoda tekrar kullanılmaz.
+
+DERS (27 Ara): MuJoCo'da qpos sırası gövde ağacına göredir (bel, kollar, bacaklar), `EKLEM` sırası değil. `halay_egit.py` referans eklem açılarını yanlış eklemle karşılaştırıyor; damat figürü ayak ve gövde ödülünden öğrendi. Ayakta kalma ve ayak yüksekliği doğrudan fizikten ölçüldüğü için videolardaki sayılar geçerli. Yeni halay eğitiminde `cay_egit.QS` sıralamasını kullan.
 
 ### Dolmuş nasıl üretildi (26 Ara)
 `node asecko/dolmus/tara.mjs 1 24` (24 eğitim) → `python iso/as_anlat.py as_dolmus do` → `node asecko/dolmus/pisir.mjs do/as_dolmus.json olay.json` → `cd iso && python as_ses.py as_dolmus x.wav do olay.json` → kaydet.js beş parça paralel (~40 sn).
