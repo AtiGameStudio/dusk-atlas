@@ -1,0 +1,153 @@
+{
+ "ad": "tunel",
+ "sahne": "tunel",
+ "ortam": "pad",
+ "sure": 3600,
+ "fps": 30,
+ "buyut": "yumusak",
+ "nefes": 12,
+ "inis": [
+  [
+   0,
+   1
+  ],
+  [
+   900,
+   0.8
+  ],
+  [
+   2400,
+   0.55
+  ],
+  [
+   3600,
+   0.45
+  ]
+ ],
+ "pad": {
+  "akorlar": [
+   [
+    38,
+    50,
+    57,
+    60,
+    65
+   ],
+   [
+    34,
+    46,
+    53,
+    57,
+    62
+   ],
+   [
+    41,
+    53,
+    60,
+    64,
+    69
+   ],
+   [
+    36,
+    48,
+    55,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    58,
+    62,
+    65
+   ],
+   [
+    34,
+    46,
+    53,
+    60,
+    62
+   ]
+  ],
+  "akor_sn": 210,
+  "gecis": 80,
+  "lp": 820,
+  "binaural": [
+   [
+    0,
+    6
+   ],
+   [
+    1200,
+    4
+   ],
+   [
+    2400,
+    2.5
+   ],
+   [
+    3600,
+    2
+   ]
+  ],
+  "tasiyici": 112,
+  "binaural_kaz": 0.02
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 300,
+  "badge": "1 SAAT",
+  "lines": [
+   {
+    "text": "HİPNOZ MÜZİĞİ",
+    "size": 38,
+    "bold": true,
+    "spacing": 4,
+    "y": 56
+   },
+   {
+    "text": "ekrana bak, yavaşla, uyu",
+    "size": 16,
+    "y": 330,
+    "color": "#f3d6ff"
+   }
+  ],
+  "k": 1.7
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Hipnoz Müziği | Uyku Getiren Müzik, Yavaş Delta Dalgaları | 1 Saat",
+  "description": "Dönen sarmala bak, gözlerin ağırlaşınca kapat. Müzik sen uyuduktan sonra da aynı yavaşlıkta sürüyor.\n\nBir saat boyunca yalnızca alçak, sıcak tonlar var: yağmur, piyano, konuşma ya da ani ses yok. Hafif binaural katman 6 Hz'ten başlayıp 40. dakikada 2,5 Hz'e, sonunda 2 Hz'e iniyor. Delta dediğimiz aralık 0,5–4 Hz. Bu katmanı duymak için kulaklık gerekir, müzik hoparlörden de dinlenir.\n\nEkrandaki sarmal her 12 saniyede bir nefes alır gibi kalınlaşıp inceliyor. İstersen nefesini ona uydur. Gece ilerledikçe ışığı kısılıyor.\n\nBu bir rahatlama müziğidir. Sözlü hipnoz ya da telkin içermez, tıbbi tedavi değildir. Araç kullanırken dinlemeyin.\n\nSes ve görüntü Dusk Atlas için sıfırdan üretildi.",
+  "tags": [
+   "hipnoz müziği",
+   "hipnoz müzikleri",
+   "uyku hipnozu",
+   "delta dalgaları",
+   "uyku getiren müzikler",
+   "uyku müziği",
+   "uyku meditasyonu",
+   "uyku frekansı",
+   "hipnoz sesi",
+   "derin uyku müziği"
+  ]
+ },
+ "sarmal": 3,
+ "yon": 1,
+ "renk": [
+  [
+   0.42,
+   0.16,
+   0.72
+  ],
+  [
+   0.16,
+   0.22,
+   0.62
+  ],
+  [
+   0.95,
+   0.55,
+   0.85
+  ]
+ ]
+}

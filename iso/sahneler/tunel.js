@@ -12,7 +12,7 @@ export async function kur(cfg) {
 in vec2 p; void main(){ gl_Position = vec4(p,0.,1.); }`;
   const fs = `#version 300 es
 precision highp float;
-uniform vec2 R; uniform float T, B, D, K, S, NK, YON; uniform vec3 CA, CB, CC; out vec4 o;
+uniform vec2 R; uniform float T, B, D, K, S, NK, YON, SP; uniform vec3 CA, CB, CC; out vec4 o;
 float h(vec2 p){ p = fract(p*vec2(123.34,456.21)); p += dot(p,p+45.32); return fract(p.x*p.y); }
 float h1(float x){ return fract(sin(x*127.1)*43758.5453); }
 float n2(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
@@ -36,8 +36,9 @@ void main(){
   float akis = t*.11*YON;
   float hal = 0.;
   float u = z + akis;
-  float f = fract(u), id = floor(u);
-  float kal = .035 + .02*h1(id);
+  if (SP > .5) u = SP*a/6.2832 + 1.15*log(r + .015) - t*.075*YON;   // sarmal (cfg.sarmal = kol sayısı)
+  float f = fract(u), id = SP > .5 ? 0. : floor(u);
+  float kal = SP > .5 ? .15 + .03*br : .035 + .02*h1(id);
   hal += exp(-pow((f-.5)/kal, 2.)) * (.6 + .4*h1(id*3.3));
   float f2 = fract(u*2. + .25); hal += .35*exp(-pow((f2-.5)/.03, 2.));
   hal *= (.75 + .25*sin(a*3. + t*.05 + id) * sin(a*5. - t*.04)) * (K > 1.01 ? 1.6 : 1.);   // halkada yumuşak dalgalanma; kapakta parlak
@@ -60,7 +61,7 @@ void main(){
   const bf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, bf); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
   const lp = gl.getAttribLocation(pr, 'p'); gl.enableVertexAttribArray(lp); gl.vertexAttribPointer(lp, 2, gl.FLOAT, false, 0, 0);
   const U = n => gl.getUniformLocation(pr, n);
-  const uR = U('R'), uT = U('T'), uB = U('B'), uD = U('D'), uK = U('K'), uS = U('S'), uN = U('NK'), uY = U('YON'), uA = U('CA'), uBb = U('CB'), uC = U('CC');
+  const uR = U('R'), uT = U('T'), uB = U('B'), uD = U('D'), uK = U('K'), uS = U('S'), uN = U('NK'), uY = U('YON'), uA = U('CA'), uBb = U('CB'), uC = U('CC'), uSp = U('SP');
   const RN = cfg.renk || [[.10,.35,.95],[.30,.20,.85],[.15,.75,1.]];
   gl.viewport(0, 0, GW, GH);
   const th = cfg.thumb || {};
@@ -70,7 +71,7 @@ void main(){
     const br = 0.5 - 0.5 * Math.cos(2 * Math.PI * t / NEFES);
     const giris = Math.min(1, .65 + .35 * t / 3);  // ilk kare siyah olmasın (kalite kapısı: 3 sn siyah = KALDI)
     gl.uniform2f(uR, GW, GH); gl.uniform1f(uT, t); gl.uniform1f(uB, cfg.kapak ? .75 : br);
-    gl.uniform1f(uD, cfg.kapak ? 1 : egri(INIS, t)); gl.uniform1f(uK, cfg.kapak ? 1.05 : giris); gl.uniform1f(uS, cfg.nefes || 10); gl.uniform1f(uN, cfg.kenar || 0); gl.uniform1f(uY, cfg.yon || 1); gl.uniform3fv(uA, RN[0]); gl.uniform3fv(uBb, RN[1]); gl.uniform3fv(uC, RN[2]);
+    gl.uniform1f(uD, cfg.kapak ? 1 : egri(INIS, t)); gl.uniform1f(uK, cfg.kapak ? (th.k || 1.05) : giris); gl.uniform1f(uS, cfg.nefes || 10); gl.uniform1f(uN, cfg.kenar || 0); gl.uniform1f(uY, cfg.yon || 1); gl.uniform1f(uSp, cfg.sarmal || 0); gl.uniform3fv(uA, RN[0]); gl.uniform3fv(uBb, RN[1]); gl.uniform3fv(uC, RN[2]);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     c.imageSmoothingQuality = 'high'; c.drawImage(gc, 0, 0, W, H);
     if (cfg.kapak && th.lines) {
