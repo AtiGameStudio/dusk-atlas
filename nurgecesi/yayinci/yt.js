@@ -29,12 +29,13 @@ async function boyut(kaynak) {
 function txtAyir(m) {
   const b = {}; let c = null;
   for (const st of m.split(/\r?\n/)) {
-    const h = st.trim().match(/^(?:=== ?(.+?) ?===|([A-ZÇĞİÖŞÜ ]{4,}):)$/);
+    const h = st.trim().match(/^(?:=== ?(.+?) ?===|([A-ZÇĞİÖŞÜ ]{4,}(?: \((?:EN|TR)\))?):)$/);
     if (h) { c = (h[1] || h[2]).trim(); b[c] = []; continue; }
+    if (/^--- .+ ---$/.test(st.trim())) { c = null; continue; }  // "--- Turkce ceviri ---" ayracı
     if (c) b[c].push(st);
   }
   const al = (...k) => { for (const x of k) if (b[x]) return b[x].join('\n').trim(); return ''; };
-  const trB = al('BAŞLIK (TR çeviri)'), trA = al('AÇIKLAMA (TR çeviri)');
+  const trB = al('BAŞLIK (TR çeviri)', 'BASLIK (TR)'), trA = al('AÇIKLAMA (TR çeviri)', 'ACIKLAMA (TR)');
   return { baslik: al('BAŞLIK', 'TITLE', 'TITLE (EN)'), aciklama: al('AÇIKLAMA', 'DESCRIPTION', 'DESCRIPTION (EN)'),
     yerel: trB ? { tr: { title: trB.slice(0, 100), description: trA } } : null,
     etiketler: al('ETİKETLER', 'TAGS').replace(/\n/g, ',').split(',').map(t => t.trim()).filter(Boolean) };

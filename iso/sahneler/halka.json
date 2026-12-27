@@ -1,0 +1,160 @@
+{
+ "ad": "halka",
+ "sahne": "halka",
+ "ortam": "pad",
+ "sure": 10800,
+ "fps": 30,
+ "buyut": "yumusak",
+ "inis": [
+  [
+   0,
+   1
+  ],
+  [
+   1800,
+   0.8
+  ],
+  [
+   5400,
+   0.55
+  ],
+  [
+   10800,
+   0.42
+  ]
+ ],
+ "pad": {
+  "akorlar": [
+   [
+    33,
+    45,
+    52,
+    55,
+    59
+   ],
+   [
+    38,
+    50,
+    57,
+    60,
+    64
+   ],
+   [
+    29,
+    41,
+    48,
+    55,
+    60
+   ],
+   [
+    36,
+    43,
+    52,
+    55,
+    62
+   ],
+   [
+    31,
+    43,
+    50,
+    57,
+    59
+   ],
+   [
+    38,
+    45,
+    53,
+    57,
+    64
+   ],
+   [
+    33,
+    45,
+    52,
+    57,
+    60
+   ]
+  ],
+  "akor_sn": 300,
+  "gecis": 100,
+  "lp": 700,
+  "detune_l": [
+   -0.7,
+   -0.2,
+   0.4,
+   0.9
+  ],
+  "detune_r": [
+   -1.2,
+   -0.3,
+   0.2,
+   0.8
+  ],
+  "binaural": [
+   [
+    0,
+    7
+   ],
+   [
+    1200,
+    5
+   ],
+   [
+    3600,
+    3
+   ],
+   [
+    7200,
+    2
+   ],
+   [
+    10800,
+    2
+   ]
+  ],
+  "tasiyici": 98,
+  "binaural_kaz": 0.02
+ },
+ "thumb": {
+  "hazir": true,
+  "t": 300,
+  "k": 1.7,
+  "badge": "3 SAAT",
+  "lines": [
+   {
+    "text": "UYKU HİPNOZU",
+    "size": 40,
+    "bold": true,
+    "spacing": 4,
+    "y": 60
+   },
+   {
+    "text": "her halka bir öncekinden yavaş",
+    "size": 17,
+    "y": 332,
+    "color": "#ffe3b8"
+   }
+  ]
+ },
+ "yt": {
+  "dil": "tr",
+  "title": "Uyku Hipnozu Müziği | Suda Yavaşlayan Halkalar, Derin Uyku İçin | 3 Saat",
+  "description": "Karanlık suya bir damla düşüyor, halkası sana doğru yayılıyor. İlk dakikalarda damlaların arası 7 saniye. İkinci saatin sonuna doğru 16 saniyeye çıkıyor. Halkaları say, sayıyı kaçırınca bırak.\n\nDamla sesi yok, konuşma ve telkin de yok. Üç saat boyunca yalnızca alçak, sıcak tonlar çalıyor ve akorlar beş dakikada bir değişiyor. Hafif binaural katman 7 Hz'te başlayıp ikinci saatin sonunda 2 Hz'e iniyor. Onu duymak için kulaklık gerekir, müzik hoparlörden de dinlenir.\n\nEkranın ışığı gece boyunca kısılıyor.\n\nBu bir rahatlama müziğidir, tıbbi tedavi değildir. Araç kullanırken dinlemeyin.\n\nSes ve görüntü Dusk Atlas için sıfırdan üretildi.",
+  "tags": [
+   "uyku hipnozu",
+   "hipnoz müziği",
+   "hipnoz müzikleri",
+   "uyku müziği 3 saat",
+   "derin uyku müziği",
+   "delta dalgaları",
+   "uyku getiren müzik",
+   "uyku meditasyonu",
+   "su halkaları",
+   "uyku frekansı"
+  ]
+ },
+ "ara": [
+  7,
+  16
+ ]
+}
