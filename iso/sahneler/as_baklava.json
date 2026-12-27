@@ -1,0 +1,499 @@
+{
+ "ad": "as_baklava",
+ "sahne": "as_baklava",
+ "sure": 59.87,
+ "fps": 30,
+ "dikey": true,
+ "buyut": "yumusak",
+ "anlatim": {
+  "ses": "Enceladus",
+  "satir": [
+   "Tabakta tek dilim baklava kaldı. Masada üç yapay zeka var.",
+   "Ev sahibi ısrar ettikçe itibar kazanır. Baklavayı kendi yerse rezil olur.",
+   "Misafir baklavayı istiyor ama ısrar edilmeden uzanırsa ayıplanır.",
+   "Çocuğun ayıpla işi yok. Tek derdi yakalanmamak.",
+   "Hiçbirine ne yapacağını söylemedim. İyi puan alanlar çoğalıyor. Buna bir nesil diyorum.",
+   "Birinci nesil. Ev sahibi, misafirin gözünün önünde baklavayı kendi yiyor.",
+   "Yirmi birinci nesil. Israr etmeyi öğrendi. Misafir ikinci ısrarı bekliyor, sonra alıyor.",
+   "Bitti sandım. Ama aynı eğitimi yirmi dört ayrı evde baştan yaptım.",
+   "On dört evde aynısı oldu. On evde misafir başka bir şey öğrendi.",
+   "Yok, almayayım.",
+   "O on evde baklavayı yüzde yetmiş üç çocuk yedi.",
+   "Çünkü iki büyük aynı anda konuşurken kimse tabağa bakmıyor."
+  ]
+ },
+ "evler": [
+  "g",
+  "c",
+  "g",
+  "g",
+  "c",
+  "c",
+  "g",
+  "g",
+  "g",
+  "c",
+  "c",
+  "g",
+  "c",
+  "c",
+  "g",
+  "c",
+  "g",
+  "c",
+  "g",
+  "c",
+  "g",
+  "g",
+  "g",
+  "g"
+ ],
+ "anlat": [
+  0.5,
+  5.01,
+  9.63,
+  13.93,
+  17.59,
+  23.07,
+  29.75,
+  38.06,
+  42.2,
+  47.84,
+  49.26,
+  53.82
+ ],
+ "sur": [
+  4.16,
+  4.32,
+  4.0,
+  3.16,
+  5.08,
+  4.38,
+  5.31,
+  3.79,
+  3.74,
+  0.92,
+  3.06,
+  2.85
+ ],
+ "sahneler": [
+  {
+   "v": [
+    0,
+    4.89
+   ],
+   "olay": [
+    [
+     1.6,
+     "h",
+     "uzan"
+    ],
+    [
+     2.4,
+     "c",
+     "uzan"
+    ]
+   ]
+  },
+  {
+   "v": [
+    4.89,
+    9.510000000000002
+   ],
+   "olay": [
+    [
+     5.109999999999999,
+     "h",
+     "isr",
+     "buyur!"
+    ],
+    [
+     7.21,
+     "h",
+     "isr",
+     "vallahi al!"
+    ]
+   ],
+   "tur": [
+    "h",
+    "Ev sahibi",
+    "Hospes insistens"
+   ]
+  },
+  {
+   "v": [
+    9.510000000000002,
+    13.81
+   ],
+   "olay": [
+    [
+     10.030000000000001,
+     "g",
+     "uzan"
+    ],
+    [
+     11.93,
+     "g",
+     "uzan"
+    ]
+   ],
+   "tur": [
+    "g",
+    "Misafir",
+    "Conviva recusans"
+   ]
+  },
+  {
+   "v": [
+    13.81,
+    17.47
+   ],
+   "olay": [
+    [
+     14.43,
+     "c",
+     "uzan"
+    ],
+    [
+     16.03,
+     "c",
+     "yak",
+     "hop!"
+    ]
+   ],
+   "tur": [
+    "c",
+    "Çocuk",
+    "Puer furtivus"
+   ]
+  },
+  {
+   "v": [
+    17.47,
+    22.95
+   ],
+   "olay": [
+    [
+     18.39,
+     "h",
+     "uzan"
+    ],
+    [
+     19.49,
+     "g",
+     "uzan"
+    ],
+    [
+     20.59,
+     "c",
+     "uzan"
+    ]
+   ]
+  },
+  {
+   "v": [
+    22.95,
+    29.63
+   ],
+   "olay": [
+    [
+     24.77,
+     "h",
+     "ye",
+     "bana!"
+    ]
+   ],
+   "nesil": "1. nesil",
+   "oran": [
+    0.4988,
+    0.3578,
+    0.1432
+   ],
+   "og": 4.0
+  },
+  {
+   "v": [
+    29.63,
+    37.940000000000005
+   ],
+   "olay": [
+    [
+     31.05,
+     "h",
+     "isr",
+     "buyur!"
+    ],
+    [
+     31.9,
+     "c",
+     "yak",
+     "hop!"
+    ],
+    [
+     32.95,
+     "h",
+     "isr",
+     "vallahi al!"
+    ],
+    [
+     33.45,
+     "g",
+     "al",
+     "eh, madem"
+    ]
+   ],
+   "nesil": "21. nesil",
+   "oran": [
+    0.0462,
+    0.5761,
+    0.3777
+   ],
+   "og": 5.2
+  },
+  {
+   "v": [
+    37.940000000000005,
+    47.720000000000006
+   ],
+   "izgara": 1,
+   "ac": 42.400000000000006,
+   "olay": []
+  },
+  {
+   "v": [
+    47.720000000000006,
+    49.14
+   ],
+   "olay": [
+    [
+     47.59,
+     "h",
+     "isr",
+     "buyur!"
+    ],
+    [
+     47.84,
+     "g",
+     "ret",
+     "yok, almayayım"
+    ]
+   ]
+  },
+  {
+   "v": [
+    49.14,
+    53.7
+   ],
+   "olay": [
+    [
+     49.36,
+     "h",
+     "isr",
+     "buyur!"
+    ],
+    [
+     49.78,
+     "g",
+     "ret",
+     "yok, almayayım"
+    ],
+    [
+     50.21,
+     "c",
+     "kap"
+    ]
+   ],
+   "oran": [
+    0.0055,
+    0.265,
+    0.7295
+   ],
+   "og": 2.0
+  },
+  {
+   "v": [
+    53.7,
+    59.87
+   ],
+   "olay": [
+    [
+     54.02,
+     "h",
+     "isr",
+     "buyur!"
+    ],
+    [
+     54.44,
+     "g",
+     "ret",
+     "yok, almayayım"
+    ],
+    [
+     54.87,
+     "c",
+     "kap"
+    ],
+    [
+     57.12,
+     "h",
+     "isr",
+     "buyur!"
+    ],
+    [
+     57.82,
+     "g",
+     "ret",
+     "yok, almayayım"
+    ]
+   ]
+  }
+ ],
+ "yazi": [
+  [
+   0.5,
+   2.63,
+   "Son dilim baklava.",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   2.63,
+   4.76,
+   "Üç yapay zeka.",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   5.01,
+   7.22,
+   "Israr ettikçe itibar kazanır.",
+   {
+    "y": 1410
+   }
+  ],
+  [
+   7.22,
+   9.43,
+   "Kendi yerse rezil olur.",
+   {
+    "y": 1410
+   }
+  ],
+  [
+   9.63,
+   11.68,
+   "İstiyor.",
+   {
+    "y": 1410
+   }
+  ],
+  [
+   11.68,
+   13.73,
+   "Ama ısrarsız uzanan ayıplanır.",
+   {
+    "y": 1410
+   }
+  ],
+  [
+   13.93,
+   15.56,
+   "Ayıpla işi yok.",
+   {
+    "y": 1410
+   }
+  ],
+  [
+   15.56,
+   17.19,
+   "Tek derdi yakalanmamak.",
+   {
+    "y": 1410
+   }
+  ],
+  [
+   17.59,
+   20.18,
+   "Ne yapacaklarını söylemedim.",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   20.18,
+   22.77,
+   "İyi puan alan çoğalır: bir nesil.",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   23.07,
+   27.55,
+   "Ev sahibi kendi yiyor.",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   29.75,
+   32.45,
+   "Israr etmeyi öğrendi.",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   32.45,
+   35.16,
+   "Misafir ikinciyi bekliyor.",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   38.06,
+   41.95,
+   "24 ev, aynı eğitim baştan.",
+   {
+    "y": 236
+   }
+  ],
+  [
+   49.26,
+   52.42,
+   "Bu 10 evde çocuk: %73",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   53.82,
+   55.3,
+   "İki büyük konuşurken",
+   {
+    "y": 1330
+   }
+  ],
+  [
+   55.3,
+   56.77,
+   "kimse tabağa bakmıyor.",
+   {
+    "y": 1330
+   }
+  ]
+ ],
+ "zaman": [
+  [
+   0,
+   0
+  ],
+  [
+   59.87,
+   59.87
+  ]
+ ]
+}

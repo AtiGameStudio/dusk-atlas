@@ -11,7 +11,10 @@ print(" ".join(k.word.strip() for k in w)); nr = lambda t: re.sub(r"[^a-z0-9çğ
 A = [nr(k.word) for k in w]; H = []; sinir = []
 for c in S: sinir.append(len(H)); H += [nr(q) for q in c.split()]
 esle = {b + i: a + i for a, b, n in difflib.SequenceMatcher(None, A, H, autojunk=False).get_matching_blocks() for i in range(n)}
-print("eşleşen kelime", len(esle), "/", len(H)); bas = [max(0, next(esle[k] - (k - s) for k in range(s, len(H)) if k in esle)) for s in sinir]; son = []
+print("eşleşen kelime", len(esle), "/", len(H)); bas = []
+for i, x0 in enumerate(sinir):  # satır başı: önceki satırın son eşleşeni ile bu satırın ilk eşleşeni arasındaki en uzun sessizlik (sayılar rakamla yazıldığı için kelime saymak yanıltıyor)
+    e = next((esle[k] for k in range(x0, len(H)) if k in esle), len(w)-1); o = max([esle[k] for k in range(x0) if k in esle], default=-1); bas.append(0 if i == 0 else max(range(o+1, e+1), key=lambda j: w[j].start-w[j-1].end, default=e))
+son = []
 for i, b in enumerate(bas):
     e = (bas[i + 1] if i + 1 < len(bas) else len(w)) - 1; t0 = max(0, w[b].start - .08); t1 = min(len(x) / 48000, w[e].end + .22)
     if i + 1 < len(bas): t1 = min(t1, max(w[e].end + .02, w[bas[i + 1]].start - .05))

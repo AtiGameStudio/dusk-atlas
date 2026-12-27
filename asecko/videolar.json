@@ -199,5 +199,140 @@
   "baslik_en": "I taught an AI a Turkish wedding dance: 800 generations, 160 hours, 1 cheat",
   "aciklama_en": "The groom gets married tomorrow and can't dance halay, the Turkish line dance. He can't stand up either. I showed him the step once. Staying on his feet he had to work out from rewards and penalties.\n\nHe weighs 68 kg, has 20 joints and 20 muscles, and lives in a physics engine (MuJoCo). 1024 grooms practise at once and share one brain.\n\nGeneration 1: 0.7 seconds on his feet. Generation 100: 8 seconds. Generation 200: fell in 160 out of 160 tries. Generation 250: never fell, but he had quietly dropped the kick. Generation 800: both feet reach 35 cm. Then five of them had to hold hands.\n\nAll motion comes from the simulation. The narration is an AI voice, in Turkish.",
   "video": "jWndPfKMtaA"
+ },
+ "as_baklava": {
+  "baslik": "Yapay zekalar son baklavayı paylaşamadı. Kim yedi? #shorts",
+  "yayin": "2026-12-31 19:00",
+  "kategori": "28",
+  "aciklama": "Masada ev sahibi, misafir ve çocuk var. Ortada tek dilim baklava.\n\nBaklavayı yiyen 1 puan alıyor. Ev sahibi ısrar ettikçe puan kazanıyor, kendi yerse kaybediyor. Misafir ısrarsız uzanırsa kaybediyor, her ısrar bu cezayı yarıya indiriyor. Çocuk yakalanırsa kaybediyor. İki büyük aynı anda konuşurken yakalanma ihtimali yüzde 95'ten yüzde 25'e düşüyor.\n\nHer rolden 300 oyuncu var, en iyiler ufak değişikliklerle çoğalıyor. Aynı eğitimi 24 kez baştan çalıştırdım.\n\n14 evde misafir ikinci ısrarda aldı ve baklavaların yüzde 60'ını yedi.\n10 evde \"yok, almayayım\" demeyi öğrendi. O evlerde baklavaların yüzde 73'ü çocuğa gitti.\n\nPuanları ben belirledim, davranışları onlar buldu. Anlatım sesi yapay zeka. Latince adlar uydurma.\n\nSizin evde kim yer?",
+  "etiketler": [
+   "yapay zeka",
+   "baklava",
+   "simülasyon",
+   "misafirlik",
+   "oyun teorisi",
+   "yapay zeka öğreniyor",
+   "evrim",
+   "yapay zeka deneyi"
+  ],
+  "baslik_en": "Three AIs, one last piece of baklava. Who eats it? #shorts",
+  "aciklama_en": "A host, a guest and a child sit at a table with one piece of baklava left. The host scores by insisting. The guest loses points for taking it without being pressed. The child only fears getting caught, and nobody watches the plate while both adults are talking.\n\nI ran the same training 24 times. In 14 homes the guest took it on the second offer. In 10 homes the guest learned to say \"no, thank you\", and the child ate 73% of the baklava.\n\nI set the scores. They worked out the behaviour. The narration is an AI voice, in Turkish.",
+  "video": "qOkdbs5df94"
+ },
+ "as_cay": {
+  "baslik": "Yapay zeka çay taşımayı öğrendi mi? 825. nesilde tuhaf bir numara buldu #shorts",
+  "yayin": "2027-01-02 18:30",
+  "kategori": "28",
+  "aciklama": "Görev: altı bardak çayı askılı tepside on metre taşı, dökme.\n\nÖnce tepsisiz yürümeyi öğrendi. 1. nesil 1,7 saniyede düştü, 475. nesil on metreyi koşarak bitirdi. Sonra eline tepsiyi verdim.\n\nTepsiyle ilk denemede kimse varamadı.\n50 nesil sonra yüzde 72'si vardı, varanlarda çayın yüzde 31'i kaldı.\n350 nesil sonra 160 koşunun hepsi vardı, çayın yüzde 96'sı bardaktaydı. Süre 4,5 saniye.\n\nTepsiyi başının üstünden çevirmeyi kendisi buldu. Hızlı dönen tepside çay bardağın dibine bastırıldığı için dökülmüyor. Çevirmeyi yasaklayınca 400 nesil daha çalıştı ve çevirmeden taşımayı öğrendi: 160 koşuda çayın tamamına yakını bardakta kaldı, süre 5,1 saniye.\n\nVücut, zincirli tepsi ve yer çekimi MuJoCo fizik motorunda. Çay basitleştirilmiş bir modelle hesaplandı: bardak, çaya etki eden kuvvete göre fazla eğilirse dökülüyor. Yol almak puan, düşmek ve çay dökmek ceza. Spiker sesi yapay zeka.\n\nÇayı sarıdan mı istersin, maviden mi?",
+  "etiketler": [
+   "yapay zeka",
+   "çay",
+   "çaycı",
+   "yapay zeka öğreniyor",
+   "pekiştirmeli öğrenme",
+   "simülasyon",
+   "kapalıçarşı",
+   "reinforcement learning"
+  ],
+  "baslik_en": "Can an AI learn to carry Turkish tea? It found a strange trick #shorts",
+  "aciklama_en": "Six glasses of tea on a hanging tray, ten metres, no spilling. It first learned to walk (475 generations), then to carry the tray (350 more). By then all 160 test runs reached the finish with 96% of the tea still in the glasses.\n\nNobody taught it to swing the tray over its head. When I banned the swing it needed another 400 generations to find a calmer way, a little slower and with almost nothing spilled.\n\nBody, tray and gravity run in the MuJoCo physics engine; the tea itself is a simplified model. The commentator is an AI voice, in Turkish.",
+  "video": "iUw_1mtzL8M"
+ },
+ "as_anne": {
+  "baslik": "Yapay zeka terliği duvardan sektirmeyi öğrendi, çocuğun kaçışı yok #shorts",
+  "yayin": "2027-01-09 18:30",
+  "kategori": "28",
+  "aciklama": "Bir yapay zeka anne, bir yapay zeka çocuk, bir terlik.\n\nAnne üç şeyi seçiyor: nişan, güç ve falso. Vurursa puan alıyor. 1. nesilde atışların yüzde 34'ü isabetli, 20. nesilde yüzde 99'u.\n\nÇocuk köşeyi dönünce isabet yüzde 8'e düştü. 300. nesilde terliği duvardan sektirip yüzde 88 vuruyordu.\n\nSonra çocuk da öğrenmeye başladı. 10 nesilde koridorun dibine kaçmayı buldu, isabet yüzde 12'ye indi. Ama hep aynı köşeye kaçtığı için anne o köşeyi iki duvardan sektirerek vurmayı öğrendi: 400. nesilde yüzde 100. Çocuk yerinde dursaydı aynı atışların yüzde 6'sı isabet edecekti.\n\nEğitimi 8 kez baştan çalıştırdım. 4 evde anne, 3 evde çocuk kazandı, 1 evde ikisi de üstün gelemedi. Her oran 1000 atışlık sınavdan.\n\nTerliğin falsosu, sekmesi ve sürtünmesi basitleştirilmiş fizik modeli. Puanı ben koydum, atışları onlar buldu. Anlatım sesi yapay zeka.\n\nSizin evde kim kazanırdı?",
+  "etiketler": [
+   "yapay zeka",
+   "anne terliği",
+   "terlik",
+   "yapay zeka öğreniyor",
+   "simülasyon",
+   "evrim",
+   "yapay zeka deneyi",
+   "türk annesi"
+  ],
+  "baslik_en": "An AI mom learns to bank a slipper off two walls #shorts",
+  "aciklama_en": "An AI mother throws a slipper, an AI child runs. She picks aim, power and spin, and scores when she hits.\n\nGeneration 20 hits 99% in a straight corridor. When the child hides around the corner she drops to 8%, then learns to bounce the slipper off the wall: 88% by generation 300. Then the child starts learning too, runs to the far corner, and always the same one. By generation 400 she hits that corner every time, off two walls.\n\nI ran the training 8 times: the mother won 4, the child 3, and one ended undecided. Narration is an AI voice, in Turkish.",
+  "video": "iCmQL-DkMU8"
+ },
+ "as_kazi": {
+  "baslik": "Yapay zekaya tavuk gösterdim, %99 emin “kedi” dedi. Sen ondan önce bilir misin? #shorts",
+  "yayin": "2027-01-05 19:00",
+  "kategori": "28",
+  "aciklama": "Kazı kazan: kart açıldıkça yapay zeka da tahmin ediyor, sen de. Kim önce bilecek?\n\nBaşta tek kart görmemiş hâli var, simide “nazar boncuğu” diyor. 1.280 kart sonra “kaktüs” diyor. 96.000 kart sonra 12 eşyayı tam açık kartlarda hatasız, yarım kazınmış kartlarda yüzde 97 doğru tanıyor.\n\nÜçüncü kartta öğretmediğim bir şey var: tavuk. 400 tavuk kartının 333'üne kedi dedi, 39'una şemsiye. Bu ağın verebileceği 12 cevap var, “bilmiyorum” onlardan biri değil, o yüzden en yakın bulduğunu söylüyor.\n\nTahminler ve yüzdeler ağın o anki gerçek çıktısı. Çizimleri ben kodladım, her kartta renk, eğim ve oran değişiyor. Seslendirme yapay zeka.\n\nKaç kartta ondan önce bildin?",
+  "etiketler": [
+   "yapay zeka",
+   "kazı kazan",
+   "tahmin et",
+   "bu ne",
+   "görüntü tanıma",
+   "yapay zeka öğreniyor",
+   "sinir ağı",
+   "bilmece"
+  ],
+  "baslik_en": "I showed an AI a chicken. It said cat, 99% sure. Can you beat it? #shorts",
+  "aciklama_en": "A scratch card game against a small neural network. As the coin uncovers the picture, the network guesses live. Can you name it first?\n\nIt studied 96,000 cards of 12 objects. The third card is something I never taught it: a chicken. Out of 400 chickens it called 333 a cat. It only has 12 possible answers, and \"I don't know\" isn't one of them.\n\nThe guesses and percentages are the network's real output. The voice is AI, in Turkish.",
+  "video": "7u38OyHm0_Y"
+ },
+ "as_aidat": {
+  "baslik": "10 yapay zekayı aynı apartmana koydum ve aidat istedim #shorts",
+  "yayin": "2027-01-07 18:30",
+  "kategori": "28",
+  "aciklama": "10 kat, 10 daire, tek asansör. En az 7 daire aidatını öderse asansör o ay çalışıyor. Asansörden üst katlar daha çok faydalanıyor, aidat herkese aynı.\n\nHer daire yalnız kendi cebine bakıyor ve deneye deneye öğreniyor. Kimse kimseye ne yapacağını söylemiyor.\n\n1. ayda herkes ödedi. Önce alt katlar bıraktı. 19. ayda 6 kişi kalınca asansör durdu, ertesi ay 10 kişi birden ödedi, sonra yine bıraktılar.\n\nAynı düzeni 400 apartmanda denedim. Her kuralın son 36 ayında asansörün çalıştığı aylar:\nKural yokken yüzde 63\nBorçlu listesi asılınca yüzde 83\nÖdemeyen binemeyince yüzde 60\n\nÖdemeler simülasyonun gerçek kaydı, konuşmaları ben yazdım. Apartman ve sakinleri uydurma.\n\nSizin apartmanda aidat nasıl olmalı: herkes eşit mi, üst kat daha çok mu?",
+  "etiketler": [
+   "yapay zeka",
+   "aidat",
+   "apartman",
+   "asansör",
+   "simülasyon",
+   "yapay zeka öğreniyor",
+   "oyun teorisi",
+   "apartman yöneticisi"
+  ],
+  "baslik_en": "I put 10 AIs in one apartment block and asked for the elevator fee #shorts",
+  "aciklama_en": "Ten floors, ten AIs, one elevator. If at least 7 of them pay the monthly fee, it runs. Everyone looks after their own wallet and learns by trial and error.\n\nMonth 1: everyone pays. The lower floors quit first. In month 19 the elevator stops, the next month all ten pay in a panic, then they start quitting again.\n\nAcross 400 buildings the elevator ran 63% of months with no rule, 83% when the names of non-payers were posted, and 60% when non-payers were locked out.\n\nThe payments come from the simulation. I wrote the chat messages.",
+  "video": "yuF9LY20Row"
+ },
+ "as_dilkursu": {
+  "baslik": "Yapay zekalar kendi park dilini uydurdu, ben de eşlerini değiştirdim",
+  "yayin": "2027-01-10 14:00",
+  "kategori": "28",
+  "aciklama": "Değnekçi arabayı görüyor ama süremiyor. Şoför sürüyor ama gözleri bağlı. Aralarında altı kelime var ve ne anlama geldiklerini ikisine de söylemedim.\n\n00:00 \"Dur\" deyince geri basan şoför\n00:12 1. ders: Tanışma\n01:08 2. ders: Sözlük\n01:29 3. ders: Gurbet\n01:58 4. ders: Yabancı dil\n02:21 5. ders: Türkçe\n02:41 Ödev\n\nDeneyde ne var\nHer mahallede bir nesil 60 çift. İyi puan alanlar küçük değişikliklerle sonraki nesle geçiyor. Aynı deneyi on iki kere, 300'er nesil çalıştırdım.\n\nSayılar\n12 mahallenin 11'i park etmeyi öğrendi. En iyisi 1.000 denemede 916 kez park etti.\n\"Dur\" kelimesi bir mahallede dur, altısında geri bas demek. Beşinde hiç kullanılmıyor.\nYabancı şoförle 132 çift, 26.400 deneme: 0 park.\nYeni şoförün dilini öğrenen değnekçi: tecrübelilerde 8'de 5, sıfırdan başlayanlarda 8'de 5. (200 denemenin yarısında park eden öğrendi sayılıyor.)\nTürkçe bilen şoförle altı deneme: 0 park. Sözlüğü ben yazdım, suç bende olabilir.\n\nPark hareketlerinin hepsi simülasyondan. Anlatım sesi yapay zeka.\n\nSizin mahallenin değnekçisi \"topla\" deyince ne yapıyorsunuz?",
+  "etiketler": [
+   "yapay zeka",
+   "yapay zeka öğreniyor",
+   "park etme",
+   "değnekçi",
+   "gel gel gel",
+   "yapay zeka dili",
+   "simülasyon",
+   "yapay zeka deneyi",
+   "evrimsel algoritma",
+   "asecko studio"
+  ],
+  "baslik_en": "AIs invented their own parking language. Then I swapped their partners",
+  "aciklama_en": "In Turkey a man in the street, the değnekçi, shouts you into a parking space. Here he sees the car but can't drive it. The driver drives but is blindfolded. They share six words, and nobody told them what the words mean.\n\nI ran it 12 times, 300 generations each. 11 pairs learned to park, the best one 916 times out of 1,000. The word for \"stop\" meant stop in one neighbourhood and \"reverse\" in six.\n\nThen I swapped partners: 132 new pairs, 26,400 tries, 0 parked.\n\nAll the driving comes from the simulation. The narration is an AI voice, in Turkish.",
+  "video": "rEehZwK0Wmc"
+ },
+ "as_kuyruk": {
+  "baslik": "Yapay zekaya kuyruğa kaynamayı öğrettim, kuyruk da öğrendi #shorts",
+  "yayin": "2027-01-12 18:30",
+  "kategori": "28",
+  "aciklama": "Kuyrukta 10 kişi var, kırmızı piyon 11. sırada. Araya girerken kafasını kaldıran biri görürse sıranın sonuna dönüyor.\n\nHer satır 1.000 deneme:\nİlk nesil: yüzde 64 yakalandı\n300. nesil: yüzde 95 öne geçti\nKuyruk da 40 nesil öğrenince: 0\nKuyruk gevşedikten sonra geri gelen eski kaynakçı: 1.000\n\nKaynakçıya nasıl saklanacağını, kuyruğa da nasıl önleyeceğini söylemedim. Piyonların hareketi simülasyondan. Anlatım sesi yapay zeka.\n\nKuyrukta arkanızdaki size yapışırsa ne yapıyorsunuz?",
+  "etiketler": [
+   "yapay zeka",
+   "kuyruk",
+   "kaynakçı",
+   "sıra burada",
+   "simülasyon",
+   "yapay zeka öğreniyor",
+   "oyun teorisi",
+   "evrimsel algoritma"
+  ],
+  "baslik_en": "I taught an AI to cut in line. Then the line learned too #shorts",
+  "aciklama_en": "Ten people in a queue and one AI in 11th place that wants to cut in. If anyone looks up from their phone and sees it, it goes to the back.\n\nOut of 1,000 tries each: the first generation got caught 64% of the time. By generation 300 it got ahead 95% of the time, hiding between people whenever a head came up.\n\nThen I let the queue learn. 40 generations later nobody looked up at all. They just stood too close to leave a gap, and nobody got in. The cutter gave up, the queue relaxed, and I brought the old cutter back: 1,000 out of 1,000.\n\nThe pawns move exactly as they did in the simulation.",
+  "video": "FeJhBV-_LoE"
  }
 }

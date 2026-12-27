@@ -223,8 +223,209 @@ def otopark():
             gz=w*(1 if v-sc>.12 else .5); sc=v; m.koy(v,V('kapi_kapan',int(v*9),1.1+r.random()*.5,.3),.9*gz,p,.15); m.koy(v,metal(700+r.random()*600,.4,12),.10*gz,p,.15); q=T(.45); m.koy(v+.1,f(nz(.45),700,8000)*np.exp(-q*5),.20*gz,p,.05)
         else: q=T(.5); m.koy(v,np.sign(np.sin(2*np.pi*160*q))*np.minimum(1,(.5-q)/.05)*.5,.10*w,p,.1)
     m.bitir(hedef=.13)
+def baklava():
+    """Fısıltılı belgesel: pizzicato yaylı, çay kaşığı, sürtünen tabak. Büyükler konuşurken müzik incelir, kapış anında susar"""
+    m=Miks(); r=np.random.default_rng(31); n=m.n; m.yatak(Y('salon',n),[(0,.010),(99,.010)],.15); A=CFG['anlat']
+    piz=lambda h,d=.5:(lambda q:(np.sin(2*np.pi*h*q)+.55*np.sin(4*np.pi*h*q)*np.exp(-q*8)+.3*np.sin(6*np.pi*h*q)*np.exp(-q*16))*np.exp(-q*9)*np.minimum(1,q/.003))(T(d))
+    kas=lambda h,d:(lambda q:sum(np.sin(2*np.pi*h*k*q+.4*np.sin(2*np.pi*5.3*q))/k for k in (1,2,3,4))*np.minimum(1,np.minimum(q/.25,(d-q)/.3)))(T(d))
+    O=[(o[0],*o[1:]) for s in CFG['sahneler'] for o in s['olay']]; kap=[t for t,k,ne,*_ in O if ne in('kap','ye','al')]
+    ez=[0,None,7,None,3,2,None,0,None,8,7,None,5,3,2,None]; q=.3; i=0
+    while q<SURE-3.2:
+        if not any(t-.15<q<t+1.0 for t in kap):
+            e=ez[i%16]
+            if e is not None: m.koy(q,piz(220*2**(e/12)),.17,.35*math.sin(i*1.7),.35)
+            if i%4==0: m.koy(q,bas(55*2**([0,-4,-2,-5][(i//16)%4]/12),.7),.30,-.1,.2)
+        q+=.27; i+=1
+    for t,k,ne,*_ in O:
+        p={'h':-.1,'g':.05,'c':.55}[k]
+        if ne=='isr': y=f(nz(.28),300,1800); m.koy(t+.2,y/abs(y).max()*np.sin(np.pi*np.linspace(0,1,len(y))),.13,p,.1); m.koy(t+.1,metal(3100,.25,16),.05,p,.2); m.koy(t+.16,metal(3500,.25,18),.04,p,.2)
+        elif ne=='ret': [m.koy(t+j*.18,f(nz(.09),700,3500)*np.hanning(int(.09*SR)+1)[:len(f(nz(.09),700,3500))],.10,p,.1) for j in range(4)]
+        elif ne=='yak': m.koy(t+.24,V('kapi_kapan',3,2.2,.12),.6,p,.15)
+        elif ne in('kap','ye','al'): m.koy(t+.2,V('tas_kon',2,2.2,.12),.5,p,.15); y=nrm(f(nz(.35),900,5000)); m.koy(t+.28,y*np.sin(np.pi*np.linspace(0,1,len(y))),.05,p,.2); (m.koy(t+.2,kas(196,.9),.05,0,.4) if ne=='kap' else 0)
+        else: y=f(nz(.4),200,900); m.koy(t,y/abs(y).max()*np.hanning(len(y)),.05,p,.1)
+    s=next(x for x in CFG['sahneler'] if x.get('izgara')); [m.koy(s['v'][0]+j*.07,V('tas_kon',j,2.4+r.random()*.4,.1),.16,(j%4-1.5)*.4,.15) for j in range(24)]; [m.koy(s['ac']+j*.06,piz(440*2**([0,3,7,10,12,15][j%6]/12) if CFG['evler'][j]=='g' else 233),.12,(j%4-1.5)*.4,.25) for j in range(24)]
+    m.koy(SURE-.75,piz(110,1.0),.35,0,.4); m.bitir(hedef=.11)
+def cay():
+    """90'lar spor yayını: uğuldayan tribün, bando jeneriği, ayak sesi, bardak şıngırtısı. cfg.ses_olay [[v,tür,şiddet,pan]]: a adım, d düşme, s şıngırtı, w tepsi dönüşü, tez tezahürat, of hayıflanma, jen jenerik, duduk, geri tekrar geçişi"""
+    m=Miks(); n=m.n; r=np.random.default_rng(47); q=m.r
+    kal=lambda d,lo,hi:f(nz(d),lo,hi); y=nrm(kal(SURE,350,1500)[:n]); m.a+=np.stack([y*(.6+.4*np.sin(2*np.pi*.23*q)),np.roll(y,4800)*(.6+.4*np.sin(2*np.pi*.19*q+1))],1)*.018
+    def korna(h,d): t=T(d); p=np.cumsum(h*(1+.006*np.sin(2*np.pi*5.5*t)*np.minimum(1,t/.15)))/SR; return f(sum(np.sin(2*np.pi*k*p)/k**.8 for k in range(1,8)),150,4200)*np.minimum(1,np.minimum(t/.02,np.maximum(0,d-t)/.04))
+    son=-9
+    for v,t,g,p in sorted(CFG['ses_olay']):
+        if t=='a': m.koy(v,V('adim_tahta',int(v*37),1.0+r.random()*.25,.2),.30*g,p,.15)
+        elif t=='d': m.koy(v,V('kapi_kapan',int(v*3),.95,.35),.7*g,p,.2); m.koy(v,gum(62,.5),.6*g,p,.1)
+        elif t=='s': m.koy(v,metal(2600+r.random()*1900,.22,20),.05*g,p,.2)
+        elif t=='kir': [m.koy(v+r.random()*.3,metal(2300+r.random()*3000,.5,9),.09*g,p,.3) for _ in range(9)]; m.koy(v,metal(620,1.4,3),.16*g,p,.3)
+        elif t=='w': e=T(.32); m.koy(v,kal(.32,400,2600)[:len(e)]*np.sin(np.pi*e/.32)**2,.16*g,p,.1)
+        elif t=='tez':
+            e=T(3.0); z=sum(f(nz(3.0),a*.85,a*1.2)[:len(e)]*k for a,k in ((620,1),(1080,.8),(2500,.3))); m.koy(v,nrm(z)*np.interp(e,[0,.25,1.4,3],[0,1,.7,0]),.16*g,0,.3)
+        elif t=='of': e=T(1.1); m.koy(v,sum(np.sin(2*np.pi*np.cumsum(np.interp(e,[0,1.1],[h,h*.72]))/SR*1)+.5*np.sin(4*np.pi*np.cumsum(np.interp(e,[0,1.1],[h,h*.72]))/SR) for h in r.uniform(120,230,14))*np.sin(np.pi*e/1.1)**.8,.010*g,0,.3)
+        elif t=='duduk': e=T(.4); m.koy(v,np.sin(2*np.pi*2350*e+9*np.sin(2*np.pi*34*e))*np.minimum(1,np.minimum(e/.01,(.4-e)/.03)),.07*g,0,.25)
+        elif t=='geri': e=T(.5); m.koy(v,f(nz(.5),300,5000)[:len(e)]*(e/.5)**2,.12*g,0,.1); m.koy(v+.45,metal(1500,.4,10),.06*g,0,.2)
+        elif t=='jen':
+            for i,(h,o,d) in enumerate(((392,0,.16),(392,.18,.16),(523,.36,.3),(659,.70,.16),(784,.88,.55))): [m.koy(v+o,korna(h*k,d),.055*g*w,0,.25) for k,w in ((1,1),(.5,.8),(.75,.4))]
+            [m.koy(v+o,gum(62,.35),.35*g,0,.1) for o in (0,.36,.88)]
+    for v0,v1 in CFG.get('davul',[]):  # tribün davulu
+        v=v0; i=0
+        while v<v1-.1:
+            if i%8 in(0,2,4,5,6): e=T(.35); m.koy(v,np.sin(2*np.pi*(72*e+10*(1-np.exp(-e*30))))*np.exp(-e*11),.26,-.3,.3)
+            v+=.24; i+=1
+    m.bitir(hedef=.13)
+def anne():
+    """Radar odası: şebeke uğultusu, sonar, fırlatma ıslığı, duvarda tok ses, isabette şaplak"""
+    m=Miks(); n=m.n; r=np.random.default_rng(51); q=m.r; m.a+=((np.sin(2*np.pi*50*q)*.5+np.sin(2*np.pi*100*q)*.35)*.012+f(nz(SURE),300,1400)[:n]*.004)[:,None]
+    a0,a1=CFG['alarm']; k=.2
+    while k<SURE-.5: e=T(1.5); (m.koy(k,np.sin(2*np.pi*1180*e)*np.exp(-e*4.5)*np.minimum(1,e/.004),.035,-.2,.5) if not a0<k<a1 else 0); k+=1.75
+    k=a0
+    while k<a1: e=T(.34); m.koy(k,f(np.sign(np.sin(2*np.pi*np.cumsum(np.interp(e,[0,.34],[620,930]))/SR)),200,3000)*np.minimum(1,np.minimum(e/.01,(.34-e)/.02)),.05,0,.2); k+=.42
+    k=.0; i=0
+    while k<SURE-.4:  # bas darbeleri
+        if not a0<k<a1: m.koy(k,bas(41.2*2**([0,0,3,0,-2,0,5,3][(i//2)%8]/12),.4),.24 if i%2==0 else .13,0,.1)
+        k+=.44; i+=1
+    for v,t,g,p in CFG['ses_olay']:
+        if t=='firlat': e=T(.42); m.koy(v,f(nz(.42),500,3200)[:len(e)]*np.sin(np.pi*e/.42)**2*(1+.7*np.sin(2*np.pi*17*e)),.42*g,p,.1)
+        elif t=='duvar': m.koy(v,V('kapi_kapan',int(v*3),1.9,.18),.7*g,p,.2); m.koy(v,mantar(190),.25*g,p,.15)
+        elif t=='sap': e=T(.16); m.koy(v,f(nz(.16),700,6500)[:len(e)]*np.exp(-e*42),1.0*g,p,.25); m.koy(v,gum(85,.25),.4*g,p,.1); m.koy(v+.05,nota_c(1568,.4),.10*g,p,.3)
+        elif t=='iska': e=T(.4); m.koy(v,f(np.sign(np.sin(2*np.pi*(180*e-130*e*e))),90,1500)*np.exp(-e*5),.12*g,0,.1)
+    for c in CFG['cekim']:
+        if c.get('evler'): [m.koy(c['v'][0]+c['ev0']+i*.28,nota_c([392,784,588][w],.3),.14,(i%4-1.5)*.3,.2) for i,w in enumerate(c['evler'])]
+        for s in c.get('sema',[]): [m.koy(c['v'][0]+s[0]+j*.05,f(nz(.02),2500,8000),.10,.2) for j in range(8)]
+    m.bitir(hedef=.13)
+def kazi():
+    """Bakkal: radyodan kısık darbuka-klarnet havası, demir para kazıması, fiş yazıcısı, damga"""
+    m=Miks(); n=m.n; r=np.random.default_rng(61); m.yatak(Y('salon',n),[(0,.010),(99,.010)],.1); K=[(o[0],o[0]+o[2]) for o in CFG['ses_olay'] if o[1]=='kazi']
+    def dar(h,d,a): e=T(d); return np.sin(2*np.pi*(h*e+18*(1-np.exp(-e*30))/3))*np.exp(-e*a)+.3*f(nz(d),900,5000)*np.exp(-e*70)
+    def org(h,d): e=T(d); return f(sum(np.sin(2*np.pi*h*k*e+.25*np.sin(2*np.pi*5.5*e))/k for k in (1,2,3,5)),200,3800)*np.minimum(1,np.minimum(e/.012,np.maximum(0,d-e)/.05))*np.exp(-e*1.6)
+    ez=[0,3,5,7,None,5,3,0,None,3,7,8,7,5,3,None,12,10,7,5,None,7,5,3,0,None,3,5,3,2,0,None]; q=.1; i=0
+    while q<SURE-1.0:
+        if i%8 in(0,3,6): m.koy(q,dar(92,.3,14),.26,-.15,.15)
+        if i%8 in(2,4,5,7): m.koy(q,dar(330,.09,45),.10,.2,.1)
+        e=ez[i%32]
+        if e is not None: m.koy(q,org(294*2**(e/12),.24),.055,.3,.25)
+        if i%8==0: m.koy(q,bas(73.4*2**([0,0,-4,-2][(i//8)%4]/12),.5),.22,0,.1)
+        q+=.21; i+=1
+    for o in CFG['ses_olay']:
+        v,t=o[:2]
+        if t=='kazi':
+            d=o[2]; e=T(d); c=next(c for c in CFG['kart'] if c['k0']==v and 'yol' in c); hz=max(1,(len(c['yol'])-1)/2)/d; y=f(nz(d),1300,7500)[:len(e)]; g=np.abs(np.sin(2*np.pi*hz*e))**.6; m.koy(v,y*g*(.75+.25*np.sin(2*np.pi*61*e))*np.minimum(1,np.minimum(e/.04,(d-e)/.05)),.17,0,.05)
+        elif t=='tik': m.koy(v,nota_c(880,.12),.22,0,.1)
+        elif t=='bil': [m.koy(v+j*.08,nota_c(h,.6),.20,0,.25) for j,h in enumerate((784,988,1318))]
+        elif t=='yanlis': [m.koy(v+j*.16,f(np.sign(np.sin(2*np.pi*h*T(.15))),100,1600)*np.exp(-T(.15)*8),.16,0,.15) for j,h in enumerate((196,175,147))]
+        elif t=='kart': m.koy(v,V('tas_kon',int(v*11),1.9+r.random()*.5,.1),.20,r.random()*.6-.3,.1)
+        elif t=='damga': m.koy(v,V('kapi_kapan',int(v*3),1.3,.2),.75,0,.15); m.koy(v,gum(70,.3),.45,0,.1)
+    m.bitir(hedef=.13)
+def aidat():
+    """Telefon + asansör müziği (kendi bossa'mız): asansör durunca plak gibi yavaşlayıp susar, çalışınca döner"""
+    m=Miks(); n=m.n; r=np.random.default_rng(71); m.yatak(Y('salon',n),[(0,.006),(99,.006)],.05); cal=lambda t: CFG['cal'][[a for a in CFG['ay'] if a[0]<=max(t,.0)][-1][1]-1]
+    AK=[(0,4,7,11),(2,5,9,12),(-3,0,4,7),(-5,-1,2,5)]; EZ=[7,None,9,11,None,12,None,11,9,None,7,4,None,5,None,2,4,None,7,9,None,11,9,7,None,5,4,None,2,None,None,None]; B=.235
+    def tus(h,d): e=T(d); return (np.sin(2*np.pi*h*e)+.35*np.sin(4*np.pi*h*e)*np.exp(-e*6)+.12*np.sin(2*np.pi*h*7*e)*np.exp(-e*22))*np.exp(-e*2.6)*np.minimum(1,np.minimum(e/.006,np.maximum(0,d-e)/.05))
+    q=.1; i=0
+    while q<SURE-1.4:
+        if cal(q):
+            ak=AK[(i//16)%4]
+            if i%16 in(0,3,6,10,13): [m.koy(q,tus(262*2**(k/12),.45),.05,(j-1.5)*.25,.25) for j,k in enumerate(ak)]
+            if i%8 in(0,3,4,7): m.koy(q,bas(65.4*2**((ak[0]+(7 if i%8 in(4,7) else 0))/12),.4),.22,0,.1)
+            m.koy(q,f(nz(.05),5000,12000)[:len(T(.05))]*np.exp(-T(.05)*70),.05 if i%2==0 else .025,.3,.1)
+            e=EZ[i%32]
+            if e is not None: m.koy(q,tus(523*2**(e/12),.5),.085,-.2,.35)
+        q+=B; i+=1
+    ex=1
+    for a,k in CFG['ay']:
+        c=CFG['cal'][k-1]
+        if a>0: m.koy(a,f(nz(.02),2500,8000)[:len(T(.02))],.10,.4,0)
+        if ex and not c: e=T(1.0); m.koy(a,tus(262,1.0)*0+sum(np.sin(2*np.pi*np.cumsum(h*np.interp(e,[0,1],[1,.25]))/SR) for h in (262,330,392))*np.exp(-e*2.2),.10,0,.2); m.koy(a+.05,V('metal_bukul',2,.9,.8),.55,0,.25); m.koy(a+.1,gum(55,.8),.5,0,.1)
+        if c and not ex: [m.koy(a+.1+j*.28,nota_c(h,1.2),.18,0,.4) for j,h in enumerate((1047,784))]
+        ex=c
+    for x in CFG['msj']:
+        t=x['t']
+        if x['k']=='d': [m.koy(t+j*.09,nota_c(h,.4),.15 if not x.get('dur') else .0,0,.2) for j,h in enumerate((659,988))]
+        elif x['k']==0: m.koy(t,mantar(420),.32,.3,.1)
+        else: m.koy(t,mantar(620),.34,-.3,.1); m.koy(t+.07,nota_c(1319,.25),.09,-.3,.2)
+        if isinstance(x['k'],int): [m.koy(t-.75+j*.085+r.random()*.03,f(nz(.018),1800,6000)[:len(T(.018))],.07,.2,0) for j in range(7) if t>1]
+        if x.get('ses'): [m.koy(t+.15+j*.2,f(homur(215+r.random()*60,.2,.8),300,2600),.17,-.2,.05) for j in range(8)]
+        if x.get('liste'): m.koy(t+.1,V('kapi_kapan',4,1.5,.2),.6,.1,.15)
+        if x.get('kart'): m.koy(t+.4,nota_c(1760,.2),.2,0,.1); m.koy(t+.55,nota_c(1760,.2),.2,0,.1)
+    m.bitir(hedef=.12)
+def dilkursu():
+    """80'ler televizyon dil kursu: FM piyano + ritim kutusu jeneriği ders kartlarında; anlatım altında seyrek bas. Her kelimenin kendi düdük notası var"""
+    V=json.load(open(os.path.join(K0,'sahneler/as_dilkursu_veri.json'))); m=Miks(); n=m.n; r=np.random.default_rng(86); B0=CFG['bas']; A=CFG['anlat']; D=CFG['sur']; m.yatak(st(n,60,7000),[(0,.004),(999,.004)],.02)
+    fm=lambda h,d,i=2.2: np.sin(2*np.pi*h*T(d)+i*np.exp(-T(d)*7)*np.sin(2*np.pi*h*2*T(d))+.4*np.exp(-T(d)*20)*np.sin(2*np.pi*h*14*T(d)))*np.exp(-T(d)*2.8)*np.minimum(1,np.maximum(0,d-T(d))/.05)
+    tekme=lambda: np.sin(2*np.pi*(48*T(.22)+9*(1-np.exp(-T(.22)*30))/3))*np.exp(-T(.22)*14); trampet=lambda: f(nz(.16),900,8000)*np.exp(-T(.16)*22)*.6; zil=lambda: f(nz(.04),7000,14000)*np.exp(-T(.04)*90)
+    AK=[(0,4,7,9),(5,9,12,16),(7,11,14,17),(0,4,7,12)]; EZ=[12,None,16,14,12,None,9,7,None,9,12,None,14,None,None,None]; b=60/112/2
+    KART=[(B0[i],B0[i]+1.9) for i in (2,10,15,20,23)]+[(B0[1]-.1,A[2]-.2),(A[26]+D[26]-.1,SURE)]
+    q=.35; i=0
+    while q<SURE-.5:
+        on=any(a-.05<=q<e for a,e in KART); k=1 if on else .0; ak=AK[(i//8)%4]
+        if on:
+            if i%8 in(0,3,6): [m.koy(q,fm(262*2**(z/12),.7),.055*k,(j-1.5)*.3,.25) for j,z in enumerate(ak)]
+            e=EZ[i%16]
+            if e is not None: m.koy(q,fm(523*2**(e/12),.6,3),.10*k,.15,.3)
+            if i%4==0: m.koy(q,tekme(),.42,0,.03)
+            if i%4==2: m.koy(q,trampet(),.22,.1,.2)
+            m.koy(q,zil(),.07,.3,.05)
+        else:
+            if i%8==0: m.koy(q,bas(65.4*2**((ak[0]%12)/12),.5),.16,0,.1)
+            if i%8==4: [m.koy(q,fm(262*2**(z/12),.5),.018,(j-1.5)*.3,.3) for j,z in enumerate(ak)]
+            if i%2==0: m.koy(q,zil(),.022,.3,.05)
+        q+=b; i+=1
+    NT=(784,988,659,587,1175,440)
+    def duduk(t,k,g=.13): d=.17; e=T(d); m.koy(t,(np.sin(2*np.pi*NT[k]*2*e+3*np.sin(2*np.pi*28*e))+.12*f(nz(d),2500,7000)[:len(e)])*np.sin(np.pi*e/d)**.5,g,-.35,.25)
+    def park(z,t0,h,bit,g=.13):
+        p=-1; son=-9
+        for j,a in enumerate(z['K']):
+            t=t0+j/15/h
+            if t>bit: return
+            if a[4]!=p and t-son>.16: duduk(t,a[4],g); p=a[4]; son=t
+        t=t0+len(z['K'])/15/h
+        if t<bit and z['c']: m.koy(t,V_('metal_bukul',2,1.1,.6),.6,0,.2); m.koy(t,gum(60,.5),.5,0,.1)
+        if t<bit and z['ok']: [m.koy(t+j*.1,fm(h2,.8,3),.13,0,.35) for j,h2 in enumerate((784,988,1318))]
+    b0=[x-.1 if i else 0 for i,x in enumerate(B0)]+[SURE]
+    park(V['kahraman'],0,1.12,b0[1]); park(V['on'],b0[16],1.25,b0[17]); park(V['yabanci'],b0[17],1.25,b0[18]); park(V['turk'],b0[24],2,b0[25],.09)
+    for j,z in enumerate(V['ilk']):
+        t=b0[5]+len(z['K'])/15/2.4
+        if z['c'] and t<b0[6]: m.koy(t,V_('metal_bukul',j,1+r.random()*.6,.35),.16,r.random()*1.4-.7,.15)
+    for i in (2,10,15,20,23): m.koy(B0[i]-.12,f(nz(.45),400,9000)*np.linspace(1,0,len(nz(.45)))**2,.16,0,.05)
+    for j in range(6): m.koy(b0[3]+1.7+j*.52,mantar(300+j*40),.28,(j%3-1)*.4,.1)
+    for j in range(12): m.koy(b0[14]+.1+j*.05,mantar(420),.12,(j%4-1.5)*.3,.1)
+    [m.koy(b0[18]+j*(b0[19]-b0[18])*.9/72,f(nz(.02),2500,7000)*np.exp(-T(.02)*160),.10,(j%12)/6-1,.03) for j in range(72)]
+    m.koy(b0[19]+.12,gum(52,1.0),.8,0,.2); m.koy(b0[19]+.12,V_('kapi_kapan',3,.8,.3),.5,0,.2)
+    for x,k in ((b0[25]+.1,1),(b0[25]+.55*(b0[26]-b0[25]),0)): [m.koy(x+j*.1,fm(h,.8,3),.14,0,.3) for j,h in enumerate((784,988,1318) if k else (392,370,349))]
+    m.bitir(hedef=.13)
+def kuyruk():
+    """Masa oyunu gecesi: tırnakla çekilen teller + tahta piyon tıkları, kart hışırtısı; yakalanınca zil"""
+    m=Miks(); n=m.n; r=np.random.default_rng(11); A=CFG['anlat']; I=CFG['iz']; m.yatak(Y('salon',n),[(0,.008),(99,.008)],.05)
+    def tel(h,d=.7,p=.5):  # Karplus-Strong tel
+        N=int(SR/h); b=r.standard_normal(N); y=np.zeros(int(d*SR)); y[:N]=f(np.tile(b,3),None,4200)[N:2*N]
+        for i in range(N,len(y),N): k=y[i-N:i]; k=.5*k+.5*np.roll(k,1); y[i:i+N]=(k*.985)[:len(y)-i]
+        return y/(abs(y).max()+1e-9)*np.minimum(1,np.maximum(0,d-T(d)[:len(y)])/.08)
+    EZ=[(0,7),(None,),(4,),(7,),(None,),(9,),(7,),(4,),(2,5),(None,),(5,),(9,),(None,),(7,),(5,),(2,),(-3,4),(None,),(0,),(4,),(None,),(9,),(4,),(0,),(-5,2),(None,),(-1,),(2,),(7,),(None,),(11,),(7,)]
+    TL={h:tel(262*2**(h/12)) for h in {k for e in EZ for k in e if k is not None}}; BS={h:tel(131*2**(h/12)/1,.9) for h in (0,2,-3,-5)}; b=60/104/2; q=.1; i=0; sus=[(A[2]-.15,A[3]+.1),(A[7]-.1,A[7]+1.2),(A[11]-.3,A[11]+.2)]
+    while q<SURE-.8:
+        if not any(a<q<e for a,e in sus):
+            for k in EZ[i%32]:
+                if k is not None: m.koy(q,TL[k],.07,-.25,.2)
+            if i%8==0: m.koy(q,BS[(0,2,-3,-5)[(i//8)%4]],.12,.1,.15)
+            if i%4==2: m.koy(q,tahta(900,.06,.6),.04,.4,.1)
+        q+=b; i+=1
+    def oyna(z,t0,h,bit,a0=0):
+        yol=0; e=None
+        for j,k in enumerate(z['K']):
+            t=t0+j/10/h
+            if t>bit: return
+            if e: yol+=abs(k[0]-e[0])+abs(k[1]-e[1])
+            if t>=a0 and yol>.75: m.koy(t,tahta(520+r.random()*90,.09),.26,-.3,.12); yol=0
+            if t>=a0 and e and k[3]<e[3]: m.koy(t,tahta(300,.16),.5,-.3,.15); m.koy(t+.03,nota_c(880*2**((10-k[3])/12),.4),.14,-.2,.25)
+            if t>=a0 and j and any(x!='0' and y=='0' for x,y in zip(z['b'][j],z['b'][j-1])): m.koy(t,mantar(520),.07,-.4,.15)
+            e=k
+        if z['yak']: t=t0+len(z['K'])/10/h; [m.koy(t+j*.09,metal(1750,.5,7),.22,0,.2) for j in range(3)]; m.koy(t,gum(80,.3),.3,0,.1); m.koy(t+1.0,tahta(240,.2),.5,-.3,.15)
+    oyna(I['acemi'],A[2]-3.4,1.05,A[3]-.1); oyna(I['acemi2'],A[3]-.1,1.3,A[4]-.1); oyna(I['usta'],A[4]+.4,22.4/8.6,A[6]-.1); oyna(I['dip'],A[7]+2.6,1.35,A[9]-.1); oyna(I['geri'],A[10]+1,18.1/(A[12]-A[10]-1.7),A[12])
+    for j in range(10): m.koy(A[7]+.3+j*.21,tahta(420+j*35,.09),.30,-.3,.12)
+    for x in (.0,A[1],A[2],A[3]-.1,A[4]-.1,A[4]+3.4,A[5],A[6],A[7],A[8],A[9],A[10],A[11],A[12]): d=.3; m.koy(x,f(nz(d),1200,9000)*np.sin(np.pi*T(d)/d)**2,.14,.4,.1); m.koy(x+.26,tahta(180,.1,1),.22,.4,.1)
+    m.koy(A[8]+.1,gum(60,.5),.4,.2,.1); [m.koy(A[11]+j*.08,nota_c(h,.7),.13,.2,.3) for j,h in enumerate((523,659,784,1047))]
+    m.bitir(hedef=.13)
+V_=V
 def _var(ad): import glob; return bool(glob.glob(f'{K0}/osl_sesler/{ad}_*.ogg'))
 K0=os.path.dirname(os.path.abspath(__file__))
 def sm(u): u=min(1,max(0,u)); return u*u*(3-2*u)
 from osl_ses import _FF,_oku
-{'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()
+{'as_kuyruk':kuyruk,'as_dilkursu':dilkursu,'as_aidat':aidat,'as_kazi':kazi,'as_anne':anne,'as_cay':cay,'as_baklava':baklava,'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()

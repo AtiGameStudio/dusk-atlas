@@ -2,7 +2,7 @@
 Çay modeli (yarı durağan sıvı): bardak yarıçapı 2,5 cm, ağız payı 1 cm. Tepsinin duyduğu ivme yana açılınca yüzey eğilir; r·tan(açı) payı geçerse fazlası dökülür, pay büyür. Bardak 6 cm çay alır."""
 import sys, os, numpy as np, torch, mujoco
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); os.environ['TEKME'] = '0'; import halay_egit as E, halay_model as H, yuru_egit as Y
-IP, BR, PAY, DOLU = .34, .025, .01, .06; YON = E.V0*.5; YON = YON.copy(); YON[14], YON[15], YON[16] = -.5, -.45, -1.45   # sağ kol: önde, dirsek bükük
+YASAK = int(os.environ.get('YASAK', 0)); IP, BR, PAY, DOLU = .34, .025, .01, .06; YON = E.V0*.5; YON = YON.copy(); YON[14], YON[15], YON[16] = -.5, -.45, -1.45   # sağ kol: önde, dirsek bükük
 SIRA = ['bel_x', 'bel_y']+[f'{e}_{k}' for k in 'rl' for e in ('omuz_x', 'omuz_y', 'dirsek')]+[f'{e}_{k}' for k in 'rl' for e in ('kalca_x', 'kalca_z', 'kalca_y', 'diz', 'ayak_y', 'ayak_x')]; QS = [H.EKLEM.index(x) for x in SIRA]   # qpos sırası gövde ağacına göre, EKLEM'den farklı
 def model():
     e = H.kisi(0, 0); w = f'''<mujoco><compiler angle="degree"/><option timestep=".005" iterations="8" ls_iterations="10" integrator="implicitfast" cone="pyramidal"/>
@@ -35,7 +35,9 @@ class Cayci(Y.Pist):
         for k in range(E.ALT): s.f += (np.clip(se[:, k, H.NS:], -80, 80)-s.f)*.08; s.pay = np.where(s.t < .35, PAY, np.maximum(s.pay, np.minimum(BR*np.hypot(s.f[:, 0], s.f[:, 1])/np.maximum(s.f[:, 2], .5), PAY+DOLU)))
         s.egik = np.hypot(s.f[:, 0], s.f[:, 1])/np.maximum(s.f[:, 2], .5); q, v = s.ac(); g, yaw = s.don(q); q = q[:, 0]; g = g[:, 0]; vx = np.clip((q[:, 0]-x0)/E.DT, -2, 2.6); dok = (s.pay-eski)/DOLU
         od = .55*np.minimum(vx, 1.3)+.1-.15*np.abs(q[:, 1])-.15*(1-np.cos(yaw[:, 0]))-.0015*((a-s.son)**2).sum((-1, -2))-.0006*(a**2).sum((-1, -2))-.35*np.minimum(s.egik, 1)**1.5-6*dok; s.son = a
-        dus = (q[:, 2] < .5) | (g[:, 2] < .3) | (np.abs(q[:, 1]) > 1.2); bit = dus | kotu; return np.where(dus, -1., od).astype(np.float32)[:, None], bit, dus[:, None], vx[:, None]
+        dus = (q[:, 2] < .5) | (g[:, 2] < .3) | (np.abs(q[:, 1]) > 1.2)
+        if YASAK: dik = 1-2*(s.S[:, 32]**2+s.S[:, 33]**2); od = od-.6*np.clip(.9-dik, 0, 1); dus = dus | ((dik < .35) & (s.t > .5))   # döndürme yasağı: tepsi ~70 dereceyi geçerse tur biter
+        bit = dus | kotu; return np.where(dus, -1., od).astype(np.float32)[:, None], bit, dus[:, None], vx[:, None]
     def cay(s): return 1-(s.pay-PAY)/DOLU
 def sinav(b, n=1, B=48, sn=12, seed=99, el=True, YOL=10.):
     w = Cayci(B, seed); can = np.ones(B, bool); x = np.zeros(B); c = np.ones(B); var = np.full(B, np.nan)
@@ -50,4 +52,4 @@ def tasi(yol, cik):  # yürüyen beyni çaycıya hazırla: tepsi girişleri sıf
 if __name__ == '__main__':
     sys.stdout.reconfigure(encoding='utf-8'); t = int(sys.argv[1])
     if len(sys.argv) > 5: E.NT = int(sys.argv[5]); torch.set_num_threads(max(1, E.NT//2))
-    h = sys.argv[3]+'.bas'; tasi(sys.argv[4], h); E.Dunya = lambda n, B, *a: Cayci(B, t); E.sinav = sinav; ms = torch.manual_seed; ms(t); torch.manual_seed = lambda s: ms(t*100+s); E.egit(1, float(sys.argv[2]), sys.argv[3], h)
+    h = sys.argv[3]+'.bas'; h = sys.argv[4] if os.environ.get('SURDUR') else (tasi(sys.argv[4], h), h)[1]; E.Dunya = lambda n, B, *a: Cayci(B, t); E.sinav = sinav; ms = torch.manual_seed; ms(t); torch.manual_seed = lambda s: ms(t*100+s); E.egit(1, float(sys.argv[2]), sys.argv[3], h)

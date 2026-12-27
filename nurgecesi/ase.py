@@ -1,5 +1,5 @@
 """Asecko Studio (kanal kodu ase) yükleyici. Metinler asecko/videolar.json: {ad:{baslik,aciklama,etiketler,kategori,yayin?,baslik_en?,aciklama_en?,video?}}
-  python nurgecesi/ase.py yukle <ad> <video.mp4> | liste | tasi <ad> "YYYY-MM-DD HH:MM" | kanal
+  python nurgecesi/ase.py yukle <ad> <video.mp4> | liste | tasi <ad> "YYYY-MM-DD HH:MM" | kapak <ad> <jpg> | kanal
 KURAL: bu kullanıcının kişisel hesabı. Abonelik, beğeni ve başkasına yorum işlemi bu dosyaya EKLENMEZ.
 """
 import json, os, sys, urllib.request, urllib.parse
@@ -35,6 +35,7 @@ if k == 'yukle':
     v['video'] = istek(r.headers['Location'], ham, 'PUT', 'video/mp4')['id']; yaz(); print('yüklendi', v['video'], v['baslik'], g['status'].get('publishAt', 'HEMEN'))
 elif k == 'tasi':
     v = V[sys.argv[2]]; v['yayin'] = sys.argv[3]; g = govde(v); istek('youtube/v3/videos?part=' + ','.join(g), {'id': v['video'], **g}, 'PUT'); yaz(); print('güncellendi')
+elif k == 'kapak': istek('upload/youtube/v3/thumbnails/set?videoId=' + V[sys.argv[2]]['video'], open(sys.argv[3], 'rb').read(), 'POST', 'image/jpeg'); print('kapak kondu')
 elif k == 'kanal': print(kan['snippet']['title'], kan['snippet'].get('customUrl'), kan['statistics'], kan['status'])
 elif k == 'liste':
     ids = [v['video'] for v in V.values() if v.get('video')]
