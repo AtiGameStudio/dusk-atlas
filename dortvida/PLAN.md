@@ -89,3 +89,12 @@ Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone
 - YENİ BİÇİM: göz ve kulak testi tek videoda, seviye seviye sırayla.
 - Elenen: tek başına "ortaya bak, duvar aksın" (ortanca 86B, eski ve çok yapılmış; ancak test içinde bir seviye olur).
 - Asecko için: "dolmuşta para uzatma" Short'ları son günlerde çıkıyor (yaklaşık 1B izlenme), öğrenen yapay zeka hâli ilk sonuçlarda yok.
+
+### 28 Ara 2026 — GERÇEKÇİ MİNYATÜR (kullanıcının gönderdiği üç örnekten)
+- Örnekler: X'te Pekin ofis kızı animasyonu (kare kare incelendi: şekil eşleşmeli geçişler, tek vurgu rengi, son kare = ilk kare), gerçek dünyada iş yapan minyatürler, tuhaf icatlar. Hiçbiri kopyalanmaz.
+- Araştırma: yapay zeka "tiny workers" videolarının çoğu 0–600 izlenme. Tuhaf patentler güçlü: "Weird Gadgets That Got Patented" 1 ayda 11M, "Most Unhinged Patent" 351B.
+- Bizim farkımız: Poly Haven'ın CC0 gerçek taramaları, mantıklı iş sırası, tek çekim, esprili son. İcatlarda gerçek patent çizimi ve gerçek hareket hesabı.
+- Yapım hattı: `maket/kit.py` (işçi, vinç, kamera, ışık) + `maket/<sahne>.py` → `maket/is/<ad>.json` push → bulutta Blender → "maket" release → `araclar/maket_bekle.sh <ad> jpg|mp4 <klasör>` → `iso/osl_ses.py mk_<sahne>` + `maket/altyazi.py` → `maket/teslim.sh` → `dv.py yukle`.
+- Her zaman önce `mod: kare` tablosu, sonra `mod: video` (yüzde 70, örnek 40, 20 parça). Her iş dosyasına YENİ ad. Taslak kare hataları mail göndermez, tam video hatası gönderir.
+- Dersler: eğilen nesneyi yakın çekimde kamera izlemeli; yayında yedek vida gibi sürpriz nesne baştan görünmemeli; birleştirme adımında apt kullanma (takıldı).
+- Sırada (ilk ikisinin izlenmesine bakılarak): yeni bir gerçek patent; ekibin başka bir tamiri; şekil eşleşmeli geçişlerle kısa film.

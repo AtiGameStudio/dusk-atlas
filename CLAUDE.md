@@ -109,7 +109,11 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
       - Dua Reel'i karşılaştırması YAPILDI: 1716 / 1318 / 2062 / 1294, dördü de tuttu; kaydırmalı kart ve kıssa Reel'leri 0–8 (hepsi 25 Ara öğleden önce, tür etkisi kesin değil). 30 Ara 19:00 = Eyyûb duası, Mülk 8 Oca 19:30. 1 ve 7 Oca'daki kıssa Reel'leri gerçek karşılaştırma olacak.
       - Noor papağan Short'u 14 Oca'ya iki kez planlıydı: bozuk kadrajlı AA7RrUG4tkI'nin planı kaldırıldı (gizli duruyor, silinmedi), doğrusu JMIS7em71gU. DERS: Short'u yenisiyle değiştirince eskisinin planını da kaldır; yt:sira'dan silmek YouTube'dakini kaldırmaz.
       - Gözlem: 010 saf frekans 106 → 170; 014 siyah ekran 3 sa 6, 004 kulübe 3 (yayının ilk günü); Noor uzunları 0–8. Türkçe arama videosunun ilk sonucu 017 (29 Ara 21:00) → 3 Oca'da bak, 16 Oca sonrası üretime ondan sonra karar ver.
-      - Bekleyen: IG yorum turu (nur_gecesi girişi kullanıcıda), 3 Oca toplu değerlendirme.
+      - Bekleyen: 3 Oca toplu değerlendirme.
+    - **DURUM 28 Ara 14:20, EN YENİ (YENİ SOHBET BURADAN):** IG yorum turu yapıldı (8 yorum, nur_gecesi bu PC'nin Chrome'unda açık). One Screw Left için gerçekçi minyatür biçimi kuruldu (`dortvida/PLAN.md` "28 Ara 2026 — GERÇEKÇİ MİNYATÜR"; bulutta Blender, `maket/`).
+      - `mk_gozluk` (29 Ara 17:30) ve `mk_sapka` (31 Ara 17:00): işler `gv1` ve `sv1`, sonuç "maket" release'inde mp4. `dortvida/videolar.json`'da "video" alanı boşsa yüklenmemiştir: ses + altyazı + `dv.py yukle`; şapkaya Türkçe ses Studio'dan.
+      - Asecko IG'de şubata planlı 3 Reel (eski halay, dolmuş, sunum) bilerek ertelendi, hata değil.
+      - C sürücüsü temizliği: kullanıcı 3D baskı dosyalarının ne silinmesini ne taşınmasını istiyor; KİŞİSEL klasörü ve SolidWorks'e dokunma.
     - **TOKEN:** Chrome sekmesini iş biter bitmez kapat, önce API/curl. Büyük iş bitince yeni sohbet.
 
 ## ÖNCELİK (kullanıcı 2026-12-23) — EN ÜSTTE OKU
