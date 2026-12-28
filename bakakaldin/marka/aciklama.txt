@@ -1,0 +1,5 @@
+Bu kanalda deneyi ekrandakiler yapmıyor, sen yapıyorsun.
+
+Topu sayarsın, arkada sokak değişir. Gri bir kareye bakarsın, renk görürsün. Sonunda ilk kareyle son kareyi yan yana koyarız, kendi gözünle kontrol edersin. Sahneleri kendimiz çiziyor, kodla hareket ettiriyoruz.
+
+Videolar eğlence içindir, göz ya da dikkat muayenesi yerine geçmez.
