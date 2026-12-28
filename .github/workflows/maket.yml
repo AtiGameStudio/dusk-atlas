@@ -35,7 +35,8 @@ jobs:
         with: { python-version: "3.11" }
       - uses: actions/cache@v4
         with: { path: "~/.cache/pip", key: bpy-455 }
-      - run: |
+      - continue-on-error: ${{ needs.plan.outputs.mod == 'kare' }}  # taslak karede hata maili gitmesin; hata <ad>.txt'de
+        run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxfixes3 libxxf86vm1
           pip install -q bpy==4.5.* scipy --extra-index-url https://download.blender.org/pypi/
           python - "${{ needs.plan.outputs.is }}" <<'P'
@@ -58,7 +59,7 @@ jobs:
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick
-          A="${{ needs.plan.outputs.ad }}"; ls k | wc -l; mkdir -p c; tail -n 40 k/log_*.txt > "c/$A.txt"; rm k/log_*.txt; ls k/*.jpg || { gh release view maket >/dev/null 2>&1 || gh release create maket --title Maket --notes Maket; gh release upload maket c/* --clobber; exit 1; }
+          A="${{ needs.plan.outputs.ad }}"; ls k | wc -l; mkdir -p c; tail -n 40 k/log_*.txt > "c/$A.txt"; rm k/log_*.txt; ls k/*.jpg || { gh release view maket >/dev/null 2>&1 || gh release create maket --title Maket --notes Maket; gh release upload maket c/* --clobber; for u in jpg mp4; do gh release delete-asset maket "$A.$u" -y 2>/dev/null || true; done; [ "${{ needs.plan.outputs.mod }}" = kare ] && exit 0; exit 1; }
           if [ "${{ needs.plan.outputs.mod }}" = kare ]; then montage $(ls k/*.jpg | sort) -tile 5x -geometry +4+4 -quality 90 "c/$A.jpg"
           else F=$(python3 -c "import re;print(re.search(r'FPS = .*?(\d+)\s*$',open('maket/'+__import__('json').load(open('${{ needs.plan.outputs.is }}'))['sahne']+'.py').read(),re.M).group(1))"); ffmpeg -loglevel error -y -framerate $F -pattern_type glob -i 'k/*.jpg' -vf scale=1080:1920:flags=lanczos -c:v libx264 -crf 15 -preset slow -pix_fmt yuv420p "c/$A.mp4"; fi
           gh release view maket >/dev/null 2>&1 || gh release create maket --title "Maket" --notes "Blender kareleri ve videolari"

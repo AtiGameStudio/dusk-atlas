@@ -1,6 +1,7 @@
 """One screw left: minik ekip gözlüğün sapını takar. Tek çekim. kur() sahneyi kurar, kare(t) her şeyi t anına koyar."""
 from kit import *
 SURE, FPS = 38., 24
+POZLAMA = .5
 VARLIK = [('model', 'round_spectacles', '2k'), ('model', 'book_encyclopedia_set_01', '1k'), ('doku', 'kitchen_wood', '8k'), ('hdri', 'comfy_cafe', '4k')]
 GZ = 2.31; MEN = V((5.6, .43, GZ + .72))  # menteşenin üstü
 PL = 2.35  # iskele platformu
@@ -54,18 +55,20 @@ def kur():
     # masa eşyası
     B = mat('porselen', (.82, .8, .75), .12, cila=1); p = [(3.0, 0), (3.5, .15), (4.1, 1.2), (4.3, 4), (4.3, 9.2), (4.22, 9.35), (4.1, 9.2), (4.08, 7.8)]
     tornala(p, B, n=64, yer=(-9, 25, 0)); silindir(4.07, .02, mat('kahve', (.035, .012, .004), .06), yer=(-9, 25, 7.9), n=64)
-    for a, b in zip(np.linspace(-1.3, 1.3, 12), np.linspace(-1.3, 1.3, 12)[1:]): cubuk((-9 + 4.1 + 2.6 * math.cos(a), 25, 4.8 + 3 * math.sin(a)), (-9 + 4.1 + 2.6 * math.cos(b), 25, 4.8 + 3 * math.sin(b)), .45, B, n=16)
+    cu = bpy.data.curves.new('kulp', 'CURVE'); cu.dimensions = '3D'; cu.bevel_depth = .46; cu.bevel_resolution = 8; sp = cu.splines.new('POLY'); A = np.linspace(-1.45, 1.45, 48); sp.points.add(47)
+    for q, a in zip(sp.points, A): q.co = (-9 + 3.85 + 2.8 * math.cos(a), 25, 4.8 + 3 * math.sin(a), 1)
+    sp.use_smooth = True; cu.materials.append(B); bpy.context.scene.collection.objects.link(bpy.data.objects.new('kulp', cu))
     DF = mat('defter', (.06, .16, .13), .7, tumsek=.3, ts=1.5); KG = mat('kagit', (.8, .77, .68), .85)
     d = bosluk('d', None, (-20, 6, 0)); d.rotation_quaternion = Q((0, 0, 1), .35); kutu(14, 21, .25, DF, pah=.1, ust=d, yer=(0, 0, .13)); kutu(13.6, 20.6, 1.2, KG, pah=.02, ust=d, yer=(0, 0, .86)); kutu(14, 21, .25, DF, pah=.1, ust=d, yer=(0, 0, 1.59))
     kl = bosluk('kl', None, (-15, 9, 1.72)); kl.rotation_quaternion = Q((0, 0, 1), -.5) @ Q((1, 0, 0), -pi/2); silindir(.38, 14, mat('kalem', (.85, .5, .03), .3, cila=.6), .03, ust=kl, yer=(0, -.38, -7), n=6); tornala([(.38, 0), (.09, 1.6), (.02, 1.95)], mat('uc', (.75, .55, .35), .6), ust=kl, yer=(0, -.38, 7), n=6)
-    S.kam = Kamera(120, .1); S.kam.c.sensor_height = 72
+    S.kam = Kamera(120, .15); S.kam.c.sensor_height = 72
     # yollar
     b = 1.5
     S.y3 = Yuru([(15.2, -7.9), (12.4, -5.0), (10.35, -3.1)], [(0, .0), (.6, .02), (10.4, 1)], b); S.y4 = Yuru([(16.0, -7.2), (13.1, -4.35), (11.0, -2.45)], [(0, .0), (.6, .02), (10.4, 1)], b)
     ux, uy = S.uc.x, S.uc.y
     S.y3b = Yuru([(10.35, -3.1), (11.6, -.6), (11.2, 6), (ux + 1.0, uy - .75)], [(16.2, 0), (26.6, 1)], b, .8); S.y4b = Yuru([(11.0, -2.45), (12.4, .2), (12.2, 7), (ux + 1.0, uy + .25)], [(16.5, 0), (27.0, 1)], b, .8)
     v = S.vinc; S.hareketli = [S.sap, *S.ip, S.v1, S.v2, S.an, *v.hep, *S.sef.hep, *S.kam.hep] + [q for i in S.i for q in i.hep]
-KAM = [(0, (8.2, 3.2, 3.5, 47, 15, 45)), (4.5, (7.6, 2.0, 3.4, 44, 13, 37)), (8.5, (6.8, .6, 3.1, 40, 13, 27)), (12.6, (9.4, -2.5, 1.35, 34, 12, 23)), (15.2, (8.4, -1.8, 2.6, 34, 12, 27)), (18.6, (6.5, -.2, 3.7, 31, 14, 21)), (25.4, (6.3, -.3, 3.4, 24, 17, 18.5)), (29.2, (6.4, 6.2, 2.3, 44, 21, 47)), (31.6, (8.0, 0, 2.2, 38, 15, 38)), (33.8, (9.0, -4.8, 1.05, 27, 9, 20)), (38, (8.9, -4.8, 1.0, 22, 8, 17.5))]
+KAM = [(0, (8.0, 1.6, 3.3, 47, 15, 37)), (4.5, (7.5, 1.0, 3.2, 44, 13, 31)), (8.5, (6.9, .2, 2.9, 40, 13, 23)), (12.6, (9.1, -2.3, 1.7, 34, 12, 18.5)), (15.2, (8.2, -1.6, 2.7, 34, 12, 22)), (18.6, (6.7, -.4, 3.5, 31, 14, 17)), (25.4, (6.8, -.5, 3.3, 24, 17, 15)), (29.2, (6.9, 5.4, 2.4, 44, 21, 40)), (31.6, (7.8, -.4, 2.2, 38, 15, 28)), (33.8, (8.8, -4.8, 1.1, 27, 9, 14)), (38, (8.75, -4.8, 1.0, 22, 8, 11.5))]
 def sapm(t):  # sapın dünya dönüşümü
     d = yol([(0, (3.4, 1.0, 1.5, .24)), (3.6, (2.4, .5, 1.1, .12)), (6.6, (.85, .02, .12, .015)), (7.4, (.7, 0, 0, 0)), (8.4, (0, 0, 0, 0))], t); s = 1 - ss(3, 7.2, t); yaw = d[3] + .09 * s * math.sin(t * 1.55 + .5); eg = .035 * s * math.sin(t * 2.1)
     M = Matrix.Translation(S.cog + V(d[:3]) + V((0, 0, .1 * s * math.sin(t * 1.3)))) @ Matrix.Rotation(yaw, 4, 'Z') @ Matrix.Rotation(eg, 4, 'X') @ Matrix.Translation(-S.cog)
@@ -162,5 +165,6 @@ def kare(t):
     e = lambda q: 1 - (1 - min(1, max(0, q))) ** 2; dur = (9.15, -5.05, 0)
     if t < 36.88: Mz, _ = yuvarla(None, (18.5, -9.6, 0), dur, e((t - 31.6) / 1.9))
     else: Mz, _ = yuvarla(None, dur, (20, -8.6, 0), min(1, (t - 36.88) / 1.25)); 
+    if t < 31.5: Mz = Matrix.Translation((0, 0, -40))
     mk(S.v2, Mz @ Matrix.Rotation(pi/2, 4, 'X') @ Matrix.Translation((0, 0, -.46)))
     tx, ty, tz, az, el_, d = cr(KAM, t); az, el_ = math.radians(az), math.radians(el_); h = V((tx, ty, tz)); S.kam.poz(h + V((math.cos(el_) * math.sin(az), -math.cos(el_) * math.cos(az), math.sin(el_))) * d, h)
