@@ -33,3 +33,18 @@ Yeni Short/Reel üretmeden önce oku. Kaynak: Aralık Short'larımızın izlenme
 
 ## Ölçüm
 `python araclar/tutma_egrisi.py nurgecesi` (YouTube verisi 2–3 gün geç gelir). Hedef kalan oranı önce %50, sonra %60. Her açılış türü en az 5 video denenmeden karar yok; ayda bir çok izlenenler yeniden taranır.
+
+## Uzun video: küçük kanallar neyle patladı (28 Ara 2026)
+Son 1 yılın aramada çıkan videoları, abone sayısı YouTube API'den. Yalnız tutanlar görünür; reklamla şişirilmiş olabilir, dışarıdan anlaşılmaz. Tarama: `python araclar/kucuk_kanal.py nurgecesi`.
+- **Simülasyon, İngilizce (Asecko'ya en yakın):** Kartenovis 2 video 1,39M; Sim Log Kasım 2026'da açıldı, 9 video 1,94M ("I Simulated a Planet for 6 Billion Years"); Simulated Seeds Ekim 2026, 27 video 1,48M; backitdev "1,000 AIs Learned to Survive. Then I Changed One Rule." 302B, 4.650 abone. Çoğu 5–26 dk. Kalıp: büyük sayı/süre + beklenmeyen sonuç.
+- **Sıcak sahne + müzik (Dusk):** Bramble & Melody Eylül 2026, 51 video 15,3M (kar kasabası + eski caz); Midnight Fika şömine + caz 5,2M. Mevsime bağlı, 2–4 saat.
+- **Bebek uyutma TR:** DEM house 9 video 1,95M (1.760 abone); Uykucu Çocuklar 11 video 331B (677 abone). Pış pış + beyaz gürültü, siyah ekran, 2–8 saat.
+- **Dini uyku TR:** Nur Yolunda 28 video 2,75M, "Uyku Zikirleri" 2 sa 9 dk 985B; Gece Kıssası 34 video 412B, 1 saatlik kıssa derlemesi. "Melekler para getirecek" türü yalan vaat YAPILMAZ.
+
+### Bizim durum (365 gün, uzun video)
+Dusk 940 saat / 255 abone (son 90 gün 167 saat). One Screw Left 501 saat / 1460 abone. NG 4 saat. Asecko'da hiç uzun yok. Dusk aramadan yaşıyor: "hipnoz müzikleri" 489 izlenme, 146 saat.
+
+### Uzun video deneyleri (öncelik sırası)
+1. Asecko: 8–12 dk gerçek simülasyon, İngilizce ses + Türkçe ses. İlk aday: gel gel park deneyi, "tek kuralı değiştirdim" kırılması.
+2. Dusk: 3 saat "hipnoz müziği" + saf frekans; 2–3 saat sıcak iç mekân + eski caz havası; 2 deneme pış pış + siyah ekran.
+3. NG: 2 saat uyku zikri; 1 saat kaynaklı kıssa derlemesi.
