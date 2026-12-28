@@ -392,5 +392,24 @@
   "yayin": "2026-12-31 17:00",
   "kategori": "27",
   "video": "K_KCPfUtK-g"
+ },
+ "osl_park": {
+  "baslik": "1,000 Cars Learned to Park. Then I Made Crashing Legal.",
+  "aciklama": "A thousand simulated cars learn parallel parking from nothing. After 300 generations they get stuck, so I change one rule: touching a parked car is no longer a crash.\n\nThe car is 4.2 m long. By the end it parks in 3 m.\n\n0:00 A 4.2 m car in a 3 m space\n0:11 The setup\n0:47 Generation 1\n1:22 Stuck\n1:42 The new rule\n2:16 Shorter than the car\n3:03 They forgot the easy ones\n3:30 The old rule comes back\n4:09 The best driver\n\nHow it works\nEach car has its own small neural network: 8 inputs, 12 hidden neurons, 2 outputs, 134 weights. No gradient training. The best drivers are copied with random changes, 1,000 cars and 4 attempts each per generation. The space shrinks by 5 cm after every third generation in which more than 40% of attempts succeed.\n\nWhat is real and what isn't\nEvery car on screen is a recorded run, and the counters count those runs. I repeated the main experiment with three different random starts. The old rule got stuck at 5.60, 5.55 and 5.40 m; the new rule reached my 3 m limit all three times. The parked cars slide more easily than real ones would.\n\nThere is one red screw hidden on the board.\n\nWhich rule should I change next?",
+  "etiketler": [
+   "ai learns to park",
+   "parallel parking",
+   "neural network",
+   "evolution simulation",
+   "genetic algorithm",
+   "simulation",
+   "machine learning",
+   "ai simulation"
+  ],
+  "baslik_tr": "1000 araba park etmeyi öğrendi. Sonra çarpmayı serbest bıraktım.",
+  "aciklama_tr": "1000 araba paralel parkı sıfırdan öğreniyor. 300 nesil sonra tıkanıyorlar, ben de tek kuralı değiştiriyorum: park hâlindeki arabaya dokunmak artık kaza sayılmıyor.\n\nAraba 4,2 metre. Sonunda 3 metrelik yere park ediyor.\n\nHer arabanın kendi küçük beyni var: 8 girdi, 12 gizli nöron, 2 çıktı. En iyi sürücüler küçük rastgele değişikliklerle çoğaltılıyor. Ekrandaki her araba kaydedilmiş gerçek bir deneme, sayaçlar da onları sayıyor. Deneyi üç ayrı başlangıçla tekrarladım. Park hâlindeki arabalar gerçektekinden daha kolay kayıyor.\n\nTablanın bir yerinde kırmızı bir vida saklı.\n\nSırada hangi kuralı değiştireyim?",
+  "kategori": "28",
+  "yayin": "2026-12-30 19:00",
+  "video": "oQDPzB0Br60"
  }
 }

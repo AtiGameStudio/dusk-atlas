@@ -1,0 +1,62 @@
+{
+ "ses": "Orus",
+ "osl_park1": [
+  "This car is four point two metres long. The space is three.",
+  "Nobody showed it how to do that. It got there because I changed one rule, and then I couldn't change it back.",
+  "Here's the whole setup. One thousand cars, and each car gets its own street.",
+  "Every car has a tiny brain. Eight numbers go in: where the space is, which way the car is pointing, how fast it's going, and how close the bumpers are.",
+  "Two numbers come out. Steering and pedal.",
+  "In between there are a hundred and thirty-four settings, and at the start all of them are random."
+ ],
+ "osl_park2": [
+  "Parking scores points, and quick parking scores a bit more. Touch a parked car and you're out.",
+  "The best drivers get copied, with small random changes. That's one generation. Then we go again.",
+  "Generation one. A thousand cars, no driving lessons.",
+  "Eight hundred and fifty-two crashed. Nobody parked.",
+  "By generation ten, forty-one of them get in. The rest have at least worked out where the space is.",
+  "Generation fifty. Two hundred and seventy-six.",
+  "From here on, whenever enough of them manage it, I shrink the space by five centimetres.",
+  "Generation one hundred and fifty. Almost half of them park now."
+ ],
+ "osl_park3": [
+  "And then it stops getting better.",
+  "At generation three hundred the space is five metres sixty-five, and it barely moves any more.",
+  "Maybe they only needed more time. So I took a copy of the whole crowd and gave it three hundred more generations of the same thing.",
+  "They won five centimetres.",
+  "The other copy got one new rule. Touching a parked car is no longer a crash. If you push it, it slides.",
+  "The points stay exactly the same. There's no reward for pushing, and I never mention it.",
+  "The very first generation under the new rule jumps to seven hundred and thirty-five. They were already nearly good enough. They just kept dying from small bumps."
+ ],
+ "osl_park4": [
+  "So the space starts shrinking again, and this time it doesn't get stuck.",
+  "Fifty generations later we're at four eighty-five.",
+  "At generation three hundred and ninety-one, the space becomes shorter than the car.",
+  "There's no gap that fits any more. You have to make one.",
+  "At four hundred and sixty the space hits three metres. That's my own limit, I set it as a joke.",
+  "Watch one of them closely. It reverses in, and its tail meets the car behind.",
+  "And it just keeps going. It pushes that car back almost two metres, straightens up, and it's done. One move.",
+  "Generation six hundred. Nine hundred and forty-one out of a thousand.",
+  "I ran the whole thing three times from scratch, with different random brains. Every time, the old rule got stuck above five metres, and the new one went all the way down to three."
+ ],
+ "osl_park5": [
+  "Then I gave these experts an easy one. Six and a half metres. You could park that half asleep.",
+  "Seven. Seven cars out of a thousand.",
+  "They had practised tiny spaces for so long that a normal one made no sense to them.",
+  "And it would be easy to blame the new rule for that. But the copy that kept the old rule had forgotten its wide spaces too. You lose whatever you stop practising.",
+  "Now for the part I was looking forward to. I put the old rule back. Seven metres, plenty of room, but no touching.",
+  "Same drivers. Go.",
+  "One car. Nine hundred and ninety-nine wrecks, and one car that got lucky."
+ ],
+ "osl_park6": [
+  "But they come back fast. Five generations in, three hundred and forty-four of them can park politely again.",
+  "At twenty it's eight hundred. The first time around, they never got that far in three hundred.",
+  "So the skill was still in there somewhere, under all the pushing.",
+  "One last test. I took the pushers and gave every car a random space, anything from three to seven metres, a new one each time.",
+  "Two hundred generations later, eight hundred and seventy-two of them park, whatever they get.",
+  "This is the best one. Same brain in every street. In the big spaces it parks without touching anybody.",
+  "In the small ones, it pushes. Nobody told it when to be polite.",
+  "I tested it a thousand times at each size. It never failed between three metres and six and a half. At two eighty it failed every single time.",
+  "In fairness, my parked cars slide more easily than real ones. Please don't try this on your street.",
+  "There's one red screw somewhere on this board. And if you could change one rule for these cars, which one would it be? I'll run it."
+ ]
+}

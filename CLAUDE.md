@@ -31,6 +31,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - **da** Dusk Atlas: izlenmenin çoğu YouTube araması ("hipnoz müzikleri", "delta dalgaları", "uyku hipnozu"). Haftada 1 Türkçe arama + 1 saf frekans + 1 sıcak sahne; yağmurlu iso sahne iyi. Kullanıcının asıl sevdiği SAF frekans sesi. Her videoya yağmur koyma. TR başlık çevirisini aranan kelimeyle yaz (`yt_ceviri.py`).
 - **ase** @aseckostudio: `asecko/PLAN.md` ÖNCE OKU. Soru → nesil nesil GERÇEK öğrenme → net sonuç ("X. nesilde yaptı"). Bağlanmayan şaşırtmaca yok; her video ayrı biçim, ton, tasarım. IG karşılığı hesap kodu `ati`.
 - **dv** One Screw Left / Dört Vida: `dortvida/PLAN.md` ÖNCE OKU. Şimdi ana iş haftada 2 uzun İngilizce simülasyon. Her videoda bir kırmızı vida; düz hikâye anlatan Short istenmiyor. Gerçekçi minyatür biçimi `maket/` (bulutta Blender).
+- **BEKLEMEDE: Kozmonope Bilim** @Kozmikbakis (kullanıcının TR bilim kanalı, 728 abone, 28 Ara). 4 Ara'da simülasyon için onaylanmıştı, hiç başlanmadı. Asecko ile aynı iş olduğundan şimdilik üretim yok; 1 Mart'ta ya da simülasyonlar tutarsa yeniden bakılır.
 
 ## İçerik kuralları
 - **VİRAL ÖNCELİĞİ (kullanıcı 28 Ara, MUTLAKA):** Short/Reel üretmeden önce [VIRAL_ARGE.md](VIRAL_ARGE.md) oku ve uygula. Özü: olay ilk karede başlar, 5–8. sn yeni terslik, son kare başa bağlanır, "bunu kime gönderir?" cevabı olur, 6–15 sn sürüm de denenir. Ölçüm `araclar/tutma_egrisi.py nurgecesi`.
@@ -63,6 +64,6 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - `mk_gozluk` yüklendi (6s_8KQt0ni0, 29 Ara 17:30, TR altyazılı). Kullanıcı üretilen videoyu görmek İSTEMİYOR; kontrol Claude'da.
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.
 - 29 Ara 21:00 ilk Türkçe arama videosu (017 hipnoz müziği) → 3 Oca'da bak; 16 Oca sonrası Dusk üretimi buna göre.
-- Arge bitti (28 Ara), sonuç VIRAL_ARGE.md. Gözlükten sonra SIRADAKİ ÜRETİM: One Screw Left ilk uzun simülasyonu (1000 araba park öğreniyor, sonra tek kural değişiyor). Short deneyinde önce Asecko, sonra Nur Gecesi. Simülasyon BAŞLADI: `dortvida/park1000/` (sim, egit, test). Kural değişimi: "park hâlindeki arabaya dokunmak artık kaza değil", boşluk arabadan kısa oluyor. Düz paralel park videosu çok yapılmış, video bu kırılmanın üstüne kurulur.
+- Arge bitti (28 Ara), sonuç VIRAL_ARGE.md. İLK UZUN SİMÜLASYON YÜKLENDİ: `osl_park` (oQDPzB0Br60, 30 Ara 19:00, 5:01, İngilizce). Üretim yolu ve sonuçlar `dortvida/PLAN.md` "1000 araba". SIRADA: aynı videonun Türkçesi (Asecko), sonra Asecko Short (iki açılış), sonra Nur Gecesi 7–12 sn tek dua.
 - 3 Oca toplu değerlendirme (IG'de 1 ve 7 Oca kıssa Reel'leri gerçek karşılaştırma). 10 Oca One Screw Left'in yalnız Short biçimine bakılır (uzuna geçiş kararı verildi). 16 Oca sonrası Dusk ve NG yeni üretim partisi.
 - Asecko IG'de şubata planlı 3 Reel bilerek ertelendi, hata değil.

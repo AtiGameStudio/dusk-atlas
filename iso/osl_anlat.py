@@ -42,6 +42,7 @@ TR = {
  "dv_derin": ["Derinkuyu, 1963. Bir adam bodrumundaki duvarı yıkıyor, arkasından bir oda çıkıyor.", "Odada bir tünel var. Tünel aşağı iniyor.", "Önce ahırlar. İneği daha derine kimse indirmezdi.", "Sonra mutfaklar, şıra yerleri, bir okul.", "Yuvarlanıp kapanan taş kapılar. Yalnızca içeriden.", "Bir baca her kata hava taşıyor.", "On sekiz kat. Yaklaşık yirmi bin kişilik yer.", "Burayı bilen son aileler 1923'te Yunanistan'a gönderildi.", "Kırk yıl sonra bir adam evini büyütmek istedi."],
  "dv_eyfel": ["Bir numaralı delil. Fransız hükûmetinden bir mektup. Sahte.", "İki numara, davetli listesi. Hurda demirciler Paris'in en pahalı oteline çağrılıyor.", "Üç numara, teklif. Yedi bin ton demir, gizlice satılık. Eyfel Kulesi.", "Bir hurdacı huylandı. Memur da ondan rüşvet istedi.", "Adam rahatladı. Rüşvet alıyorsa gerçek memurdur dedi.", "Beş numara. Bir ay sonraki gazeteler. Tek satır yok. Hurdacı utancından polise gidememişti.", "Victor Lustig de Paris'e dönüp kuleyi bir daha satmaya kalktı."],
 }
+if sys.argv[1].startswith("osl_park"): _q = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../dortvida/park1000/metin.json"), encoding="utf-8")); M[sys.argv[1]] = (_q["ses"], _q[sys.argv[1]])
 ad, cik = sys.argv[1:3]; ses, S = M[ad]; dil = sys.argv[3] if len(sys.argv) > 3 else "en"
 if dil == "tr": S = TR[ad]; os.environ["DIL"] = "tr"
 os.makedirs(cik, exist_ok=True)
@@ -49,7 +50,7 @@ yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dua", "ses", ad 
 tv.tts("\n\n".join(S), ses, "", yol); x = tv.coz(yol)
 from faster_whisper import WhisperModel
 import scipy.signal as sg
-w = [k for p in WhisperModel("small", compute_type="int8").transcribe(sg.resample_poly(x.mean(1), 1, 3).astype("float32"), language=dil, word_timestamps=True)[0] for k in p.words]
+w = [k for p in WhisperModel("small", device="cpu", cpu_threads=4, compute_type="int8").transcribe(sg.resample_poly(x.mean(1), 1, 3).astype("float32"), language=dil, word_timestamps=True)[0] for k in p.words]
 print(" ".join(k.word.strip() for k in w)); nr = lambda t: re.sub(r"[^a-z0-9çğıöşü]", "", t.replace("I", "ı" if dil == "tr" else "i").lower())
 A = [nr(k.word) for k in w]; H = []; sinir = []
 for c in S: sinir.append(len(H)); H += [nr(q) for q in c.split()]

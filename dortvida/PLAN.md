@@ -101,3 +101,10 @@ Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone
 - Dersler: eğilen nesneyi yakın çekimde kamera izlemeli; yayında yedek vida gibi sürpriz nesne baştan görünmemeli; birleştirme adımında apt kullanma (takıldı); sahnede kamera kesmesi varsa `maket/kesme_duzelt.py` ile kesme karelerini temizle.
 - Studio'da bu kanal: `youtube.com/channel_switcher?authuser=2` → One Screw Left → hesap menüsünden YouTube Studio. Adrese `authuser` eklenirse Dusk Atlas'a döner. Ses için satıra tıkla → Ses Ekle → gizli dosya girişine file_upload → Yayınla → Güncelle.
 - Sırada (ilk ikisinin izlenmesine bakılarak): yeni bir gerçek patent; ekibin başka bir tamiri; şekil eşleşmeli geçişlerle kısa film.
+
+## 1000 araba (uzun 1, 28 Ara 2026)
+- Hat: `dortvida/park1000/` → `egit.mjs <tohum> <nesil> kati|temas <çıktı> [başlangıç]` (YER, DIP, KARMA, SAKLA ortamdan) → `olc.mjs`, `sayilar.mjs` → `pisir.mjs` (iso/sahneler/veri_park, git'e girmez, birebir yeniden üretilir) → `kurgu.py metin` → `osl_anlat.py osl_park1..6` → `kurgu.py kur` → `ses.py` → `parca_kaydet.sh osl_park` (5 parça, 13 dk).
+- Eğitimler (tohum t = 1,2,3): a = `t 300 kati`; k = `t 300 kati` a'dan; t = `t 300 temas` a'dan (tohum 1'de SAKLA=310,325,350,391,425,460,520); d = `YER=7 t 150 kati` t'den (SAKLA=603,605,610,620,650); m = `KARMA=1 t 200 temas` t'den.
+- Sonuç, üç tohumda da: eski kural 5,60 / 5,55 / 5,40 m'de tıkandı; dokunmak serbest olunca 3 m sınırına indi. Eski kurala dönünce %0, 20 nesilde toparladı. Karışık boşlukla çalışınca unutma geçti. Sınır serbest bırakılınca (tohum 2) 2,2 m.
+- Ders: hareketi anlatan cümleyi yazmadan önce kayıttan ölç (ilk yazdığım "öndekini de iter" yanlıştı, hepsi yalnız arkadakini itiyor). Dar yere uzmanlaşan geniş yeri unutuyor, bunu yeni kurala bağlama: eski kuralda da oldu.
+- Görünüm (tekrar kullanma): yeşil kesim altlığında 1000 park yeri, tepeden kırmızı/yeşil tabela.
