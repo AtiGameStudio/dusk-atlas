@@ -59,11 +59,13 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Shopier: 13 dijital ürün, otomatik PDF teslimi (arşiv: "ÜRÜNLER YAPILDI").
 - Senkron: `GitHub-Al.bat`, `GitHub-Gonder.bat` (kullanıcı için).
 
-## Şu an (28 Ara 2026 akşam) — YENİ SOHBET BURADAN
+## Şu an (28 Ara 2026 gece) — YENİ SOHBET BURADAN
 - Bütün kuyruklar dolu, takılan yok: Asecko 14 Oca, Dusk 15 Oca, Noor 16 Oca, NG 16 Oca, One Screw Left 10 Oca. IG yorum turu 28 Ara'da yapıldı.
 - `mk_gozluk` yüklendi (6s_8KQt0ni0, 29 Ara 17:30, TR altyazılı). Kullanıcı üretilen videoyu görmek İSTEMİYOR; kontrol Claude'da.
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.
 - 29 Ara 21:00 ilk Türkçe arama videosu (017 hipnoz müziği) → 3 Oca'da bak; 16 Oca sonrası Dusk üretimi buna göre.
 - Arge bitti (28 Ara), sonuç VIRAL_ARGE.md. İLK UZUN SİMÜLASYON YÜKLENDİ: `osl_park` (oQDPzB0Br60, 30 Ara 19:00, 5:01, İngilizce). Üretim yolu ve sonuçlar `dortvida/PLAN.md` "1000 araba". SIRADA: aynı videonun Türkçesi (Asecko), sonra Asecko Short (iki açılış), sonra Nur Gecesi 7–12 sn tek dua.
+- Türkçe `osl_park` için: metin `dortvida/park1000/kurgu.py` içinde yalnız İngilizce, Türkçesi yazılacak (kurgu.py, metin.json, kartlar ve `cfg.dil: "tr"`); ses `osl_anlat.py`, sonra yeniden kayıt (13 dk). Hareket kayıtları `iso/sahneler/veri_park/` yalnız iş gördüğümüz PC'de; öteki PC'de önce eğitimler (~15 dk) + `pisir.mjs` (tarif `dortvida/PLAN.md` "1000 araba").
+- 30 Ara 19:00 sonrası bak: `osl_park` izlenme ve ortalama süre (5 dk, planlanan 8–12 dk'dan kısa). Asecko IG "DUR deyince geri bastı" 14.574 izlenme (28 Ara): kanalın en iyisi, Short devamı bundan.
 - 3 Oca toplu değerlendirme (IG'de 1 ve 7 Oca kıssa Reel'leri gerçek karşılaştırma). 10 Oca One Screw Left'in yalnız Short biçimine bakılır (uzuna geçiş kararı verildi). 16 Oca sonrası Dusk ve NG yeni üretim partisi.
 - Asecko IG'de şubata planlı 3 Reel bilerek ertelendi, hata değil.
