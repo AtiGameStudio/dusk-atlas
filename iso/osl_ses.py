@@ -174,5 +174,30 @@ def lig():
     T0=CFG['tablo']
     for i in range(8): m.koy(T0+.4+i*.16,V('mantar',0,.72*2**([0,2,4,5,7,9,11,12][i]/12)),.5,-.4+i*.1,.3)
     m.koy(T0+1.75,V('zil',0,1.1),.4,0,.5); m.koy(CFG['sure']-1.2,V('gong_vur',0,1.1,1.0),.3,0,.3); m.bitir()
-SAHNE={'osl_lig1':lig,'osl_lig2':lig,'osl_lig3':lig,'osl_gol':gol,'osl_turk':turk,'osl_bira':bira}
+def mk_gozluk():
+    m=Miks(); n=m.n; r=np.random.default_rng(11); m.yatak(Y('salon',n),[(0,.008),(38,.008)],.2)
+    m.yatak(Y('motor',n,hiz=1.5),[(0,.035),(3.6,.04),(7.2,.035),(8.3,.01),(9.2,.03),(12.6,.03),(13.6,.008),(14,.045),(18.7,.04),(19.2,.012),(19.7,.035),(24.5,.03),(25.5,0),(38,0)],.1)
+    for i in range(5): m.koy(.5+i*1.35,np.sin(2*np.pi*1350*T(.16))*np.hanning(int(.16*SR)),.05,.5,.3)
+    def yuvar(a,b,k): x=Y('cember',int((b-a)*SR),1,1.4)*np.sin(np.pi*np.linspace(0,1,int((b-a)*SR)))[:,None]**.6; m.koy(a,x.mean(1),k,.2,.1); [m.koy(q,V('tas_kon',j,1.5+.3*r.random(),.12),.1,.2,.1) for j,q in enumerate(np.arange(a,b,.17))]
+    yuvar(.4,10.3,.035); m.koy(7.4,metal(1500,.7,9),.2,.2,.4); m.koy(8.35,V('tas_kon',0,1.3),.45,.2,.3); m.koy(8.4,metal(2100,.9,8),.22,.2,.5)
+    m.koy(13.25,V('tas_kon',1,1.4),.35,.2,.3); m.koy(13.3,metal(2600,.5,12),.14,.2,.3); m.koy(13.95,metal(1800,.5,12),.12,.2,.3); m.koy(17.6,V('fici_gicir',1,1.7,.7),.1,0,.3); m.koy(18.9,metal(1900,1,7),.28,0,.5); m.koy(18.92,V('tas_kon',2,1.1),.4,0,.3)
+    m.koy(20.75,metal(2400,.4,14),.16,0,.3)
+    for i in range(5):
+        for j in range(5): m.koy(21.08+i+j*.1,V('fici_gicir',i+j,2.1,.09),.13,-.05,.15)
+        for j in range(9): m.koy(21.66+i+j*.038,V('saat_tik',j,1.9,.05),.32,.05,.12)
+    m.koy(26.05,metal(1250,.9,8),.2,0,.4)
+    for a in (27.6,29.45): m.koy(a,V('kapi_gicir',int(a)%3,1.9,1.1),.16,.1,.3)
+    m.koy(30.72,V('tas_kon',0,1.2),.4,0,.3); [m.koy(31+q*.24,V('adim_tahta',q%3,1.8,.16),.13,(-.3,.2,.5)[q%3],.2) for q in range(8)]
+    yuvar(31.6,33.5,.05); m.koy(33.5,metal(2300,.5,12),.12,.2,.3); m.koy(36.88,V('tas_kon',1,.95),.75,.1,.3); m.koy(36.9,metal(1700,.8,9),.3,.1,.4); yuvar(36.95,37.95,.05)
+    m.bitir(hedef=.13)
+def mk_sapka():
+    m=Miks(); n=m.n; m.yatak(Y('salon',n),[(0,.02),(3.5,.015),(33.6,.015)],.3); m.yatak(Y('saat_dis',n),[(0,0),(11.6,0),(12,.03),(15,.02),(19.5,.02),(20.5,.06),(25.3,.06),(25.6,0),(33.6,0)],.2)
+    def tur(k0,s0,s1,g=1,adim=14):   # kalkış tıkırtısı, dönüş rüzgârı, iniş
+        [m.koy(k0+(s0-k0)*j/adim,V('saat_tik',j,1.4+.03*j,.08),.22*g,0,.3) for j in range(adim)]; x=fosur(max(.25,s1-s0),300,2600); m.koy(s0,x,.05*g,0,.3); m.koy(s1,V('kapi_kapan',1,1.6,.4),.35*g,0,.3); m.koy(s1,gum(95,.4),.25*g)
+    m.koy(.4,V('kapi_gicir',1,1.5,.5),.12,0,.3); tur(1.4,1.95,2.95); tur(20.5,23.2,25.7,1,30); tur(27.75,28.15,28.93); tur(31.85,32.3,33.15)
+    m.koy(3.6,V('cekmece',1,1.4,.6),.25,0,.3); m.koy(7.5,V('mantar',0,.7),.45,0,.4)
+    for i,a in enumerate((8.95,11.45,11.95,12.75,13.15,13.55,14.05)): m.koy(a,V('tas_kon',i,1.2+.08*i,.3),.4,.1*(i%3-1),.3); m.koy(a,metal(900+170*i,.8,9),.17,0,.4)
+    [m.koy(14.0+j*.075,V('saat_tik',j,1.1,.07),.34,0,.2) for j in range(15)]; m.koy(16.35,V('cember',1,1.5,.5),.25,0,.3); m.koy(16.42,metal(1500,.8,8),.28,0,.4); m.koy(16.6,V('tas_kon',1,1.4),.4,0,.3); m.koy(22.0,metal(1100,.6,9),.14,0,.4)
+    m.koy(29.7,fosur(.5,300,2200),.04); m.koy(30.22,V('patlama_tahta',1,1.3,.4),.45,0,.3); m.koy(33.2,V('zil',0,1.1),.22,0,.4); m.bitir()
+SAHNE={'mk_gozluk':mk_gozluk,'mk_sapka':mk_sapka,'osl_lig1':lig,'osl_lig2':lig,'osl_lig3':lig,'osl_gol':gol,'osl_turk':turk,'osl_bira':bira}
 if __name__=='__main__': SAHNE[ad]()

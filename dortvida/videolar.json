@@ -356,5 +356,39 @@
   "yayin": "2027-01-08 20:00",
   "kategori": "24",
   "video": "dw0ME-BltsU"
+ },
+ "mk_gozluk": {
+  "baslik": "I called a very small crew to fix my glasses #shorts",
+  "aciklama": "A crane, four workers, one foreman and a hinge screw taller than half of them.\n\nThe whole job is one shot: lift the arm, line up the hinge, drop the screw in, ratchet it down, test the fold. Watch the foreman at the end.\n\nWhat should the crew fix next?\n\nMade in Blender, everything animated in code. The glasses and the table are CC0 scans from Poly Haven.",
+  "etiketler": [
+   "miniature",
+   "tiny workers",
+   "blender animation",
+   "3d animation",
+   "miniature construction",
+   "glasses repair",
+   "satisfying"
+  ],
+  "baslik_tr": "Gözlüğümü tamir etsin diye çok küçük bir ekip çağırdım #shorts",
+  "aciklama_tr": "Bir vinç, dört işçi, bir şef ve boylarının yarısı kadar bir menteşe vidası.\n\nBütün iş tek çekim: sap kalkıyor, menteşe hizalanıyor, vida iniyor, cırcırla sıkılıyor, katlanıp deneniyor. Sonda şefe bakın.\n\nEkip sırada neyi tamir etsin?\n\nBlender'da yapıldı, hareketlerin hepsi kodla. Gözlük ve masa, Poly Haven'ın CC0 taramaları.",
+  "yayin": "2026-12-29 17:30",
+  "kategori": "1"
+ },
+ "mk_sapka": {
+  "baslik": "In 1896 he patented a hat that tips itself #shorts",
+  "aciklama": "US Patent 556,248, \"Saluting Device\", granted to James C. Boyle of Spokane, Washington on March 10, 1896.\n\nWe rebuilt it from the patent drawings. The parts move in the order the patent describes: bow, the weight unlocks the gears, stand up, the arm lifts the hat and turns it once. The advert idea is in the patent too.\n\nWould you wear it?\n\nPatent: https://patents.google.com/patent/US556248A/en\nThere is one red screw hidden in the picture.\nMade in Blender. The marble bust and the table are CC0 assets from Poly Haven.",
+  "etiketler": [
+   "weird patents",
+   "strange inventions",
+   "old inventions",
+   "victorian inventions",
+   "how it works",
+   "mechanism",
+   "blender animation"
+  ],
+  "baslik_tr": "1896'da kendi kendine selam veren şapkanın patentini aldı #shorts",
+  "aciklama_tr": "ABD Patenti 556,248, \"Selamlama Aygıtı\". Spokane, Washington'dan James C. Boyle, 10 Mart 1896'da aldı.\n\nPatent çizimlerine bakıp yeniden kurduk. Parçalar patentte anlatılan sırayla çalışıyor: eğilince ağırlık dişlileri serbest bırakıyor, doğrulunca kol şapkayı kaldırıp bir tur döndürüyor. Reklam fikri de patentte yazıyor.\n\nSiz takar mıydınız?\n\nPatent: https://patents.google.com/patent/US556248A/en\nGörüntüde bir tane kırmızı vida saklı.\nBlender'da yapıldı. Mermer büst ve masa, Poly Haven'ın CC0 modelleri.",
+  "yayin": "2026-12-31 17:00",
+  "kategori": "27"
  }
 }

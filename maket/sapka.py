@@ -2,6 +2,7 @@
 Yerel düzlem: u ileri (-y), z yukarı. Numaralar patentteki parça numaraları."""
 from kit import *
 SURE, FPS = 33.6, 24
+POZLAMA = .5
 VARLIK = [('model', 'marble_bust_01', '2k'), ('doku', 'kitchen_wood', '4k'), ('hdri', 'brown_photostudio_02', '2k')]
 YC, ZM, ZS = -1.35, 52.35, 47.0  # post ekseni, mekanizma tabanı, şapka kenarı
 RX, RY = 9.3, 10.5
@@ -37,6 +38,12 @@ def supur(kes, a0, a1, m, ust, n=96, kenar=0., duz=True):  # (offset,z) kapalı 
     return o
 DIS = [(4.6, .95), (4.2, .5), (3.2, .15), (1.8, 0), (.5, .02), (.1, .2), (0, .6), (.02, 2), (0, 4.2), (-.25, 6.3), (-.9, 8.3), (-2.1, 9.9), (-3.8, 10.9), (-6, 11.4), (-9.89, 11.6)]
 IC = [(-9.89, 11.32), (-5.9, 11.12), (-3.95, 10.65), (-2.35, 9.72), (-1.18, 8.2), (-.53, 6.25), (-.28, 4.2), (-.26, 2), (-.28, .5), (-.1, -.12), (.4, -.26), (1.8, -.27), (3.3, -.12), (4.35, .28), (4.75, .8)]
+def yumusak(P, k=5):  # profil noktalarını Catmull-Rom ile inceltir
+    Q_ = [P[0]] + P + [P[-1]]; o = []
+    for a, b, c, d in zip(Q_, Q_[1:], Q_[2:], Q_[3:]):
+        for j in range(k): u = j / k; o.append(tuple(.5 * (2*b[i] + (c[i] - a[i]) * u + (2*a[i] - 5*b[i] + 4*c[i] - d[i]) * u*u + (3*b[i] - a[i] - 3*c[i] + d[i]) * u**3) for i in (0, 1)))
+    return o + [P[-1]]
+DIS, IC = [(max(-9.89, o), z) for o, z in yumusak(DIS)], [(max(-9.89, o), z) for o, z in yumusak(IC)]
 def sapka(yari):
     k = bosluk('sapka'); K_ = mat('kece', (.022, .018, .017), .85, tumsek=.35, ts=14); b = K_.node_tree.nodes['Principled BSDF']; b.inputs['Sheen Weight'].default_value = .6; b.inputs['Sheen Roughness'].default_value = .4
     a = (pi/2, 3*pi/2) if yari else (0, 2*pi); supur(DIS + IC, *a, K_, k, kenar=1.5); KR = mat('kurdele', (.16, .015, .02), .35, cila=.1, tumsek=.12, ts=20)
@@ -54,7 +61,7 @@ def kur():
     c = bosluk('cer', None, (-52, 25, 62)); c.rotation_quaternion = Q((0, 0, 1), 0); en, by = 44., 44 * bpy.data.images[-1].size[1] / bpy.data.images[-1].size[0] if False else 62.
     me = bpy.data.meshes.new('kg'); me.from_pydata([(0, -en/2, -by/2), (0, en/2, -by/2), (0, en/2, by/2), (0, -en/2, by/2)], [], [(0, 1, 2, 3)]); l = me.uv_layers.new(); l.data.foreach_set('uv', [0, 0, 1, 0, 1, 1, 0, 1]); me.update(); nesne('kg', me, ft, ust=c, duz=False)
     AH = mat('cerceve', (.12, .05, .02), .35, cila=.6)
-    for y, z, a_, b_ in ((0, by/2 + 1, en + 5, 2.4), (0, -by/2 - 1, en + 5, 2.4), (en/2 + 1, 0, 2.4, by + 4), (-en/2 - 1, 0, 2.4, by + 4)): kutu(2, a_, b_, AH, ust=c, yer=(.4, y, z), pah=.4)
+    for y, z, a_, b_ in ((0, by/2 + 1, en + 5, 2.4), (0, -by/2 - 1, en + 5, 2.4), (en/2 + 1, 0, 2.4, by), (-en/2 - 1, 0, 2.4, by)): kutu(2, a_, b_, AH, ust=c, yer=(.4, y, z), pah=.4)
     PR, CE, ÇL = mat('pirinc', (.78, .5, .16), .24, 1, tumsek=.05, ts=6), mat('celik', (.5, .52, .55), .22, 1), mat('mavi', (.08, .13, .3), .25, 1)
     KZ = mat('kvida', (.75, .012, .012), .22, .35, cila=.9)
     m = S.mek = bosluk('mek', S.bust, (0, YC + 2.2 + 5.4, ZM)); S.par = {}
@@ -137,10 +144,10 @@ def kare(t):
         if i == 0 and t < 10: x = ss5(7.45, 8.3, t); e = Matrix.Translation((0, 6 * x, 42 * x)) @ Matrix.Rotation(-.5 * x, 4, 'X')
         if i == 1: x = 1 - ss5(19.45, 20.45, t); e = Matrix.Translation((0, 0, 24 * x))
         l, q, _ = (e @ M).decompose(); o.location = l; o.rotation_quaternion = q
-    x = ss(29.7, 30.25, t); S.lvh.location = (0, 0, 11.5 + 26 * (1 - x) ** 2 + .5 * math.sin(pi * min(1, max(0, (t - 30.25) / .25)))); S.t = t
+    S.lvh.scale = (1.35,) * 3; x = ss(29.7, 30.25, t); S.lvh.location = (0, 0, 11.5 + 26 * (1 - x) ** 2 + .5 * math.sin(pi * min(1, max(0, (t - 30.25) / .25)))); S.t = t
     for a, c, k in KAMS:
         if a <= t < c: tx, ty, tz, az, el, d = cr(k, t); break
-    az, el = FI(az), FI(el); q = V((tx, ty, tz)); S.kam.poz(q + V((math.cos(el) * math.sin(az), -math.cos(el) * math.cos(az), math.sin(el))) * d, q, d - 5)
+    az, el = FI(az), FI(el); q = V((tx, ty, tz)); q = q.lerp(R @ (q + V((0, 5.4, 0))), .97 if 10.7 <= t < 26.8 else .6); S.kam.poz(q + V((math.cos(el) * math.sin(az), -math.cos(el) * math.cos(az), math.sin(el))) * d, q, d - 5)
 def ek_anahtar(fr):
     t = S.t
     for g, a in ((S.g0, t < 8.4 or t >= 26.8), (S.g1, 19.4 <= t < 26.8), (S.gl, t >= 29.5), (S.gm, t < 3.6 or t > 7.6)):
