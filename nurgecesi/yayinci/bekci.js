@@ -15,6 +15,8 @@ export async function bekci(env) {
       if (!(k in son)) son[k] = r;
     }
     for (const r of Object.values(son)) {
+      // Maket deneme işleri: aynı iş sonradan başarıyla bittiyse eski hata uyarı değil
+      if (r.name.startsWith('Maket') && runs.workflow_runs.some(x => x.name === r.name && x.conclusion === 'success' && x.created_at > r.created_at)) continue;
       if (r.conclusion === 'failure' && Date.parse(r.created_at) > gun3)
         l.push({ id: 'gh:' + r.id, kaynak: 'GitHub', baslik: `Bulut işi hata verdi: ${r.name}`, detay: (r.head_commit?.message || '').split('\n')[0] + ' · ' + r.html_url, t: Date.parse(r.created_at) });
     }
