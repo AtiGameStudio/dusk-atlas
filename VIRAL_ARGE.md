@@ -48,3 +48,12 @@ Dusk 940 saat / 255 abone (son 90 gün 167 saat). One Screw Left 501 saat / 1460
 1. Asecko: 8–12 dk gerçek simülasyon, İngilizce ses + Türkçe ses. İlk aday: gel gel park deneyi, "tek kuralı değiştirdim" kırılması.
 2. Dusk: 3 saat "hipnoz müziği" + saf frekans; 2–3 saat sıcak iç mekân + eski caz havası; 2 deneme pış pış + siyah ekran.
 3. NG: 2 saat uyku zikri; 1 saat kaynaklı kıssa derlemesi.
+
+## Fikir bankası (kullanıcı 28 Ara: "hafızaya yaz")
+Hiçbiri üretilmedi. Üretilen fikri buradan sil, sonucu yaz.
+- **Asecko uzun:** 1000 araba park etmeyi öğrendi, sonra tek kuralı değiştirdim · Müdürden kaçan 100 çalışan, müdür de öğrenirse · Yapay zekâ bir çay ocağını batırmadan işletebilir mi? · Küçük bir şehri 1000 yıl simüle ettim
+- **Asecko Short:** yorumda yazdığını yapay zekâya öğretiyorum (seri) · hangisi park edecek, 3 saniyen var · sonuçtan başlayan "101 nesildir park edemiyorlar"
+- **Nur Gecesi:** yarın sınavı olana, yola çıkana, hasta bekleyene tek kaynaklı dua (7–12 sn) · "orada olsaydın": yarılan deniz, balığın karnı, gemi (peygamber çizilmez) · 2 saat uyku zikri · 1 saat kaynaklı kıssa derlemesi
+- **Noor at Night:** tutan Nur Gecesi videosunun İngilizcesi; ayrı deney yok
+- **One Screw Left:** 6–15 sn başa saran vida düzeneği · hangi bilye önce düşer · bir vidayı çıkarınca ne yıkılır
+- **Dusk Atlas:** 3 saat hipnoz müziği · kar kasabası + eski radyo müziği, 2–3 saat · yan odadan gelen eski plak · pış pış + siyah ekran (2 deneme)
