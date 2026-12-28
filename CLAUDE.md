@@ -60,9 +60,9 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 
 ## Şu an (28 Ara 2026 akşam) — YENİ SOHBET BURADAN
 - Bütün kuyruklar dolu, takılan yok: Asecko 14 Oca, Dusk 15 Oca, Noor 16 Oca, NG 16 Oca, One Screw Left 10 Oca. IG yorum turu 28 Ara'da yapıldı.
-- **29 Ara ilk iş, 17:30'dan ÖNCE:** One Screw Left gözlük videosu `mk_gozluk`. Çizim işi `gv4` bulutta (sonuç "maket" release'inde). Sesi ve altyazısı özel repoda (`gozluk/`, özel hafızadaki nota bak). Sonra `maket/teslim.sh` → `dv.py yukle mk_gozluk <mp4>` → TR altyazı: "Gözlüğüm kırıldı. Ekibi çağırdım." / "Bir vida arttı." Videoyu kullanıcıya göster, izlenme özetini ver.
+- `mk_gozluk` yüklendi (6s_8KQt0ni0, 29 Ara 17:30, TR altyazılı). Kullanıcı üretilen videoyu görmek İSTEMİYOR; kontrol Claude'da.
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.
 - 29 Ara 21:00 ilk Türkçe arama videosu (017 hipnoz müziği) → 3 Oca'da bak; 16 Oca sonrası Dusk üretimi buna göre.
-- Arge bitti (28 Ara), sonuç VIRAL_ARGE.md. Gözlükten sonra SIRADAKİ ÜRETİM: One Screw Left ilk uzun simülasyonu (1000 araba park öğreniyor, sonra tek kural değişiyor). Short deneyinde önce Asecko, sonra Nur Gecesi.
+- Arge bitti (28 Ara), sonuç VIRAL_ARGE.md. Gözlükten sonra SIRADAKİ ÜRETİM: One Screw Left ilk uzun simülasyonu (1000 araba park öğreniyor, sonra tek kural değişiyor). Short deneyinde önce Asecko, sonra Nur Gecesi. Simülasyon BAŞLADI: `dortvida/park1000/` (sim, egit, test). Kural değişimi: "park hâlindeki arabaya dokunmak artık kaza değil", boşluk arabadan kısa oluyor. Düz paralel park videosu çok yapılmış, video bu kırılmanın üstüne kurulur.
 - 3 Oca toplu değerlendirme (IG'de 1 ve 7 Oca kıssa Reel'leri gerçek karşılaştırma). 10 Oca One Screw Left'in yalnız Short biçimine bakılır (uzuna geçiş kararı verildi). 16 Oca sonrası Dusk ve NG yeni üretim partisi.
 - Asecko IG'de şubata planlı 3 Reel bilerek ertelendi, hata değil.
