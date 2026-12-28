@@ -57,3 +57,10 @@ Hiçbiri üretilmedi. Üretilen fikri buradan sil, sonucu yaz.
 - **Noor at Night:** tutan Nur Gecesi videosunun İngilizcesi; ayrı deney yok
 - **One Screw Left:** 6–15 sn başa saran vida düzeneği · hangi bilye önce düşer · bir vidayı çıkarınca ne yıkılır
 - **Dusk Atlas:** 3 saat hipnoz müziği · kar kasabası + eski radyo müziği, 2–3 saat · yan odadan gelen eski plak · pış pış + siyah ekran (2 deneme)
+
+## Gelir yolu (28 Ara 2026, yukarıdaki uzun video sırasını günceller)
+- One Screw Left'te abone şartı zaten tamam (1460), eksik yalnız saat: 501. Asecko 52 abone. Bu yüzden İngilizce uzun simülasyonlar ÖNCE One Screw Left'e, Türkçesi Asecko'ya. Risk: eski aboneler ilgisiz olabilir, eski saatler 365 gün dolunca düşer.
+- 1 Şub 2027'den önce şart 1000 abone + 4000 saat, sonra 8000. 500 abone + 3000 saat basamağı reklam parası vermez.
+- Sıra: 1) One Screw Left uzun simülasyon, haftada 1, 6 video. 2) Dusk 3 saatlik arama videoları, haftada 1. 3) NG uzun uyku zikri, 2 deneme. Short yalnız uzunun fragmanı ve abone kapısı.
+- Karar: 6 uzun videodan sonra. Hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.
+- YouTube şartı beklemeyen yan yollar: Boingbot web, Dusk seslerini RouteNote ile Spotify'a (hesabı kullanıcı açar).

@@ -62,6 +62,6 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - **29 Ara ilk iş, 17:30'dan ÖNCE:** One Screw Left gözlük videosu `mk_gozluk`. Çizim işi `gv3` bulutta (sonuç "maket" release'inde). Sesi ve altyazısı özel repoda (`gozluk/`, özel hafızadaki nota bak). Sonra `maket/teslim.sh` → `dv.py yukle mk_gozluk <mp4>` → TR altyazı: "Gözlüğüm kırıldı. Ekibi çağırdım." / "Bir vida arttı." Videoyu kullanıcıya göster, izlenme özetini ver.
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.
 - 29 Ara 21:00 ilk Türkçe arama videosu (017 hipnoz müziği) → 3 Oca'da bak; 16 Oca sonrası Dusk üretimi buna göre.
-- Viral arge sürüyor (28 Ara): ilk deney Asecko, sonra Nur Gecesi. Üretime henüz başlanmadı. Uzun video bulguları ve deney sırası da VIRAL_ARGE.md sonunda (Asecko uzun simülasyon 1. sırada).
+- Viral arge sürüyor (28 Ara): Short deneyinde önce Asecko, sonra Nur Gecesi. Üretime henüz başlanmadı. Uzun video bulguları ve deney sırası da VIRAL_ARGE.md sonunda ("Gelir yolu": önce One Screw Left'e İngilizce uzun simülasyon, Türkçesi Asecko'ya).
 - 3 Oca toplu değerlendirme (IG'de 1 ve 7 Oca kıssa Reel'leri gerçek karşılaştırma). 10 Oca One Screw Left format kararı. 16 Oca sonrası yeni üretim partisi.
 - Asecko IG'de şubata planlı 3 Reel bilerek ertelendi, hata değil.
