@@ -1,0 +1,64 @@
+name: Maket (Blender)
+
+# maket/is/*.json eklenince/degisince: Cycles ile kare ya da video -> "maket" release
+on:
+  push:
+    branches: [main]
+    paths: ["maket/is/*.json"]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { is: "${{ steps.p.outputs.is }}", ad: "${{ steps.p.outputs.ad }}", n: "${{ steps.p.outputs.n }}", p: "${{ steps.p.outputs.p }}", mod: "${{ steps.p.outputs.mod }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 20 }
+      - id: p
+        run: |
+          B="${{ github.event.before }}"; git cat-file -e "$B^{commit}" 2>/dev/null || B=HEAD~1
+          V=$(git diff --name-only --diff-filter=AM "$B" HEAD -- 'maket/is/*.json' | tail -1); [ -z "$V" ] && exit 0
+          python3 - "$V" >> $GITHUB_OUTPUT <<'P'
+          import json,sys,os
+          v=sys.argv[1]; d=json.load(open(v)); n=min(len(d['t']),d.get('parca',5)) if d['mod']=='kare' else d.get('parca',20)
+          print(f"is={v}\nad={os.path.basename(v)[:-5]}\nn={n}\np={list(range(n))}\nmod={d['mod']}")
+          P
+  ciz:
+    needs: plan
+    if: needs.plan.outputs.is != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { p: "${{ fromJson(needs.plan.outputs.p) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/cache@v4
+        with: { path: "~/.cache/pip", key: bpy-455 }
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1 libxfixes3 libxxf86vm1
+          pip install -q bpy==4.5.* scipy --extra-index-url https://download.blender.org/pypi/
+          python - "${{ needs.plan.outputs.is }}" <<'P'
+          import json,sys,re,subprocess
+          s=json.load(open(sys.argv[1]))['sahne']; t=open(f'maket/{s}.py',encoding='utf-8').read()
+          for a in eval(re.search(r'^VARLIK = (\[.*\])$',t,re.M).group(1)): subprocess.run([sys.executable,'araclar/polyhaven.py',*a],check=True)
+          P
+          python maket/ciz.py "${{ needs.plan.outputs.is }}" ${{ matrix.p }} ${{ needs.plan.outputs.n }} cikti 2>&1 | grep -v -E '^(Fra:|Saved|Time:| *$)' | tail -60; test -n "$(ls cikti)"
+      - uses: actions/upload-artifact@v4
+        with: { name: "p${{ matrix.p }}", path: cikti/, retention-days: 3 }
+  topla:
+    needs: [plan, ciz]
+    if: always() && needs.plan.outputs.is != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: k, merge-multiple: true }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick
+          A="${{ needs.plan.outputs.ad }}"; ls k | wc -l; mkdir -p c
+          if [ "${{ needs.plan.outputs.mod }}" = kare ]; then montage $(ls k/*.jpg | sort) -tile 5x -geometry +4+4 -quality 90 "c/$A.jpg"
+          else F=$(python3 -c "import re;print(re.search(r'FPS = .*?(\d+)\s*$',open('maket/'+__import__('json').load(open('${{ needs.plan.outputs.is }}'))['sahne']+'.py').read(),re.M).group(1))"); ffmpeg -loglevel error -y -framerate $F -pattern_type glob -i 'k/*.jpg' -vf scale=1080:1920:flags=lanczos -c:v libx264 -crf 15 -preset slow -pix_fmt yuv420p "c/$A.mp4"; fi
+          gh release view maket >/dev/null 2>&1 || gh release create maket --title "Maket" --notes "Blender kareleri ve videolari"
+          gh release upload maket c/* --clobber
