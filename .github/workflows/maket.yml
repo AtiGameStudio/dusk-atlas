@@ -50,6 +50,7 @@ jobs:
         with: { name: "p${{ matrix.p }}", path: cikti/, retention-days: 3 }
   topla:
     needs: [plan, ciz]
+    timeout-minutes: 25
     if: always() && needs.plan.outputs.is != ''
     runs-on: ubuntu-latest
     steps:
@@ -58,9 +59,9 @@ jobs:
         with: { path: k, merge-multiple: true }
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick
+          timeout 180 pip install -q --break-system-packages pillow imageio-ffmpeg; FF=$(python3 -c 'import imageio_ffmpeg as f;print(f.get_ffmpeg_exe())')
           A="${{ needs.plan.outputs.ad }}"; ls k | wc -l; mkdir -p c; tail -n 40 k/log_*.txt > "c/$A.txt"; rm k/log_*.txt; ls k/*.jpg || { gh release view maket >/dev/null 2>&1 || gh release create maket --title Maket --notes Maket; gh release upload maket c/* --clobber; for u in jpg mp4; do gh release delete-asset maket "$A.$u" -y 2>/dev/null || true; done; [ "${{ needs.plan.outputs.mod }}" = kare ] && exit 0; exit 1; }
-          if [ "${{ needs.plan.outputs.mod }}" = kare ]; then montage $(ls k/*.jpg | sort) -tile 5x -geometry +4+4 -quality 90 "c/$A.jpg"
-          else F=$(python3 -c "import re;print(re.search(r'FPS = .*?(\d+)\s*$',open('maket/'+__import__('json').load(open('${{ needs.plan.outputs.is }}'))['sahne']+'.py').read(),re.M).group(1))"); ffmpeg -loglevel error -y -framerate $F -pattern_type glob -i 'k/*.jpg' -vf scale=1080:1920:flags=lanczos -c:v libx264 -crf 15 -preset slow -pix_fmt yuv420p "c/$A.mp4"; fi
+          if [ "${{ needs.plan.outputs.mod }}" = kare ]; then python3 araclar/kare_birlestir.py k "c/$A.jpg" 5
+          else F=$(python3 -c "import re;print(re.search(r'FPS = .*?(\d+)\s*$',open('maket/'+__import__('json').load(open('${{ needs.plan.outputs.is }}'))['sahne']+'.py').read(),re.M).group(1))"); "$FF" -loglevel error -y -framerate $F -pattern_type glob -i 'k/*.jpg' -vf scale=1080:1920:flags=lanczos -c:v libx264 -crf 15 -preset slow -pix_fmt yuv420p "c/$A.mp4"; fi
           gh release view maket >/dev/null 2>&1 || gh release create maket --title "Maket" --notes "Blender kareleri ve videolari"
           gh release upload maket c/* --clobber
