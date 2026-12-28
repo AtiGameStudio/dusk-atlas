@@ -43,8 +43,9 @@ jobs:
           s=json.load(open(sys.argv[1]))['sahne']; t=open(f'maket/{s}.py',encoding='utf-8').read()
           for a in eval(re.search(r'^VARLIK = (\[.*\])$',t,re.M).group(1)): subprocess.run([sys.executable,'araclar/polyhaven.py',*a],check=True)
           P
-          python maket/ciz.py "${{ needs.plan.outputs.is }}" ${{ matrix.p }} ${{ needs.plan.outputs.n }} cikti 2>&1 | grep -v -E '^(Fra:|Saved|Time:| *$)' | tail -60; test -n "$(ls cikti)"
+          python maket/ciz.py "${{ needs.plan.outputs.is }}" ${{ matrix.p }} ${{ needs.plan.outputs.n }} cikti 2>&1 | grep -v -E '^(Fra:|Saved|Time:| *$)' | tail -60 > "log_${{ matrix.p }}.txt"; mkdir -p cikti; mv log_*.txt cikti/; tail -30 cikti/log_*.txt; ls cikti/*.jpg
       - uses: actions/upload-artifact@v4
+        if: always()
         with: { name: "p${{ matrix.p }}", path: cikti/, retention-days: 3 }
   topla:
     needs: [plan, ciz]
@@ -57,7 +58,7 @@ jobs:
       - env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick
-          A="${{ needs.plan.outputs.ad }}"; ls k | wc -l; mkdir -p c
+          A="${{ needs.plan.outputs.ad }}"; ls k | wc -l; mkdir -p c; tail -n 40 k/log_*.txt > "c/$A.txt"; rm k/log_*.txt; ls k/*.jpg || { gh release view maket >/dev/null 2>&1 || gh release create maket --title Maket --notes Maket; gh release upload maket c/* --clobber; exit 1; }
           if [ "${{ needs.plan.outputs.mod }}" = kare ]; then montage $(ls k/*.jpg | sort) -tile 5x -geometry +4+4 -quality 90 "c/$A.jpg"
           else F=$(python3 -c "import re;print(re.search(r'FPS = .*?(\d+)\s*$',open('maket/'+__import__('json').load(open('${{ needs.plan.outputs.is }}'))['sahne']+'.py').read(),re.M).group(1))"); ffmpeg -loglevel error -y -framerate $F -pattern_type glob -i 'k/*.jpg' -vf scale=1080:1920:flags=lanczos -c:v libx264 -crf 15 -preset slow -pix_fmt yuv420p "c/$A.mp4"; fi
           gh release view maket >/dev/null 2>&1 || gh release create maket --title "Maket" --notes "Blender kareleri ve videolari"
