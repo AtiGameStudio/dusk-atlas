@@ -1,6 +1,6 @@
 {
- "guncellendi": "2026-12-27T13:30:00+03:00",
- "ozet": "Dört Vida hariç bütün kanallar Ocak ortasına kadar dolu. Bu akşam 21:00’de Asecko’da 16 kameralı otopark, yarın 19:30’da halay öğrenen damat var. Senden beklenen iş yok.",
+ "guncellendi": "2026-12-28T12:20:00+03:00",
+ "ozet": "Bütün kanallar kontrol edildi, takılan yükleme yok. Bu akşam 19:30'da Asecko'da halay öğrenen damat, 21:00'de Dusk Atlas'ta 8 saatlik siyah ekran var. Senden tek beklenen: Chrome'da nur_gecesi Instagram girişi.",
  "senden": [
   {
    "id": "nurgecesi-plan",
@@ -641,6 +641,11 @@
    "zaman": "2026-12-27T13:30:00+03:00",
    "kim": "Claude",
    "ne": "Asecko 14 Ocak’a kadar doldu: 7 kısa ve 1 uzun video hazırlandı, YouTube ve Instagram’a planlandı. Dusk’ın 3 saatlik uyku hipnozu yüklendi. Noor at Night’ta papağanı kadraj dışında kalan Short yeniden kesildi."
+  },
+  {
+   "zaman": "2026-12-28T12:20:00+03:00",
+   "kim": "Claude",
+   "ne": "Noor at Night'ta aynı papağan Short'u 14 Ocak'a iki kez planlanmıştı; kadrajı bozuk olanın planı kaldırıldı. Instagram ve Asecko'daki yeni yorumlara cevap yazıldı. 30 Aralık Reel'i hasta duasıyla değişti."
   }
  ],
  "nur": {
@@ -1191,7 +1196,7 @@
     "kanal": "yt"
    }
   ],
-  "ozet": "Son üç dua Reel'i 2023, 1709 ve 1302 izlendi; önceki altı gönderi toplam 10. Üç yeni dua daha kuyrukta (3, 5, 6 Ocak). Aynı dualar artık YouTube'a Short olarak da giriyor, ilki bu gece 22:30."
+  "ozet": "Son dört dua Reel'i 1716, 1318, 2062 ve 1294 izlendi. Bu yüzden 30 Aralık'a Hz. Eyyûb'un hasta duası alındı, Mülk Reel'i 8 Ocak'a kaydı. Aynı dualar YouTube'a Short olarak da giriyor."
  },
  "projeler": [
   {
