@@ -29,7 +29,7 @@ def kur():
     S.ip = [ip(.03, (.75, .1, .03)) for _ in range(2)]; S.halka = []
     # iskele
     DM, TA = mat('boru', (.55, .57, .6), .28, .9), mat('tahta', (.55, .36, .18), .6, tumsek=.3, ts=6)
-    x0, x1, y0, y1 = 6.35, 8.75, -2.55, -.35
+    x0, x1, y0, y1 = 4.75, 8.75, -2.55, -.35
     for x in (x0, x1):
         for y in (y0, y1): cubuk((x, y, .0), (x, y, PL + (.95 if x == x1 or y == y0 else 0)), .05, DM); silindir(.14, .05, DM, .015, yer=(x, y, 0))
     for z in (.5, PL - .12):
@@ -37,7 +37,9 @@ def kur():
     cubuk((x0, y0, .5), (x1, y0, PL - .12), .03, DM); cubuk((x1, y0, .5), (x1, y1, PL - .12), .03, DM); cubuk((x0, y1, .5), (x1, y1, PL - .12), .03, DM)
     for z in (PL + .5, PL + .92): cubuk((x1, y0, z), (x1, y1, z), .03, DM)
     cubuk((x0, y0, PL + .5), (x1, y0, PL + .5), .03, DM)
-    for j in range(5): kutu(2.5, .42, .07, TA, pah=.015, yer=((x0 + x1) / 2, y0 + .21 + j * .447, PL - .035))
+    for j in range(5): kutu(x1 - x0 + .1, .42, .07, TA, pah=.015, yer=((x0 + x1) / 2, y0 + .21 + j * .447, PL - .035))
+    for j in range(3): kutu(2.35, .42, .07, TA, pah=.015, yer=(7.62, y1 + .23 + j * .447, PL - .035))  # arka çıkma: cırcır dönerken işçi buraya basar
+    for x in (6.6, x1): cubuk((x, y1, PL - .1), (x, y1 + 1.35, PL - .1), .035, DM); cubuk((x, y1, PL - .95), (x, y1 + 1.25, PL - .12), .03, DM)
     for q in (-.17, .17): cubuk((x1 + .75, -1.5 + q, 0), (x1 + .08, -1.5 + q, PL + .6), .03, mat('merd', (.8, .1, .04), .35, cila=.5))
     for j in range(9): k = (j + .7) / 10; cubuk((x1 + .75 - .67 * k, -1.67, (PL + .6) * k), (x1 + .75 - .67 * k, -1.33, (PL + .6) * k), .02, mat('merd', (.8, .1, .04)))
     # kırmızı vidalar
