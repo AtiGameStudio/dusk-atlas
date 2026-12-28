@@ -32,6 +32,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - **dv** One Screw Left / Dört Vida: `dortvida/PLAN.md` ÖNCE OKU. Her videoda bir kırmızı vida; düz hikâye anlatan Short istenmiyor. Gerçekçi minyatür biçimi `maket/` (bulutta Blender).
 
 ## İçerik kuralları
+- **VİRAL ÖNCELİĞİ (kullanıcı 28 Ara, MUTLAKA):** Short/Reel üretmeden önce [VIRAL_ARGE.md](VIRAL_ARGE.md) oku ve uygula. Özü: olay ilk karede başlar, 5–8. sn yeni terslik, son kare başa bağlanır, "bunu kime gönderir?" cevabı olur, 6–15 sn sürüm de denenir. Ölçüm `araclar/tutma_egrisi.py nurgecesi`.
 - Her video farklı biçim, stil, ses; ortak şablon görüntüsü yok. "AI slop" yok, stok/slayt yok.
 - Dini: âyet/hadis sadece kaynaklı (numara hadis-api ile kontrol), hüküm sadece Diyanet. Peygamber, ehl-i beyt, sahabe ÇİZİLMEZ. Tilavet yapay zekâya okutulmaz; anlatım videosuna tilavet koyma (telif). Alev/ateş kullanma. Vekâleten ibadet satışı yok.
 - Sağlık iddiası yok. Başlık en fazla 100 karakter. Uykuda ani/parlak olay yok.
@@ -61,5 +62,6 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - **29 Ara ilk iş, 17:30'dan ÖNCE:** One Screw Left gözlük videosu `mk_gozluk`. Çizim işi `gv3` bulutta (sonuç "maket" release'inde). Sesi ve altyazısı özel repoda (`gozluk/`, özel hafızadaki nota bak). Sonra `maket/teslim.sh` → `dv.py yukle mk_gozluk <mp4>` → TR altyazı: "Gözlüğüm kırıldı. Ekibi çağırdım." / "Bir vida arttı." Videoyu kullanıcıya göster, izlenme özetini ver.
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.
 - 29 Ara 21:00 ilk Türkçe arama videosu (017 hipnoz müziği) → 3 Oca'da bak; 16 Oca sonrası Dusk üretimi buna göre.
+- Viral arge sürüyor (28 Ara): ilk deney Asecko, sonra Nur Gecesi. Üretime henüz başlanmadı.
 - 3 Oca toplu değerlendirme (IG'de 1 ve 7 Oca kıssa Reel'leri gerçek karşılaştırma). 10 Oca One Screw Left format kararı. 16 Oca sonrası yeni üretim partisi.
 - Asecko IG'de şubata planlı 3 Reel bilerek ertelendi, hata değil.
