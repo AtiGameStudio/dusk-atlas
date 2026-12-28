@@ -96,5 +96,6 @@ Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone
 - Bizim farkımız: Poly Haven'ın CC0 gerçek taramaları, mantıklı iş sırası, tek çekim, esprili son. İcatlarda gerçek patent çizimi ve gerçek hareket hesabı.
 - Yapım hattı: `maket/kit.py` (işçi, vinç, kamera, ışık) + `maket/<sahne>.py` → `maket/is/<ad>.json` push → bulutta Blender → "maket" release → `araclar/maket_bekle.sh <ad> jpg|mp4 <klasör>` → `iso/osl_ses.py mk_<sahne>` + `maket/altyazi.py` → `maket/teslim.sh` → `dv.py yukle`.
 - Her zaman önce `mod: kare` tablosu, sonra `mod: video` (yüzde 70, örnek 40, 20 parça). Her iş dosyasına YENİ ad. Taslak kare hataları mail göndermez, tam video hatası gönderir.
-- Dersler: eğilen nesneyi yakın çekimde kamera izlemeli; yayında yedek vida gibi sürpriz nesne baştan görünmemeli; birleştirme adımında apt kullanma (takıldı).
+- Dersler: eğilen nesneyi yakın çekimde kamera izlemeli; yayında yedek vida gibi sürpriz nesne baştan görünmemeli; birleştirme adımında apt kullanma (takıldı); sahnede kamera kesmesi varsa `maket/kesme_duzelt.py` ile kesme karelerini temizle.
+- Studio'da bu kanal: `youtube.com/channel_switcher?authuser=2` → One Screw Left → hesap menüsünden YouTube Studio. Adrese `authuser` eklenirse Dusk Atlas'a döner. Ses için satıra tıkla → Ses Ekle → gizli dosya girişine file_upload → Yayınla → Güncelle.
 - Sırada (ilk ikisinin izlenmesine bakılarak): yeni bir gerçek patent; ekibin başka bir tamiri; şekil eşleşmeli geçişlerle kısa film.
