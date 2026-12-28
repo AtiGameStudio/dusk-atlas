@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-28T17:00:00+03:00",
-  "ozet": "Bütün kanallar kontrol edildi, takılan yükleme yok. Bu akşam 19:30'da Asecko'da halay öğrenen damat, 21:00'de Dusk Atlas'ta 8 saatlik siyah ekran var. Senden tek beklenen: Chrome'da nur_gecesi Instagram girişi.",
+  "guncellendi": "2026-12-28T21:00:00+03:00",
+  "ozet": "Plan değişti: para uzun videodan gelecek. One Screw Left'e haftada 2 İngilizce yapay zeka simülasyonu, Dusk Atlas'a haftada 3 uzun ses videosu. Mevcut kuyruklar aynen yayınlanıyor. Yarın 17:30'da gözlük videosu var.",
   "senden": [
     {
       "id": "nurgecesi-plan",
@@ -656,6 +656,11 @@
       "zaman": "2026-12-28T17:00:00+03:00",
       "kim": "Claude",
       "ne": "One Screw Left gözlük videosunun son çizimi bulutta, 29 Aralık 17:30'da yayınlanacak. Proje hafızası kısaltıldı; eski notlar arşiv dosyasında."
+    },
+    {
+      "zaman": "2026-12-28T21:00:00+03:00",
+      "kim": "Claude",
+      "ne": "Araştırma günü: kendi Short’larımızın izlenme eğrileri, çok izlenen 24 Short’un açılışı ve hızla büyüyen küçük kanallar incelendi. Plan uzun videoya döndü. Yeni video üretilmedi."
     }
   ],
   "nur": {
@@ -668,13 +673,13 @@
       },
       {
         "id": "dortvida",
-        "baslik": "10 Ocak: Dört Vida’nın yeni biçimi",
-        "detay": "Kanal kapanmıyor, gerekirse format değişiyor"
+        "baslik": "One Screw Left: ilk uzun simülasyon",
+        "detay": "1000 araba park etmeyi öğreniyor, sonra tek kural değişiyor"
       },
       {
         "id": "uzun-ocak",
         "baslik": "16 Ocak sonrası için yeni videolar",
-        "detay": "Önce Dusk Atlas’ın Türkçe arama videoları, sonra Asecko"
+        "detay": "Haftada 3 Dusk Atlas, 1 Nur Gecesi uzun videosu"
       }
     ],
     "youtube": [
@@ -1207,21 +1212,51 @@
       "id": "buyume",
       "ad": "Büyüme Planı (24 Ara – 1 Mart)",
       "ikon": "🧭",
-      "kisa": "İngilizce öncelikli: Noor at Night + Dusk Atlas",
+      "kisa": "Önce uzun video: One Screw Left + Dusk Atlas",
       "durum": "hazirlaniyor",
-      "ozet": "Karar (27 Ara): saat en çok Dusk Atlas'ta birikiyor, izleyicisi Türkçe aramadan geliyor. Kısa videolar tanıtır, uzun videolar para şartını doldurur. Tutmayan biçim iki haftada bırakılır.",
+      "ozet": "Karar (28 Ara araştırması): para uzun videodan gelecek. Kısa video, uzunun en çarpıcı anı olacak. 6 uzun simülasyondan hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.",
       "adimlar": [
         {
-          "baslik": "Yol haritası yenilendi (27 Ara)",
-          "detay": "Rakamlara bakıldı. Ağırlık: Dusk Atlas %40, Asecko Studio %25, Nur Gecesi %25 (Instagram duaları + YouTube Short), Noor at Night %10. Dört Vida yeni üretim durdu",
-          "zaman": "27 Ara",
+          "baslik": "Plan yenilendi (28 Ara)",
+          "detay": "Ağırlık: One Screw Left %35, Dusk Atlas %30, Asecko %15, Nur Gecesi %15, Noor at Night %5",
+          "zaman": "28 Ara",
           "durum": "yayinda"
         },
         {
           "baslik": "YouTube para şartı",
-          "detay": "1 Şubat 2027 sonrası başvurular için 1000 abone + 8000 saat. Dusk son 1 yılda 936 saatte, en yakın kanal o. Short izlenmesi saate sayılmıyor",
+          "detay": "1000 abone + 4000 saat; 1 Şubat 2027’den sonra 8000 saat. One Screw Left 1460 abone, 501 saat. Dusk Atlas 255 abone, 940 saat",
           "zaman": "",
           "durum": "hazirlaniyor"
+        },
+        {
+          "baslik": "One Screw Left: haftada 2 uzun simülasyon",
+          "detay": "İngilizce, 8–12 dakika. İlki: 1000 araba park etmeyi öğrendi, sonra tek kural değişti. Türkçesi Asecko’ya",
+          "zaman": "Ocak başı",
+          "durum": "sirada"
+        },
+        {
+          "baslik": "Dusk Atlas: haftada 3 uzun ses videosu",
+          "detay": "1 Türkçe arama, 1 saf frekans, 1 sıcak sahne. Her biri 2–3 saat",
+          "zaman": "16 Oca sonrası",
+          "durum": "sirada"
+        },
+        {
+          "baslik": "Nur Gecesi: haftada 1 uzun",
+          "detay": "Uyku zikri ya da kaynaklı kıssa derlemesi. İki deneme, tutarsa sürer",
+          "zaman": "16 Oca sonrası",
+          "durum": "sirada"
+        },
+        {
+          "baslik": "Yeni Short açılışı",
+          "detay": "Olay ilk karede başlar, 5–8. saniyede yeni terslik gelir, son kare başa bağlanır",
+          "zaman": "Yeni üretimde",
+          "durum": "sirada"
+        },
+        {
+          "baslik": "6. simülasyonda karar",
+          "detay": "Hiçbiri 5.000 izlenmeyi geçmezse biçim değişir. Haftada 2 ile yaklaşık 3 haftada belli olur",
+          "zaman": "Ocak sonu",
+          "durum": "sirada"
         },
         {
           "baslik": "Kontrol günü",
@@ -1240,24 +1275,6 @@
           "detay": "İngilizce: Ramazan duaları (6 Ocak, hazırlanıyor), Kadir Gecesi (metni hazır, seslendirmesi yarıda). Türkçe: ikisinin metni hazır, seslendirme sırada",
           "durum": "sirada",
           "zaman": "Ramazan yaklaşınca"
-        },
-        {
-          "baslik": "Noor at Night: haftada 3 uzun + her gün 1 Short",
-          "detay": "Aramaya göre: dua before sleeping, duas for anxiety, islamic bedtime stories (adults/kids). en004–en007 seslendirmesi HAZIR",
-          "durum": "hazirlaniyor",
-          "zaman": "her gün"
-        },
-        {
-          "baslik": "Dusk Atlas: haftada 2 tane 1 saatlik video",
-          "detay": "Her biri farklı sahne/ses (yağmur her videoda yok; frekans, mum, kulübe, yeni sahneler). 5 Oca sonrası boş",
-          "durum": "sirada",
-          "zaman": "Çar/Cmt 21:00"
-        },
-        {
-          "baslik": "Nur Gecesi: kuyruk akıyor (15 Oca'ya kadar), haftada 1–2 uzun + Short",
-          "detay": "IG Reels kuyruğu 11 Oca'ya kadar; FB'ye günlük özel görsel (7 gün hazır)",
-          "durum": "yayinda",
-          "zaman": "sürekli"
         },
         {
           "baslik": "Bir hikâye → çok çıktı hattı",
@@ -1284,12 +1301,6 @@
           "zaman": "1 Mar"
         },
         {
-          "baslik": "Dusk: tutan formatın 3 saatlik sürümü",
-          "detay": "Kullanıcının fikri. Önce saf frekans serisi 1 saatlikler, sonra 3 saat (acil değil).",
-          "durum": "fikir",
-          "zaman": "Pazartesi"
-        },
-        {
           "baslik": "30 gece 30 Short (Ramazan boyunca numaralı seri)",
           "detay": "Onayladın. Ramazan videolarından sonra hazırlanacak",
           "durum": "sirada",
@@ -1313,13 +1324,19 @@
       "id": "dort-vida",
       "ad": "One Screw Left / Dört Vida",
       "ikon": "🔩",
-      "kisa": "Deneme kanalı: her video ayrı biçim, tutan sürer",
+      "kisa": "Haftada 2 uzun simülasyon, İngilizce",
       "durum": "hazirlaniyor",
-      "ozet": "Ana dil İngilizce. 25 Ara – 10 Oca arası 22 video yüklü. Yeni biçim yapılıyor: gerçek taranmış eşyalarla fotoğraf gibi 3B maket. İlk iki video bulutta çiziliyor.",
+      "ozet": "1000 abone şartı tamam (1460), eksik izlenme saati (501). Bu yüzden uzun yapay zeka simülasyonları önce buraya geliyor. 10 Ocak’a kadar olan kısa videolar aynen yayınlanıyor.",
       "adimlar": [
         {
-          "baslik": "10 Ocak: format kararı",
-          "detay": "Kanal kapanmıyor. 10 Ocak'a kadar her şey yüklü. O gün rakama bakıp gerekirse yeni formatla devam. En çok izlenen: göl 2275",
+          "baslik": "UZUN 1: 1000 araba park etmeyi öğreniyor",
+          "detay": "Sonra tek kural değişiyor. Gerçek öğrenme, İngilizce ses, 8–12 dakika. Türkçesi Asecko’ya",
+          "zaman": "Ocak başı",
+          "durum": "sirada"
+        },
+        {
+          "baslik": "10 Ocak: kısa videolara bakış",
+          "detay": "Uzun simülasyona geçiş kararı verildi. O gün yalnız hangi kısa biçimin süreceğine bakılacak",
           "zaman": "10 Oca",
           "durum": "sirada"
         },
@@ -1499,6 +1516,12 @@
         }
       ],
       "adimlar": [
+        {
+          "baslik": "One Screw Left simülasyonlarının Türkçesi",
+          "detay": "Haftada 2 uzun. Kısa videolarda aynı deney iki ayrı açılışla denenecek",
+          "zaman": "Ocak",
+          "durum": "sirada"
+        },
         {
           "baslik": "Otopark: iki yapay zeka kaçıncı nesilde park etti?",
           "detay": "16 güvenlik kamerası görünümü · YouTube + Instagram",
@@ -1744,7 +1767,7 @@
       "ikon": "🌆",
       "kisa": "İngilizce uyku/ambiyans kanalı",
       "durum": "hazirlaniyor",
-      "ozet": "Son 1 yıldaki 936 saatin 916'sı eski Türkçe delta videosundan, izleyicisinin %85'i YouTube aramasından geldi. Bu yüzden haftada 2 uzundan biri Türkçe arama videosu, diğeri İngilizce gece manzarası.",
+      "ozet": "Son 1 yıldaki 940 saatin neredeyse tamamı eski Türkçe delta videosundan, izleyici YouTube aramasından geliyor. Eksik olan abone (255).",
       "linkler": [
         {
           "ad": "Kanal",
@@ -1752,6 +1775,12 @@
         }
       ],
       "adimlar": [
+        {
+          "baslik": "Haftada 3 uzun ses videosu",
+          "detay": "1 Türkçe arama, 1 saf frekans, 1 sıcak sahne (kar kasabası, eski plak). Bebek uyku sesi 3 Ocak’ta deneniyor",
+          "zaman": "16 Oca sonrası",
+          "durum": "sirada"
+        },
         {
           "baslik": "017 Hipnoz Müziği (Türkçe, 1 saat)",
           "detay": "Dönen sarmal. Eski videoya gelenlerin en çok yazdığı arama: \"hipnoz müzikleri\"",
@@ -2156,9 +2185,9 @@
   ],
   "promptlar": [
     {
-      "id": "devam-lig2",
-      "baslik": "Yeni sohbet: kaldığımız yerden",
-      "metin": "Kanka kaldığımız yerden devam. CLAUDE.md'deki \"ONE SCREW LEFT AÇILDI\" bölümünü oku, Dört Vida'ya devam et.\n1) Önce Dört Vida için birbirinden tamamen farklı YENİ videolar yap: her biri ayrı biçim, ayrı çizim tarzı, ayrı konu. Maket ya da şimdiye kadar yaptıklarının benzeri olmasın. Her gün en az 1, olabilen günlerde 2-3 farklı video çıksın; hazır olanın bir kısmını aynı gün hemen paylaş, kalanını 10 Ocak'a kadar planla. Aynı gün aynı tarzda iki video koyma.\n2) Tahta Adamlar Ligi'nin 3 bölümünü (deprem, yıkım topu, çöken köprü) gerçek fizikle yap: 29 Aralık, 2 ve 8 Ocak.\n3) Eyfel Kulesi'ni satan adam: 10 Ocak.\n4) Dusk Atlas'ın 3 ve 8 saatlik saf frekans videoları.\nBugün yayınlananların izlenmesine bak, tutana ağırlık ver. Onay bekleme, videoları İndirilenler'e koyma, Chrome sekmelerini iş bitince kapat, ofis sitesini güncelle."
+      "id": "uzun-sim-1",
+      "baslik": "Yeni sohbet: ilk uzun simülasyon",
+      "metin": "One Screw Left ilk uzun simülasyonu yap.\nÖnce CLAUDE.md, VIRAL_ARGE.md (\"Gelir yolu\") ve dortvida/PLAN.md oku. Konu: 1000 araba park etmeyi öğreniyor, sonra tek kural değişiyor. Gerçek öğrenme, 8–12 dakika, İngilizce ses; Türkçesi Asecko'ya. Ağır çizim bulutta. Onay bekleme."
     }
   ],
   "raf": [

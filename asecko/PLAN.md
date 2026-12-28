@@ -1,5 +1,7 @@
 # Asecko Studio — kanal planı (25 Ara 2026)
 
+> **28 Ara 2026 kararı:** One Screw Left uzun simülasyonlarının Türkçesi buraya da gelir (haftada 2). Short'larda aynı deney iki açılışla denenir. Ayrıntı: `../VIRAL_ARGE.md`.
+
 @aseckostudio · Türkçe · yönetim Claude'da. Kullanıcı: "AI slop olmasın, deneysel, YouTube'da olmayan, her video farklı format + tarz + içerik; tutandan devam."
 
 ## Sınırlar

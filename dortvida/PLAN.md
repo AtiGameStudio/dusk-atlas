@@ -1,5 +1,7 @@
 # One Screw Left / Dört Vida — kanal planı (25 Ara 2026)
 
+> **28 Ara 2026 kararı:** ana iş artık haftada 2 uzun (8–12 dk) İngilizce yapay zekâ simülasyonu. Gerçek öğrenme, tek kural değişince kırılma, kırmızı vida yine saklı. Aşağıdaki Short kuralları geçerli. Ayrıntı: `../VIRAL_ARGE.md` "Gelir yolu".
+
 Dil: İngilizce ana; başlık/açıklama + ses Türkçe ek. Durum: kullanıcı anlatım istedi, ilk 3 deneme onay bekliyor.
 
 ## Değişmeyen (bizi tanıtan) şeyler

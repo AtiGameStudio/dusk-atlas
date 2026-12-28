@@ -42,7 +42,7 @@ Son 1 yılın aramada çıkan videoları, abone sayısı YouTube API'den. Yalnı
 - **Dini uyku TR:** Nur Yolunda 28 video 2,75M, "Uyku Zikirleri" 2 sa 9 dk 985B; Gece Kıssası 34 video 412B, 1 saatlik kıssa derlemesi. "Melekler para getirecek" türü yalan vaat YAPILMAZ.
 
 ### Bizim durum (365 gün, uzun video)
-Dusk 940 saat / 255 abone (son 90 gün 167 saat). One Screw Left 501 saat / 1460 abone. NG 4 saat. Asecko'da hiç uzun yok. Dusk aramadan yaşıyor: "hipnoz müzikleri" 489 izlenme, 146 saat.
+Dusk 940 saat / 255 abone (son 90 gün 167 saat). One Screw Left 501 saat / 1460 abone. NG 4 saat. Asecko'da yayında yeni uzun yok, ikisi planlı (30 Ara halay 4 dk, 10 Oca değnekçice). Dusk aramadan yaşıyor: "hipnoz müzikleri" 489 izlenme, 146 saat.
 
 ### Uzun video deneyleri (öncelik sırası)
 1. Asecko: 8–12 dk gerçek simülasyon, İngilizce ses + Türkçe ses. İlk aday: gel gel park deneyi, "tek kuralı değiştirdim" kırılması.
@@ -61,6 +61,6 @@ Hiçbiri üretilmedi. Üretilen fikri buradan sil, sonucu yaz.
 ## Gelir yolu (28 Ara 2026, yukarıdaki uzun video sırasını günceller)
 - One Screw Left'te abone şartı zaten tamam (1460), eksik yalnız saat: 501. Asecko 52 abone. Bu yüzden İngilizce uzun simülasyonlar ÖNCE One Screw Left'e, Türkçesi Asecko'ya. Risk: eski aboneler ilgisiz olabilir, eski saatler 365 gün dolunca düşer.
 - 1 Şub 2027'den önce şart 1000 abone + 4000 saat, sonra 8000. 500 abone + 3000 saat basamağı reklam parası vermez.
-- Sıra: 1) One Screw Left uzun simülasyon, haftada 1, 6 video. 2) Dusk 3 saatlik arama videoları, haftada 1. 3) NG uzun uyku zikri, 2 deneme. Short yalnız uzunun fragmanı ve abone kapısı.
-- Karar: 6 uzun videodan sonra. Hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.
+- Sıra: 1) One Screw Left uzun simülasyon, haftada 2 (Türkçesi Asecko). 2) Dusk uzun ses, haftada 3. 3) NG uzun, haftada 1; ilk 2 deneme uyku zikri. Short yalnız uzunun fragmanı ve abone kapısı.
+- Karar: 6 uzun simülasyondan sonra (yaklaşık 3 hafta). Hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.
 - YouTube şartı beklemeyen yan yollar: Boingbot web, Dusk seslerini RouteNote ile Spotify'a (hesabı kullanıcı açar).

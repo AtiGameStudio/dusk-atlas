@@ -18,18 +18,19 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 
 ## Hedef ve ağırlık
 - Hedef: tüm kanallar toplam ayda en az $1000 (12 ay sabır).
-- Ağırlık: Dusk Atlas %40, Asecko %25, Nur Gecesi %25 (IG dua Reel + YT Short), Noor at Night %10. One Screw Left 10 Oca'da rakama bakılıp karar; KAPATILMAYACAK. Facebook'a ayrı emek yok.
+- Ağırlık (28 Ara arge kararı): One Screw Left %35 (uzun simülasyon), Dusk Atlas %30, Asecko %15 (simülasyonların Türkçesi + Short), Nur Gecesi %15 (IG dua Reel + haftada 1 uzun), Noor at Night %5. Hiçbir kanal KAPATILMAZ. Facebook'a ayrı emek yok.
+- **Uzun video temposu:** One Screw Left haftada 2, Dusk 3, Nur Gecesi 1; Asecko'ya simülasyonların Türkçesi. Tempo kaliteyi düşürürse azalt, şablon seri üretim yapma. 6 simülasyonda hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.
 - Tutana öncelik ver ama her kanalda haftada en az 1 yeni biçim dene. Tutmayan format 2 haftada bırakılır. Kuyruk hep 7–10 gün ileri dolu.
-- YouTube şartı 1 Şub 2027'den sonra: 1000 abone + 8000 saat (Shorts sayılmaz) → uzun videoya ağırlık. En yakın Dusk Atlas.
+- YouTube şartı 1 Şub 2027'den sonra: 1000 abone + 8000 saat (Shorts sayılmaz). One Screw Left 1460 abone / 501 saat, Dusk 255 / 940 (28 Ara).
 - DONDU (1 Mart'a kadar): yeni ürün, ürün tanıtımı, Pinterest, dublaj, yeni kanal. BEKLİYOR, kullanıcı açmadan başlama: Ramazan serisi ("yaklaşınca konuşuruz"), stok video, Amazon kitap, duvar kâğıdı. RAFTA: kandil/cuma sitesi, isimli dua. Boingbot web, seçimli hikâye oyunu, RouteNote sırada (arşiv: "YENİ YOLLAR").
 
 ## Kanallar (kod → ne)
 - **ng** Nur Gecesi TR YouTube. Tutan: hayvan/mucize kıssası Short'ları, dua. Uzunlar 0–38. Plan `nurgecesi/PLAN.md`.
 - **IG @nur_gecesi**: uygulanabilir DUA Reel'i tutuyor (1300–2060); kıssa Reel'i ve kaydırmalı kart 0–8. Reels 18:00–21:00 arası dönüşümlü saatte. Yorum turu günde 5–8 (önce hangi hesabın açık olduğuna bak), takip 3–5.
 - **en** Noor at Night: Short'ta hayvan kıssası öne.
-- **da** Dusk Atlas: izlenmenin çoğu YouTube araması ("hipnoz müzikleri", "delta dalgaları", "uyku hipnozu"). Haftada 1 Türkçe arama videosu + 1 İngilizce manzara; yağmurlu iso sahne iyi. Kullanıcının asıl sevdiği SAF frekans sesi. Her videoya yağmur koyma. TR başlık çevirisini aranan kelimeyle yaz (`yt_ceviri.py`).
+- **da** Dusk Atlas: izlenmenin çoğu YouTube araması ("hipnoz müzikleri", "delta dalgaları", "uyku hipnozu"). Haftada 1 Türkçe arama + 1 saf frekans + 1 sıcak sahne; yağmurlu iso sahne iyi. Kullanıcının asıl sevdiği SAF frekans sesi. Her videoya yağmur koyma. TR başlık çevirisini aranan kelimeyle yaz (`yt_ceviri.py`).
 - **ase** @aseckostudio: `asecko/PLAN.md` ÖNCE OKU. Soru → nesil nesil GERÇEK öğrenme → net sonuç ("X. nesilde yaptı"). Bağlanmayan şaşırtmaca yok; her video ayrı biçim, ton, tasarım. IG karşılığı hesap kodu `ati`.
-- **dv** One Screw Left / Dört Vida: `dortvida/PLAN.md` ÖNCE OKU. Her videoda bir kırmızı vida; düz hikâye anlatan Short istenmiyor. Gerçekçi minyatür biçimi `maket/` (bulutta Blender).
+- **dv** One Screw Left / Dört Vida: `dortvida/PLAN.md` ÖNCE OKU. Şimdi ana iş haftada 2 uzun İngilizce simülasyon. Her videoda bir kırmızı vida; düz hikâye anlatan Short istenmiyor. Gerçekçi minyatür biçimi `maket/` (bulutta Blender).
 
 ## İçerik kuralları
 - **VİRAL ÖNCELİĞİ (kullanıcı 28 Ara, MUTLAKA):** Short/Reel üretmeden önce [VIRAL_ARGE.md](VIRAL_ARGE.md) oku ve uygula. Özü: olay ilk karede başlar, 5–8. sn yeni terslik, son kare başa bağlanır, "bunu kime gönderir?" cevabı olur, 6–15 sn sürüm de denenir. Ölçüm `araclar/tutma_egrisi.py nurgecesi`.
@@ -62,6 +63,6 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - **29 Ara ilk iş, 17:30'dan ÖNCE:** One Screw Left gözlük videosu `mk_gozluk`. Çizim işi `gv3` bulutta (sonuç "maket" release'inde). Sesi ve altyazısı özel repoda (`gozluk/`, özel hafızadaki nota bak). Sonra `maket/teslim.sh` → `dv.py yukle mk_gozluk <mp4>` → TR altyazı: "Gözlüğüm kırıldı. Ekibi çağırdım." / "Bir vida arttı." Videoyu kullanıcıya göster, izlenme özetini ver.
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.
 - 29 Ara 21:00 ilk Türkçe arama videosu (017 hipnoz müziği) → 3 Oca'da bak; 16 Oca sonrası Dusk üretimi buna göre.
-- Viral arge sürüyor (28 Ara): Short deneyinde önce Asecko, sonra Nur Gecesi. Üretime henüz başlanmadı. Uzun video bulguları ve deney sırası da VIRAL_ARGE.md sonunda ("Gelir yolu": önce One Screw Left'e İngilizce uzun simülasyon, Türkçesi Asecko'ya).
-- 3 Oca toplu değerlendirme (IG'de 1 ve 7 Oca kıssa Reel'leri gerçek karşılaştırma). 10 Oca One Screw Left format kararı. 16 Oca sonrası yeni üretim partisi.
+- Arge bitti (28 Ara), sonuç VIRAL_ARGE.md. Gözlükten sonra SIRADAKİ ÜRETİM: One Screw Left ilk uzun simülasyonu (1000 araba park öğreniyor, sonra tek kural değişiyor). Short deneyinde önce Asecko, sonra Nur Gecesi.
+- 3 Oca toplu değerlendirme (IG'de 1 ve 7 Oca kıssa Reel'leri gerçek karşılaştırma). 10 Oca One Screw Left'in yalnız Short biçimine bakılır (uzuna geçiş kararı verildi). 16 Oca sonrası Dusk ve NG yeni üretim partisi.
 - Asecko IG'de şubata planlı 3 Reel bilerek ertelendi, hata değil.
