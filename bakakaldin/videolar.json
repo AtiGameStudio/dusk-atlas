@@ -2,7 +2,15 @@
  "bk_top": {
   "baslik": "Topu say, sonra arkaya bak",
   "aciklama": "Top kaç kere sekti? Asıl soru o değildi. Sen sayarken sokakta 7 şey değişti: gökyüzü, duvar, pencere, tabela, tente, kapı ve köşedeki hayvan.\n\nDeğişimler yavaş olduğu için göz çoğunu kaçırır. Psikolojide adı değişim körlüğü. Başa sarıp topa hiç bakmadan izle.\n\nİlk seferde kaçını gördün?",
-  "etiketler": ["dikkat testi", "göz yanılması", "değişim körlüğü", "farkı bul", "beyin testi"],
-  "kategori": "27"
+  "etiketler": [
+   "dikkat testi",
+   "göz yanılması",
+   "değişim körlüğü",
+   "farkı bul",
+   "beyin testi"
+  ],
+  "kategori": "27",
+  "yayin": "2026-12-29 18:00",
+  "video": "me3OJgYWY-o"
  }
 }

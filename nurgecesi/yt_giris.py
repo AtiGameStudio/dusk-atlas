@@ -7,8 +7,8 @@ import json, os, glob, http.server, urllib.parse, urllib.request, webbrowser, sy
 sys.path.insert(0, os.path.dirname(__file__))
 import ig  # KV yardımcıları
 
-IMZA = os.path.join(os.path.dirname(__file__), '../../../OYUN/GoJump/imza/google')
-c = json.load(open(glob.glob(os.path.join(IMZA, 'client_secret_*.json'))[0]))['installed']
+IMZA = [os.path.join(os.path.dirname(os.path.abspath(__file__)), y, 'GoJump/imza/google') for y in ('../../../OYUN', '../..')]  # iki PC'de yer farklı
+c = json.load(open([f for y in IMZA for f in glob.glob(os.path.join(y, 'client_secret_*.json'))][0]))['installed']
 PORT = 8765
 RED = f'http://localhost:{PORT}'
 SC = ('https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly '

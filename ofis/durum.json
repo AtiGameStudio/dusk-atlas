@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-28T22:45:00+03:00",
+  "guncellendi": "2026-12-28T22:49:00+03:00",
   "ozet": "Plan değişti: para uzun videodan gelecek. One Screw Left'e haftada 2 İngilizce yapay zeka simülasyonu, Dusk Atlas'a haftada 3 uzun ses videosu. Mevcut kuyruklar aynen yayınlanıyor. Gözlük videosu yüklendi, yarın 17:30'da çıkıyor. İlk uzun simülasyon (1000 araba park öğreniyor) da yüklendi, 30 Aralık 19:00'da çıkıyor.",
   "senden": [
     {
@@ -33,10 +33,10 @@
     },
     {
       "ad": "Bakakaldın",
-      "handle": "@Kozmikbakis",
+      "handle": "@bakakaldin",
       "abone": 7,
       "saat": null,
-      "is": "İzleyenin üstünde deney yapan Short'lar (Google bağlantısı bekliyor)"
+      "is": "İzleyenin üstünde deney yapan Short'lar + serbest denemeler"
     }
   ],
   "calisanlar": [
@@ -203,21 +203,25 @@
     },
     {
       "id": "bilim-tr",
-      "ad": "Bilim simülasyonları (Türkçe)",
-      "kisa": "Aynı bölümler Türkçe anlatımla; görüntü bir kez üretilir, iki kanala gider.",
+      "ad": "Bakakaldın (eski Kozmonope Bilim)",
+      "kisa": "Deney ekrana bakanın üstünde yapılır; üç videodan biri bambaşka bir biçim.",
       "durum": "hazirlaniyor",
-      "ilerleme": 5,
-      "nerede": "YouTube · Kozmik Bakış",
-      "olcu": "İzlenme süresi, abone artışı",
-      "karar": "5 bölümden sonra",
-      "neden": "Ek maliyet neredeyse sıfır: sadece ses ve metin çevrilir.",
+      "ilerleme": 20,
+      "nerede": "YouTube · Bakakaldın",
+      "olcu": "Short izlenmesi, kalan oranı",
+      "karar": "12 Short'tan sonra",
+      "neden": "Kendini sına videolarına Türkçede talep büyük; 7 abonelik kanalda denemenin kaybı yok.",
       "adimlar": [
         {
           "ne": "Kanal yeniden düzenleme",
-          "tamam": false
+          "tamam": true
         },
         {
-          "ne": "Bölüm 1 Türkçe",
+          "ne": "İlk Short: Topu say (29 Ara 18:00)",
+          "tamam": true
+        },
+        {
+          "ne": "12 Short",
           "tamam": false
         }
       ]
@@ -228,7 +232,7 @@
       "kisa": "Top, kum, dişli, zincirleme reaksiyon simülasyonları; 30 sn dikey.",
       "durum": "sirada",
       "ilerleme": 0,
-      "nerede": "YouTube Shorts · Kozmik Bakış",
+      "nerede": "YouTube Shorts · Bakakaldın",
       "olcu": "Short başı izlenme, abone",
       "karar": "20 Short'tan sonra",
       "neden": "Abone kazanmanın en ucuz yolu; bilim kanallarını büyütür.",
@@ -509,6 +513,11 @@
       "tarih": "2027-01-15",
       "ne": "Nur Gecesi y01 yayın (21:00)",
       "kim": "YouTube"
+    },
+    {
+      "tarih": "2026-12-29",
+      "ne": "Bakakaldın: ilk Short 18:00",
+      "kim": "Claude"
     }
   ],
   "gunluk": [
@@ -661,6 +670,11 @@
       "zaman": "2026-12-28T21:00:00+03:00",
       "kim": "Claude",
       "ne": "Araştırma günü: kendi Short’larımızın izlenme eğrileri, çok izlenen 24 Short’un açılışı ve hızla büyüyen küçük kanallar incelendi. Plan uzun videoya döndü. Yeni video üretilmedi."
+    },
+    {
+      "zaman": "2026-12-28T22:49:00+03:00",
+      "kim": "Claude",
+      "ne": "Kozmonope Bilim baştan kuruldu, yeni adı Bakakaldın. İlk Short yarın 18:00'e planlandı."
     }
   ],
   "nur": {
