@@ -39,7 +39,9 @@ def resim(n, yol_, renkli=True):
     t = n.nodes.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(yol_); t.image.colorspace_settings.name = 'sRGB' if renkli else 'Non-Color'; return t
 def dokulu(ad, dif, arm, nor, olcek=None):
     x = bpy.data.materials.new(ad); x.use_nodes = True; n = x.node_tree; b = n.nodes['Principled BSDF']; d, a, r = resim(n, dif), resim(n, arm, False), resim(n, nor, False)
-    s = n.nodes.new('ShaderNodeSeparateColor'); n.links.new(a.outputs[0], s.inputs[0]); n.links.new(d.outputs[0], b.inputs['Base Color']); n.links.new(s.outputs[1], b.inputs['Roughness']); n.links.new(s.outputs[2], b.inputs['Metallic'])
+    n.links.new(d.outputs[0], b.inputs['Base Color'])
+    if '_rough' in arm: n.links.new(a.outputs[0], b.inputs['Roughness'])
+    else: s = n.nodes.new('ShaderNodeSeparateColor'); n.links.new(a.outputs[0], s.inputs[0]); n.links.new(s.outputs[1], b.inputs['Roughness']); n.links.new(s.outputs[2], b.inputs['Metallic'])
     nm = n.nodes.new('ShaderNodeNormalMap'); n.links.new(r.outputs[0], nm.inputs['Color']); n.links.new(nm.outputs[0], b.inputs['Normal'])
     if olcek:
         c = n.nodes.new('ShaderNodeTexCoord'); m = n.nodes.new('ShaderNodeMapping'); m.inputs['Scale'].default_value = (olcek,) * 3; n.links.new(c.outputs['Object'], m.inputs[0])

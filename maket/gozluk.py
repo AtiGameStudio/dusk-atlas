@@ -8,8 +8,8 @@ ALIS = V((9.6, -2.6, 0))
 def kur():
     global S; S = type('S', (), {})()
     isik('comfy_cafe', .55, 2.2); pencere((-26, 18, 34), (4, 0, 0), (26, 34), 26000, (1, .95, .87)); pencere((34, -22, 26), (6, 0, 2), (20, 20), 4200, (.8, .88, 1))
-    D = os.path.join(VAR, 'kitchen_wood/textures/kitchen_wood_%s_8k.jpg'); g = lambda k: next(os.path.join(VAR, 'kitchen_wood/textures', f) for f in os.listdir(os.path.join(VAR, 'kitchen_wood/textures')) if k in f)
-    m = dokulu('masa', g('_diff_'), g('_arm_'), g('_nor_gl'), 1 / 60)
+    g = lambda k: next(os.path.join(VAR, 'kitchen_wood/textures', f) for f in os.listdir(os.path.join(VAR, 'kitchen_wood/textures')) if k in f)
+    m = dokulu('masa', g('_diff_'), g('_rough_'), g('_nor_gl'), 1 / 60)
     kutu(130, 80, 3, m, pah=.4, yer=(-6, 14, -1.5))
     T = os.path.join(VAR, 'round_spectacles/textures/round_spectacles_%s_2k.jpg'); mg = dokulu('gozluk', T % 'diff', T % 'arm', T % 'nor_gl')
     def sec(a, b, p):
