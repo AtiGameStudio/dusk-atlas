@@ -388,7 +388,8 @@
    "simülasyon"
   ],
   "baslik_en": "1,000 Cars Learned to Park. Then I Made Crashing Legal.",
-  "aciklama_en": "A thousand simulated cars learn parallel parking from nothing. After 300 generations they get stuck, so I change one rule: touching a parked car is no longer a crash.\n\nThe car is 4.2 m long. By the end it parks in 3 m.\n\nThis is the Turkish version."
+  "aciklama_en": "A thousand simulated cars learn parallel parking from nothing. After 300 generations they get stuck, so I change one rule: touching a parked car is no longer a crash.\n\nThe car is 4.2 m long. By the end it parks in 3 m.\n\nThis is the Turkish version.",
+  "video": "AxoPgaaU_A4"
  },
  "as_kasaba": {
   "baslik": "100 kişi, 60 kişilik yiyecek, bir kış. Sonra herkesi dürüst yaptım.",

@@ -1,6 +1,6 @@
 {
   "guncellendi": "2026-12-29T10:22:00+03:00",
-  "ozet": "One Screw Left'in tahta kasabası (7:49) yüklendi, 2 Ocak 19:00'da yayında. Nur Gecesi'nin karda kapanan mahallesinin (45 dakika) sesi ve kurgusu bitti, görüntüsü bulutta; 6 Ocak 21:00'de yayında olacak. 1000 araba videosunun Türkçesi bulutta çiziliyor, 3 Ocak 14:00'te Asecko'da. Short'lar ocak ortasına kadar dolu.",
+  "ozet": "One Screw Left'in tahta kasabası (7:49) yüklendi, 2 Ocak 19:00'da yayında. Nur Gecesi'nin karda kapanan mahallesinin (45 dakika) sesi ve kurgusu bitti, görüntüsü bulutta; 6 Ocak 21:00'de yayında olacak. 1000 araba videosunun Türkçesi yüklendi, 3 Ocak 14:00'te Asecko'da. Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -691,6 +691,11 @@
       "zaman": "2026-12-29T11:45:00+03:00",
       "kim": "Claude",
       "ne": "Seslendirme artık yalnız ücretsiz anahtarlarla. Nur Gecesi'nin 45 dakikalık hikâyesinin ve tahta kasabanın Türkçesinin sesi tamamlandı, görüntüleri bulutta."
+    },
+    {
+      "zaman": "2026-12-29T12:00:00+03:00",
+      "kim": "Claude",
+      "ne": "Asecko'ya 1000 araba videosunun Türkçesi yüklendi (4:40). 3 Ocak 14:00'te yayınlanacak."
     }
   ],
   "nur": {
@@ -1500,7 +1505,7 @@
       "adimlar": [
         {
           "baslik": "One Screw Left simülasyonlarının Türkçesi",
-          "detay": "1000 araba 3 Ocak 14:00, tahta kasaba 11 Ocak 19:00. İkisinin de sesi bitti, görüntüler bulutta",
+          "detay": "1000 araba yüklendi, 3 Ocak 14:00. Tahta kasaba 11 Ocak 19:00, görüntüsü bulutta",
           "zaman": "3 ve 11 Oca",
           "durum": "hazirlaniyor"
         },
