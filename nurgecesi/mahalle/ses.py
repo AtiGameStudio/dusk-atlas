@@ -24,5 +24,5 @@ if __name__ == "__main__":
             a, b = min(a, b) - .25, max(a, b) + .25; n = int(.02 * 48000); E = [(np.sqrt(np.mean(x[int(t * 48000):int(t * 48000) + n] ** 2)), t) for t in np.arange(max(0, a), b, .02)]; sus = min(e for e, _ in E) * 1.6 + 1e-5; g = [t for e, t in E if e <= sus]; T.append(float(g[len(g) // 2]))
         T.append(len(x) / 48000)
         for q in range(len(P)): wavfile.write(f"{C}/b{i}_{q}.wav", 48000, (np.clip(x[int(T[q] * 48000):int(T[q + 1] * 48000)], -1, 1) * 32767).astype(np.int16))
-        fark = [(" ".join(H[c:d]), " ".join(A[a:b])) for t, a, b, c, d in m.get_opcodes() if t != "equal" and max(d - c, b - a) >= 3]
+        fark = [(" ".join(H[c:d]), " ".join(A[a:b])) for t, a, b, c, d in m.get_opcodes() if t != "equal" and max(d - c, b - a) >= 3]; [print("  TEKRAR?", x) for x in fark if len(x[1].split()) - len(x[0].split()) > 3]
         json.dump([round(T[q + 1] - T[q], 2) for q in range(len(P))], open(f"{C}/b{i}.json", "w")); print(f"bölüm {i} {ad}: {len(x) / 48000:.0f} sn, {len(P)} paragraf, benzerlik {m.ratio():.3f}", "FARK", fark, flush=True)

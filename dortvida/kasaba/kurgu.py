@@ -85,13 +85,13 @@ B = [
 def main():
     if sys.argv[1] == "metin":
         json.dump({"ses": SES, **{f"osl_kasaba{i + 1}": [s[0] for s in b] for i, b in enumerate(B)}}, open(f"{K}/metin.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(sum(len(s[0].split()) for b in B for s in b), "kelime", [len(b) for b in B]); return
-    C = sys.argv[2]; T = .3; PL = []; A = []
+    C = sys.argv[2]; tr = len(sys.argv) > 3 and sys.argv[3] == "tr"; ek = "_tr" if tr else ""; T = .3; PL = []; A = []
     for i, b in enumerate(B):
         D = json.load(open(f"{C}/osl_kasaba{i + 1}.json")); assert len(D) == len(b)
         for j, (s, d) in enumerate(zip(b, D)):
             q = s[4]; bas = T if PL else 0; son = round(T + d + q.get("sonra", .3), 3); p = {"t": [round(bas, 3), son], "kis": s[1], "g": s[2], "kam": s[3], **{a: q[a] for a in ("ad", "guven", "sade", "etiket") if a in q}}
-            if "kart" in q: p["kart"] = {"s": q["kart"], "t": .4}
+            if "kart" in q: p["kart"] = {"s": __import__("tr").KART[q["kart"]] if tr else q["kart"], "t": .4}
             PL.append(p); A.append([round(T, 3), f"osl_kasaba{i + 1}_{j}.wav"]); T = son
         T = round(T + .5, 3); PL[-1]["t"][1] = T
-    json.dump({"sahne": "osl_kasaba", "sure": T, "fps": 30, "buyut": "yumusak", "anlat": A, "plan": PL}, open(f"{K}/../../iso/sahneler/osl_kasaba.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0); print("süre", T, "çekim", len(PL))
+    json.dump({"sahne": "osl_kasaba", "sure": T, "fps": 30, "buyut": "yumusak", **({"dil": "tr"} if tr else {}), "anlat": A, "plan": PL}, open(f"{K}/../../iso/sahneler/osl_kasaba{ek}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0); print("süre", T, "çekim", len(PL))
 main()

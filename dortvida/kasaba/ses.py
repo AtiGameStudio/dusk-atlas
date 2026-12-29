@@ -3,7 +3,7 @@ import json, os, sys, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt, sosfiltfilt
 K = os.path.dirname(os.path.abspath(__file__)); SR = 48000; G = np.random.default_rng(5); H = f"{K}/../../iso/sahneler"
-C = json.load(open(f"{H}/osl_kasaba.json", encoding="utf-8")); V = json.load(open(f"{H}/osl_kasaba_veri.json", encoding="utf-8")); n = int(C["sure"] * SR); an = np.zeros(n, "f4"); ef = np.zeros((n, 2), "f4"); mu = np.zeros((n, 2), "f4")
+C = json.load(open(f"{H}/{sys.argv[3] if len(sys.argv) > 3 else 'osl_kasaba'}.json", encoding="utf-8")); V = json.load(open(f"{H}/osl_kasaba_veri.json", encoding="utf-8")); n = int(C["sure"] * SR); an = np.zeros(n, "f4"); ef = np.zeros((n, 2), "f4"); mu = np.zeros((n, 2), "f4")
 sz = lambda x, b, t: sosfiltfilt(butter(2, b, t, fs=SR, output="sos"), x)
 for t, f in C["anlat"]:
     x = wavfile.read(f"{sys.argv[1]}/{f}")[1].astype("f4"); i = int(t * SR); m = min(len(x), n - i); an[i:i + m] += x[:m]

@@ -108,3 +108,10 @@ Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone
 - Sonuç, üç tohumda da: eski kural 5,60 / 5,55 / 5,40 m'de tıkandı; dokunmak serbest olunca 3 m sınırına indi. Eski kurala dönünce %0, 20 nesilde toparladı. Karışık boşlukla çalışınca unutma geçti. Sınır serbest bırakılınca (tohum 2) 2,2 m.
 - Ders: hareketi anlatan cümleyi yazmadan önce kayıttan ölç (ilk yazdığım "öndekini de iter" yanlıştı, hepsi yalnız arkadakini itiyor). Dar yere uzmanlaşan geniş yeri unutuyor, bunu yeni kurala bağlama: eski kuralda da oldu.
 - Görünüm (tekrar kullanma): yeşil kesim altlığında 1000 park yeri, tepeden kırmızı/yeşil tabela.
+
+## Tahta kasaba 1: kış (uzun 2, 29 Ara 2026)
+- Hat: `dortvida/kasaba/` → `sim.mjs` (100 kişi, 120 gün, tohum 1 filme alındı) → `pisir.mjs` (iso/sahneler/osl_kasaba_veri.json, git'te) → `kurgu.py metin` → `iso/osl_anlat.py osl_kasaba1..9 <klasör> [tr]` → `kurgu.py kur <klasör> [tr]` → `ses.py <klasör> x.wav [osl_kasaba_tr]`.
+- Görüntü bulutta: `iso/sahne_is/<ad>.json` {"sahne","parca"} push → "sahne" release'inde sessiz `<ad>.mp4` → sesi yerelde ekle (`-c:v copy`). Git'e girmeyen büyük veri `veri` dalında, bulut kendisi alır.
+- Sonuç: hırsızlı kış 56 sağ, dürüst kış 2 sağ (ambarda 3.536 pay), balıkçıya 1,5 pay 52 sağ. 150 kasabada tipik: 50 / 3 / 32; tam pay 6, en zayıfa 26. 13 ayarın hepsinde dürüst kasaba daha kötü.
+- Aynı 56 kişi sonraki bölümde döner (Ernst, Inga, Basil, Agnes, Edda, Nell...). Bölüm 2 için ambar kuralı izleyici yorumundan seçilir. Başlığa "Part 2" yazma.
+- Kamera: `["kisi", no, uzaklık, açı]`; ev yakın çekiminde kişi kuyrukta mı diye saate bak (.72–.86 arası).
