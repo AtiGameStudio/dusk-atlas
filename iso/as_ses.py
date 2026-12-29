@@ -472,4 +472,4 @@ def _var(ad): import glob; return bool(glob.glob(f'{K0}/osl_sesler/{ad}_*.ogg'))
 K0=os.path.dirname(os.path.abspath(__file__))
 def sm(u): u=min(1,max(0,u)); return u*u*(3-2*u)
 from osl_ses import _FF,_oku
-{'as_su':su,'as_hesap':hesap,'as_kuyruk':kuyruk,'as_dilkursu':dilkursu,'as_aidat':aidat,'as_kazi':kazi,'as_anne':anne,'as_cay':cay,'as_baklava':baklava,'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()
+{'as_su':su,'osl_su':su,'as_hesap':hesap,'as_kuyruk':kuyruk,'as_dilkursu':dilkursu,'as_aidat':aidat,'as_kazi':kazi,'as_anne':anne,'as_cay':cay,'as_baklava':baklava,'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()

@@ -1,5 +1,5 @@
 // Su içmeyi öğrenen test mankeni (Asecko). Veri: asecko/su/pisir.py → as_su_veri.json (her kare simülasyondan). Görünüm: sarı çarpışma testi stüdyosu, ekranda tek mavi şey su. Başka videoda tekrar kullanma.
-import { sm, mix, kl, rnd, yeni, yazi, daire, W, H } from './dv_2d.js';
+import { sm, mix, kl, rnd, yeni, yazi, daire, vida, W, H } from './dv_2d.js';
 export async function kur(cfg) {
   const V = await (await fetch('sahneler/as_su_veri.json')).json(), [cv, g] = yeni(), F = 'Bahnschrift, "Arial Narrow", Arial', SARI = '#f6b81a', MUR = '#17150f', KRM = '#e9dfc8', SU = '#0a62e8', C = cfg.cekim;
   const UST = 28, ON = 26;
@@ -29,8 +29,8 @@ export async function kur(cfg) {
     const p = C.findLast(c => t >= c.t) || C[0], k = V[p.v], f = Math.max(0, (t - p.t) * 30 * (p.hiz || 1) + (p.bas || 0)); g.fillStyle = SARI; g.fillRect(0, 0, W, H); let ic = 0, yz = 0, yr = 0;
     if (k.L.length > 1) { const say = 6, bw = 160, bh = 132, s = 2.02; for (let i = 0; i < 40; i++) { const x = 92 + (i % say) * bw, y = 524 + Math.floor(i / say) * bh; g.save(); g.beginPath(); g.rect(x - 32, y - 92, bw - 8, bh - 8); g.fillStyle = 'rgba(255,255,255,.16)'; g.fill(); g.clip(); g.translate(x, y - 21); g.scale(s, -s); const q = manken(k.L[i], f, k.kap, 1); g.restore(); ic += q[6] / 40; yz += q[7] / 40; yr += q[8] / 40; } }
     else { const z = p.yakin || 12.6, [ox, oy] = p.orta || [14, 2]; g.save(); g.translate(W / 2 - ox * z, 960 + oy * z); g.scale(z, -z); const q = manken(k.L[0], f, k.kap); g.restore(); [ic, yz, yr] = q.slice(6, 9); }
-    cetvel(); if (p.et) { g.textAlign = 'left'; g.font = `700 46px ${F}`; const w = g.measureText(p.et).width; g.fillStyle = MUR; g.fillRect(60, 336, w + 48, 70); g.fillStyle = SARI; g.fillText(p.et, 84, 387); }
-    if (p.say) { const L = [['AĞIZ', ic, SU], ['YÜZ', yz, MUR], ['YER', yr, MUR]]; L.forEach(([a, v, c], i) => { const x = 70 + i * 290, y = p.sy || 1480; g.fillStyle = c; g.fillRect(x, y - 78, 266, 104); g.fillStyle = '#fff'; g.textAlign = 'left'; g.font = `700 34px ${F}`; g.fillText(a, x + 16, y - 6); g.textAlign = 'right'; g.font = `700 58px ${F}`; g.fillText('%' + Math.round(v * 100), x + 252, y - 4); }); }
+    cetvel(); if (cfg.vida) vida(g, ...cfg.vida, 15); if (p.et) { g.textAlign = 'left'; g.font = `700 46px ${F}`; const w = g.measureText(p.et).width; g.fillStyle = MUR; g.fillRect(60, 336, w + 48, 70); g.fillStyle = SARI; g.fillText(p.et, 84, 387); }
+    if (p.say) { const L = cfg.dil === 'en' ? [['MOUTH', ic, SU], ['FACE', yz, MUR], ['FLOOR', yr, MUR]] : [['AĞIZ', ic, SU], ['YÜZ', yz, MUR], ['YER', yr, MUR]]; L.forEach(([a, v, c], i) => { const x = 70 + i * 290, y = p.sy || 1480; g.fillStyle = c; g.fillRect(x, y - 78, 266, 104); g.fillStyle = '#fff'; g.textAlign = 'left'; g.font = `700 34px ${F}`; g.fillText(a, x + 16, y - 6); g.textAlign = 'right'; g.font = `700 58px ${F}`; g.fillText(cfg.dil === 'en' ? Math.round(v * 100) + '%' : '%' + Math.round(v * 100), x + 252, y - 4); }); }
     yazi(g, t, cfg.yazi, st);
   } };
 }

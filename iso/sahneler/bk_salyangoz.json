@@ -1,0 +1,29 @@
+{
+ "ad": "bk_salyangoz",
+ "sahne": "bk_salyangoz",
+ "sure": 20.166666666666668,
+ "fps": 30,
+ "dikey": true,
+ "buyut": "yumusak",
+ "cekil": [
+  9.31,
+  18.63
+ ],
+ "anlatim": {
+  "ses": "Fenrir",
+  "satir": [
+   "Ve yarış başladı! Kırmızı fırladı, mavi hemen arkasında!",
+   "Saniyede tam bir milimetre! Bu tempoya can mı dayanır!",
+   "Ama o da ne! Maviye yaprak düştü, mavi kabuğuna girdi!",
+   "Kırmızı arkasına bakmıyor, çünkü dönmesi yarım saat sürer!",
+   "Marula son on santim! Reklamlardan sonra buradayız!"
+  ]
+ },
+ "anlat": [
+  0.15,
+  4.49,
+  8.81,
+  12.97,
+  16.83
+ ]
+}

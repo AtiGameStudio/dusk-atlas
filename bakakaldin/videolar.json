@@ -26,5 +26,89 @@
   "kategori": "27",
   "yayin": "2026-12-31 18:00",
   "video": "4y29NqI002s"
+ },
+ "bk_yumurta": {
+  "baslik": "Yumurta patlamadan videoyu durdur",
+  "aciklama": "Sayaç 10'dan başlıyor, 7'ye gelince ekran gidiyor. Gerisini sen sayacaksın. Yumurta tam sıfırda patlıyor.\n\nVideoyu patlamadan hemen önce durdurabildin mi? Kaç denemede?\n\nEvde mikrodalgaya kabuklu yumurta koymayın, gerçekten patlıyor.",
+  "etiketler": [
+   "refleks testi",
+   "zaman testi",
+   "10 saniye",
+   "yumurta",
+   "oyun"
+  ],
+  "kategori": "24",
+  "yayin": "2027-01-02 18:00",
+  "video": "MyJiZCxmmvY"
+ },
+ "bk_kasa": {
+  "baslik": "Kasanın içinde ne var? Yakalarsan görürsün",
+  "aciklama": "Kasa saniyenin on beşte biri kadar açılıyor. İçinde bir not da var, onu okumak için videoyu tam o anda durdurman lazım.\n\nNotta ne yazıyor?",
+  "etiketler": [
+   "refleks testi",
+   "videoyu durdur",
+   "dikkat testi",
+   "kasa",
+   "oyun"
+  ],
+  "kategori": "24",
+  "yayin": "2027-01-05 18:00",
+  "video": "ERnIRnerLSg"
+ },
+ "bk_salyangoz": {
+  "baslik": "Dünyanın en yavaş yarışı, canlı anlatım",
+  "aciklama": "Marul Kupası finali. Salyangozlar gerçek hızında: saniyede yaklaşık bir milimetre. Skor tabelası da ona göre sayıyor. Anlatım sesi yapay zeka.\n\nKırmızı mı, mavi mi?",
+  "etiketler": [
+   "salyangoz",
+   "yarış",
+   "spiker",
+   "canlı anlatım",
+   "komik"
+  ],
+  "kategori": "24",
+  "yayin": "2027-01-07 18:00",
+  "video": "ihEbyNpjprs"
+ },
+ "bk_ilan": {
+  "baslik": "Bu ilandaki hatayı 8 saniyede bul",
+  "aciklama": "Asansör zemine inene kadar vaktin var. İlanda yazım yanlışı yok, başka bir şey var.\n\nGöz satır sonundan satır başına atlarken tekrar eden kelimeyi çoğu zaman görmüyor. Sen gördün mü?",
+  "etiketler": [
+   "dikkat testi",
+   "hatayı bul",
+   "apartman",
+   "ilan",
+   "beyin testi"
+  ],
+  "kategori": "24",
+  "yayin": "2027-01-09 18:00",
+  "video": "6s3X4ijFb6g"
+ },
+ "bk_golge": {
+  "baslik": "Hangi bilye havalanıyor? Gölgeye dikkat",
+  "aciklama": "Pembe ile yeşil ekranda aynı çizgi üzerinde gidip geliyor. Aralarındaki tek fark gölge. Gölge bilyeden ayrılınca beyin onu havada sanıyor.\n\nGölgeler silinince hangisi hâlâ havada göründü?",
+  "etiketler": [
+   "göz yanılması",
+   "optik illüzyon",
+   "gölge",
+   "bilye",
+   "beyin testi"
+  ],
+  "kategori": "24",
+  "yayin": "2027-01-12 18:00",
+  "video": "n6_GSqU-wZE"
+ },
+ "bk_dolmus": {
+  "baslik": "Dolmuşta kaç kişi kaldı? Saymaya başla",
+  "aciklama": "Boş dolmuş yola çıkıyor, ineni bineni say. Sonunda bir soru var ama beklediğin soru olmayabilir.\n\nBildin mi, yoksa başa mı sardın?",
+  "etiketler": [
+   "dikkat testi",
+   "dolmuş",
+   "zeka sorusu",
+   "sayma oyunu",
+   "beyin testi"
+  ],
+  "kategori": "24",
+  "yayin": "2027-01-14 18:00",
+  "video": "7g93mmm68OU"
  }
 }

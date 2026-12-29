@@ -20,7 +20,7 @@ Saniyede 3'ten hızlı yanıp sönme yok (ışığa duyarlı epilepsi). "Zekân 
 | # | ad | ne oluyor | durum |
 |---|---|---|---|
 | 1 | bk_top | Topun sekişini sayarken sokakta 7 şey değişir | yüklendi (me3OJgYWY-o), 29 Ara 18:00 |
-| 2 | bk_renk | 20 sn yanlış renkli bir manzaraya bakarsın, gri kareye geçince onu doğru renkte görürsün | sırada |
+| 2 | bk_renk | Üç gri kapı: 16 sn ters renge bakınca biri kırmızı görünür | yüklendi, 31 Ara |
 | 3 | bk_ses | Aynı kayıt iki kez çalar, ekrandaki yazı değişince başka kelime duyarsın (önce 5 kişilik kulak kontrolü gerekir) | fikir |
 | 4 | bk_asansor | Asansörde sayı takip edersin, yolcular her katta değişir | fikir |
 | 5 | bk_yarim | Ekranın yarısını elinle kapattırır, iki yarı ayrı hikâye anlatır | fikir |
@@ -31,6 +31,8 @@ Saniyede 3'ten hızlı yanıp sönme yok (ışığa duyarlı epilepsi). "Zekân 
 | 10 | bk_yavas | Ekran 40 saniyede fark ettirmeden kararır, sonra ilk kare yanına konur | fikir |
 | 11 | bk_golge | Topun yolu aynı, yalnız gölge değişir; biri zıplıyor sanırsın | fikir |
 | 12 | bk_yazi | Videodaki bir cümlede iki kez yazılmış kelimeyi kimse görmez, sonda gösterilir | fikir |
+
+Yüklenen kısa oyunlar (29 Ara): bk_yumurta 2 Oca (0 anında durdur), bk_kasa 5 Oca (2 kare açılır), bk_salyangoz 7 Oca (canlı anlatım, gerçek hız), bk_ilan 9 Oca (çift yazılmış kelime), bk_golge 12 Oca, bk_dolmus 14 Oca. Hepsinin görünümü ayrı, tekrar kullanma.
 
 Uzun (6 Short'tan sonra): "8 dakikada 12 kere yanılacaksın", tek oturuşluk deney; sonunda izleyen kendi sayısını yazar.
 Viral argedeki başka kanala uymayan denemeler de burada yapılır: 6–15 sn başa saran sürüm, aynı videonun iki açılışı.
