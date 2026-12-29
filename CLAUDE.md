@@ -60,7 +60,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Senkron: `GitHub-Al.bat`, `GitHub-Gonder.bat` (kullanıcı için).
 
 ## Şu an (28 Ara 2026 gece) — YENİ SOHBET BURADAN
-- **PLAN (29 Ara):** 16 Oca'ya kadar yeni Short YOK (kullanıcı isterse ayrı), emek uzuna. YOLDA: 1) `osl_kasaba` tahta kasaba (7:49, İngilizce) YÜKLENDİ, SYGDQ3k4RDs, 2 Oca 19:00; notlar `dortvida/PLAN.md`. 2) `ng_mahalle1` karda kapanan mahalle (45 dk): anlatım 8–9. bölümler eksik (TTS kotası), sonra `nurgecesi/mahalle/PLAN.md` adımları. 3) Kasabanın Türkçesi Asecko'ya (metin hazır). Mevcut takvimi bozma (kullanıcı).
+- **PLAN (29 Ara):** 16 Oca'ya kadar yeni Short YOK (kullanıcı isterse ayrı), emek uzuna. YOLDA: 1) `osl_kasaba` tahta kasaba (7:49, İngilizce) YÜKLENDİ, SYGDQ3k4RDs, 2 Oca 19:00; notlar `dortvida/PLAN.md`. 2) `ng_mahalle1` karda kapanan mahalle (45 dk): ses ve kurgu bitti (miks iş PC'sinin geçici klasöründe `mahalle.wav`), görüntü bulutta (`sahne` release); birleştir, `nurgecesi/mahalle/PLAN.md` adımıyla 6 Oca 21:00'e yükle. 3) Kasabanın Türkçesi Asecko'ya (metin hazır). Mevcut takvimi bozma (kullanıcı).
 - **Kuyruklar (29 Ara, YouTube'dan sayıldı):** Bakakaldın 14 Oca, Asecko 14 Oca, Dusk 15 Oca, One Screw Left Short'ları 15 Oca, NG ve Noor 16 Oca.
 - `mk_gozluk` yüklendi (6s_8KQt0ni0, 29 Ara 17:30, TR altyazılı). Kullanıcı üretilen videoyu görmek İSTEMİYOR; kontrol Claude'da.
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.

@@ -1,0 +1,749 @@
+{
+"sahne": "ng_mahalle",
+"sure": 2700.0,
+"fps": 24,
+"buyut": "yumusak",
+"kis": [
+1740.1,
+2640.0,
+0.62
+],
+"sondur": [
+[
+1716.17,
+"imam"
+],
+[
+1726.45,
+"yusuf"
+],
+[
+1742.46,
+"ummu"
+],
+[
+1800.1,
+"hepsi"
+]
+],
+"yazi": [
+{
+"t": [
+2,
+9
+],
+"s": [
+"Karda Kapanan Mahalle",
+"İstanbul, 24 Ocak 1621"
+]
+},
+{
+"t": [
+51.157562500000004,
+63.157562500000004
+],
+"b": 34,
+"y": 960,
+"s": [
+"Kış ve tarihler kayıtlardan, mahalleli hayalî"
+]
+}
+],
+"plan": [
+{
+"t": [
+0.0,
+39.83
+],
+"kam": [
+"ust",
+"ust2"
+],
+"isik": "gece",
+"rec": [
+-54,
+-40
+]
+},
+{
+"t": [
+39.83,
+74.31
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "gece"
+},
+{
+"t": [
+74.31,
+116.21
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "gece",
+"rec": [
+-38,
+-26
+]
+},
+{
+"t": [
+116.21,
+144.61
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "gece"
+},
+{
+"t": [
+144.61,
+180.67
+],
+"kam": [
+"sokakB",
+"sokakA"
+],
+"isik": "gece",
+"rec": [
+-30,
+-20
+]
+},
+{
+"t": [
+180.67,
+205.5
+],
+"kam": [
+"cinar",
+"cinar2"
+],
+"isik": "gece",
+"rec": [
+-55,
+-55
+],
+"recYon": 0.3
+},
+{
+"t": [
+205.5,
+243.49
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "sabah"
+},
+{
+"t": [
+243.49,
+279.21
+],
+"kam": [
+"imam",
+"imam2"
+],
+"isik": "sabah"
+},
+{
+"t": [
+279.21,
+335.99
+],
+"kam": [
+"imam2",
+"imam"
+],
+"isik": "sabah"
+},
+{
+"t": [
+335.99,
+365.59
+],
+"kam": [
+"catilar2",
+"catilar"
+],
+"isik": "gunduz"
+},
+{
+"t": [
+365.59,
+399.24
+],
+"kam": [
+"imam",
+"imam2"
+],
+"isik": "gunduz"
+},
+{
+"t": [
+399.24,
+423.85
+],
+"kam": [
+"kuyu",
+"kuyu2"
+],
+"isik": "gunduz",
+"insan": "kuyu"
+},
+{
+"t": [
+423.85,
+471.29
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "gunduz"
+},
+{
+"t": [
+471.29,
+513.7
+],
+"kam": [
+"ust",
+"ust2"
+],
+"isik": "gunduz",
+"insan": "kuyu"
+},
+{
+"t": [
+513.7,
+554.42
+],
+"kam": [
+"ummu",
+"ummu2"
+],
+"isik": "gunduz"
+},
+{
+"t": [
+554.42,
+588.25
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "aksam",
+"insan": "kuyu"
+},
+{
+"t": [
+588.25,
+605.84
+],
+"kam": [
+"ust",
+"ust2"
+],
+"isik": "gece",
+"rec": [
+-50,
+-40
+]
+},
+{
+"t": [
+605.84,
+661.72
+],
+"kam": [
+"boza",
+"boza2"
+],
+"isik": "gece",
+"insan": "boza"
+},
+{
+"t": [
+661.72,
+703.73
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "gece"
+},
+{
+"t": [
+703.73,
+771.72
+],
+"kam": [
+"boza2",
+"boza"
+],
+"isik": "gece",
+"insan": "boza"
+},
+{
+"t": [
+771.72,
+799.14
+],
+"kam": [
+"sokakB",
+"sokakA"
+],
+"isik": "gece",
+"rec": [
+-34,
+-14
+]
+},
+{
+"t": [
+799.14,
+861.74
+],
+"kam": [
+"halic2",
+"halic"
+],
+"isik": "aksam"
+},
+{
+"t": [
+861.74,
+893.47
+],
+"kam": [
+"kuyu2",
+"kuyu"
+],
+"isik": "gunduz"
+},
+{
+"t": [
+893.47,
+956.73
+],
+"kam": [
+"oda",
+"oda2"
+],
+"isik": "sabah"
+},
+{
+"t": [
+956.73,
+989.05
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "aksam",
+"rec": [
+-39,
+-33
+],
+"dur": 0.4
+},
+{
+"t": [
+989.05,
+1025.83
+],
+"kam": [
+"imam2",
+"imam"
+],
+"isik": "sabah"
+},
+{
+"t": [
+1025.83,
+1044.79
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "sabah"
+},
+{
+"t": [
+1044.79,
+1092.25
+],
+"kam": [
+"catilar2",
+"catilar"
+],
+"isik": "sabah"
+},
+{
+"t": [
+1092.25,
+1101.41
+],
+"kam": [
+"ust2",
+"ust"
+],
+"isik": "aksam"
+},
+{
+"t": [
+1101.41,
+1124.19
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "gece",
+"rec": [
+-40,
+-24
+]
+},
+{
+"t": [
+1124.19,
+1161.57
+],
+"kam": [
+"ummu2",
+"ummu"
+],
+"isik": "sabah"
+},
+{
+"t": [
+1161.57,
+1194.5
+],
+"kam": [
+"mescit",
+"mescit2"
+],
+"isik": "aksam"
+},
+{
+"t": [
+1194.5,
+1226.76
+],
+"kam": [
+"mescit2",
+"mescit"
+],
+"isik": "kandil"
+},
+{
+"t": [
+1226.76,
+1287.91
+],
+"kam": [
+"serefeUst",
+"serefeUst2"
+],
+"isik": "kandil"
+},
+{
+"t": [
+1287.91,
+1317.28
+],
+"kam": [
+"mescit",
+"mescit2"
+],
+"isik": "kandil"
+},
+{
+"t": [
+1317.28,
+1353.79
+],
+"kam": [
+"cemaat",
+"cemaat2"
+],
+"isik": "kandil",
+"insan": "mescit"
+},
+{
+"t": [
+1353.79,
+1369.69
+],
+"kam": [
+"serefeUst2",
+"serefeUst"
+],
+"isik": "kandil"
+},
+{
+"t": [
+1369.69,
+1397.73
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "aksam"
+},
+{
+"t": [
+1397.73,
+1427.75
+],
+"kam": [
+"buzUst",
+"buzUst2"
+],
+"isik": "buz",
+"insan": "buz"
+},
+{
+"t": [
+1427.75,
+1443.2
+],
+"kam": [
+"kuyu",
+"kuyu2"
+],
+"isik": "buz",
+"insan": "kuyu"
+},
+{
+"t": [
+1443.2,
+1474.41
+],
+"kam": [
+"buzUst2",
+"buzUst"
+],
+"isik": "buz",
+"insan": "buz"
+},
+{
+"t": [
+1474.41,
+1553.85
+],
+"kam": [
+"buzdan",
+"buzdan2"
+],
+"isik": "buz",
+"insan": "buz"
+},
+{
+"t": [
+1553.85,
+1586.14
+],
+"kam": [
+"halic2",
+"halic"
+],
+"isik": "son"
+},
+{
+"t": [
+1586.14,
+1615.6
+],
+"kam": [
+"catilar2",
+"catilar"
+],
+"isik": "buz"
+},
+{
+"t": [
+1615.6,
+1637.18
+],
+"kam": [
+"kuyu2",
+"kuyu"
+],
+"isik": "buz"
+},
+{
+"t": [
+1637.18,
+1671.79
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "aksam"
+},
+{
+"t": [
+1671.79,
+1690.42
+],
+"kam": [
+"serefeUst",
+"serefeUst2"
+],
+"isik": "son"
+},
+{
+"t": [
+1690.42,
+1711.56
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "son",
+"rec": [
+-40,
+-30
+]
+},
+{
+"t": [
+1711.56,
+1718.5
+],
+"kam": [
+"imam",
+"imam2"
+],
+"isik": "son"
+},
+{
+"t": [
+1718.5,
+1727.99
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "son"
+},
+{
+"t": [
+1727.99,
+1744.0
+],
+"kam": [
+"ummu",
+"ummu2"
+],
+"isik": "son"
+},
+{
+"t": [
+1744.0,
+1775.38
+],
+"kam": [
+"sokakB",
+"sokakA"
+],
+"isik": "son",
+"rec": [
+-32,
+-20
+],
+"dur": 0.35
+},
+{
+"t": [
+1775.38,
+1804.1
+],
+"kam": [
+"ust",
+"ust2"
+],
+"isik": "son",
+"rec": [
+-46,
+-46
+]
+},
+{
+"t": [
+1804.1,
+1983.28
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "son"
+},
+{
+"t": [
+1983.28,
+2162.46
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "son"
+},
+{
+"t": [
+2162.46,
+2341.64
+],
+"kam": [
+"serefeUst2",
+"serefeUst"
+],
+"isik": "son"
+},
+{
+"t": [
+2341.64,
+2520.82
+],
+"kam": [
+"halic2",
+"halic"
+],
+"isik": "son"
+},
+{
+"t": [
+2520.82,
+2700.0
+],
+"kam": [
+"catilar2",
+"catilar"
+],
+"isik": "son"
+}
+]
+}
