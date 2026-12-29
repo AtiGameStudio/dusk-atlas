@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-29T15:27:03+03:00",
+  "guncellendi": "2026-12-29T22:19:56+03:00",
   "ozet": "Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
@@ -726,6 +726,11 @@
       "zaman": "2026-12-29T15:21:55+03:00",
       "kim": "Claude",
       "ne": "Etkileşimli video araştırması yapıldı, üç video üretilip yüklendi: seçimli kasaba (8 ayrı son), 12 pencerede sarma bulmacası, kulaklıkla dinlenen Karakoncolos. 12 Ocak'ta karşılaştırılacak."
+    },
+    {
+      "zaman": "2026-12-29T22:19:56+03:00",
+      "kim": "Claude",
+      "ne": "Yeni çocuk çizgi filmine başlandı: örnek diziler incelendi, üç karakter modellendi, ilk hikâyenin senaryosu yazıldı."
     }
   ],
   "nur": {
@@ -1877,6 +1882,46 @@
         {
           "ad": "Kanal",
           "url": "https://www.youtube.com/@nooratnight"
+        }
+      ]
+    },
+    {
+      "id": "cocuk-dizi",
+      "ad": "Yeni çocuk çizgi filmi",
+      "ikon": "🐌",
+      "kisa": "Yavaş tempolu, gerçek 3D okul öncesi dizi",
+      "durum": "hazirlaniyor",
+      "ozet": "Okul öncesi için az uyarıcılı, anlatıcılı çizgi film. Türkçe ve İngilizce iki ayrı kanal olacak. İlk 3 bölüm hazır olmadan kanal açılmaz; adı marka kontrolünden sonra buraya yazılacak.",
+      "adimlar": [
+        {
+          "baslik": "Örnek dizileri inceleme",
+          "detay": "Dört çizgi filmin temposu, konuşması ve kurgusu ölçüldü",
+          "zaman": "29 Ara",
+          "durum": "yayinda"
+        },
+        {
+          "baslik": "Üç ana karakter",
+          "detay": "3D modelleri hazır",
+          "zaman": "29 Ara",
+          "durum": "yayinda"
+        },
+        {
+          "baslik": "İlk hikâyenin senaryosu",
+          "detay": "40 çekim, 6,4 dakika",
+          "zaman": "29 Ara",
+          "durum": "yayinda"
+        },
+        {
+          "baslik": "Sesli ve hareketli deneme sahnesi",
+          "detay": "20–30 saniye",
+          "zaman": "",
+          "durum": "hazirlaniyor"
+        },
+        {
+          "baslik": "İlk 3 bölüm, sonra kanallar",
+          "detay": "Her bölümde iki hikâye, 12–13 dakika",
+          "zaman": "",
+          "durum": "sirada"
         }
       ]
     },
