@@ -1,0 +1,35 @@
+{
+ "ad": "bk_renk",
+ "sahne": "bk_renk",
+ "sure": 33.2,
+ "fps": 30,
+ "dikey": true,
+ "buyut": "yumusak",
+ "bak": [
+  4.6,
+  20.6
+ ],
+ "kanit": 26,
+ "son": 30.4,
+ "anlatim": {
+  "ses": "Sadachbia",
+  "satir": [
+   "Bu üç kapının üçü de gri. Ama birazdan biri sana kırmızı görünecek.",
+   "Ortadaki noktaya bak, gözünü hiç kaydırma.",
+   "Renkler şu an yanlış, onu bilerek yaptım. Gözün yavaş yavaş yoruluyor.",
+   "Göz kırpabilirsin ama noktadan ayrılma. Az kaldı.",
+   "Şimdi! Kırmızı kapı hangisi?",
+   "Ekranda hiç renk yok. O rengi gözün kendi ekledi.",
+   "İnanmıyorsan başa sar. İlk karede de aynı resim vardı."
+  ]
+ },
+ "anlat": [
+  0.2,
+  4.8,
+  9.2,
+  15.9,
+  20.7,
+  26.1,
+  29.75
+ ]
+}

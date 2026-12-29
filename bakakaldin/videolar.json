@@ -12,5 +12,19 @@
   "kategori": "27",
   "yayin": "2026-12-29 18:00",
   "video": "me3OJgYWY-o"
+ },
+ "bk_renk": {
+  "baslik": "Üç kapı da gri. Kırmızı olanı gördün mü?",
+  "aciklama": "Noktaya 16 saniye bak, sonra resim griye dönsün. Kapılardan biri kırmızı görünecek ama ekranda kırmızı yok: üç kapının rengi de 132 132 132, düz gri.\n\nGözdeki renk alıcıları aynı renge uzun bakınca yoruluyor. Resim griye dönünce kısa bir süre o rengin tersini görüyorsun. Adı ardıl görüntü. Telefonu yüzüne biraz yaklaştırıp parlaklığı açarsan daha belirgin olur.\n\nSen kırmızıyı hangi kapıda gördün: sol, orta, sağ?",
+  "etiketler": [
+   "göz yanılması",
+   "ardıl görüntü",
+   "renk testi",
+   "optik illüzyon",
+   "beyin testi"
+  ],
+  "kategori": "27",
+  "yayin": "2026-12-31 18:00",
+  "video": "4y29NqI002s"
  }
 }

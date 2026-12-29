@@ -9,7 +9,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Kullanıcıya yalnız Claude'un yapamadığı kalır (giriş, şifre, telefon/kimlik doğrulama). Yapılmış iş önerme. Terminal komutu verme.
 - "Ne durumdayız" / "devam": aşağıdaki "Şu an"dan sürdür, BÜTÜN kanalları kontrol edip anlat.
 - **Chrome:** sekmeyle iş biter bitmez, başka işe geçmeden kapat. Önce API/curl.
-- İş PC'si zayıf, SolidWorks açık olabilir: ağır render bulutta, yerelde düşük öncelik. Ev PC'si ~21:00'de açık.
+- İş PC'si zayıf, SolidWorks açık olabilir: ağır render bulutta, yerelde düşük öncelik ve TEK iş (29 Ara'da 4 paralel kayıt PC'yi dondurdu, kullanıcı kızdı). Uzun kaydı kullanıcı başındayken başlatma. Ev PC'si ~21:00'de açık.
 - Masaüstüne klasör açma, İndirilenler'e video koyma (kullanıcı istemedikçe).
 - Kişisel Facebook'ta paylaşım YOK. Asecko kişisel hesaptır: habersiz abone olma/çıkma YOK. Video silme YOK (gizlenir).
 - KİŞİSEL klasörü, 3D baskı dosyaları ve SolidWorks'e dokunma: silme, taşıma yok.
@@ -65,8 +65,11 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.
 - 29 Ara 21:00 ilk Türkçe arama videosu (017 hipnoz müziği) → 3 Oca'da bak; 16 Oca sonrası Dusk üretimi buna göre.
 - Arge bitti (28 Ara), sonuç VIRAL_ARGE.md. İLK UZUN SİMÜLASYON YÜKLENDİ: `osl_park` (oQDPzB0Br60, 30 Ara 19:00, 5:01, İngilizce). Üretim yolu ve sonuçlar `dortvida/PLAN.md` "1000 araba". SIRADA: aynı videonun Türkçesi (Asecko), sonra Asecko Short (iki açılış), sonra Nur Gecesi 7–12 sn tek dua.
-- Türkçe `osl_park` için: metin `dortvida/park1000/kurgu.py` içinde yalnız İngilizce, Türkçesi yazılacak (kurgu.py, metin.json, kartlar ve `cfg.dil: "tr"`); ses `osl_anlat.py`, sonra yeniden kayıt (13 dk). Hareket kayıtları `iso/sahneler/veri_park/` yalnız iş gördüğümüz PC'de; öteki PC'de önce eğitimler (~15 dk) + `pisir.mjs` (tarif `dortvida/PLAN.md` "1000 araba").
-- **BAKAKALDIN (kullanıcı 29 Ara'da iş PC'sinden devam edecek, "bu kanalı da büyütürüz"):** Google bağlantısı KV'de, öteki PC'de yeniden giriş gerekmez. `bk_top` (me3OJgYWY-o) yüklü. SIRADA: 2) `bk_renk` (yanlış renge bakınca gri karede doğru rengi görme), 3) ses filmi (boş ekran, olay yalnız sesle, sonda çizimi). Üretim: `iso/kaydet.js <ad> --v sahneler/<ad>.json --ses x.wav --cikti output/<ad>.mp4` (22 sn'lik Short ~2 dk) → metin `bakakaldin/videolar.json` → `bk.py yukle`.
+- **Türkçe `osl_park` YARIM (29 Ara):** metin (`dortvida/park1000/tr.py`), ses ve `iso/sahneler/osl_park_tr.json` (4:40) hazır, KAYIT YAPILMADI. Hareket kayıtları iş PC'sinde, `iso/sahneler/veri_park/`. Anlatım kesitleri ve miks yalnız iş PC'sinin geçici klasöründe; yoksa `osl_anlat.py osl_park1..6 <klasör> tr` → `kurgu.py kur <klasör> tr` → `ses.py <klasör> x.wav osl_park_tr`. Kullanıcı PC'de değilken `parca_kaydet.sh osl_park_tr x.wav output/osl_park_tr.mp4 2`, kare kontrolü, Asecko'ya 3 Oca 14:00.
+- **BAKAKALDIN (kullanıcı 29 Ara'da iş PC'sinden devam edecek, "bu kanalı da büyütürüz"):** Google bağlantısı KV'de, öteki PC'de yeniden giriş gerekmez. `bk_top` (me3OJgYWY-o) yüklü. `bk_renk` (4y29NqI002s) yüklü, 31 Ara 18:00. SIRADA: ses filmi (boş ekran, olay yalnız sesle, sonda çizimi). Üretim: `iso/kaydet.js <ad> --v sahneler/<ad>.json --ses x.wav --cikti output/<ad>.mp4` (22 sn'lik Short ~2 dk) → metin `bakakaldin/videolar.json` → `bk.py yukle`.
+- `as_su` (yorumdan gelen istek: su içmek) yüklü, iIDiWko5V84, 4 Oca 18:30, IG'de de; üretim `asecko/su/`.
+- NG 10 sn'lik tek dua denemesi sırada: hastaya şifa duası, Ebû Dâvûd 3106 / Tirmizî 2083 (metin hadis-api'de doğrulandı), 7 kez okunur → 7 pencere tek tek yanar.
+- IG'de 28 Ara "Kızı yardımcı istedi" kıssa/tesbih Reel'i 2502 izlenme, 42 kaydetme (en iyisi).
 - 30 Ara 19:00 sonrası bak: `osl_park` izlenme ve ortalama süre (5 dk, planlanan 8–12 dk'dan kısa). Asecko IG "DUR deyince geri bastı" 14.574 izlenme (28 Ara): kanalın en iyisi, Short devamı bundan.
 - 3 Oca toplu değerlendirme (IG'de 1 ve 7 Oca kıssa Reel'leri gerçek karşılaştırma). 10 Oca One Screw Left'in yalnız Short biçimine bakılır (uzuna geçiş kararı verildi). 16 Oca sonrası Dusk ve NG yeni üretim partisi.
 - Asecko IG'de şubata planlı 3 Reel bilerek ertelendi, hata değil.

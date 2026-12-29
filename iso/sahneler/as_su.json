@@ -1,0 +1,137 @@
+{
+ "ad": "as_su",
+ "sahne": "as_su",
+ "sure": 33.5,
+ "fps": 30,
+ "dikey": true,
+ "buyut": "yumusak",
+ "anlatim": {
+  "ses": "Iapetus",
+  "satir": [
+   "Herkes yapay zeka su içiyor diyor. Denedim, içemiyor.",
+   "İlk başta bardağı boşaltana puan verdim.",
+   "Kırkıncı nesil. Bardaklar boş, suyun yüzde doksan üçü yerde.",
+   "Haklılar, iç dememiştim. Bu sefer puanı ağza giren suya verdim.",
+   "Yirmi nesil sonra suyun yüzde altmış üçü ağızda.",
+   "Yüz yirminci nesilde en iyisi neredeyse hiç dökmüyor.",
+   "Şimdi aynı beyne sürahi verelim.",
+   "Suyun yüzde yetmiş beşi yüzüne gitti.",
+   "Kırk nesil de sürahiyle çalıştı. En iyisi yüzde doksan dokuzunu içiyor.",
+   "Sonra bardağı geri verdim. Bir damla bile içemedi."
+  ]
+ },
+ "anlat": [
+  0.15,
+  3.85,
+  6.45,
+  10.45,
+  14.8,
+  17.95,
+  21.3,
+  23.4,
+  25.7,
+  29.6
+ ],
+ "zaman": [
+  [
+   0,
+   0
+  ],
+  [
+   33.5,
+   33.5
+  ]
+ ],
+ "cekim": [
+  {
+   "t": 0,
+   "v": "surahi",
+   "bas": 6,
+   "hiz": 0.2,
+   "et": "ağır çekim"
+  },
+  {
+   "t": 3.7,
+   "v": "n1",
+   "hiz": 0.42,
+   "et": "NESİL 1",
+   "say": 1
+  },
+  {
+   "t": 6.3,
+   "v": "n40",
+   "hiz": 0.32,
+   "et": "NESİL 40",
+   "say": 1
+  },
+  {
+   "t": 10.3,
+   "v": "n41",
+   "hiz": 0.3,
+   "et": "NESİL 41",
+   "say": 1
+  },
+  {
+   "t": 14.65,
+   "v": "n60",
+   "hiz": 0.32,
+   "et": "NESİL 60",
+   "say": 1
+  },
+  {
+   "t": 17.8,
+   "v": "usta",
+   "hiz": 0.3,
+   "et": "NESİL 120, en iyisi, ağır çekim",
+   "say": 1
+  },
+  {
+   "t": 21.1,
+   "v": "surahi",
+   "hiz": 0.2,
+   "et": "aynı beyin, ağır çekim",
+   "say": 1
+  },
+  {
+   "t": 25.5,
+   "v": "surahi_usta",
+   "hiz": 0.26,
+   "et": "NESİL 160, en iyisi, ağır çekim",
+   "say": 1
+  },
+  {
+   "t": 29.4,
+   "v": "unut_tek",
+   "hiz": 0.24,
+   "et": "aynı beyin, ağır çekim",
+   "say": 1
+  }
+ ],
+ "yazi": [
+  [
+   -1,
+   3.6,
+   "Yapay zeka su içiyor mu?"
+  ],
+  [
+   3.8,
+   10.2,
+   "Puan: bardağı boşalt"
+  ],
+  [
+   10.4,
+   17.7,
+   "Yeni puan: ağza giren su"
+  ],
+  [
+   21.2,
+   25.4,
+   "Bardak yerine sürahi"
+  ],
+  [
+   29.5,
+   34,
+   "Bardağı geri verdim"
+  ]
+ ]
+}

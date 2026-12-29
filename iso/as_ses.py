@@ -448,9 +448,28 @@ def hesap():
         if A[11]+j/2.4<SURE-.2: m.koy(A[11]+j/2.4,don(kare(659-30*j,.09)),.07,0,.1)
     for t in [A[2],A[3]+CFG['sur'][3]*.0]+[A[4],A[8],A[9]]: [m.koy(t+j*.045,don(kare(880+j*60,.03)),.03,.3,0) for j in range(9)]
     m.bitir(hedef=.13)
+def su():
+    D=json.load(open(os.path.join(K0,'sahneler/as_su_veri.json'))); m=Miks(); r=np.random.default_rng(6); C=CFG['cekim']; n=m.n; e={k:np.zeros(n) for k in 'iyz'}
+    for p,q in zip(C,C[1:]+[{'t':SURE}]):
+        L=D[p['v']]['L']; hz=p.get('hiz',1); t=np.arange(int(p['t']*SR),min(n,int(q['t']*SR))); fr=(t/SR-p['t'])*30*hz+p.get('bas',0)
+        for k,j in zip('iyz',(6,7,8)):
+            o=np.array([np.mean([l['f'][i][j] for l in L]) for i in range(150)]); d=np.maximum(0,np.gradient(o)); d=np.convolve(d,[.2,.2,.2,.2,.2],'same'); e[k][t]=np.interp(np.minimum(fr,149),np.arange(150),d)
+    yum=lambda x: np.convolve(x[::480],np.hanning(15)/7,'same').repeat(480)[:n] if n%480==0 else np.interp(np.arange(n),np.arange(0,n,480),np.convolve(x[::480],np.hanning(15)/7,'same'))
+    for k,(lo,hi),g in (('z',(350,3800),.5),('y',(700,6500),.55),('i',(180,900),.45)): z=np.clip(yum(e[k])*14,0,1)**.6; m.a+=(z*g*.16)[:,None]*np.stack([nrm(f(nz(SURE)[:n],lo,hi)) for _ in 'LR'],1)
+    t=0.
+    while t<SURE:   # yutkunma ve damlalar: kayıttaki akış anlarında
+        i=int(t*SR); a=np.clip(yum_i(e['i'],i)*14,0,1); b=np.clip((yum_i(e['z'],i)+yum_i(e['y'],i))*14,0,1)
+        if a>.12: m.koy(t,mantar(170+r.random()*60),.34*a,0,.1)
+        if b>.1: m.koy(t+.03,damla(700+r.random()*900),.2*b,r.random()-.5,.25)
+        t+=.13+r.random()*.09
+    dizi=[0,0,7,5,3,3,10,7]; q=0.; i=0
+    while q<SURE-.6: m.koy(q,bas(65.4*2**(dizi[i%8]/12),.4),.3,-.1,.1); m.koy(q+.24,tahta(620 if i%4==3 else 480,.1,.5),.1,.3,.12); q+=.48; i+=1
+    for c in C[1:]: m.koy(c['t']-.02,metal(1400,.5,9),.05,.2,.2)
+    m.bitir()
+def yum_i(x,i): return float(x[max(0,i-1200):i+1200].mean())
 V_=V
 def _var(ad): import glob; return bool(glob.glob(f'{K0}/osl_sesler/{ad}_*.ogg'))
 K0=os.path.dirname(os.path.abspath(__file__))
 def sm(u): u=min(1,max(0,u)); return u*u*(3-2*u)
 from osl_ses import _FF,_oku
-{'as_hesap':hesap,'as_kuyruk':kuyruk,'as_dilkursu':dilkursu,'as_aidat':aidat,'as_kazi':kazi,'as_anne':anne,'as_cay':cay,'as_baklava':baklava,'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()
+{'as_su':su,'as_hesap':hesap,'as_kuyruk':kuyruk,'as_dilkursu':dilkursu,'as_aidat':aidat,'as_kazi':kazi,'as_anne':anne,'as_cay':cay,'as_baklava':baklava,'as_otopark':otopark,'as_dolmus':dolmus,'as_halay':halay,'as_terlik':terlik,'as_gel':gel,'as_ofis':ofis,'as_katman':katman,'as_kahve':kahve,'as_klasor':klasor}.get(ad,dugun)()

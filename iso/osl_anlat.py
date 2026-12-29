@@ -44,7 +44,7 @@ TR = {
 }
 if sys.argv[1].startswith("osl_park"): _q = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../dortvida/park1000/metin.json"), encoding="utf-8")); M[sys.argv[1]] = (_q["ses"], _q[sys.argv[1]])
 ad, cik = sys.argv[1:3]; ses, S = M[ad]; dil = sys.argv[3] if len(sys.argv) > 3 else "en"
-if dil == "tr": S = TR[ad]; os.environ["DIL"] = "tr"
+if dil == "tr": S = TR[ad] if ad in TR else json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../dortvida/park1000/metin_tr.json"), encoding="utf-8"))[ad]; os.environ["DIL"] = "tr"
 os.makedirs(cik, exist_ok=True)
 yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dua", "ses", ad + f"_{dil}.ogg")
 tv.tts("\n\n".join(S), ses, "", yol); x = tv.coz(yol)

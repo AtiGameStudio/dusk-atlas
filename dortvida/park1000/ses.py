@@ -1,9 +1,9 @@
-"""python dortvida/park1000/ses.py <ses klasörü> <çıktı.wav> : anlatım + her arabanın gerçek bitiş anı (park = tahta marimba notası, kaza = tok vuruş) + hafif zemin müziği"""
+"""python dortvida/park1000/ses.py <ses klasörü> <çıktı.wav> [osl_park_tr] : anlatım + her arabanın gerçek bitiş anı (park = tahta marimba notası, kaza = tok vuruş) + hafif zemin müziği"""
 import json, os, sys, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfiltfilt
 K = os.path.dirname(os.path.abspath(__file__)); SR = 48000; G = np.random.default_rng(11); H = f"{K}/../../iso/sahneler"
-C = json.load(open(f"{H}/osl_park.json", encoding="utf-8")); L = json.load(open(f"{H}/veri_park/liste.json")); n = int(C["sure"] * SR); an = np.zeros(n); ef = np.zeros((n, 2)); mu = np.zeros((n, 2))
+C = json.load(open(f"{H}/{sys.argv[3] if len(sys.argv) > 3 else "osl_park"}.json", encoding="utf-8")); L = json.load(open(f"{H}/veri_park/liste.json")); n = int(C["sure"] * SR); an = np.zeros(n); ef = np.zeros((n, 2)); mu = np.zeros((n, 2))
 sz = lambda x, b, t: sosfiltfilt(butter(2, b, t, fs=SR, output="sos"), x)
 for t, f in C["anlat"]:
     x = wavfile.read(f"{sys.argv[1]}/{f}")[1].astype(float); i = int(t * SR); m = min(len(x), n - i); an[i:i + m] += x[:m]

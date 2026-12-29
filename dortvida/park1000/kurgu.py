@@ -55,7 +55,13 @@ B = [
   ("There's one red screw somewhere on this board. And if you could change one rule for these cars, which one would it be? I'll run it.", "m800", [g(467), h], dict(bas=0, hiz=1, sonra=4))],
 ]
 def main():
-    if sys.argv[1] == "metin": json.dump({"ses": SES, **{f"osl_park{i + 1}": [s[0] for s in b] for i, b in enumerate(B)}}, open(f"{K}/metin.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(sum(len(s[0].split()) for b in B for s in b), "kelime", [len(b) for b in B]); return
+    tr = sys.argv[-1] == "tr"; ek = "_tr" if tr else ""
+    if tr:
+        from tr import TR, KART
+        assert [len(b) for b in B] == [len(b) for b in TR]
+        for b, q in zip(B, TR):
+            for i, m in enumerate(q): b[i] = (m, *b[i][1:3], {**b[i][3], **({"kart": KART[b[i][3]["kart"]]} if "kart" in b[i][3] else {})})
+    if sys.argv[1] == "metin": json.dump({"ses": SES, **{f"osl_park{i + 1}": [s[0] for s in b] for i, b in enumerate(B)}}, open(f"{K}/metin{ek}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(sum(len(s[0].split()) for b in B for s in b), "kelime", [len(b) for b in B]); return
     C = sys.argv[2]; T = .3; P = []; A = []; saat = 0
     for i, b in enumerate(B):
         D = json.load(open(f"{C}/osl_park{i + 1}.json"))
@@ -67,5 +73,5 @@ def main():
             if "kart" in q: p["kart"] = {"s": q["kart"], "t": .2, **({"r": q["renk"]} if "renk" in q else {})}
             P.append(p); A.append([round(T, 3), f"osl_park{i + 1}_{j}.wav"]); T = son
         T = round(T + .4, 3); P[-1]["t"][1] = T
-    json.dump({"sahne": "osl_park", "sure": T, "fps": 30, "buyut": "yumusak", "anlat": A, "plan": P}, open(f"{K}/../../iso/sahneler/osl_park.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0); print("süre", T, "çekim", len(P))
+    json.dump({"sahne": "osl_park", **({"dil": "tr"} if tr else {}), "sure": T, "fps": 30, "buyut": "yumusak", "anlat": A, "plan": P}, open(f"{K}/../../iso/sahneler/osl_park{ek}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0); print("süre", T, "çekim", len(P))
 main()
