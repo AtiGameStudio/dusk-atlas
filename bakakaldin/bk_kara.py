@@ -24,8 +24,8 @@ def nar(i, t0):
 def fisilti(x):  # sesin zarfını nefese bindirir, yarım ton kalınlaştırır
     x = resample_poly(x, 23, 20); n = len(x); g = R.normal(size=n); o = np.zeros(n)
     for a, b in ((180, 500), (500, 1000), (1000, 1900), (1900, 3300), (3300, 6500)): zf = sosfiltfilt(butter(2, 35, "low", fs=SR, output="sos"), np.abs(sz(x, [a, b], "band"))).clip(0); y = sz(g, [a, b], "band"); o += y / y.std() * zf * 1.35
-    y = .42 * x + .85 * o; return y / np.sqrt(np.mean(y[np.abs(y) > np.abs(y).max() * .03] ** 2)) * .12
-def soru(i, t0, aci, m, son=None, bekle=6.): x = fisilti(oku("bk_kara_k", i)); ek(t0, yon(x, aci, m, son), 1.05); b = t0 + len(x) / SR; SORU.append([round(t0, 2), round(b, 2), round(b + bekle, 2)]); kalp(b + .4, bekle - .6); return b + bekle
+    y = 1.0 * x / x.std() * .8 + o / o.std() * .3; return y / np.sqrt(np.mean(y[np.abs(y) > np.abs(y).max() * .03] ** 2)) * .12
+def soru(i, t0, aci, m, son=None, bekle=6.): x = fisilti(oku("bk_kara_k", i)); ek(t0, yon(x, aci, m, son), 1.0 * max(1., m) ** .8); b = t0 + len(x) / SR; SORU.append([round(t0, 2), round(b, 2), round(b + bekle, 2)]); kalp(b + .4, bekle - .6); return b + bekle
 def kalp(t0, s):
     q = T(.22); v = np.sin(2 * np.pi * (52 - 40 * q) * q) * np.exp(-q * 17)
     for j in range(int(s / .92)): ek(t0 + j * .92, np.stack([v, v], 1), .32); ek(t0 + j * .92 + .24, np.stack([v, v], 1), .2)
@@ -35,7 +35,7 @@ t = soru(0, t, 160, 1.6, (110, 1.1)); t = nar(6, t) + .4; t = yuru(t, 9, takip=(
 t = soru(1, t, -95, 1., (-80, .7)); t = yuru(t, 8, takip=(-120, 2, 1.6)) + .5; dere = t; t = nar(8, t) + .4; t = yuru(t, 9, .6, takip=(-150, 1.8, 1.2)) + 1.3
 t = soru(2, t, 175, .9, (185, .6)); t = yuru(t, 12, .46, takip=(180, 1.8, .9)) + 1.; t = nar(9, t) + .9; t = soru(3, t, 85, .6, (70, .5), 7.); t = yuru(t, 14, .42, takip=(90, 2.5, 5)) + 1.2
 t = nar(10, t) + .8; kapi = t
-def anne(i, t0, m, bekle): x = oku("bk_kara_a", i); x *= .12 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)); x = sz(x, [220, 1500], "band") * 1.5 if m > 1.5 else x; ek(t0, yon(x, 0, m), 1.5); b = t0 + len(x) / SR; SORU.append([round(t0, 2), round(b, 2), round(b + bekle, 2)]); kalp(b + .4, bekle - .6); return b + bekle
+def anne(i, t0, m, bekle): x = oku("bk_kara_a", i); x *= .12 / np.sqrt(np.mean(x[np.abs(x) > .01] ** 2)); x = sz(x, [220, 1500], "band") * 1.5 if m > 1.5 else x; ek(t0, yon(x, 0, m), 1.5 if m > 1.5 else .85); b = t0 + len(x) / SR; SORU.append([round(t0, 2), round(b, 2), round(b + bekle, 2)]); kalp(b + .4, bekle - .6); return b + bekle
 t = anne(0, t, 2.2, 6.); t = nar(11, t) + 1.
 def gicir(s=1.9): q = T(s); f = 260 + 130 * np.sin(q * 2.1) + 25 * np.sin(q * 41); ph = 2 * np.pi * np.cumsum(f) / SR; return sum(np.sin(ph * h) / h for h in range(1, 9)) * (.5 + .5 * np.sign(np.sin(ph / 9))) * np.sin(np.pi * q / s) ** .7 * .22
 acik = t; ek(t, yon(gicir(), 12, 1.3), .55); t += 2.; ic = t; t = nar(12, t) + 1.5; t = anne(1, t, .9, 6.5)

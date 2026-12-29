@@ -56,3 +56,8 @@ Hepsi herkese açık KALIR; silinmez, gizlenmez (kullanıcı 28 Ara).
 
 ## Dosyalar
 Sahne `iso/sahneler/bk_*.js/.json`, ses `bakakaldin/bk_ses.py`, marka `bakakaldin/marka/ciz.js`, metin `bakakaldin/videolar.json`, yükleme `nurgecesi/bk.py`.
+
+## Uzunlar (29 Ara 2026)
+- `bk_sarma` (3:01, 4 Oca): `bakakaldin/bk_sarma.py <ses> x.wav` zamanı ve sesi kurar. Kim kaçıncı karanlıkta çıkıyor: `iso/sahneler/bk_sarma.js` başındaki AL. Cevap: 8 numara, 13 sarma, koltuktaki yastık.
+- `bk_kara` (3:30, 8 Oca): `bakakaldin/bk_kara.py`, yönlü kulaklık sesi. 'Cevapta kara geçsin' kuralı zayıf kaynaklı, metinde 'bir anlatıya göre' denir. Gözünü açan gölgeyi görür.
+- Metin `bakakaldin/metin_uzun.json`, ses `iso/osl_anlat.py <ad> <klasör> tr`, görüntü bulutta `iso/sahne_is/`.

@@ -115,3 +115,9 @@ Kullanıcının itirazı: tek seferlik hikâye izlenir ama abone getirmez. Abone
 - Sonuç: hırsızlı kış 56 sağ, dürüst kış 2 sağ (ambarda 3.536 pay), balıkçıya 1,5 pay 52 sağ. 150 kasabada tipik: 50 / 3 / 32; tam pay 6, en zayıfa 26. 13 ayarın hepsinde dürüst kasaba daha kötü.
 - Aynı 56 kişi sonraki bölümde döner (Ernst, Inga, Basil, Agnes, Edda, Nell...). Bölüm 2 için ambar kuralı izleyici yorumundan seçilir. Başlığa "Part 2" yazma.
 - Kamera: `["kisi", no, uzaklık, açı]`; ev yakın çekiminde kişi kuyrukta mı diye saate bak (.72–.86 arası).
+
+## Kasaba sana emanet (uzun 3, seçimli, 29 Ara 2026)
+- Hat: `dortvida/kasaba/sim2.mjs` (56 sağ kalan + 25. gün gelen 24 yabancı, 3 karar) → `pisir2.mjs` → `kurgu2.py metin` → `osl_anlat.py osl_karar1..17` → `kurgu2.py kur <ses>` → `ses.py <ses> x.wav osl_karar` → `yayin2.py` (dakikalı açıklama). Olaylar `veri/olay2.txt`, 150 kasaba `veri/yol2.txt`.
+- Sonuç (yol: pay, yabancı, kapı): AAA 29, AAB 22, ABA 20, ABB 28, BAA 27, BAB 27, BBA 25, BBB 33. Yabancı alınınca bekçi, alınmayınca açık kapı daha iyi (150 kasabada da).
+- Sekiz kışta da sağ: Anton, Ernst, Henrik. Hangi son 'gerçek' sayılacak, sonraki bölümde yorumlardan seçilir.
+- Sahne `osl_kasaba.js`; `cfg.veri`, `yab` (dur/gel/git), `sec` (karar tahtaları). Tek kelimelik son cümle yazma, whisper eşleyemiyor.

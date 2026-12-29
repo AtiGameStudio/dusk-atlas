@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-29T13:32:53+03:00",
-  "ozet": "Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
+  "guncellendi": "2026-12-29T15:21:55+03:00",
+  "ozet": "Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -461,6 +461,16 @@
       "kim": "YouTube"
     },
     {
+      "tarih": "2026-12-29",
+      "ne": "Bakakaldın: ilk Short 18:00",
+      "kim": "Claude"
+    },
+    {
+      "tarih": "2026-12-29",
+      "ne": "Bakakaldın: Elini ekrana koy 15:00",
+      "kim": "YouTube"
+    },
+    {
       "tarih": "2026-12-30",
       "ne": "Nur Gecesi y11 yayın (21:00)",
       "kim": "YouTube"
@@ -476,6 +486,11 @@
       "kim": "YouTube"
     },
     {
+      "tarih": "2027-01-04",
+      "ne": "24 sarmayı kim yedi? (Bakakaldın 19:00)",
+      "kim": "Claude"
+    },
+    {
       "tarih": "2027-01-05",
       "ne": "Nur Gecesi y09 yayın (21:00)",
       "kim": "YouTube"
@@ -486,14 +501,29 @@
       "kim": "YouTube"
     },
     {
+      "tarih": "2027-01-08",
+      "ne": "Gözünü kapat: Karakoncolos (Bakakaldın 21:00)",
+      "kim": "Claude"
+    },
+    {
       "tarih": "2027-01-09",
       "ne": "Nur Gecesi y12 yayın (21:00)",
       "kim": "YouTube"
     },
     {
+      "tarih": "2027-01-09",
+      "ne": "24 yabancı, 33 kişilik yiyecek (One Screw Left 19:00)",
+      "kim": "Claude"
+    },
+    {
       "tarih": "2027-01-11",
       "ne": "Nur Gecesi y05 yayın (21:00)",
       "kim": "YouTube"
+    },
+    {
+      "tarih": "2027-01-12",
+      "ne": "Üç etkileşimli videoyu karşılaştır",
+      "kim": "Claude"
     },
     {
       "tarih": "2027-01-13",
@@ -503,16 +533,6 @@
     {
       "tarih": "2027-01-15",
       "ne": "Nur Gecesi y01 yayın (21:00)",
-      "kim": "YouTube"
-    },
-    {
-      "tarih": "2026-12-29",
-      "ne": "Bakakaldın: ilk Short 18:00",
-      "kim": "Claude"
-    },
-    {
-      "tarih": "2026-12-29",
-      "ne": "Bakakaldın: Elini ekrana koy 15:00",
       "kim": "YouTube"
     }
   ],
@@ -701,6 +721,11 @@
       "zaman": "2026-12-29T13:32:53+03:00",
       "kim": "Claude",
       "ne": "İki uzun video daha yüklendi. Nur Gecesi: Boğaz'ın donduğu kış, 45 dakika, 6 Ocak 21:00. Asecko: tahta kasabanın Türkçesi, 7 dakika 14 saniye, 11 Ocak 19:00."
+    },
+    {
+      "zaman": "2026-12-29T15:21:55+03:00",
+      "kim": "Claude",
+      "ne": "Etkileşimli video araştırması yapıldı, üç video üretilip yüklendi: seçimli kasaba (8 ayrı son), 12 pencerede sarma bulmacası, kulaklıkla dinlenen Karakoncolos. 12 Ocak'ta karşılaştırılacak."
     }
   ],
   "nur": {

@@ -101,7 +101,5 @@ Arama örneğidir, tutmayanlar eksik görünür.
 - **360:** korkuda büyük izlenmeler çoğunlukla eski. Popcorn360VR yeni ve tutuyor (çoğu 10–190B, tepe 3,6M) ama çocuk/meme karakterli. 360 videoda bitiş ekranı yok (YouTube Yardım 6388789).
 - **Anomali bulma:** Alternate Watch 8,5M, Baldiback TR 0,9–1,5M; bunlar hazır oyun oynayan büyük kanallar.
 
-Fikirler (üretilmedi):
-1. **Kasaba sana emanet** (One Screw Left uzun 3 adayı): kararları izleyen verir, her yol GERÇEK simülasyon, sonda kendi sağ kalan sayısı. Açıklamadaki dakikalarla atlanır.
-2. **12 pencere, tek gece** (Bakakaldın): sabit karşı apartman, 12 dairede aynı anda 12 hayat, biri suçlu; cevap yalnız doğru pencereye bakana görünür.
-3. **Gözünü kapat** (Bakakaldın): kulaklıkla, yönlü sesle Anadolu rivayeti.
+**Üretildi (29 Ara), sonuç bekleniyor:** `osl_karar` (seçimli kasaba, her yol gerçek simülasyon), `bk_sarma` (12 pencere, 24 sarma), `bk_kara` (gözünü kapat, yönlü sesle Karakoncolos).
+Bakılacak: ortalama süre (seçimlide atlama yüzünden düşük çıkabilir), yorum sayısı, tekrar izleme. 12 Oca.
