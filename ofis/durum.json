@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-29T15:21:55+03:00",
+  "guncellendi": "2026-12-29T15:27:03+03:00",
   "ozet": "Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
@@ -1335,6 +1335,12 @@
       "ozet": "1000 abone şartı tamam (1460), eksik izlenme saati (501). Bu yüzden uzun yapay zeka simülasyonları önce buraya geliyor. 10 Ocak’a kadar olan kısa videolar aynen yayınlanıyor.",
       "adimlar": [
         {
+          "baslik": "UZUN 3: Kararı izleyen verir",
+          "detay": "24 yabancı, 33 kişilik yiyecek. 3 karar, 8 ayrı son, 9 dakika · yüklendi",
+          "zaman": "9 Oca 19:00",
+          "durum": "hazir"
+        },
+        {
           "baslik": "UZUN 2: Tahta kasaba, ilk kış",
           "detay": "Hırsızlı kıştan 56 kişi sağ çıkıyor, dürüst kıştan 2 · yüklendi",
           "zaman": "2 Oca 19:00",
@@ -1677,6 +1683,18 @@
         }
       ],
       "adimlar": [
+        {
+          "baslik": "UZUN 1: 24 sarmayı kim yedi?",
+          "detay": "12 pencere, sönen merdiven ışığı, sonunda ters köşe · yüklendi",
+          "zaman": "4 Oca 19:00",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "UZUN 2: Gözünü kapat, Karakoncolos",
+          "detay": "Kulaklıkla dinlenen, sesli cevap verilen korku oyunu · yüklendi",
+          "zaman": "8 Oca 21:00",
+          "durum": "hazir"
+        },
         {
           "baslik": "12 Short sonunda karar",
           "detay": "Ortanca izlenme 1.000’i geçmez ve hiçbiri 5.000’i bulmazsa fikir değişir",
