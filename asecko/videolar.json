@@ -371,5 +371,23 @@
   "baslik_en": "I taught an AI to drink water. Then I gave it a jug #shorts",
   "aciklama_en": "400 small brains per generation control an arm, a neck and a mouth. First they scored for emptying the glass, so 93% of the water ended up on the floor. Scoring water in the mouth fixed that: the best one drank 97%. With a jug, the same brain poured 75% on its own face. After 40 generations of jug practice it drank 99% from the jug and 0 from the glass.\n\nI ran it three times from scratch. The crowd got worse with the jug every time; the total forgetting is from the run in this video. Slow motion.",
   "video": "iIDiWko5V84"
+ },
+ "as_park": {
+  "baslik": "1000 araba park etmeyi öğrendi. Sonra çarpmayı serbest bıraktım.",
+  "yayin": "2027-01-03 14:00",
+  "kategori": "28",
+  "aciklama": "1000 araba paralel parkı sıfırdan öğreniyor. 300 nesil sonra tıkanıyorlar, ben de tek kuralı değiştiriyorum: duran arabaya dokunmak artık kaza sayılmıyor.\n\nAraba 4,2 metre. Sonunda 3 metrelik yere park ediyor.\n\n0:00 4,2 metrelik araba, 3 metrelik yer\n0:30 Puan nasıl veriliyor\n0:42 Birinci nesil\n1:15 Tıkandılar\n1:32 Yeni kural\n2:00 Boşluk arabadan kısa\n2:46 Kolay yeri unuttular\n3:12 Eski kural geri geliyor\n3:51 En iyi şoför\n\nHer arabanın kendi küçük beyni var: 8 girdi, 12 gizli nöron, 2 çıktı. En iyi sürücüler küçük rastgele değişikliklerle çoğaltılıyor. Ekrandaki her araba kaydedilmiş gerçek bir deneme, sayaçlar da onları sayıyor. Ana deneyi üç kere sıfırdan çalıştırdım: eski kural 5,60, 5,55 ve 5,40 metrede tıkandı, yenisi üçünde de 3 metreye indi. Duran arabalar gerçektekinden kolay kayıyor.\n\nAnlatım sesi yapay zeka.\n\nSırada hangi kuralı değiştireyim?",
+  "etiketler": [
+   "yapay zeka",
+   "yapay zeka simülasyon",
+   "park etmeyi öğreniyor",
+   "paralel park",
+   "araba simülasyonu",
+   "sinir ağı",
+   "evrimsel algoritma",
+   "simülasyon"
+  ],
+  "baslik_en": "1,000 Cars Learned to Park. Then I Made Crashing Legal.",
+  "aciklama_en": "A thousand simulated cars learn parallel parking from nothing. After 300 generations they get stuck, so I change one rule: touching a parked car is no longer a crash.\n\nThe car is 4.2 m long. By the end it parks in 3 m.\n\nThis is the Turkish version."
  }
 }

@@ -1,6 +1,6 @@
 {
   "guncellendi": "2026-12-29T10:22:00+03:00",
-  "ozet": "İki uzun video yolda. One Screw Left'in tahta kasabası (7:49) bulutta çiziliyor, 2 Ocak 19:00'a yüklenecek. Nur Gecesi'nin karda kapanan mahallesi (45 dakika) seslendiriliyor, 9 bölümün 7'si hazır. Short'lar ocak ortasına kadar dolu.",
+  "ozet": "One Screw Left'in tahta kasabası (7:49) yüklendi, 2 Ocak 19:00'da yayında. Nur Gecesi'nin karda kapanan mahallesi (45 dakika) seslendiriliyor, 9 bölümün 7'si hazır. 1000 araba videosunun Türkçesi bulutta çiziliyor, 3 Ocak 14:00'te Asecko'da. Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -681,6 +681,11 @@
       "zaman": "2026-12-29T10:35:00+03:00",
       "kim": "Claude",
       "ne": "Bakakaldın'a bugün için ek video yapıldı ve yüklendi: “Elini ekrana koy, sakın kaldırma” 15:00'te. Takvimdeki sekiz video yerinde duruyor."
+    },
+    {
+      "zaman": "2026-12-29T11:00:00+03:00",
+      "kim": "Claude",
+      "ne": "One Screw Left'in ikinci uzun videosu yüklendi: 100 kişi, 60 kişilik yiyecek, bir kış. 2 Ocak 19:00'da yayınlanacak."
     }
   ],
   "nur": {
@@ -1250,9 +1255,9 @@
         },
         {
           "baslik": "One Screw Left: tahta kasaba",
-          "detay": "100 kişi, 60 kişilik yiyecek, bir kış. Simülasyon, ses ve kapak bitti, görüntü bulutta çiziliyor. 7 dakika 49 saniye, İngilizce",
+          "detay": "100 kişi, 60 kişilik yiyecek, bir kış. Yüklendi, 7 dakika 49 saniye, İngilizce",
           "zaman": "2 Oca 19:00",
-          "durum": "hazirlaniyor"
+          "durum": "hazir"
         },
         {
           "baslik": "Nur Gecesi: Osmanlı mahallesi",
@@ -1296,9 +1301,9 @@
       "adimlar": [
         {
           "baslik": "UZUN 2: Tahta kasaba, ilk kış",
-          "detay": "Hırsızlı kıştan 56 kişi sağ çıkıyor, dürüst kıştan 2. Görüntü bulutta çiziliyor",
+          "detay": "Hırsızlı kıştan 56 kişi sağ çıkıyor, dürüst kıştan 2 · yüklendi",
           "zaman": "2 Oca 19:00",
-          "durum": "hazirlaniyor"
+          "durum": "hazir"
         },
         {
           "baslik": "UZUN 1: 1000 araba park etmeyi öğreniyor",
