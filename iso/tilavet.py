@@ -103,20 +103,18 @@ KITAP = _ilk(os.path.join(DEV, "DİĞER", "Claude Sesli Kitap", "cikti"), os.pat
 GEMINI = _ilk(os.path.join(DEV, "OYUN", "GoJump", "imza", "google", "gemini_key.txt"), os.path.join(KOK, "..", "..", "GoJump", "imza", "google", "gemini_key.txt"))
 
 
-def anahtar_listesi():  # sadece ÜCRETSİZ anahtarlar (Sesli Kitap) + GoJump anahtarı; ücretli asla
+def anahtar_listesi():  # sadece ÜCRETSİZ anahtarlar (Sesli Kitap). GoJump anahtarı KULLANILMAZ: faturalı hesaba bağlı, 29 Ara'da aylık harcama sınırını doldurdu
     out = []
     try:
         d = json.load(open(os.path.join(KITAP, "_anahtarlar.json"), encoding="utf-8"))
         out += [a["anahtar"] for a in d["gemini"] if not a.get("ucretli")]
     except OSError:
         pass
-    g = GEMINI
-    if os.path.exists(g):
-        out.append(open(g).read().strip())
     if not out:
         raise SystemExit("Gemini anahtarı bulunamadı")
     return out
-def ucretli_anahtar():  # kullanıcı izni (22 Ara + 24 Ara): ücretsizler tükenince, günde EN FAZLA 20 TL
+def ucretli_anahtar():  # 29 Ara: harcama sınırı doldu, KAPALI. Kullanıcı yeniden izin verirse UCRETLI_TTS=1 ile açılır (günde EN FAZLA 20 TL)
+    if os.environ.get("UCRETLI_TTS") != "1": return None
     try:
         d = json.load(open(os.path.join(KITAP, "_anahtarlar.json"), encoding="utf-8"))
         return next((a["anahtar"] for a in d["gemini"] if a.get("ucretli")), None)

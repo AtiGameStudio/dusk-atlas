@@ -39,7 +39,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Dini: âyet/hadis sadece kaynaklı (numara hadis-api ile kontrol), hüküm sadece Diyanet. Peygamber, ehl-i beyt, sahabe ÇİZİLMEZ. Tilavet yapay zekâya okutulmaz; anlatım videosuna tilavet koyma (telif). Alev/ateş kullanma. Vekâleten ibadet satışı yok.
 - Sağlık iddiası yok. Başlık en fazla 100 karakter. Uykuda ani/parlak olay yok.
 - Short: ilk kare siyah değil, ≤58 sn; kadrajı 0/8/22. sn karelerinden kontrol et (kalite kapısı kadrajı GÖRMEZ). Yazı güvenli alanı x 60–930, y 190–1420.
-- TTS: üslup talimatını sesli okuyabilir, tek kelimelik çağrı bozuk ses verir → Whisper ile (`device="cpu"`) kelime kontrolü şart. Ücretsiz anahtarlar önce; ücretli günde en fazla 20 TL.
+- TTS: üslup talimatını sesli okuyabilir, tek kelimelik çağrı bozuk ses verir → Whisper ile (`device="cpu"`) kelime kontrolü şart. Yalnız listedeki 3 ücretsiz anahtar. GoJump anahtarı faturalı hesaba bağlı, KULLANMA; ücretli yol kapalı (29 Ara aylık harcama sınırı doldu), kullanıcı izin vermeden açma.
 - Dusk Short'larında `title_tr` ve `description_tr` mutlaka.
 
 ## Komutlar
