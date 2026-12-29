@@ -32,6 +32,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - **ase** @aseckostudio: `asecko/PLAN.md` ÖNCE OKU. Soru → nesil nesil GERÇEK öğrenme → net sonuç ("X. nesilde yaptı"). Bağlanmayan şaşırtmaca yok; her video ayrı biçim, ton, tasarım. IG karşılığı hesap kodu `ati`.
 - **dv** One Screw Left / Dört Vida: `dortvida/PLAN.md` ÖNCE OKU. Şimdi ana iş haftada 2 uzun İngilizce simülasyon. Her videoda bir kırmızı vida; düz hikâye anlatan Short istenmiyor. Gerçekçi minyatür biçimi `maket/` (bulutta Blender).
 - **bk** Bakakaldın @bakakaldin (eski Kozmonope Bilim, 7 abone, 28 Ara'da baştan kuruldu): `bakakaldin/PLAN.md` ÖNCE OKU. Burası Claude'un OYUN ALANI (kullanıcı): farklı format, farklı içerik, yepyeni fikir dene, çekinme. Ana fikir: deney izleyenin üstünde yapılır. Haftada 3 Short; Asecko/OSL simülasyonu buraya konmaz. Eski 28 video açık KALIR, gizlenmez (kullanıcı). Yükleme `nurgecesi/bk.py`. İlk Short `bk_top` 29 Ara 18:00.
+- **Yeni çocuk çizgi filmi** (kanal hazırlıkta, $1000 hedefinin parçası): her şeyi GİZLİ depoda, `ozel/` klasöründe; önce `ozel/*/PLAN.md` ve `HAFIZA.md` oku. Adı, senaryosu, görüntüsü bu açık repoya YAZILMAZ. `ozel/` yoksa `araclar/github.ps1 al` çalıştır.
 
 ## İçerik kuralları
 - **VİRAL ÖNCELİĞİ (kullanıcı 28 Ara, MUTLAKA):** Short/Reel üretmeden önce [VIRAL_ARGE.md](VIRAL_ARGE.md) oku ve uygula. Özü: olay ilk karede başlar, 5–8. sn yeni terslik, son kare başa bağlanır, "bunu kime gönderir?" cevabı olur, 6–15 sn sürüm de denenir. Ölçüm `araclar/tutma_egrisi.py nurgecesi`.
@@ -57,7 +58,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Yayıncı worker `nurgecesi/yayinci/`; kuyruklar KV `para-ofisi-kayit` (id 4af95b043f764e7f8fe8b7e7fb68c81c; `ng:sira`, `yt:sira`, `yt:oauth[:kanal]`, `tamamlar`). KV ücretsiz yazma günde 1000: yeni düzenli yazma ekleme.
 - Anahtarlar `../../OYUN/GoJump/imza/` (bu PC) ya da repo yanında `GoJump` (öteki PC). GitHub'a ASLA koyma. ascdijital.com'un diğer alt alanlarına dokunma.
 - Shopier: 13 dijital ürün, otomatik PDF teslimi (arşiv: "ÜRÜNLER YAPILDI").
-- Senkron: `GitHub-Al.bat`, `GitHub-Gonder.bat` (kullanıcı için).
+- Senkron: `GitHub-Al.bat`, `GitHub-Gonder.bat` (kullanıcı için). Gizli depo `ozel/` de aynı dosyalarla eşitlenir (kendi git geçmişi var: `git -C ozel ...`).
 
 ## Şu an (28 Ara 2026 gece) — YENİ SOHBET BURADAN
 - **PLAN (29 Ara):** 16 Oca'ya kadar yeni Short YOK (kullanıcı isterse ayrı), emek uzuna. YÜKLENDİ: `osl_kasaba` tahta kasaba (SYGDQ3k4RDs, 2 Oca 19:00; notlar `dortvida/PLAN.md`), `ng_mahalle1` karda kapanan mahalle 45 dk (iPcxrDgxnZc, 6 Oca 21:00; dizi notu `nurgecesi/mahalle/PLAN.md`), kasabanın Türkçesi `as_kasaba` (tTDNZtJYn5o, Asecko 11 Oca 19:00). ETKİLEŞİMLİ DENEME (kullanıcı istedi, 29 Ara YÜKLENDİ): `osl_karar` seçimli kasaba, 3 karar 8 son (SarJL13WYtY, One Screw Left 9 Oca 19:00); `bk_sarma` 12 pencere (nKpx7gzAuaE, Bakakaldın 4 Oca 19:00); `bk_kara` gözünü kapat, Karakoncolos (_obya8C2yGA, 8 Oca 21:00). Araştırma `VIRAL_ARGE.md` sonunda; 360 derece bırakıldı. 12 Oca'da üçünü karşılaştır, tutanı çoğalt. SIRADA: One Screw Left uzun 4 (izleyicinin yorumdan yazdığı ambar kuralı), `osl_karar`ın Türkçesi (Asecko). Mevcut takvimi bozma (kullanıcı).

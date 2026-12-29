@@ -23,3 +23,6 @@ iso/sahneler/as_halay_veri.json
 iso/varlik/
 iso/sahneler/veri_park/
 iso/sahneler/as_su_veri.json
+
+# Gizli depo (dusk-atlas-ozel) buraya iner; herkese acik repoya ASLA girmez
+ozel/

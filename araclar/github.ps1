@@ -39,6 +39,26 @@ if ($buyuk) {
   exit 1
 }
 
+# Gizli depo: ozel\ klasoru ayri ve GIZLI bir repodur (ana repo herkese acik). Ayni al/gonder ile esitlenir.
+function Ozel-Esitle([string]$is) {
+  $oz = Join-Path $kok 'ozel'; $ozrepo = 'https://github.com/AtiGameStudio/dusk-atlas-ozel.git'
+  if (-not (Test-Path (Join-Path $oz '.git'))) {
+    if (Test-Path $oz) { Write-Host 'ozel klasoru var ama gizli depoya bagli degil. Claude''a "ozel klasoru bagla" de.' -ForegroundColor Red; return }
+    Write-Host 'Gizli klasor ilk kez indiriliyor...' -ForegroundColor Yellow
+    & $git clone $ozrepo $oz
+    if ($LASTEXITCODE -ne 0) { Write-Host 'Gizli klasor alinamadi (GitHub girisi gerekebilir).' -ForegroundColor Red; return }
+  }
+  if (-not (& $git -C $oz config user.name)) { & $git -C $oz config user.name 'AtiGameStudio' }
+  if (-not (& $git -C $oz config user.email)) { & $git -C $oz config user.email 'AtiGameStudio@users.noreply.github.com' }
+  if (& $git -C $oz status --porcelain) {
+    & $git -C $oz add -A
+    & $git -C $oz commit -q -m "Kayit: $(Get-Date -Format 'yyyy-MM-dd HH:mm') ($env:COMPUTERNAME)"
+  }
+  if ($is -eq 'gonder') { & $git -C $oz push -u origin main } else { & $git -C $oz pull --no-rebase origin main }
+  if ($LASTEXITCODE -eq 0) { Write-Host 'TAMAM: gizli klasor (ozel) de esitlendi.' -ForegroundColor Green }
+  else { Write-Host 'Gizli klasor (ozel) esitlenemedi. Once GitHub-Al, sonra GitHub-Gonder dene.' -ForegroundColor Red }
+}
+
 if ($islem -eq 'gonder') {
   & $git add -A
   $degisen = & $git status --porcelain
@@ -62,3 +82,5 @@ if ($islem -eq 'gonder') {
   if ($LASTEXITCODE -eq 0) { Write-Host 'TAMAM: bu bilgisayar guncel.' -ForegroundColor Green }
   else { Write-Host 'Alinamadi (cakisma olabilir). Claude''a "GitHub-Al hata verdi" de.' -ForegroundColor Red }
 }
+
+Ozel-Esitle $islem
