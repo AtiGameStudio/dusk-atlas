@@ -32,8 +32,9 @@ jobs:
       - run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && cd iso && npm i --no-save --silent puppeteer-core
       - run: |
+          if git ls-remote --exit-code origin veri >/dev/null; then git fetch -q --depth 1 origin veri && git archive FETCH_HEAD | tar x; fi  # büyük veri ayrı dalda
           A="${{ needs.plan.outputs.ad }}"; N=${{ needs.plan.outputs.n }}; K=${{ matrix.p }}; mkdir -p parts
-          R=$(python3 -c "import json;L=json.load(open('iso/sahneler/$A.json'))['sure'];f=lambda k:round(L*30*k/$N)/30;print('--bas',f($K),'--son',f($K+1))")
+          R=$(python3 -c "import json;d=json.load(open('iso/sahneler/$A.json'));L=d['sure'];F=d.get('fps',30);f=lambda k:round(L*F*k/$N)/F;print('--bas',f($K),'--son',f($K+1))")
           node iso/kaydet.js "${{ needs.plan.outputs.s }}" --v "sahneler/$A.json" $R --crf 18 --cikti "parts/part_$(printf %02d $K).mp4"; ls -la parts; test -s "parts/part_$(printf %02d $K).mp4"
       - uses: actions/upload-artifact@v4
         with: { name: "part-${{ matrix.p }}", path: parts/, retention-days: 3 }

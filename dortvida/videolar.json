@@ -460,5 +460,24 @@
   "yayin": "2027-01-15 20:00",
   "kategori": "28",
   "video": "RLJ5iofoYcQ"
+ },
+ "osl_kasaba": {
+  "baslik": "100 People, Food for 60, One Winter. Then I Made Everyone Honest.",
+  "aciklama": "100 simulated people live in a wooden town with a barn, a frozen lake and enough food for about 60 of them. In the first winter they can steal. In the second, nobody can.\n\n56 people survive the winter with thieves. 2 survive the honest one, next to a barn that is still about half full.\n\n0:00 The last day of winter\n0:34 The town and its one rule\n1:27 The first 24 days\n2:09 Getting caught\n3:10 The part I didn't expect\n3:58 Everyone is honest\n5:25 150 more towns\n6:07 Three other rules\n6:54 Taking one person out\n\nHow it works\nEvery person has a job, a house, a temper and a reserve of energy. Food keeps the reserve up, and cold, illness and storms pull it down. Fishing and cutting wood need strength, so hungry people bring home less. When trust in the town drops, people start stealing sooner. Day 1 is random. After that I don't step in.\n\nWhat is real and what isn't\nEvery name, number and death on screen comes from the run you are watching. It's a small model with rules I picked. It says something about this town, and nothing about real people or real famines. To check it wasn't one lucky winter I ran 150 other towns: typically 50 survive with thieves and 3 when everyone is honest. I also tried 13 different settings, and the honest town did worse in all of them.\n\nThere is one red screw on the table.\n\nThese 56 are coming back. Write one rule for their barn, and I'll run the best one.",
+  "etiketler": [
+   "simulation",
+   "survival simulation",
+   "100 people simulation",
+   "agent based model",
+   "village simulation",
+   "game theory",
+   "cooperation",
+   "ai simulation",
+   "one screw left"
+  ],
+  "baslik_tr": "100 kişi, 60 kişilik yiyecek, bir kış. Sonra herkesi dürüst yaptım.",
+  "aciklama_tr": "Tahtadan bir kasabada 100 simülasyon insanı, bir ambar, donmuş bir göl ve yaklaşık 60 kişiye yetecek yiyecek var. İlk kışta çalabiliyorlar. İkincisinde kimse çalmıyor.\n\nHırsızlı kıştan 56 kişi sağ çıkıyor. Dürüst kıştan 2 kişi, hâlâ yarıya yakın dolu bir ambarın yanında.\n\nEkrandaki her isim, sayı ve ölüm izlediğin çalıştırmadan geliyor. Bu, kurallarını benim seçtiğim küçük bir model; gerçek insanlar ya da gerçek kıtlıklar hakkında bir şey söylemez. Tek bir kışa güvenmemek için 150 ayrı kasaba daha denedim: hırsızlı kasabada tipik olarak 50, dürüst kasabada 3 kişi kalıyor.\n\nMasanın bir yerinde kırmızı bir vida var.\n\nBu 56 kişi geri dönecek. Ambar için tek bir kural yaz, en iyisini deneyeyim.",
+  "kategori": "28",
+  "yayin": "2027-01-02 19:00"
  }
 }

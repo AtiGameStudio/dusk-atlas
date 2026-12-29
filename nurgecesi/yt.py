@@ -67,13 +67,13 @@ elif k == 'yerel':
     o = ig.al('yt:oauth' if arg('--kanal', 'ng') == 'ng' else 'yt:oauth:' + arg('--kanal'))
     tok = json.load(urllib.request.urlopen('https://oauth2.googleapis.com/token', urllib.parse.urlencode({'client_id': o['client_id'],
         'client_secret': o['client_secret'], 'refresh_token': o['refresh_token'], 'grant_type': 'refresh_token'}).encode(), timeout=60))['access_token']
-    baslik, acik, etiket = txt_ayir(urllib.request.urlopen(GH + arg('--txt'), timeout=60).read().decode('utf-8'))
+    baslik, acik, etiket = txt_ayir(open(arg('--txt'), encoding='utf-8').read() if os.path.exists(arg('--txt')) else urllib.request.urlopen(GH + arg('--txt'), timeout=60).read().decode('utf-8'))
     if not baslik or len(baslik) > 100: sys.exit('başlık yok/uzun')
     acik = bolum_duzelt(acik)
     ham = open(arg('--yol'), 'rb').read()
     st = {'privacyStatus': 'private' if arg('--yayin') else 'public', 'selfDeclaredMadeForKids': False}  # --yayin yoksa hemen herkese açık
     if arg('--yayin'): st['publishAt'] = datetime.strptime(arg('--yayin'), '%Y-%m-%d %H:%M').replace(tzinfo=TR).isoformat()
-    govde = json.dumps({'snippet': {'title': baslik, 'description': acik, 'tags': etiket, 'categoryId': '22', 'defaultLanguage': arg('--dil', 'tr'),
+    govde = json.dumps({'snippet': {'title': baslik, 'description': acik, 'tags': etiket, 'categoryId': arg('--kategori', '22'), 'defaultLanguage': arg('--dil', 'tr'),
         'defaultAudioLanguage': arg('--dil', 'tr')}, 'status': st}).encode()
     r = urllib.request.urlopen(urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
         govde, {'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json; charset=UTF-8', 'X-Upload-Content-Length': str(len(ham)),
