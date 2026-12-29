@@ -1,4 +1,4 @@
-"""Kısa Bakakaldın Short'larının sesi. python bakakaldin/bk_kisa_ses.py <yumurta|kasa|ilan|golge|dolmus|salyangoz> <çıktı.wav> [anlatım klasörü]"""
+"""Kısa Bakakaldın Short'larının sesi. python bakakaldin/bk_kisa_ses.py <yumurta|kasa|ilan|golge|dolmus|salyangoz|el> <çıktı.wav> [anlatım klasörü]"""
 import json, os, sys, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfiltfilt
@@ -25,6 +25,16 @@ elif ad == 'ilan':
     t = np.arange(n) / SR; y += cevrim((50, 400), .03) + .02 * np.sin(2 * np.pi * 75 * t) * (t < c['bul']); [koy(i, nota(523 if i < 5 else 659, .25, 16), .2) for i in range(c['bul'])]; koy(c['bul'], nota(1046, 1.2, 3), .3); koy(c['bul'] + .25, nota(784, 1.2, 3), .25); [koy(c['bul'] + q, sz(gur(.34), (1500, 6000), 'band') * np.sin(np.pi * T(.34) / .34), .25) for q in (0, .45)]
 elif ad == 'golge':
     M = [262, 330, 392, 523, 392, 330]; [koy(i * .25, nota(M[i % 6] * (1 if (i // 12) % 2 == 0 else 1.122), .4, 9, 4), .15) for i in range(int(S * 4))]; [koy(i * 3, nota(131, .8, 5, 2), .25) for i in range(4)]; koy(c['sil'], sz(gur(.5), (800, 5000), 'band') * np.sin(np.pi * T(.5) / .5) ** 2, .3); koy(c['iz'], nota(1046, .8, 5), .25)
+elif ad == 'el':
+    t = np.arange(n) / SR; C = c['cek']; kor = 1 - np.clip((t - C) / .3, 0, 1) + np.clip((t - c['kapan']) / .5, 0, 1); w = lambda f: 2 * np.pi * round(f * S) / S * t
+    y += kor * (.07 * np.sin(w(55)) * (1 + .4 * np.sin(w(.31))) + .05 * np.sin(w(110)) + .035 * np.sin(w(116.5)) + .02 * np.sin(w(220)) + cevrim((60, 500), .03))
+    for q in np.arange(.1, C - .2, .62): [koy(q + z, np.sin(2 * np.pi * (52 + 40 * np.exp(-T(.22) * 30)) * T(.22)) * np.exp(-T(.22) * 18), g) for z, g in ((0, .5), (.2, .32))]
+    for i, a in enumerate(c['isir']):
+        if a < C:
+            u = T(1.); f = 70 - 22 * u + 7 * np.sin(2 * np.pi * 23 * u); ph = np.cumsum(f) / SR; h = sum(np.sin(2 * np.pi * ph * k + k * k) / k ** .7 for k in range(1, 16)) * (1 + .5 * np.sin(2 * np.pi * 31 * u)) + gur(1.) * .8
+            koy(a - .06, sz(h, (90, 1500), 'band') * np.minimum(1, u / .07) * np.exp(-u * 3.4), .2)
+        else: u = T(.17); f = 900 + 1100 * np.sin(np.pi * u / .17); koy(a, (np.sin(2 * np.pi * np.cumsum(f) / SR) + .3 * np.sin(4 * np.pi * np.cumsum(f) / SR)) * np.sin(np.pi * u / .17) ** .6, .2)
+    M = [523, 0, 659, 784, 0, 659, 880, 784, 659, 0, 587, 659, 523, 0, 392, 440, 523]; [koy(C + .1 + i * .25, nota(m, .35, 11, 3.9), .2) for i, m in enumerate(M) if m]; [koy(C + .1 + i * .5, nota(131 if i % 4 < 2 else 98, .4, 8, 2), .22) for i in range(9)]
 elif ad == 'dolmus':
     KK = 2.6; t = np.arange(n) / SR; f = np.full(n, 46.); B = len(c['durak']) * KK; g = np.full(n, .5)
     for i in range(len(c['durak'])): m = (t >= i * KK) & (t < i * KK + .7); u = (t[m] - i * KK) / .7; f[m] = 46 + 60 * np.sin(np.pi * u); g[m] = .5 + .5 * np.sin(np.pi * u)

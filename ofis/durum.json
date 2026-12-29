@@ -509,6 +509,11 @@
       "tarih": "2026-12-29",
       "ne": "Bakakaldın: ilk Short 18:00",
       "kim": "Claude"
+    },
+    {
+      "tarih": "2026-12-29",
+      "ne": "Bakakaldın: Elini ekrana koy 15:00",
+      "kim": "YouTube"
     }
   ],
   "gunluk": [
@@ -671,6 +676,11 @@
       "zaman": "2026-12-29T10:22:00+03:00",
       "kim": "Claude",
       "ne": "One Screw Left'in ikinci uzun videosu hazırlandı: 100 kişilik tahta kasaba, bir kış; şimdi bulutta çiziliyor. Nur Gecesi için 1621'de Boğaz'ın donduğu kışı anlatan 45 dakikalık uyku hikâyesinin metni, sahnesi ve kapağı bitti. 1000 araba videosunun Türkçesi bulut sırasına girdi."
+    },
+    {
+      "zaman": "2026-12-29T10:35:00+03:00",
+      "kim": "Claude",
+      "ne": "Bakakaldın'a bugün için ek video yapıldı ve yüklendi: “Elini ekrana koy, sakın kaldırma” 15:00'te. Takvimdeki sekiz video yerinde duruyor."
     }
   ],
   "nur": {
@@ -1644,6 +1654,12 @@
           "detay": "Tek oturuşluk deney, izleyen sonunda kendi sayısını yazar. Kısalar tutarsa",
           "zaman": "Şubat",
           "durum": "fikir"
+        },
+        {
+          "baslik": "Elini ekrana koy, sakın kaldırma",
+          "detay": "Elin ekranın yarısını kapatır; çekince canavar gölgesini kimin yaptığını görürsün · yüklendi (ek video)",
+          "zaman": "29 Ara 15:00",
+          "durum": "hazir"
         },
         {
           "baslik": "Topu say, sonra arkaya bak",

@@ -32,7 +32,7 @@ Saniyede 3'ten hızlı yanıp sönme yok (ışığa duyarlı epilepsi). "Zekân 
 | 11 | bk_golge | Topun yolu aynı, yalnız gölge değişir; biri zıplıyor sanırsın | fikir |
 | 12 | bk_yazi | Videodaki bir cümlede iki kez yazılmış kelimeyi kimse görmez, sonda gösterilir | fikir |
 
-Yüklenen kısa oyunlar (29 Ara): bk_yumurta 2 Oca (0 anında durdur), bk_kasa 5 Oca (2 kare açılır), bk_salyangoz 7 Oca (canlı anlatım, gerçek hız), bk_ilan 9 Oca (çift yazılmış kelime), bk_golge 12 Oca, bk_dolmus 14 Oca. Hepsinin görünümü ayrı, tekrar kullanma.
+Yüklenen kısa oyunlar (29 Ara): bk_yumurta 2 Oca (0 anında durdur), bk_kasa 5 Oca (2 kare açılır), bk_salyangoz 7 Oca (canlı anlatım, gerçek hız), bk_ilan 9 Oca (çift yazılmış kelime), bk_golge 12 Oca, bk_dolmus 14 Oca. Ek: bk_el 29 Ara 15:00 (el ekranın solunu kapatır, çekince gölgeyi yapan çocuk görünür; 13 sn, sessiz anlatım). Hepsinin görünümü ayrı, tekrar kullanma.
 
 Uzun (6 Short'tan sonra): "8 dakikada 12 kere yanılacaksın", tek oturuşluk deney; sonunda izleyen kendi sayısını yazar.
 Viral argedeki başka kanala uymayan denemeler de burada yapılır: 6–15 sn başa saran sürüm, aynı videonun iki açılışı.
