@@ -6,7 +6,7 @@
      --dosya: release dosya adı farklıysa (Shorts: short_s05_yuz_yil); --kalite: <ad>_kalite.txt GEÇTİ olmadan yüklenmez.
      Metin/dosya henüz yoksa bulut 30 dk'da bir bakar, hazır olunca yükler (günlük kota dolarsa ertesi gün).
   python nurgecesi/yt.py yerel --yol <yerel.mp4> --txt <etiket/ad.txt> --yayin "YYYY-MM-DD HH:MM" [--kapak yerel.jpg] [--kanal]
-     Bilgisayardaki dosyayı doğrudan yükler (≤ ~200 MB). --yayin verilmezse HEMEN herkese açık.
+     Bilgisayardaki dosyayı doğrudan yükler (büyük dosya da olur). --yayin verilmezse HEMEN herkese açık.
   python nurgecesi/yt.py liste | sil <id> | tekrar <id>
 """
 import json, os, re, sys, time, urllib.request
@@ -70,16 +70,17 @@ elif k == 'yerel':
     baslik, acik, etiket = txt_ayir(open(arg('--txt'), encoding='utf-8').read() if os.path.exists(arg('--txt')) else urllib.request.urlopen(GH + arg('--txt'), timeout=60).read().decode('utf-8'))
     if not baslik or len(baslik) > 100: sys.exit('başlık yok/uzun')
     acik = bolum_duzelt(acik)
-    ham = open(arg('--yol'), 'rb').read()
+    boy = os.path.getsize(arg('--yol'))  # dosya belleğe alınmaz, akıtılır
     st = {'privacyStatus': 'private' if arg('--yayin') else 'public', 'selfDeclaredMadeForKids': False}  # --yayin yoksa hemen herkese açık
     if arg('--yayin'): st['publishAt'] = datetime.strptime(arg('--yayin'), '%Y-%m-%d %H:%M').replace(tzinfo=TR).isoformat()
     govde = json.dumps({'snippet': {'title': baslik, 'description': acik, 'tags': etiket, 'categoryId': arg('--kategori', '22'), 'defaultLanguage': arg('--dil', 'tr'),
         'defaultAudioLanguage': arg('--dil', 'tr')}, 'status': st}).encode()
     r = urllib.request.urlopen(urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',
-        govde, {'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json; charset=UTF-8', 'X-Upload-Content-Length': str(len(ham)),
+        govde, {'Authorization': 'Bearer ' + tok, 'Content-Type': 'application/json; charset=UTF-8', 'X-Upload-Content-Length': str(boy),
         'X-Upload-Content-Type': 'video/mp4'}), timeout=60)
-    v = json.load(urllib.request.urlopen(urllib.request.Request(r.headers['Location'], ham, {'Authorization': 'Bearer ' + tok,
-        'Content-Type': 'video/mp4'}, method='PUT'), timeout=600))
+    with open(arg('--yol'), 'rb') as ham:
+        v = json.load(urllib.request.urlopen(urllib.request.Request(r.headers['Location'], ham, {'Authorization': 'Bearer ' + tok,
+            'Content-Type': 'video/mp4', 'Content-Length': str(boy)}, method='PUT'), timeout=600))
     print('yüklendi:', v['id'], baslik, st.get('publishAt'))
     if arg('--kapak'):
         urllib.request.urlopen(urllib.request.Request(f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={v['id']}",

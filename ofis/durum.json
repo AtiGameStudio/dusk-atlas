@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-29T10:22:00+03:00",
-  "ozet": "One Screw Left'in tahta kasabası (7:49) yüklendi, 2 Ocak 19:00'da yayında. Nur Gecesi'nin karda kapanan mahallesinin (45 dakika) sesi ve kurgusu bitti, görüntüsü bulutta; 6 Ocak 21:00'de yayında olacak. 1000 araba videosunun Türkçesi yüklendi, 3 Ocak 14:00'te Asecko'da. Short'lar ocak ortasına kadar dolu.",
+  "guncellendi": "2026-12-29T13:32:53+03:00",
+  "ozet": "Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -696,6 +696,11 @@
       "zaman": "2026-12-29T12:00:00+03:00",
       "kim": "Claude",
       "ne": "Asecko'ya 1000 araba videosunun Türkçesi yüklendi (4:40). 3 Ocak 14:00'te yayınlanacak."
+    },
+    {
+      "zaman": "2026-12-29T13:32:53+03:00",
+      "kim": "Claude",
+      "ne": "İki uzun video daha yüklendi. Nur Gecesi: Boğaz'ın donduğu kış, 45 dakika, 6 Ocak 21:00. Asecko: tahta kasabanın Türkçesi, 7 dakika 14 saniye, 11 Ocak 19:00."
     }
   ],
   "nur": {
@@ -710,11 +715,6 @@
         "id": "uzun-ocak",
         "baslik": "16 Ocak sonrası için yeni videolar",
         "detay": "Haftada 3 Dusk Atlas, 1 Nur Gecesi uzun videosu"
-      },
-      {
-        "id": "mahalle",
-        "baslik": "Nur Gecesi: karda kapanan mahalle",
-        "detay": "45 dakika. Metin, sahne, kapak hazır; seslendirme 7/9, sonra bulutta çizim"
       }
     ],
     "youtube": [
@@ -1271,9 +1271,9 @@
         },
         {
           "baslik": "Nur Gecesi: Osmanlı mahallesi",
-          "detay": "1621 kışı, 45 dakika, kaynaklı uyku hikâyesi. Ses, kurgu ve kapak bitti, görüntü bulutta çiziliyor",
+          "detay": "1621 kışı, 45 dakika, kaynaklı uyku hikâyesi. Yüklendi",
           "zaman": "6 Oca 21:00",
-          "durum": "hazirlaniyor"
+          "durum": "hazir"
         },
         {
           "baslik": "Dusk Atlas: haftada 1–2 saf frekans",
@@ -1317,7 +1317,7 @@
         },
         {
           "baslik": "UZUN 1: 1000 araba park etmeyi öğreniyor",
-          "detay": "Yüklendi, 5 dakika, İngilizce. Türkçesinin kaydı bulut sırasında, 3 Ocak'ta Asecko'ya",
+          "detay": "Yüklendi, 5 dakika, İngilizce. Türkçesi de yüklü, 3 Ocak'ta Asecko'da",
           "zaman": "30 Ara 19:00",
           "durum": "hazir"
         },
@@ -1505,9 +1505,9 @@
       "adimlar": [
         {
           "baslik": "One Screw Left simülasyonlarının Türkçesi",
-          "detay": "1000 araba yüklendi, 3 Ocak 14:00. Tahta kasaba 11 Ocak 19:00, görüntüsü bulutta",
+          "detay": "1000 araba 3 Ocak 14:00, tahta kasaba 11 Ocak 19:00. İkisi de yüklendi",
           "zaman": "3 ve 11 Oca",
-          "durum": "hazirlaniyor"
+          "durum": "hazir"
         },
         {
           "baslik": "Otopark: iki yapay zeka kaçıncı nesilde park etti?",
