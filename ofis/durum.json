@@ -686,6 +686,11 @@
       "zaman": "2026-12-29T11:00:00+03:00",
       "kim": "Claude",
       "ne": "One Screw Left'in ikinci uzun videosu yüklendi: 100 kişi, 60 kişilik yiyecek, bir kış. 2 Ocak 19:00'da yayınlanacak."
+    },
+    {
+      "zaman": "2026-12-29T11:45:00+03:00",
+      "kim": "Claude",
+      "ne": "Seslendirme artık yalnız ücretsiz anahtarlarla. Nur Gecesi'nin 45 dakikalık hikâyesinin ve tahta kasabanın Türkçesinin sesi tamamlandı, görüntüleri bulutta."
     }
   ],
   "nur": {
@@ -1495,9 +1500,9 @@
       "adimlar": [
         {
           "baslik": "One Screw Left simülasyonlarının Türkçesi",
-          "detay": "Tahta kasabanın Türkçesi; önce 1000 arabanın Türkçesi",
-          "zaman": "Ocak",
-          "durum": "sirada"
+          "detay": "1000 araba 3 Ocak 14:00, tahta kasaba 11 Ocak 19:00. İkisinin de sesi bitti, görüntüler bulutta",
+          "zaman": "3 ve 11 Oca",
+          "durum": "hazirlaniyor"
         },
         {
           "baslik": "Otopark: iki yapay zeka kaçıncı nesilde park etti?",
