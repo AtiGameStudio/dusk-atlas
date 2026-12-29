@@ -1,0 +1,54 @@
+name: Sahne (sessiz kayit)
+
+# iso/sahne_is/<ad>.json {"sahne":"osl_kasaba","parca":20} eklenince/degisince: sahneler/<ad ya da v>.json kare kare kaydedilir -> "sahne" release (<ad>.mp4, sessiz). Ses yerelde eklenir (-c:v copy).
+on:
+  push:
+    branches: [main]
+    paths: ["iso/sahne_is/*.json"]
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: { ad: "${{ steps.p.outputs.ad }}", s: "${{ steps.p.outputs.s }}", n: "${{ steps.p.outputs.n }}", p: "${{ steps.p.outputs.p }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 20 }
+      - id: p
+        run: |
+          B="${{ github.event.before }}"; git cat-file -e "$B^{commit}" 2>/dev/null || B=HEAD~1
+          V=$(git diff --name-only --diff-filter=AM "$B" HEAD -- 'iso/sahne_is/*.json' | tail -1); [ -z "$V" ] && exit 0
+          python3 -c "
+          import json,os
+          d=json.load(open('$V')); n=d.get('parca',20); print(f\"ad={os.path.basename('$V')[:-5]}\ns={d['sahne']}\nn={n}\np={list(range(n))}\")" >> $GITHUB_OUTPUT
+  ciz:
+    needs: plan
+    if: needs.plan.outputs.ad != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: { fail-fast: false, max-parallel: 20, matrix: { p: "${{ fromJson(needs.plan.outputs.p) }}" } }
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && cd iso && npm i --no-save --silent puppeteer-core
+      - run: |
+          A="${{ needs.plan.outputs.ad }}"; N=${{ needs.plan.outputs.n }}; K=${{ matrix.p }}; mkdir -p parts
+          R=$(python3 -c "import json;L=json.load(open('iso/sahneler/$A.json'))['sure'];f=lambda k:round(L*30*k/$N)/30;print('--bas',f($K),'--son',f($K+1))")
+          node iso/kaydet.js "${{ needs.plan.outputs.s }}" --v "sahneler/$A.json" $R --crf 18 --cikti "parts/part_$(printf %02d $K).mp4"; ls -la parts; test -s "parts/part_$(printf %02d $K).mp4"
+      - uses: actions/upload-artifact@v4
+        with: { name: "part-${{ matrix.p }}", path: parts/, retention-days: 3 }
+  birlestir:
+    needs: [plan, ciz]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { pattern: "part-*", path: parts, merge-multiple: true }
+      - env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg; A="${{ needs.plan.outputs.ad }}"
+          ls parts/*.mp4 | sort | sed "s|^|file '$PWD/|; s|$|'|" > l.txt; test $(wc -l < l.txt) = "${{ needs.plan.outputs.n }}"
+          ffmpeg -y -v error -f concat -safe 0 -i l.txt -c copy -movflags +faststart "$A.mp4"; ffprobe -v error -show_entries format=duration -of csv=p=0 "$A.mp4"
+          gh release view sahne >/dev/null 2>&1 || gh release create sahne --title "Sahne kayitlari" --notes "Sessiz kayitlar; ses sonradan eklenir"
+          gh release upload sahne "$A.mp4" --clobber

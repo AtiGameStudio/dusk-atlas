@@ -1,0 +1,3 @@
+dürüst+tam {"med":6,"az":0,"cok":21,"ambar":0,"balik":2678}
+dürüst+zayıfa {"med":26,"az":9,"cok":59,"ambar":30,"balik":1475}
+normal+balıkçı {"med":41,"az":24,"cok":77,"ambar":110,"balik":3330}

@@ -1,0 +1,2 @@
+import { kis } from './sim.mjs';
+const n = 400, L = [49, 9, 84, 13].map(i => { let a = [], hs = []; for (let s = 9001; s < 9001 + n; s++) { const o = kis(s, { kasaba: 1 }), y = kis(s, { kasaba: 1, yok: i }); a.push(y.sag - o.sag); } const m = a.reduce((x, y) => x + y) / n, sd = Math.sqrt(a.reduce((x, y) => x + (y - m) ** 2, 0) / n / n); return [i, kis(1).ki[i].ad, m.toFixed(2), '±' + (1.96 * sd).toFixed(2)]; }); console.log(L);

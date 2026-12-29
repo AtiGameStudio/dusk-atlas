@@ -1,0 +1,4 @@
+// Bulgu ayara mı bağlı? Her ayarı oynat, normal ve dürüst kasabayı karşılaştır.
+import { kis, AY } from './sim.mjs';
+const n = 40, med = o => { const L = []; let a = 0; for (let s = 2001; s < 2001 + n; s++) { const r = kis(s, o); L.push(r.sag); a += r.ambar / n; } L.sort((x, y) => x - y); return [L[n / 2], Math.round(a)]; };
+for (const [ad, ay, yi] of [['temel', {}], ['yedek az', { yag: [14, 28] }], ['yedek çok', { yag: [24, 42] }], ['balık az', { balik: 2 }], ['balık çok', { balik: 3.4 }], ['iş yorar', { is: .4 }], ['iş yormaz', { is: .15 }], ['soğuk hafif', { soguk: .15, firtina: .1 }], ['hastalık yok', { bulas: 0, hasta: 0 }], ['yakala zor', { yakala: .06 }], ['yiyecek 50', {}, 5 / 6], ['yiyecek 75', {}, 1.25], ['yiyecek 90', {}, 1.5]]) console.log(ad.padEnd(14), 'normal', med({ ay, yiyecek: yi }), 'dürüst', med({ ay, yiyecek: yi, durust: 1 }));

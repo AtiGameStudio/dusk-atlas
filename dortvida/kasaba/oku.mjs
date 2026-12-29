@@ -1,0 +1,5 @@
+import { kis } from './sim.mjs';
+const T = +process.argv[2] || 1, du = process.argv[3] === 'd', r = kis(T, { kayit: true, durust: du }), ad = i => i < 0 ? '' : r.ki[i].ad + '#' + i + '(' + r.ki[i].is + ',ev' + r.ki[i].ev + ')';
+for (const g of r.gun) if (g.d % 6 === 0 || g.d < 3) console.log('G' + g.d, 'sağ', g.sag, 'pay', g.pay, 'ambar', g.ambar, 'güven', g.guven, 'hasta', g.hasta, 'çalan', g.gece, g.F ? 'FIRTINA' : '', 'balıkçı', g.is.filter(x => x === 'balik').length);
+const v = {}; let sat = []; for (const o of r.olay) { if (o.tur === 'verdi') { const k = o.i + '>' + o.j; v[k] = (v[k] || 0) + o.q; } else sat.push(`${o.d} ${o.tur} ${ad(o.i)}${o.neden ? ' ' + o.neden : ''}${o.sure || ''}`); } console.log(sat.filter(s => !/ hasta /.test(s)).join(' | ')); console.log('verenler', Object.entries(v).sort((a, b) => b[1] - a[1]).slice(0, 15).map(([k, q]) => k.split('>').map(i => ad(+i)).join(' → ') + ' ' + q.toFixed(0)).join(' | '));
+console.log('evler', r.ev.map((L, j) => j + ':' + L.map(i => r.ki[i].ad + (r.D[i].sag ? '' : '†' + r.D[i].olum.d)).join(',')).join(' ; '));
