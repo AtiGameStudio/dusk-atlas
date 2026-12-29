@@ -1,0 +1,8 @@
+// Filme alınan kışın (tohum 1) yol yol olayları; metin buradan yazılır
+import { yolKos, YOL } from './sim2.mjs'; const say = (g, t) => g.is.filter(x => x === t).length;
+for (const y of YOL) { const f = yolKos(1, y, true), ad = i => f.ki[i].ad + (f.ki[i].gelis ? '*' : ''); console.log('\n### ' + y, 'sağ', f.sag, 'yabancı', f.D.filter((x, i) => x.sag && f.ki[i].gelis).length);
+  const [a, b] = y === 'AAA' ? [1, 120] : y[2] === 'B' ? [50, 120] : y[1] === 'B' ? (y === 'BBA' || y === 'ABA' ? [25, 120] : [25, 120]) : [1, 120];
+  console.log(f.gun.filter(g => g.d >= a && (g.d % 8 === 0 || [1, 24, 25, 49, 50, 60, 120].includes(g.d))).map(g => `${g.d}:s${g.sag} a${g.ambar} b${say(g, 'balik')} o${say(g, 'odun')} gv${Math.round(g.guven * 100)} h${g.hasta} pay${g.pay}`).join(' | '));
+  console.log('fırtına', f.olay.filter(e => e.tur === 'firtina').map(e => e.d + '+' + e.sure).join(' '), '| buz', f.olay.filter(e => e.tur === 'buz').map(e => e.d + ad(e.i)).join(' '));
+  const T = t => f.olay.filter(e => e.tur === t && e.d >= a).map(e => e.d + ad(e.i)).join(' '); console.log('YAKALANDI', T('yakalandi')); console.log('İLK ÇALIŞ', T('caldi')); console.log('ÖLEN', f.olay.filter(e => e.tur === 'oldu' && e.d >= a).map(e => e.d + ad(e.i) + '/' + e.neden[0]).join(' '));
+  console.log('SAĞ', f.D.map((x, i) => x.sag ? ad(i) + (x.caldi ? 'ç' + x.caldi : '') : 0).filter(Boolean).join(' ')); console.log('en balık', f.D.map((x, i) => [Math.round(x.tuttu), ad(i)]).sort((p, q) => q[0] - p[0]).slice(0, 3).join(' '), '| en veren', f.D.map((x, i) => [Math.round(x.verdi), ad(i)]).sort((p, q) => q[0] - p[0]).slice(0, 2).join(' ')); }

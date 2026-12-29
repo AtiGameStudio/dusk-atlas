@@ -1,0 +1,61 @@
+{
+ "bk_sarma": {
+  "ses": "Sulafat",
+  "s": [
+   "Bu tencerede yirmi dört sarma var. İki dakika sonra bir tane bile kalmayacak.",
+   "Beş numaradaki Nermin teyze sarmayı soğusun diye merdiven boşluğuna koydu.",
+   "Ama merdivenin ışığı ikide bir sönüyor. Her söndüğünde de birileri evinden çıkıyor.",
+   "On iki pencere var, hepsine birden bakamazsın. En çok sarmayı kim yiyecek, onu bul.",
+   "Yarısı geçti. Merdivendeki gözlere de bir bak.",
+   "Işık geldi. Tencere bomboş.",
+   "En çok kim yedi? Videoyu durdur, daire numarasını yoruma yaz.",
+   "Üç numara güya ders çalışıyordu. Bir tane yedi.",
+   "On numara süpürgeyi bırakıp geldi. O da bir tane yedi.",
+   "Dört numara diyette. Bir taneden bir şey olmaz demiş.",
+   "On bir numara, bebeği yatağına koyar koymaz çıkmış.",
+   "Nermin teyze bile karanlıkta kendi sarmasından bir tane aşırdı.",
+   "Birer tane yiyenler on bir kişi. Geriye on üç sarma kalıyor.",
+   "Şimdi sekiz numaraya bak. Televizyon izleyen adam iki dakikadır hiç kıpırdamadı.",
+   "Çünkü koltukta oturan yastık.",
+   "Adam ilk karanlıkta çıktı, tencerenin dibine çöktü. Aşağıdaki o gözler onundu.",
+   "On üç sarma yedi. Nermin teyze yarın yine sarıyormuş."
+  ]
+ },
+ "bk_kara": {
+  "ses": "Charon",
+  "s": [
+   "Kulaklığını tak ve gözünü kapat. Bu videoda her şey sesle oluyor.",
+   "Sana sorular sorulacak. Cevabını yüksek sesle ver ve içinde kara kelimesi geçsin. Karadeniz de olur, kara kedi de. Söylemediğin an oyun biter.",
+   "Doğu Karadeniz'de anlatırlar. Zemheride, kışın en soğuk gecelerinde Karakoncolos dolaşırmış. Yolcunun önünü keser, soru sorarmış. Bir anlatıya göre, cevabın içinde kara yoksa yolcu eve varamazmış.",
+   "Gece yarısını geçti. Köye çıkan yoldasın, kar dizine kadar. Yürüyorsun.",
+   "Dur. Arkandaki adımları duydun mu?",
+   "Sen yürüyünce o da yürüyor.",
+   "Kara dediysen devam et. Sakın dönüp bakma.",
+   "Şimdi öteki tarafına geçti.",
+   "Aşağıda dere var, evler derenin karşısında. Az kaldı.",
+   "Bunu cevaplarken acele etme. Evet ya da hayır yetmez.",
+   "Işığı gördün. Kapının önündesin, içeriden annenin sesi geliyor.",
+   "Anneler de soru sorar. Ama Karakoncolos tanıdığın birinin sesini çıkarabilirmiş. Kara dedin mi?",
+   "Kapı açıldı. İçerisi sıcak, soba yanıyor. Annen seni içeri alıyor, sonra arkana bakıyor.",
+   "Kapı kapandı.",
+   "Altı soru sordular. Kaçında kara dedin?",
+   "Gözünü hiç açtıysan, yolda onu görmüşsündür."
+  ]
+ },
+ "bk_kara_k": {
+  "ses": "Enceladus",
+  "s": [
+   "Nereden geliyorsun böyle, gecenin bu saatinde?",
+   "Peki kimlerdensin? Baban kim senin?",
+   "O torbada ne taşıyorsun, bana da göstersene.",
+   "Çok üşüdün mü? Elini ver, ısıtayım."
+  ]
+ },
+ "bk_kara_a": {
+  "ses": "Sulafat",
+  "s": [
+   "Geldin mi yavrum? Kapı açık, sen misin o?",
+   "Yavrum, yanındaki kim?"
+  ]
+ }
+}

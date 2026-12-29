@@ -1,0 +1,4 @@
+// Seçimli videonun 8 sonu: node sayilar2.mjs [kasaba sayısı] [yiyecek]
+import { yolKos, YOL, AY2 } from './sim2.mjs'; const n = +(process.argv[2] || 100); if (process.argv[3]) AY2.yiyecek = +process.argv[3];
+for (const y of process.argv[4] ? process.argv[4].split(",") : YOL) { const f = yolKos(1, y, true), L = []; for (let s = 2001; s < 2001 + n; s++) L.push(yolKos(s, y).sag); L.sort((a, b) => a - b); const g = d => f.gun[d - 1]?.sag, es = f.D.filter((x, i) => x.sag && !f.ki[i].gelis).length;
+  console.log(y, 'filmde', f.sag, `(eski ${es} yab ${f.sag - es})`, '| q10', L[n * .1 | 0], 'orta', L[n >> 1], 'q90', L[n * .9 | 0], '| g24', g(24), 'g49', g(49), 'g75', g(75), 'g100', g(100), 'ambar', Math.round(f.ambar), 'çalan', f.D.filter(x => x.caldi).length, 'yakalanma', f.olay.filter(e => e.tur === 'yakalandi').length); }

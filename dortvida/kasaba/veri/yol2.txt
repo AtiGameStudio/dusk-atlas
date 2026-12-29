@@ -1,0 +1,8 @@
+AAA filmde 29 (eski 16 yab 13) | q10 20 orta 27 q90 32 | g24 55 g49 38 g75 31 g100 30 ambar 21 çalan 61 yakalanma 48
+AAB filmde 22 (eski 14 yab 8) | q10 2 orta 23 q90 37 | g24 55 g49 38 g75 38 g100 36 ambar 3 çalan 61 yakalanma 29
+ABA filmde 20 (eski 20 yab 0) | q10 14 orta 19 q90 24 | g24 55 g49 40 g75 26 g100 21 ambar 690 çalan 50 yakalanma 40
+ABB filmde 28 (eski 28 yab 0) | q10 21 orta 27 q90 34 | g24 55 g49 40 g75 36 g100 29 ambar 29 çalan 49 yakalanma 20
+BAA filmde 27 (eski 19 yab 8) | q10 22 orta 26 q90 28 | g24 55 g49 52 g75 39 g100 31 ambar 0 çalan 41 yakalanma 46
+BAB filmde 27 (eski 19 yab 8) | q10 13 orta 20 q90 26 | g24 55 g49 52 g75 46 g100 31 ambar 0 çalan 41 yakalanma 32
+BBA filmde 25 (eski 25 yab 0) | q10 20 orta 24 q90 27 | g24 55 g49 50 g75 34 g100 28 ambar 0 çalan 24 yakalanma 27
+BBB filmde 33 (eski 33 yab 0) | q10 26 orta 32 q90 38 | g24 55 g49 50 g75 35 g100 33 ambar 223 çalan 23 yakalanma 15

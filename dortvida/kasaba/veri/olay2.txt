@@ -1,0 +1,72 @@
+
+### AAA sağ 29 yabancı 13
+1:s56 a3927 b0 o0 gv75 h0 pay0.589 | 8:s56 a3855 b20 o17 gv78 h0 pay0.61 | 16:s56 a3785 b20 o17 gv81 h0 pay0.646 | 24:s55 a3680 b18 o17 gv82 h0 pay0.691 | 25:s79 a3637 b0 o0 gv72 h0 pay0.485 | 32:s77 a3357 b0 o0 gv60 h10 pay0.49 | 40:s58 a2864 b7 o4 gv9 h16 pay0.594 | 48:s41 a2454 b7 o5 gv2 h14 pay0.793 | 49:s38 a2401 b0 o0 gv3 h11 pay0.831 | 50:s37 a2368 b0 o0 gv1 h11 pay0.89 | 56:s37 a2107 b8 o3 gv0 h11 pay0.895 | 60:s33 a1973 b8 o3 gv1 h6 pay0.995 | 64:s32 a1838 b9 o4 gv2 h2 pay1 | 72:s32 a1576 b10 o10 gv3 h1 pay1 | 80:s31 a1326 b10 o5 gv1 h1 pay1 | 88:s31 a1066 b0 o0 gv2 h0 pay1 | 96:s30 a769 b10 o6 gv3 h2 pay1 | 104:s30 a509 b10 o7 gv3 h1 pay1 | 112:s30 a266 b10 o6 gv4 h2 pay1 | 120:s29 a21 b10 o8 gv2 h3 pay1
+fırtına 1+2 25+4 32+3 49+5 88+5 | buz 19Flora
+YAKALANDI 22Edda 25Judith 26Magda 27Agnes 27Inga 29Basil 36Elin* 36Vera* 37Ilse 37Nell 38Abel 38Egon 38Olga 39Johan 39Hjalmar* 39Pernille* 40Emil 40Greta 40Magda 40Rufus 40Lorenz* 40Walter* 41Matti 41Noam* 41Xenia* 42Bruno 43Iris* 44Clara 44Hanna 50Magda 51Celia 51Maren* 54Igor 55Jasper 56August 56Linus 58Ursula* 61Enid 66August 75Enid 80Tove 88Gerda 90Ivy 90Tilda 104Enid 105Gerda 114Enid 117Eli
+İLK ÇALIŞ 19Magda 20Inga 25August 26Tove 26Thea* 27Nell 29Abel 29Hugo 29Rosa 30Anton 30Ilse 30Matti 31Johan 31Olga 31Vera* 32Cleo* 34Nils 35Celia 35Emil 35Gerda 36Hanna 37Bruno 37Mina 38Bo 38Enid 38Henrik 38Igor 38Ivy 38Birgit* 38Lorenz* 38Maren* 38Ruth* 39Klaus 39Linus 39Rufus 39Kirsten* 39Ursula* 40Clara 40Eli 40Tilda 40Amos* 41Mabel 41Silas* 42Conrad 43Otis* 44Quentin* 45Jasper 47Harald
+ÖLEN 31Edda/a 32Basil/h 34Agnes/h 34Ida/a 34Judith/a 34Orla/a 34Rolf/h 35Hedda/h 35Inga/a 35Milo/h 36Dora/h 36Felix/a 36Yann/a 37Astrid/a 37Pia/a 38Beata/h 38Lena/a 39Egon/a 40Abel/a 40Greta/a 40Magnus/a 41Ilse/h 41Pernille*/a 42Elin*/h 44Johan/a 44Olga/a 44Vera*/a 45Bruno/h 45Rufus/h 45Hjalmar*/a 45Iris*/h 45Lorenz*/a 46Clara/h 46Emil/a 46Nell/h 47Noam*/a 48Dov*/h 48Walter*/a 49Hanna/a 49Matti/a 49Xenia*/a 50Magda/h 57Jasper/h 57Linus/a 59Celia/h 59Igor/h 63Ursula*/h 73August/a 94Tilda/s 117Enid/a
+SAĞ Antonç4 Boç6 Conradç3 Eliç5 Ernst Gerdaç11 Haraldç2 Henrikç3 Hugoç7 Ivyç5 Klausç2 Mabelç4 Minaç4 Nilsç4 Rosaç9 Toveç10 Amos*ç4 Birgit*ç1 Cleo*ç2 Fritz* Gilda* Jonas* Kirsten*ç6 Maren*ç8 Otis*ç3 Quentin*ç4 Ruth*ç7 Silas*ç3 Thea*ç6
+en balık 112,Ernst 112,Klaus 90,Gilda* | en veren 3,Mabel 3,Thea*
+
+### AAB sağ 22 yabancı 8
+50:s38 a2363 b0 o0 gv3 h11 pay0.89 | 56:s38 a2072 b9 o4 gv6 h12 pay0.864 | 60:s38 a1920 b10 o4 gv7 h8 pay0.844 | 64:s38 a1763 b11 o5 gv9 h5 pay0.835 | 72:s38 a1468 b12 o8 gv12 h3 pay0.81 | 80:s38 a1186 b12 o6 gv15 h3 pay0.782 | 88:s38 a914 b0 o0 gv19 h0 pay0.76 | 96:s37 a570 b11 o8 gv22 h2 pay0.669 | 104:s36 a296 b11 o5 gv26 h4 pay0.53 | 112:s35 a64 b11 o4 gv29 h3 pay0.258 | 120:s22 a3 b10 o2 gv33 h1 pay0.146
+fırtına 1+2 25+4 32+3 49+5 88+5 | buz 19Flora
+YAKALANDI 
+İLK ÇALIŞ 
+ÖLEN 93Harald/s 97Otis*/a 107Linus/a 115Klaus/s 116Jasper/a 116Ursula*/s 117Ruth*/a 118Celia/h 118Conrad/h 118Tilda/a 119Bo/h 119Igor/s 119Amos*/s 119Kirsten*/s 120Mabel/a 120Silas*/a
+SAĞ Antonç4 Augustç7 Eliç8 Enidç9 Ernst Gerdaç8 Henrikç3 Hugoç11 Ivyç7 Magdaç10 Minaç7 Nilsç7 Rosaç12 Toveç11 Birgit*ç1 Cleo*ç2 Fritz* Gilda* Jonas* Maren*ç9 Quentin*ç7 Thea*ç12
+en balık 112,Ernst 90,Gilda* 89,Henrik | en veren 15,Thea* 8,Cleo*
+
+### ABA sağ 20 yabancı 0
+25:s55 a3637 b0 o0 gv82 h0 pay0.697 | 32:s54 a3394 b0 o0 gv67 h7 pay0.702 | 40:s45 a3023 b2 o3 gv37 h6 pay0.81 | 48:s40 a2654 b5 o5 gv19 h9 pay0.922 | 49:s40 a2614 b0 o0 gv20 h9 pay0.921 | 50:s38 a2569 b0 o0 gv9 h10 pay0.92 | 56:s28 a2329 b7 o2 gv2 h9 pay1 | 60:s27 a2211 b7 o1 gv4 h6 pay1 | 64:s26 a2092 b8 o3 gv6 h1 pay1 | 72:s26 a1867 b8 o4 gv9 h2 pay1 | 80:s26 a1656 b8 o6 gv9 h1 pay1 | 88:s26 a1446 b0 o0 gv5 h2 pay1 | 96:s23 a1205 b8 o3 gv2 h2 pay1 | 104:s21 a1024 b8 o4 gv5 h1 pay1 | 112:s20 a854 b8 o4 gv5 h2 pay1 | 120:s20 a690 b8 o4 gv8 h3 pay1
+fırtına 1+2 25+4 32+3 49+5 88+5 | buz 19Flora
+YAKALANDI 26Judith 26Magda 27Agnes 27Inga 32Rosa 33Abel 34Matti 35Tove 36August 37Ilse 39Hedda 40Dora 40Enid 40Magda 41Basil 41Nell 41Orla 44Clara 44Olga 50Hugo 50Magda 50Pia 50Rolf 51Celia 51Johan 52Mabel 52Nell 54Beata 54Greta 54Tilda 55Jasper 80Tove 87Egon 88Gerda 89Johan 90Astrid 92Igor 95August 105August
+İLK ÇALIŞ 25August 26Tove 27Nell 32Hugo 33Anton 33Basil 33Olga 36Johan 37Mina 37Rolf 38Emil 38Nils 40Celia 40Gerda 40Hanna 40Pia 41Henrik 41Tilda 42Bruno 42Yann 43Eli 43Magnus 44Igor 45Astrid 45Bo 45Felix 45Ivy 46Klaus 47Egon 47Greta 49Rufus 56Conrad 100Harald
+ÖLEN 32Edda/a 35Abel/h 35Agnes/h 35Judith/a 36Milo/h 37Inga/a 38Matti/a 39Rosa/a 40Hedda/a 40Ilse/a 41Ida/h 42Dora/a 42Orla/a 45Clara/h 46Enid/a 50Linus/h 50Olga/h 51Basil/a 52Lena/a 52Magda/h 53Pia/h 55Mabel/h 55Rolf/a 56Beata/a 56Greta/h 56Jasper/h 56Nell/h 57Celia/h 62Tilda/a 90Egon/h 91Astrid/s 96Gerda/s 97Johan/s 98Igor/s 109August/a
+SAĞ Antonç3 Boç5 Brunoç7 Conradç2 Eliç3 Emilç1 Ernst Felixç3 Hannaç3 Haraldç1 Henrikç2 Hugoç8 Ivyç2 Klausç1 Magnusç1 Minaç3 Nilsç2 Rufusç7 Toveç10 Yannç5
+en balık 120,Magnus 116,Klaus 112,Ernst | en veren 3,Mabel 2,Bo
+
+### ABB sağ 28 yabancı 0
+50:s38 a2559 b0 o0 gv19 h10 pay0.92 | 56:s36 a2261 b6 o4 gv21 h12 pay0.99 | 60:s36 a2099 b7 o5 gv23 h7 pay0.976 | 64:s36 a1954 b7 o5 gv24 h4 pay0.971 | 72:s36 a1651 b8 o5 gv28 h8 pay0.957 | 80:s36 a1366 b7 o4 gv31 h5 pay0.947 | 88:s35 a1075 b0 o0 gv34 h5 pay0.968 | 96:s31 a754 b9 o4 gv36 h5 pay0.991 | 104:s28 a498 b6 o7 gv37 h3 pay1 | 112:s28 a259 b6 o7 gv40 h2 pay1 | 120:s28 a29 b5 o4 gv44 h4 pay1
+fırtına 1+2 25+4 32+3 49+5 88+5 | buz 19Flora
+YAKALANDI 
+İLK ÇALIŞ 54Beata 55Jasper 56Mabel 61Conrad
+ÖLEN 50Linus/h 50Olga/h 51Basil/a 52Lena/a 87Harald/h 92Astrid/s 92Rolf/s 93Hanna/h 96Greta/s 97Mabel/s 100Conrad/h 101Beata/s
+SAĞ Antonç3 Augustç6 Boç4 Brunoç6 Celiaç5 Egonç4 Eliç5 Emilç1 Ernst Felixç4 Gerdaç2 Henrikç3 Hugoç6 Igorç3 Ivyç1 Jasperç1 Johanç7 Klausç1 Magdaç8 Magnusç1 Minaç4 Nellç10 Nilsç2 Piaç4 Rufusç4 Tildaç2 Toveç9 Yannç5
+en balık 120,Magnus 112,Ernst 98,Klaus | en veren 3,Mabel 2,Bo
+
+### BAA sağ 27 yabancı 8
+1:s56 a3927 b0 o0 gv75 h0 pay0.589 | 8:s56 a3748 b20 o17 gv78 h0 pay0.596 | 16:s56 a3547 b20 o17 gv81 h0 pay0.608 | 24:s55 a3332 b19 o17 gv78 h0 pay0.63 | 25:s79 a3298 b0 o0 gv74 h0 pay0.439 | 32:s79 a3039 b0 o0 gv64 h4 pay0.437 | 40:s70 a2636 b29 o4 gv31 h1 pay0.47 | 48:s60 a2112 b28 o2 gv3 h3 pay0.487 | 49:s52 a2081 b0 o0 gv1 h3 pay0.489 | 50:s49 a2044 b0 o0 gv0 h3 pay0.564 | 56:s43 a1771 b23 o1 gv1 h8 pay0.651 | 60:s42 a1578 b24 o1 gv1 h8 pay0.636 | 64:s40 a1397 b25 o2 gv1 h7 pay0.62 | 72:s39 a987 b28 o3 gv2 h1 pay0.547 | 80:s38 a605 b28 o1 gv1 h1 pay0.407 | 88:s38 a257 b0 o0 gv1 h0 pay0.211 | 96:s32 a20 b29 o0 gv1 h1 pay0.075 | 104:s30 a0 b29 o0 gv5 h0 pay0 | 112:s29 a0 b28 o0 gv8 h1 pay0 | 120:s27 a0 b26 o0 gv11 h1 pay0
+fırtına 1+2 25+4 32+3 49+5 88+5 | buz 19Flora
+YAKALANDI 17Magda 24August 27Inga 31Johan 31Judith 32Tove 33Rosa 36Nell 36Vera* 37Eli 37Lorenz* 39Abel 40Dora 40Magda 40Rufus 40Walter* 41Basil 41Nils 41Noam* 41Xenia* 43Judith 44Enid 44Hugo 44Igor 44Olga 45Bo 45Ivy 47Inga 47Mabel 48Jasper 49Conrad 49Gerda 50Magda 50Otis* 51Nils 55Maren* 59Gerda 59Silas* 64August 70Mina 75Thea* 78Nell 83Quentin* 87Thea* 89Kirsten* 94Pernille*
+İLK ÇALIŞ 20Inga 24Judith 26Tove 26Thea* 27Nell 30Olga 33Basil 33Nils 35Gerda 35Maren* 37Ruth* 38Bo 38Enid 38Hugo 38Ivy 39Igor 39Rufus 40Mina 41Beata 41Kirsten* 41Silas* 42Conrad 42Jasper 42Pernille* 43Otis* 43Ursula* 44Quentin* 47Harald
+ÖLEN 34Johan/a 34Yann/a 36Egon/a 38Rosa/a 38Lorenz*/a 39Pia/a 39Tilda/a 39Tove/a 40Dora/a 41Abel/a 41Bruno/a 42Celia/a 42Lena/a 42Vera*/a 44Eli/a 45Noam*/a 45Walter*/a 46Xenia*/a 48Olga/h 49Basil/a 49Bo/a 49Greta/h 49Hugo/a 49Igor/a 49Linus/a 49Mabel/a 49Rufus/a 50Beata/a 50Jasper/h 50Magda/a 51Nils/a 52Conrad/a 52Enid/h 52Judith/a 53Ivy/a 53Otis*/a 57Inga/a 61Gerda/a 64Maren*/s 65Silas*/s 80Mina/a 89Nell/s 90Quentin*/s 91Thea*/s 92Harald/s 92Kirsten*/s 95Pernille*/s 100Ruth*/s 102Ursula*/s 106August/s 117Hjalmar*/s 119Amos*/s
+SAĞ Agnes Anton Astrid Clara Edda Emil Ernst Felix Hanna Hedda Henrik Ida Ilse Klaus Magnus Matti Milo Orla Rolf Birgit* Cleo* Dov* Elin* Fritz* Gilda* Iris* Jonas*
+en balık 146,Hedda 135,Magnus 134,Felix | en veren 14,Clara 14,Hedda
+
+### BAB sağ 27 yabancı 8
+50:s50 a2034 b0 o0 gv1 h3 pay0.564 | 56:s46 a1723 b25 o1 gv3 h8 pay0.595 | 60:s46 a1494 b26 o4 gv5 h8 pay0.554 | 64:s46 a1265 b27 o3 gv7 h7 pay0.509 | 72:s46 a805 b30 o5 gv10 h2 pay0.383 | 80:s46 a367 b30 o6 gv14 h2 pay0.22 | 88:s45 a3 b0 o0 gv18 h2 pay0.002 | 96:s36 a0 b28 o0 gv22 h6 pay0 | 104:s31 a0 b29 o0 gv23 h0 pay0 | 112:s28 a0 b27 o0 gv26 h0 pay0 | 120:s27 a0 b24 o0 gv29 h1 pay0
+fırtına 1+2 25+4 32+3 49+5 88+5 | buz 19Flora
+YAKALANDI 
+İLK ÇALIŞ 
+ÖLEN 50Beata/a 50Jasper/h 52Conrad/a 52Enid/h 52Judith/a 53Ivy/a 88Otis*/s 90Ruth*/h 90Ursula*/s 92Gerda/s 92Kirsten*/s 92Silas*/h 94Quentin*/s 95Harald/s 96Nell/h 96Maren*/h 97Inga/h 97Mina/s 97Pernille*/s 97Thea*/s 98Nils/s 105Hjalmar*/s 107Ida/s 112Amos*/s 117Klaus/s
+SAĞ Agnes Anton Astrid Augustç6 Clara Edda Emil Ernst Felix Hanna Hedda Henrik Ilse Magdaç8 Magnus Matti Milo Orla Rolf Birgit* Cleo* Dov* Elin* Fritz* Gilda* Iris* Jonas*
+en balık 146,Hedda 135,Magnus 134,Felix | en veren 35,Astrid 23,Hanna
+
+### BBA sağ 25 yabancı 0
+25:s55 a3298 b0 o0 gv79 h0 pay0.631 | 32:s55 a3069 b0 o0 gv82 h3 pay0.634 | 40:s53 a2772 b19 o6 gv72 h0 pay0.655 | 48:s50 a2497 b18 o3 gv48 h3 pay0.681 | 49:s50 a2455 b0 o0 gv48 h2 pay0.694 | 50:s49 a2408 b0 o0 gv49 h3 pay0.692 | 56:s38 a2183 b18 o2 gv39 h1 pay0.901 | 60:s37 a2018 b19 o3 gv36 h0 pay0.91 | 64:s37 a1865 b19 o3 gv34 h0 pay0.901 | 72:s34 a1576 b19 o3 gv28 h1 pay0.939 | 80:s33 a1265 b19 o2 gv22 h0 pay0.964 | 88:s31 a989 b0 o0 gv23 h0 pay0.996 | 96:s29 a711 b19 o1 gv20 h0 pay1 | 104:s27 a437 b19 o1 gv22 h0 pay1 | 112:s27 a179 b19 o1 gv26 h1 pay0.851 | 120:s25 a0 b17 o1 gv28 h1 pay0
+fırtına 1+2 25+4 32+3 49+5 88+5 | buz 19Flora
+YAKALANDI 27Inga 33Olga 34Nell 35Judith 35Rosa 44Eli 44Magda 45Ivy 46August 46Judith 47Hugo 47Inga 48Johan 51Celia 51Dora 51Tilda 59Inga 64Magda 69Nell 71Tove 79Magda 79Nell 80Rufus 81Tove 93Enid
+İLK ÇALIŞ 26Tove 27Nell 33Johan 36Basil 37Nils 39Gerda 46Mina 47Enid 48Igor 49Rufus 50Bo 57Abel
+ÖLEN 38Olga/a 39Yann/a 42Rosa/a 43Egon/a 48Pia/h 50Jasper/h 51Bruno/a 51Dora/a 51Eli/a 51Hugo/h 51Tilda/a 52Beata/a 52Celia/a 52Ivy/a 53August/a 53Conrad/a 53Johan/a 57Lena/a 68Greta/a 69Inga/a 72Mabel/h 76Linus/a 84Tove/s 87Rufus/s 89Nell/a 90Magda/s 100Enid/s 104Harald/s 119Bo/s 120Hedda/s
+SAĞ Abelç4 Agnes Anton Astrid Basilç9 Clara Edda Emil Ernst Felix Gerdaç4 Hanna Henrik Ida Igorç4 Ilse Judithç10 Klaus Magnus Matti Milo Minaç2 Nilsç4 Orla Rolf
+en balık 140,Hedda 135,Magnus 134,Felix | en veren 20,Hedda 20,Matti
+
+### BBB sağ 33 yabancı 0
+50:s49 a2408 b0 o0 gv49 h3 pay0.692 | 56:s39 a2176 b18 o2 gv50 h2 pay0.874 | 60:s39 a2036 b20 o4 gv52 h0 pay0.867 | 64:s38 a1888 b20 o4 gv53 h0 pay0.863 | 72:s35 a1639 b20 o4 gv55 h1 pay0.969 | 80:s35 a1410 b20 o4 gv59 h0 pay1 | 88:s35 a1179 b0 o0 gv63 h0 pay1 | 96:s34 a884 b20 o4 gv66 h1 pay1 | 104:s33 a653 b20 o4 gv68 h0 pay1 | 112:s33 a438 b20 o4 gv71 h0 pay1 | 120:s33 a223 b19 o4 gv75 h1 pay1
+fırtına 1+2 25+4 32+3 49+5 88+5 | buz 19Flora
+YAKALANDI 
+İLK ÇALIŞ 50Bo 51Celia 51Dora 61Abel
+ÖLEN 50Jasper/h 51Bruno/a 51Eli/a 51Hugo/h 51Tilda/a 52Beata/a 52Ivy/a 53August/a 53Conrad/a 53Johan/a 55Lena/a 64Greta/a 68Linus/a 71Dora/h 71Mabel/h 96Bo/s 99Celia/h
+SAĞ Abelç1 Agnes Anton Astrid Basilç6 Clara Edda Emil Enidç3 Ernst Felix Gerdaç3 Hanna Harald Hedda Henrik Ida Igorç1 Ilse Ingaç11 Judithç9 Klaus Magdaç7 Magnus Matti Milo Minaç1 Nellç8 Nilsç3 Orla Rolf Rufusç2 Toveç8
+en balık 146,Hedda 135,Magnus 134,Felix | en veren 33,Agnes 21,Hedda

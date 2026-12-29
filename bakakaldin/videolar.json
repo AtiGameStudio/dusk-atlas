@@ -124,5 +124,38 @@
   "kategori": "24",
   "yayin": "2026-12-29 15:00",
   "video": "TLCzC7Y-HIw"
+ },
+ "bk_sarma": {
+  "baslik": "24 sarmayı kim yedi? 12 pencerenin birinde",
+  "aciklama": "Nermin teyze sarmayı merdiven boşluğuna koydu. Merdivenin ışığı ikide bir sönüyor ve her söndüğünde bir pencere boşalıyor.\n\nOn iki daire var, hepsine birden bakamazsın. En çok kim yiyecek, sen bul. Cevap videonun sonunda, tekrarıyla birlikte.\n\nVideoyu durdurduğunda aklındaki daire numarası kaçtı? Değiştirmeden yaz.",
+  "etiketler": [
+   "dikkat testi",
+   "dikkat oyunu",
+   "bulmaca",
+   "dedektif bulmaca",
+   "kim yaptı",
+   "zeka oyunu",
+   "sarma",
+   "apartman"
+  ],
+  "kategori": "24",
+  "yayin": "2027-01-04 19:00"
+ },
+ "bk_kara": {
+  "baslik": "Gözünü kapat, sorulara cevap ver: Karakoncolos",
+  "aciklama": "Kulaklık tak, gözünü kapat. Gece yarısı köye yürüyorsun ve arkandan biri soru soruyor. Her cevabında kara kelimesi geçsin.\n\nKarakoncolos, Anadolu'da ve özellikle Doğu Karadeniz'de anlatılan bir kış varlığı. Zemheride dolaştığı, yolcunun önünü kesip soru sorduğu, tanıdık birinin sesini taklit ettiği anlatılır. Cevapta kara kelimesinin geçmesi gerektiği her anlatıda yok, biz o anlatıyı oyuna çevirdik. Yoldaki hikâye kurgudur.\n\nKaynak: KÜRE Ansiklopedi, Karakoncolos maddesi. https://kureansiklopedi.com/detay/karakoncolos-312b9\n\nGözünü açmadan bitirebildin mi? Altı sorunun kaçında kara dedin?",
+  "etiketler": [
+   "karakoncolos",
+   "korku",
+   "sesli korku",
+   "kulaklıkla dinle",
+   "8d ses",
+   "interaktif korku",
+   "zemheri",
+   "karadeniz efsaneleri",
+   "korku hikayesi"
+  ],
+  "kategori": "24",
+  "yayin": "2027-01-08 21:00"
  }
 }

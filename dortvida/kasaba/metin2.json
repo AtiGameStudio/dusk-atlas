@@ -1,0 +1,117 @@
+{
+ "ses": "Algieba",
+ "osl_karar1": [
+  "Twenty-four strangers just walked out of the forest, and there's a storm right behind them. Do you let them in?",
+  "That's going to be your call. This town is a simulation, and I ran every answer you could give it.",
+  "Fifty-six people live here. They're the ones who made it through last winter. The pegs on the hill are the ones who didn't.",
+  "This barn holds enough to get thirty-three people to spring.",
+  "You get three decisions. When one comes up, pick a side and jump to the time on the board. The times are in the description too.",
+  "Or don't touch anything, and you'll see every winter, one after another."
+ ],
+ "osl_karar2": [
+  "It's the first day of winter. How do you share the food?",
+  "A, everybody gets the same. B, if you go out on the ice to fish, you eat one and a half."
+ ],
+ "osl_karar3": [
+  "Same share for everyone. Right now that's a bit more than half a meal a day.",
+  "It's a quiet start. Flora goes through the ice on day nineteen, and she's the only one you lose in the first twenty-four days.",
+  "But fishing is hard work. The people who fish were the strongest in town on day one. Now they're the weakest.",
+  "And this is Magda. She guards the barn. She's also the first one who stole from it.",
+  "Then, on day twenty-five, you see them. Twenty-four people, hungry, and some of them know how to fish. You can't even feed the ones you've got.",
+  "A, let them in. B, send them away."
+ ],
+ "osl_karar4": [
+  "If you fish, you eat one and a half. Everybody else gets a bit more than half a meal.",
+  "It works, for the ones who fish. Twenty-four days in, they're stronger than when winter started.",
+  "Everyone else has burned through more than half of what they had.",
+  "Magda guards the barn. On day seventeen she gets caught inside it.",
+  "And on day twenty-five, there are people standing at the edge of the forest. Twenty-four of them, hungry, with a storm coming in.",
+  "A, let them in. B, send them away."
+ ],
+ "osl_karar5": [
+  "You let them in. Most of them move into the houses that last winter emptied.",
+  "That's seventy-nine people now, and each of them gets less than half a meal.",
+  "By day forty, only seven of them can still walk to the lake.",
+  "Trust goes from eighty-two percent to three. Sixty-one people have been in that barn at night by now, your guards included.",
+  "The storm comes back on day forty-nine. Thirty-eight people are left.",
+  "Day fifty, in the middle of a storm that won't stop. The barn needs an answer.",
+  "A, twice as many guards. B, no guards at all. They go out and work, and the door stays open."
+ ],
+ "osl_karar6": [
+  "You send them away. They go back into the trees. I can't tell you what happens to them, because the simulation stops at the edge of the table.",
+  "So it's fifty-five of you, on seven tenths of a meal. It should be enough for a while.",
+  "Day forty. Two people are fishing.",
+  "By the time the storm comes back, forty people are left. And the barn is still two thirds full.",
+  "Day fifty, in the middle of a storm that won't stop. The barn needs an answer.",
+  "A, twice as many guards. B, no guards at all. They go out and work, and the door stays open."
+ ],
+ "osl_karar7": [
+  "You let them in. Ten of them can fish, and in this town that means they eat.",
+  "Look at the lake on day forty. Twenty-nine people out there.",
+  "Now look at everyone who isn't on it.",
+  "Trust hits one percent. On day forty-nine alone, eight people die, and you're down to fifty-two.",
+  "Day fifty, in the middle of a storm that won't stop. The barn needs an answer.",
+  "A, twice as many guards. B, no guards at all. They go out and work, and the door stays open."
+ ],
+ "osl_karar8": [
+  "You send them away. They turn around without a word, and the snow fills in their footprints.",
+  "And it goes well. On day forty, nineteen people are fishing, and since the strangers left you've lost two.",
+  "Fifty people alive when the storm comes back. But the ones who don't fish have almost nothing left in them.",
+  "Day fifty, in the middle of a storm that won't stop. The barn needs an answer.",
+  "A, twice as many guards. B, no guards at all. They go out and work, and the door stays open."
+ ],
+ "osl_karar9": [
+  "Twice as many guards. Enid robs the barn anyway, and she gets caught four times before spring. She dies on day one hundred and seventeen.",
+  "But the food lasts. On the final night there are twenty-one meals left in the barn.",
+  "Twenty-nine people alive. Thirteen of them are strangers."
+ ],
+ "osl_karar10": [
+  "No guards. For weeks, this looks like the best idea you've had. Trust is climbing, and on day eighty-eight thirty-eight people are still alive.",
+  "Nobody stopped taking, though. On day one hundred and fifteen, the barn is empty.",
+  "Eight days before spring you had thirty-five people. Thirteen of them don't get there.",
+  "Twenty-two people alive."
+ ],
+ "osl_karar11": [
+  "Twice as many guards. In six days they catch twelve people, and everyone they catch loses half their food.",
+  "Most of those twelve are gone within two weeks.",
+  "After that everyone gets a full meal, every day. There's hardly anybody left to share with.",
+  "Twenty people alive. Six hundred and ninety meals nobody ate."
+ ],
+ "osl_karar12": [
+  "You leave the door open, and people calm down. Nobody gets punished any more, and from day fifty-three to day eighty, nobody dies.",
+  "Then another five-day storm hits. On its last day, twenty-one houses have no firewood.",
+  "You lose seven people in ten days.",
+  "Twenty-eight make it. All of them are from the town."
+ ],
+ "osl_karar13": [
+  "Twice as many guards. The fishing holds up. Firewood is the problem. On day seventy-two, three people are cutting it for the whole town.",
+  "When the barn runs dry on day ninety-seven, they live on whatever came out of the lake that day.",
+  "Twenty-seven alive, and every one of them fishes. The healers are gone, and so are the woodcutters.",
+  "There's nobody else left."
+ ],
+ "osl_karar14": [
+  "No guards. On day eighty you've got forty-six people alive. No other choice gets that many that far.",
+  "And they eat like forty-six people. The barn is empty on day eighty-seven.",
+  "The next morning, the big storm starts.",
+  "Twenty-seven people alive."
+ ],
+ "osl_karar15": [
+  "Twice as many guards. It's too late for the hungry ones. Eleven people die in three days.",
+  "The lake keeps the rest going. This is Hedda. Nobody in town catches more fish than she does.",
+  "Her house runs out of firewood, and she freezes on the last day of winter.",
+  "Twenty-five people alive."
+ ],
+ "osl_karar16": [
+  "No guards. The hungriest still die that week, but trust goes up, and it keeps going up until spring.",
+  "Inga goes for the barn eleven times this winter. These days nobody says a word.",
+  "Thirty-three people alive. That's exactly how many this barn was supposed to feed.",
+  "And twenty-four you didn't let in."
+ ],
+ "osl_karar17": [
+  "I ran all of this in a hundred and fifty other towns as well, to see if there's a right answer.",
+  "If you took the strangers in, the guards usually save more people. If you sent them away, it's the open door. So there isn't one rule that's always right.",
+  "Three people from the town are alive in all eight winters. Anton, Henrik and Ernst. All three fish.",
+  "So, how many people are in your town, and did you let the strangers in? Write both down there.",
+  "There's one red screw on this table, too."
+ ]
+}

@@ -3,7 +3,7 @@ import json, os, sys, numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, sosfilt, sosfiltfilt
 K = os.path.dirname(os.path.abspath(__file__)); SR = 48000; G = np.random.default_rng(5); H = f"{K}/../../iso/sahneler"
-C = json.load(open(f"{H}/{sys.argv[3] if len(sys.argv) > 3 else 'osl_kasaba'}.json", encoding="utf-8")); V = json.load(open(f"{H}/osl_kasaba_veri.json", encoding="utf-8")); n = int(C["sure"] * SR); an = np.zeros(n, "f4"); ef = np.zeros((n, 2), "f4"); mu = np.zeros((n, 2), "f4")
+C = json.load(open(f"{H}/{sys.argv[3] if len(sys.argv) > 3 else 'osl_kasaba'}.json", encoding="utf-8")); V = json.load(open(f"{H}/../{C.get('veri', 'sahneler/osl_kasaba_veri.json')}", encoding="utf-8")); n = int(C["sure"] * SR); an = np.zeros(n, "f4"); ef = np.zeros((n, 2), "f4"); mu = np.zeros((n, 2), "f4")
 sz = lambda x, b, t: sosfiltfilt(butter(2, b, t, fs=SR, output="sos"), x)
 for t, f in C["anlat"]:
     x = wavfile.read(f"{sys.argv[1]}/{f}")[1].astype("f4"); i = int(t * SR); m = min(len(x), n - i); an[i:i + m] += x[:m]
@@ -30,10 +30,10 @@ ruz = (r1 * .10 + r2 * .05 * dal) * dal * kz; ef[:, 0] += ruz; ef[:, 1] += np.ro
 # müzik: 9 bölümün her biri için başka tonda, seyrek teller; dürüst kışta (6) giderek azalır
 bol = [0] + [C["anlat"][i][0] for i in range(1, len(C["anlat"])) if C["anlat"][i][1].endswith("_0.wav")] + [C["sure"]]
 AK = {0: [(220, 261.6, 329.6), (174.6, 220, 261.6)], 1: [(196, 246.9, 293.7), (220, 261.6, 329.6), (174.6, 220, 261.6)], 2: [(220, 261.6, 329.6), (164.8, 196, 246.9)], 3: [(146.8, 174.6, 220), (138.6, 164.8, 220)], 4: [(174.6, 220, 261.6), (196, 246.9, 293.7), (220, 261.6, 329.6)], 5: [(146.8, 220, 293.7), (146.8, 174.6, 233)], 6: [(164.8, 196, 246.9), (220, 261.6, 329.6)], 7: [(174.6, 220, 261.6), (196, 246.9, 293.7)], 8: [(220, 261.6, 329.6), (174.6, 220, 261.6), (196, 246.9, 293.7)]}
-for b in range(9):
+for b in range(len(bol) - 1):
     t = bol[b]; q = 0
     while t < bol[b + 1] - 1:
-        A = AK[b][(q // 4) % len(AK[b])]; f = A[[0, 2, 1, 2][q % 4]] * (2 if G.random() < .35 else 1); sey = 1 - .75 * (t - bol[b]) / (bol[b + 1] - bol[b]) if b == 5 else 1
+        AB = AK[b] if len(bol) == 10 else AK[[0, 1, 2, 4, 3, 5, 7, 6, 3, 5, 3, 6, 4, 5, 5, 7, 8][b]]; A = AB[(q // 4) % len(AB)]; f = A[[0, 2, 1, 2][q % 4]] * (2 if G.random() < .35 else 1); sey = 1 - .75 * (t - bol[b]) / (bol[b + 1] - bol[b]) if b == 5 else 1
         if q % 4 == 0: koy(mu, t, tel(A[0] / 2, 5), .11 * (.4 + .6 * sey))
         if G.random() < .78 * sey: koy(mu, t + G.uniform(0, .03), tel(f), .055 * G.uniform(.6, 1), G.uniform(-.5, .5))
         t += 1.25 if b not in (3, 5) else 1.6; q += 1

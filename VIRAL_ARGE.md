@@ -92,3 +92,16 @@ Araç: `python araclar/yeni_kanal.py nurgecesi`. Arama sonucu örneğidir: hiç 
 - Asecko: kasabanın Türkçesi. Noor: tutanın İngilizcesi. Bakakaldın: deney alanı, gelir beklenmez.
 
 **Karar:** One Screw Left 6 uzun, Nur Gecesi 4 uzun videodan sonra. One Screw Left'te hiçbiri 5.000'i, Nur Gecesi'nde hiçbiri 3.000'i geçmezse biçim değişir.
+
+## Etkileşimli video araştırması (29 Ara 2026, kullanıcı 360 korku fikriyle sordu)
+Arama örneğidir, tutmayanlar eksik görünür.
+- **"Hikayeyi sen yönetiyorsun" (TR):** Tek Hakkın Var 314B ve 265B, Sakın Yanlış Seçme 299B ve 267B (hepsi ~1 aylık). Sakın Yanlış Seçme neredeyse her gün aynı kalıbı atınca son iki haftada çoğu 2–6B'ye indi. Kopyalanmaz.
+- **Anadolu rivayeti (TR):** İnteraktif Korku, listedeki 7 uzun video 6,5B–179B, ortanca 44B (Karakoncolos 179B, Alkarısı 163B).
+- **Klavyeyle yönetilen (EN):** Lagarto Films 9,4M, son videoları 85–467B; Firerama 7,4M → son videoları 7–22B. Düşüyor.
+- **360:** korkuda büyük izlenmeler çoğunlukla eski. Popcorn360VR yeni ve tutuyor (çoğu 10–190B, tepe 3,6M) ama çocuk/meme karakterli. 360 videoda bitiş ekranı yok (YouTube Yardım 6388789).
+- **Anomali bulma:** Alternate Watch 8,5M, Baldiback TR 0,9–1,5M; bunlar hazır oyun oynayan büyük kanallar.
+
+Fikirler (üretilmedi):
+1. **Kasaba sana emanet** (One Screw Left uzun 3 adayı): kararları izleyen verir, her yol GERÇEK simülasyon, sonda kendi sağ kalan sayısı. Açıklamadaki dakikalarla atlanır.
+2. **12 pencere, tek gece** (Bakakaldın): sabit karşı apartman, 12 dairede aynı anda 12 hayat, biri suçlu; cevap yalnız doğru pencereye bakana görünür.
+3. **Gözünü kapat** (Bakakaldın): kulaklıkla, yönlü sesle Anadolu rivayeti.

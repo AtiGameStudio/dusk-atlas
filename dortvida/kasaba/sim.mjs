@@ -14,13 +14,14 @@ export function kasaba(tohum) { // kişiler ve evler: kışın şansından ayrı
   return { ki, ev };
 }
 export function kis(tohum, o = {}) {
-  const { ki, ev } = kasaba(o.kasaba ?? tohum); if (o.durust) for (const k of ki) k.durust = 9; const hava = rnd(tohum * 104729 + 7), A = { ...AY, ...o.ay };
+  const { ki, ev } = o.dunya ?? kasaba(o.kasaba ?? tohum); if (o.durust) for (const k of ki) k.durust = 9; const hava = rnd(tohum * 104729 + 7), A = { ...AY, ...o.ay };
   // herkesin kendi zarı var: birini çıkarınca ötekilerin şansı kaymaz, fark yalnız onun yokluğundan gelir
   const Z = ki.map(k => rnd(tohum * 1000003 + k.no * 7907 + 1)), zb = rnd(tohum * 31 + 5);
-  const D = ki.map((k, i) => ({ sag: i !== o.yok, yag: A.yag[0] + (A.yag[1] - A.yag[0]) * (.35 * Z[i]() + .65 * (k.guc - .6) / .8), kiler: 0, guven: .75, hasta: 0, ceza: 0, caldi: 0, tuttu: 0, verdi: 0, sakla: 0, sifa: 0, odun: 0, olum: null }));
+  const D = ki.map((k, i) => ({ sag: i !== o.yok && !k.gelis, yag: k.yag0 ?? A.yag[0] + (A.yag[1] - A.yag[0]) * (.35 * Z[i]() + .65 * (k.guc - .6) / .8), kiler: 0, guven: .75, hasta: 0, ceza: 0, caldi: 0, tuttu: 0, verdi: 0, sakla: 0, sifa: 0, odun: 0, olum: null }));
   const T = { yenen: 0, balik: 0 }; const evOdun = ev.map(() => 12); let ambar = YIYECEK * (o.yiyecek ?? 1), firt = 0; const olay = [], gun = [], K = o.kayit;
   const yaz = (d, tur, i, x = {}) => K && olay.push({ d, tur, i, ...x });
   for (let d = 1; d <= GUN; d++) {
+    o.gunbasi?.(d, { D, ki, ev, A, o, yaz }); // seçimli video: karar günü kuralı değiştirir
     const w = hava(), w2 = hava(); if (firt > 0) firt--; else if (w < .055) { firt = 2 + Math.floor(w2 * 4); yaz(d, 'firtina', -1, { sure: firt }); }
     const F = firt > 0, yasayan = D.map((x, i) => i).filter(i => D[i].sag), n = yasayan.length; if (!n) break;
     const pay = Math.min(1, ambar / (n * (GUN - d + 1)) * 1.0), z = {}; for (const i of yasayan) z[i] = [Z[i](), Z[i](), Z[i](), Z[i](), Z[i](), Z[i]()];
