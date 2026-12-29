@@ -51,7 +51,7 @@ Dusk 940 saat / 255 abone (son 90 gün 167 saat). One Screw Left 501 saat / 1460
 
 ## Fikir bankası (kullanıcı 28 Ara: "hafızaya yaz")
 Hiçbiri üretilmedi. Üretilen fikri buradan sil, sonucu yaz.
-- **Asecko uzun:** 1000 araba park etmeyi öğrendi, sonra tek kuralı değiştirdim · Müdürden kaçan 100 çalışan, müdür de öğrenirse · Yapay zekâ bir çay ocağını batırmadan işletebilir mi? · Küçük bir şehri 1000 yıl simüle ettim
+- **Asecko uzun:** 1000 araba park etmeyi öğrendi, sonra tek kuralı değiştirdim · Yapay zekâ bir çay ocağını batırmadan işletebilir mi? · Küçük bir şehri 1000 yıl simüle ettim
 - **Asecko Short:** yorumda yazdığını yapay zekâya öğretiyorum (seri) · hangisi park edecek, 3 saniyen var · sonuçtan başlayan "101 nesildir park edemiyorlar"
 - **Nur Gecesi:** yarın sınavı olana, yola çıkana, hasta bekleyene tek kaynaklı dua (7–12 sn) · "orada olsaydın": yarılan deniz, balığın karnı, gemi (peygamber çizilmez) · 2 saat uyku zikri · 1 saat kaynaklı kıssa derlemesi
 - **Noor at Night:** tutan Nur Gecesi videosunun İngilizcesi; ayrı deney yok
@@ -64,3 +64,31 @@ Hiçbiri üretilmedi. Üretilen fikri buradan sil, sonucu yaz.
 - Sıra: 1) One Screw Left uzun simülasyon, haftada 2 (Türkçesi Asecko). 2) Dusk uzun ses, haftada 3. 3) NG uzun, haftada 1; ilk 2 deneme uyku zikri. Short yalnız uzunun fragmanı ve abone kapısı.
 - Karar: 6 uzun simülasyondan sonra (yaklaşık 3 hafta). Hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.
 - YouTube şartı beklemeyen yan yollar: Boingbot web, Dusk seslerini RouteNote ile Spotify'a (hesabı kullanıcı açar).
+
+## İnsan neden abone olur? (29 Ara 2026, yukarıdaki sıraların yerine geçer)
+Araç: `python araclar/yeni_kanal.py nurgecesi`. Arama sonucu örneğidir: hiç görünmeyen başarısızlar eksik, gerçek oran daha düşüktür.
+
+**Haziran 2026 sonrası açılan kanalların uzun videoları**
+| Tema | Video | Ortanca izlenme | 5.000 üstü | 50.000 üstü |
+|---|---|---|---|---|
+| Uyku için tarih, TR | 18 | 44.854 | %72 | %38 |
+| Simülasyon, TR (karışık, bir kısmı simülasyon değil) | 17 | 9.310 | %70 | %23 |
+| Hipnoz/frekans/pış pış, TR | 11 | 9.717 | %54 | %18 |
+| Simülasyon, EN | 96 | 4.624 | %48 | %32 |
+| Dini uyku, TR (içine tarih videoları da karıştı) | 14 | 410 | %35 | %21 |
+
+**Bulgular**
+- Hayatta kalma + büyük süre tutuyor: Sim Terminal zombi 3,15M; The Long Run ada 363B. Ofis, trafik, banka simülasyonu 3–333 izlenme. "Müdürden kaçan 100 çalışan" uzun video olarak ELENDİ.
+- Sim Terminal'in en beğenilen yorumu (10.750) sayıya değil, tek bir kişiye: "Marcus". İzleyici adı olan kişiye bağlanıyor, devamını istiyor.
+- "Part 2" yazan devam düştü: The Long Run 169B → 49B. Kişiler ortak olsun ama her video tek başına izlensin, başlıkta bölüm numarası olmasın.
+- Bin izlenmede abone: The Long Run 23,5; Sim Terminal 10; Uyku Meddahı 5,3; bilye yarışı 2; quiz 2–3. Bilye ve quiz izlenir, abone getirmez.
+- Uyku Meddahı'nın son 50 uzun videosunun ortancası 40.022. Gece Mesaisi aynı kalıbı tekrarlayınca 79.595 → 27.732 → 3.472 → 1.281 → 929 (son videolar yeni, bir kısmı bundan).
+- YouTube: aynı kişilerle süren dizi serbest, her videonun ayrı olayı olmalı. Aynı olay aynı sonuçla tekrar ederse gelir yok (answer/1311392).
+
+**Abonelik sözleri**
+- One Screw Left: "Aynı tahta kasabanın adı olan insanları, her videoda başka bir felaket. Kimin kalacağını ben de bilmiyorum." Gerçek simülasyon, 15–25 dk, sonraki felaketi yorumlar seçer. İlk: 100 kişi, 60 kişilik yiyecek, bir kış (uzunu aramada çıkmadı; "100 days of snow. Food for 60." adlı bir Short var, 812 izlenme, başlık farklı olsun).
+- Nur Gecesi: "Her gece aynı Osmanlı mahallesinde başka bir kapı." 45–60 dk, kaynaklı günlük hayat, aynı anlatıcı, tanınan mahalleli (uydurma kişi olduğu açıklamada yazar). Olay ve başlık her seferinde değişir. İlk: karda kapanan mahalle.
+- Dusk: "Konuşma yok, sürpriz yok, bütün gece saf frekans." Türkçe aramaya.
+- Asecko: kasabanın Türkçesi. Noor: tutanın İngilizcesi. Bakakaldın: deney alanı, gelir beklenmez.
+
+**Karar:** One Screw Left 6 uzun, Nur Gecesi 4 uzun videodan sonra. One Screw Left'te hiçbiri 5.000'i, Nur Gecesi'nde hiçbiri 3.000'i geçmezse biçim değişir.

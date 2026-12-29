@@ -18,8 +18,8 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 
 ## Hedef ve ağırlık
 - Hedef: tüm kanallar toplam ayda en az $1000 (12 ay sabır).
-- Ağırlık (28 Ara arge kararı): One Screw Left %35 (uzun simülasyon), Dusk Atlas %30, Asecko %15 (simülasyonların Türkçesi + Short), Nur Gecesi %15 (IG dua Reel + haftada 1 uzun), Noor at Night %5. Hiçbir kanal KAPATILMAZ. Facebook'a ayrı emek yok.
-- **Uzun video temposu:** One Screw Left haftada 2, Dusk 3, Nur Gecesi 1; Asecko'ya simülasyonların Türkçesi. Tempo kaliteyi düşürürse azalt, şablon seri üretim yapma. 6 simülasyonda hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.
+- Ağırlık (29 Ara arge kararı): One Screw Left %40 (tahta kasaba simülasyonu), Nur Gecesi %30 (uzun Osmanlı mahallesi uyku hikâyesi + IG dua Reel), Dusk Atlas %15 (saf frekans), Asecko %10 (kasabanın Türkçesi), Noor ve Bakakaldın %5. Abonelik sözleri ve kanıt: VIRAL_ARGE.md "İnsan neden abone olur?". Hiçbir kanal KAPATILMAZ. Facebook'a ayrı emek yok.
+- **Uzun video temposu:** One Screw Left haftada 1–2, Nur Gecesi 1, Dusk 1–2; Asecko'ya simülasyonların Türkçesi. Tempo kaliteyi düşürürse azalt, şablon seri üretim yapma. 6 simülasyonda hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.
 - Tutana öncelik ver ama her kanalda haftada en az 1 yeni biçim dene. Tutmayan format 2 haftada bırakılır. Kuyruk hep 7–10 gün ileri dolu.
 - YouTube şartı 1 Şub 2027'den sonra: 1000 abone + 8000 saat (Shorts sayılmaz). One Screw Left 1460 abone / 501 saat, Dusk 255 / 940 (28 Ara).
 - DONDU (1 Mart'a kadar): yeni ürün, ürün tanıtımı, Pinterest, dublaj, yeni kanal. BEKLİYOR, kullanıcı açmadan başlama: Ramazan serisi ("yaklaşınca konuşuruz"), stok video, Amazon kitap, duvar kâğıdı. RAFTA: kandil/cuma sitesi, isimli dua. Boingbot web, seçimli hikâye oyunu, RouteNote sırada (arşiv: "YENİ YOLLAR").
@@ -60,6 +60,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Senkron: `GitHub-Al.bat`, `GitHub-Gonder.bat` (kullanıcı için).
 
 ## Şu an (28 Ara 2026 gece) — YENİ SOHBET BURADAN
+- **PLAN (29 Ara):** 16 Oca'ya kadar yeni Short YOK, emek uzuna. SIRADA: 1) One Screw Left tahta kasaba: "100 kişi, 60 kişilik yiyecek, bir kış" (15–25 dk, adı olan kişiler). 2) Nur Gecesi: karda kapanan Osmanlı mahallesi (45–60 dk, kaynaklı). 3) Türkçe osl_park kaydı. "Müdürden kaçan 100 çalışan" elendi.
 - **Kuyruklar (29 Ara, YouTube'dan sayıldı):** Bakakaldın 14 Oca, Asecko 14 Oca, Dusk 15 Oca, One Screw Left Short'ları 15 Oca, NG ve Noor 16 Oca. EKSİK: One Screw Left'in 2. uzun simülasyonu yok (hedef haftada 2).
 - `mk_gozluk` yüklendi (6s_8KQt0ni0, 29 Ara 17:30, TR altyazılı). Kullanıcı üretilen videoyu görmek İSTEMİYOR; kontrol Claude'da.
 - `mk_sapka` yüklü (31 Ara 17:00); Türkçe sesinin Studio'da "Yayınlandı" olduğuna bak.
