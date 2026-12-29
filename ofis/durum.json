@@ -36,7 +36,7 @@
       "handle": "@bakakaldin",
       "abone": 7,
       "saat": null,
-      "is": "İzleyenin üstünde deney yapan Short'lar + serbest denemeler"
+      "is": "İzleyenin üstünde deney yapan Short’lar"
     }
   ],
   "calisanlar": [
@@ -686,14 +686,14 @@
         "detay": "Tutan biçim çoğalır, tutmayan bırakılır"
       },
       {
-        "id": "dortvida",
-        "baslik": "One Screw Left: ilk uzun simülasyon",
-        "detay": "1000 araba park etmeyi öğreniyor, sonra tek kural değişiyor"
-      },
-      {
         "id": "uzun-ocak",
         "baslik": "16 Ocak sonrası için yeni videolar",
         "detay": "Haftada 3 Dusk Atlas, 1 Nur Gecesi uzun videosu"
+      },
+      {
+        "id": "mahalle",
+        "baslik": "Nur Gecesi: karda kapanan mahalle",
+        "detay": "İlk uzun Osmanlı mahallesi uyku hikâyesi"
       }
     ],
     "youtube": [
@@ -1226,14 +1226,14 @@
       "id": "buyume",
       "ad": "Büyüme Planı (24 Ara – 1 Mart)",
       "ikon": "🧭",
-      "kisa": "Önce uzun video: One Screw Left + Dusk Atlas",
+      "kisa": "Önce uzun video: tahta kasaba + Osmanlı mahallesi",
       "durum": "hazirlaniyor",
-      "ozet": "Karar (28 Ara araştırması): para uzun videodan gelecek. Kısa video, uzunun en çarpıcı anı olacak. 6 uzun simülasyondan hiçbiri 5.000 izlenmeyi geçmezse biçim değişir.",
+      "ozet": "Karar (29 Ara araştırması): insan bir kanala, adı olan kişileri yeniden görmek için abone oluyor. One Screw Left’te aynı tahta kasabanın insanları, Nur Gecesi’nde aynı Osmanlı mahallesi var. Para uzun videodan gelecek.",
       "adimlar": [
         {
-          "baslik": "Plan yenilendi (28 Ara)",
-          "detay": "Ağırlık: One Screw Left %35, Dusk Atlas %30, Asecko %15, Nur Gecesi %15, Noor at Night %5",
-          "zaman": "28 Ara",
+          "baslik": "Emek dağılımı (29 Ara)",
+          "detay": "One Screw Left %40, Nur Gecesi %30, Dusk Atlas %15, Asecko %10, Noor + Bakakaldın %5",
+          "zaman": "29 Ara",
           "durum": "yayinda"
         },
         {
@@ -1243,33 +1243,27 @@
           "durum": "hazirlaniyor"
         },
         {
-          "baslik": "One Screw Left: haftada 2 uzun simülasyon",
-          "detay": "İngilizce, 8–12 dakika. İlki: 1000 araba park etmeyi öğrendi, sonra tek kural değişti. Türkçesi Asecko’ya",
+          "baslik": "One Screw Left: tahta kasaba",
+          "detay": "100 kişi, 60 kişilik yiyecek, bir kış. Gerçek simülasyon, 15–25 dakika",
+          "zaman": "Ocak başı",
+          "durum": "hazirlaniyor"
+        },
+        {
+          "baslik": "Nur Gecesi: Osmanlı mahallesi",
+          "detay": "Karda kapanan mahalle, 45–60 dakika, kaynaklı uyku hikâyesi",
           "zaman": "Ocak başı",
           "durum": "sirada"
         },
         {
-          "baslik": "Dusk Atlas: haftada 3 uzun ses videosu",
-          "detay": "1 Türkçe arama, 1 saf frekans, 1 sıcak sahne. Her biri 2–3 saat",
+          "baslik": "Dusk Atlas: haftada 1–2 saf frekans",
+          "detay": "Türkçe arama kelimeleriyle",
           "zaman": "16 Oca sonrası",
           "durum": "sirada"
         },
         {
-          "baslik": "Nur Gecesi: haftada 1 uzun",
-          "detay": "Uyku zikri ya da kaynaklı kıssa derlemesi. İki deneme, tutarsa sürer",
-          "zaman": "16 Oca sonrası",
-          "durum": "sirada"
-        },
-        {
-          "baslik": "Yeni Short açılışı",
-          "detay": "Olay ilk karede başlar, 5–8. saniyede yeni terslik gelir, son kare başa bağlanır",
-          "zaman": "Yeni üretimde",
-          "durum": "sirada"
-        },
-        {
-          "baslik": "6. simülasyonda karar",
-          "detay": "Hiçbiri 5.000 izlenmeyi geçmezse biçim değişir. Haftada 2 ile yaklaşık 3 haftada belli olur",
-          "zaman": "Ocak sonu",
+          "baslik": "Karar kuralı",
+          "detay": "One Screw Left’te 6 uzundan hiçbiri 5.000’i, Nur Gecesi’nde 4 uzundan hiçbiri 3.000’i geçmezse biçim değişir",
+          "zaman": "Şubat başı",
           "durum": "sirada"
         },
         {
@@ -1279,58 +1273,10 @@
           "durum": "sirada"
         },
         {
-          "baslik": "Instagram izlenmesi: Reels yenilendi",
-          "detay": "Hesapta ceza yok. Siyah açılan 18 Reel yeni görünümle değiştirildi; izlenme sayısı panele geliyor. 1 Ocak'ta sonuca bakılacak",
-          "durum": "hazirlaniyor",
-          "zaman": "1 Oca"
-        },
-        {
           "baslik": "Ramazan serisi (4 video)",
           "detay": "İngilizce: Ramazan duaları (6 Ocak, hazırlanıyor), Kadir Gecesi (metni hazır, seslendirmesi yarıda). Türkçe: ikisinin metni hazır, seslendirme sırada",
           "durum": "sirada",
           "zaman": "Ramazan yaklaşınca"
-        },
-        {
-          "baslik": "Bir hikâye → çok çıktı hattı",
-          "detay": "Tek konu: TR+EN uzun, 2+2 Short, IG kaydırmalı, FB görseli; bulutta tek seferde",
-          "durum": "sirada",
-          "zaman": "Ocak"
-        },
-        {
-          "baslik": "Her pazartesi rakam raporu (otomatik, panelde)",
-          "detay": "Kanal kanal izlenme, abone, tıklanma, izlenme süresi; tutmayan format 2 haftada bırakılır",
-          "durum": "sirada",
-          "zaman": "Pazartesi"
-        },
-        {
-          "baslik": "Pazartesi 20 dk bakış (sen)",
-          "detay": "Raporu oku, 2–3 karara evet/hayır; fikir listesine bak",
-          "durum": "sirada",
-          "zaman": "Pazartesi"
-        },
-        {
-          "baslik": "1 Mart değerlendirmesi",
-          "detay": "Dondurulanlar (ürün tanıtımı, Pinterest, dublaj) burada; IG 5 bin olunca ürün tanıtımı",
-          "durum": "fikir",
-          "zaman": "1 Mar"
-        },
-        {
-          "baslik": "30 gece 30 Short (Ramazan boyunca numaralı seri)",
-          "detay": "Onayladın. Ramazan videolarından sonra hazırlanacak",
-          "durum": "sirada",
-          "zaman": "8 Şub öncesi"
-        },
-        {
-          "baslik": "1 saatlik İngilizce uyku hikâyeleri",
-          "detay": "Onayladın. Hazır videolar + yeni geçişler",
-          "durum": "sirada",
-          "zaman": "Ocak"
-        },
-        {
-          "baslik": "Son 10 gece: 5 kısa video",
-          "detay": "Onayladın. Kadir Gecesi'nin aranacağı tek geceler için",
-          "durum": "sirada",
-          "zaman": "Ramazan"
         }
       ]
     },
@@ -1338,15 +1284,21 @@
       "id": "dort-vida",
       "ad": "One Screw Left / Dört Vida",
       "ikon": "🔩",
-      "kisa": "Haftada 2 uzun simülasyon, İngilizce",
+      "kisa": "Aynı tahta kasaba, her videoda başka felaket",
       "durum": "hazirlaniyor",
       "ozet": "1000 abone şartı tamam (1460), eksik izlenme saati (501). Bu yüzden uzun yapay zeka simülasyonları önce buraya geliyor. 10 Ocak’a kadar olan kısa videolar aynen yayınlanıyor.",
       "adimlar": [
         {
-          "baslik": "UZUN 1: 1000 araba park etmeyi öğreniyor",
-          "detay": "Sonra tek kural değişiyor. Gerçek öğrenme, İngilizce ses, 8–12 dakika. Türkçesi Asecko’ya",
+          "baslik": "UZUN 2: Tahta kasaba, ilk kış",
+          "detay": "100 kişi, 60 kişilik yiyecek. Kimin kalacağını simülasyon belirliyor",
           "zaman": "Ocak başı",
-          "durum": "sirada"
+          "durum": "hazirlaniyor"
+        },
+        {
+          "baslik": "UZUN 1: 1000 araba park etmeyi öğreniyor",
+          "detay": "Yüklendi, 5 dakika, İngilizce. Türkçesi hazırlanıyor",
+          "zaman": "30 Ara 19:00",
+          "durum": "hazir"
         },
         {
           "baslik": "10 Ocak: kısa videolara bakış",
@@ -1532,7 +1484,7 @@
       "adimlar": [
         {
           "baslik": "One Screw Left simülasyonlarının Türkçesi",
-          "detay": "Haftada 2 uzun. Kısa videolarda aynı deney iki ayrı açılışla denenecek",
+          "detay": "Tahta kasabanın Türkçesi; önce 1000 arabanın Türkçesi",
           "zaman": "Ocak",
           "durum": "sirada"
         },
@@ -1665,6 +1617,89 @@
       ]
     },
     {
+      "id": "bakakaldin",
+      "ad": "Bakakaldın",
+      "ikon": "👀",
+      "kisa": "Deney izleyenin üstünde yapılır",
+      "durum": "hazirlaniyor",
+      "oncelik": 3,
+      "ozet": "Eski adı Kozmonope Bilim. Her video izleyene bir şey yaptırır: say, durdur, bul. Yeni biçimlerin denendiği kanal, bu yüzden buradan kısa sürede gelir beklenmiyor. Eski 28 video açık kalıyor.",
+      "linkler": [
+        {
+          "ad": "Kanalı aç",
+          "url": "https://www.youtube.com/@bakakaldin"
+        }
+      ],
+      "adimlar": [
+        {
+          "baslik": "12 Short sonunda karar",
+          "detay": "Ortanca izlenme 1.000’i geçmez ve hiçbiri 5.000’i bulmazsa fikir değişir",
+          "zaman": "Ocak sonu",
+          "durum": "sirada"
+        },
+        {
+          "baslik": "Ses filmi",
+          "detay": "Ekran boş, bütün olay sesle geçer; sonda çizimi açılır",
+          "zaman": "16 Oca sonrası",
+          "durum": "sirada"
+        },
+        {
+          "baslik": "UZUN: 8 dakikada 12 kere yanılacaksın",
+          "detay": "Tek oturuşluk deney, izleyen sonunda kendi sayısını yazar. Kısalar tutarsa",
+          "zaman": "Şubat",
+          "durum": "fikir"
+        },
+        {
+          "baslik": "Topu say, sonra arkaya bak",
+          "detay": "Topu sayarken sokakta 7 şey değişir · yüklendi",
+          "zaman": "29 Ara 18:00",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "Üç kapı da gri. Kırmızı olanı gördün mü?",
+          "detay": "16 saniye bakınca gri kapı kırmızı görünür · yüklendi",
+          "zaman": "31 Ara 18:00",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "Yumurta patlamadan videoyu durdur",
+          "detay": "Tam sıfırda durdurma oyunu · yüklendi",
+          "zaman": "2 Oca 18:00",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "Kasanın içinde ne var? Yakalarsan görürsün",
+          "detay": "Kasa yalnız 2 kare açılır · yüklendi",
+          "zaman": "5 Oca 18:00",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "Dünyanın en yavaş yarışı, canlı anlatım",
+          "detay": "Heyecanlı spiker, gerçek salyangoz hızı · yüklendi",
+          "zaman": "7 Oca 18:00",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "Bu ilandaki hatayı 8 saniyede bul",
+          "detay": "İki kez yazılmış kelimeyi bulma · yüklendi",
+          "zaman": "9 Oca 18:00",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "Hangi bilye havalanıyor? Gölgeye dikkat",
+          "detay": "Bilyeler aynı, yalnız gölge farklı · yüklendi",
+          "zaman": "12 Oca 18:00",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "Dolmuşta kaç kişi kaldı? Saymaya başla",
+          "detay": "İnen ve bineni sayma · yüklendi",
+          "zaman": "14 Oca 18:00",
+          "durum": "hazir"
+        }
+      ]
+    },
+    {
       "id": "ng-en",
       "ad": "Noor at Night",
       "ikon": "🌙",
@@ -1790,8 +1825,8 @@
       ],
       "adimlar": [
         {
-          "baslik": "Haftada 3 uzun ses videosu",
-          "detay": "1 Türkçe arama, 1 saf frekans, 1 sıcak sahne (kar kasabası, eski plak). Bebek uyku sesi 3 Ocak’ta deneniyor",
+          "baslik": "Haftada 1–2 uzun ses videosu",
+          "detay": "Saf frekans, Türkçe arama kelimeleriyle",
           "zaman": "16 Oca sonrası",
           "durum": "sirada"
         },
@@ -2197,13 +2232,7 @@
       ]
     }
   ],
-  "promptlar": [
-    {
-      "id": "uzun-sim-1",
-      "baslik": "Yeni sohbet: ilk uzun simülasyon",
-      "metin": "One Screw Left ilk uzun simülasyonu yap.\nÖnce CLAUDE.md, VIRAL_ARGE.md (\"Gelir yolu\") ve dortvida/PLAN.md oku. Konu: 1000 araba park etmeyi öğreniyor, sonra tek kural değişiyor. Gerçek öğrenme, 8–12 dakika, İngilizce ses; Türkçesi Asecko'ya. Ağır çizim bulutta. Onay bekleme."
-    }
-  ],
+  "promptlar": [],
   "raf": [
     {
       "id": "isim",

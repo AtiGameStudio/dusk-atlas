@@ -99,8 +99,8 @@ function benim() {
 // ---------- KOMUTA MERKEZİ ----------
 // YouTube 1 Şubat 2027'den sonra başvurana 8.000 saat istiyor (support.google.com/youtube/answer/12843009)
 const SAAT_HEDEF = () => Date.now() < Date.parse('2027-02-01T00:00:00+03:00') ? 4000 : 8000;
-const KANALLAR = [['ng', 'youtube', '☾'], ['en', 'p-ng-en', '🌙'], ['da', 'p-dusk', '🌆'], ['dv', 'p-dort-vida', '🔩'], ['ase', 'p-asecko', '🎬']];
-const PLT = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio', ig: '@nur_gecesi', fb: 'Facebook', ati: '@atigamestudio' };
+const KANALLAR = [['ng', 'youtube', '☾'], ['en', 'p-ng-en', '🌙'], ['da', 'p-dusk', '🌆'], ['dv', 'p-dort-vida', '🔩'], ['ase', 'p-asecko', '🎬'], ['bk', 'p-bakakaldin', '👀']];
+const PLT = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio', bk: 'Bakakaldın', ig: '@nur_gecesi', fb: 'Facebook', ati: '@atigamestudio' };
 let takvimSuz = 'hepsi';
 function olaylar() {
   const ol = [];
@@ -128,7 +128,7 @@ function komuta() {
   const atiIg = kart('ati', 'p-asecko-ig', IGI, [[n(ati?.followers_count), 'takipçi'], ma.some(x => x.izlenme != null) ? [top(ma, x => x.izlenme), 'izlenme'] : [top(ma, x => x.begeni), 'beğeni'], [n(ati?.media_count), 'gönderi']], '', '@atigamestudio');
   const marka = (ikon, ad, alt, ic) => `<div class="marka-grup"><h3>${ikon} ${ad} <small>${alt}</small></h3><div class="kanallar">${ic}</div></div>`;
   $('#kanallar').innerHTML = marka('☾', 'Nur Gecesi', 'YouTube, Instagram, Facebook', yk.ng + nurIg + nurFb) + marka('🎬', 'Asecko Studio', 'YouTube, Instagram', yk.ase + atiIg)
-    + `<div class="marka-sira">${marka('🌙', 'Noor at Night', 'İngilizce', yk.en)}${marka('🌆', 'Dusk Atlas', 'uyku ve odak', yk.da)}${marka('🔩', 'One Screw Left', 'İngilizce + Türkçe', yk.dv)}</div>`;
+    + `<div class="marka-sira">${marka('🌙', 'Noor at Night', 'İngilizce', yk.en)}${marka('🌆', 'Dusk Atlas', 'uyku ve odak', yk.da)}${marka('🔩', 'One Screw Left', 'İngilizce + Türkçe', yk.dv)}${marka('👀', 'Bakakaldın', 'Türkçe, deney alanı', yk.bk)}</div>`;
   const S = V.shopier, para = S && !S.hata ? S.ciro || 0 : 0;
   $('#para').innerHTML = `<div><b>${sayi(para)} TL</b><span>ürün satışı (toplam)</span></div><div><b>$0</b><span>YouTube geliri (henüz açılmadı)</span></div><div><b>$1.000 / ay</b><span>hedef</span></div>
     <p>YouTube reklam geliri için bir kanalda 1.000 abone ve ${sayi(SAAT_HEDEF())} saat uzun video izlenmesi gerekiyor. 1 Şubat'tan sonra başvurana 8.000 saat istenecek.</p>`;
@@ -244,7 +244,7 @@ async function ytIstat(k = 'ng', on = 'yt') {
 
 // ---------- BULUT YÜKLEME (YouTube) ----------
 const YT_DURUM = { bekliyor: ['Sırada', 'mavi'], yukleniyor: ['Yükleniyor…', 'altin'], kapak: ['Kapak konuyor…', 'altin'], son: ['Bitiriliyor…', 'altin'], tamam: ['Yüklendi ✓', 'yesil'], hata: ['Hata', 'kirmizi'] };
-const KANAL_AD = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio' };
+const KANAL_AD = { ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio', bk: 'Bakakaldın' };
 function ytSira(k = 'ng', hedef = '#yt-sira') {
   const l = [...(V.ytsira || [])].filter(g => (g.kanal || 'ng') === k).sort((a, b) => (b.eklendi || 0) - (a.eklendi || 0)).slice(0, 25);
   if (!$(hedef)) return;
@@ -259,7 +259,7 @@ function ytSira(k = 'ng', hedef = '#yt-sira') {
 }
 
 // ---------- PROJELER (sol menü kartları) ----------
-const KANAL_SAYFA = { 'ng-en': 'en', dusk: 'da', 'dort-vida': 'dv', asecko: 'ase' };
+const KANAL_SAYFA = { 'ng-en': 'en', dusk: 'da', 'dort-vida': 'dv', asecko: 'ase', bakakaldin: 'bk' };
 const kanalBolum = k => `<div class="istat" id="k${k}-istat"></div>
   <details class="analiz" open><summary>📊 Detaylı analiz</summary><div id="k${k}-analiz"></div></details>
   <h3 class="ara">Planlanan videolar (kanalda)</h3><div id="k${k}-plan"></div>
@@ -286,7 +286,7 @@ function shopierBolum() {
 }
 const OZEL_BOLUM = { facebook: fbBolum, gelir: shopierBolum };
 // Her marka kendi kutusunda, alt sayfalar aynı sırada: YouTube, Instagram, Facebook, Planlar. Kanalı olmayan projeler "Genel" kutusunda.
-const MARKA = [['asecko', 'TR', 1], ['ng-en', 'EN'], ['dusk', 'EN'], ['dort-vida', 'EN + TR']];
+const MARKA = [['asecko', 'TR', 1], ['ng-en', 'EN'], ['dusk', 'EN'], ['dort-vida', 'EN + TR'], ['bakakaldin', 'TR']];
 function igHesap(I, suz, ad) {  // Nur Gecesi dışındaki Instagram hesabı: sayılar, 14 gün, son gönderiler
   const h = I?.hesap, m = I?.medya || []; if (!h) return '<div class="bos">İstatistik bekleniyor (saatte bir güncellenir).</div>';
   let t = ''; for (let i = 0; i < 14; i++) { const gk = gunKey(new Date(Date.now() + i * 864e5)), l = V.sira.filter(g => suz(g) && gunKey(new Date(g.zaman)) === gk).sort((a, b) => new Date(a.zaman) - new Date(b.zaman)); if (l.length || i < 2) t += gunKutu(i, new Date(gk + 'T12:00:00+03:00'), l.map(g => gonderiSatir(g)).join('') || '<div class="slot bos-slot bosgun">Paylaşım yok</div>'); }
@@ -402,7 +402,7 @@ async function yukle() {
   const a = senin(), b = benim();
   $('#selam-alt').textContent = a ? `Sende ${a} iş var. Benim listemde ${b} iş var.` : `Senden beklenen bir şey yok. Benim listemde ${b} iş var.`;
   youtube(); instagram(); planlar(); ytSira(); projeler(); promptlar(); uyarilar();
-  for (const k of ['en', 'da', 'dv', 'ase']) { ytSira(k, `#k${k}-sira`); ytIstat(k, 'k' + k); }
+  for (const k of ['en', 'da', 'dv', 'ase', 'bk']) { ytSira(k, `#k${k}-sira`); ytIstat(k, 'k' + k); }
   if (YSK.ng) ytIstat(); komuta();
   const hedef = aktif?.startsWith('s-p-') ? aktif.slice(2) : (ilkSekme.startsWith('p-') && !V._ilk ? ilkSekme : null); V._ilk = 1;
   if (hedef) sekme(hedef);
