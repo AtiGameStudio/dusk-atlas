@@ -1,16 +1,7 @@
 {
-  "guncellendi": "2026-12-29T09:06:00+03:00",
-  "ozet": "Araştırma bitti, plan değişti: emek uzun videoya. Sırada One Screw Left için tahta kasaba simülasyonu, Nur Gecesi için uzun Osmanlı mahallesi uyku hikâyesi. Short'lar ocak ortasına kadar dolu.",
-  "senden": [
-    {
-      "id": "nurgecesi-plan",
-      "baslik": "Nur Gecesi: sıradaki videoları yükle",
-      "nasil": "D:\\NurGecesi\\YAYIN_PLANI.html'i aç, turuncu çerçeveli kart sıradaki. 'yeni hali iniyor' yazanı bekle.",
-      "secenekler": [
-        "Yaptım"
-      ]
-    }
-  ],
+  "guncellendi": "2026-12-29T10:22:00+03:00",
+  "ozet": "İki uzun video yolda. One Screw Left'in tahta kasabası (7:49) bulutta çiziliyor, 2 Ocak 19:00'a yüklenecek. Nur Gecesi'nin karda kapanan mahallesi (45 dakika) seslendiriliyor, 9 bölümün 7'si hazır. Short'lar ocak ortasına kadar dolu.",
+  "senden": [],
   "para": {
     "hedef_usd": 1000,
     "bu_ay_usd": 0,
@@ -675,6 +666,11 @@
       "zaman": "2026-12-28T22:49:00+03:00",
       "kim": "Claude",
       "ne": "Kozmonope Bilim baştan kuruldu, yeni adı Bakakaldın. İlk Short yarın 18:00'e planlandı."
+    },
+    {
+      "zaman": "2026-12-29T10:22:00+03:00",
+      "kim": "Claude",
+      "ne": "One Screw Left'in ikinci uzun videosu hazırlandı: 100 kişilik tahta kasaba, bir kış; şimdi bulutta çiziliyor. Nur Gecesi için 1621'de Boğaz'ın donduğu kışı anlatan 45 dakikalık uyku hikâyesinin metni, sahnesi ve kapağı bitti. 1000 araba videosunun Türkçesi bulut sırasına girdi."
     }
   ],
   "nur": {
@@ -693,7 +689,7 @@
       {
         "id": "mahalle",
         "baslik": "Nur Gecesi: karda kapanan mahalle",
-        "detay": "İlk uzun Osmanlı mahallesi uyku hikâyesi"
+        "detay": "45 dakika. Metin, sahne, kapak hazır; seslendirme 7/9, sonra bulutta çizim"
       }
     ],
     "youtube": [
@@ -1244,15 +1240,15 @@
         },
         {
           "baslik": "One Screw Left: tahta kasaba",
-          "detay": "100 kişi, 60 kişilik yiyecek, bir kış. Gerçek simülasyon, 15–25 dakika",
-          "zaman": "Ocak başı",
+          "detay": "100 kişi, 60 kişilik yiyecek, bir kış. Simülasyon, ses ve kapak bitti, görüntü bulutta çiziliyor. 7 dakika 49 saniye, İngilizce",
+          "zaman": "2 Oca 19:00",
           "durum": "hazirlaniyor"
         },
         {
           "baslik": "Nur Gecesi: Osmanlı mahallesi",
-          "detay": "Karda kapanan mahalle, 45–60 dakika, kaynaklı uyku hikâyesi",
+          "detay": "1621 kışı, 45 dakika, kaynaklı uyku hikâyesi. Metin, sahne ve kapak bitti, seslendirme 7/9",
           "zaman": "Ocak başı",
-          "durum": "sirada"
+          "durum": "hazirlaniyor"
         },
         {
           "baslik": "Dusk Atlas: haftada 1–2 saf frekans",
@@ -1290,13 +1286,13 @@
       "adimlar": [
         {
           "baslik": "UZUN 2: Tahta kasaba, ilk kış",
-          "detay": "100 kişi, 60 kişilik yiyecek. Kimin kalacağını simülasyon belirliyor",
-          "zaman": "Ocak başı",
+          "detay": "Hırsızlı kıştan 56 kişi sağ çıkıyor, dürüst kıştan 2. Görüntü bulutta çiziliyor",
+          "zaman": "2 Oca 19:00",
           "durum": "hazirlaniyor"
         },
         {
           "baslik": "UZUN 1: 1000 araba park etmeyi öğreniyor",
-          "detay": "Yüklendi, 5 dakika, İngilizce. Türkçesi hazırlanıyor",
+          "detay": "Yüklendi, 5 dakika, İngilizce. Türkçesinin kaydı bulut sırasında, 3 Ocak'ta Asecko'ya",
           "zaman": "30 Ara 19:00",
           "durum": "hazir"
         },
