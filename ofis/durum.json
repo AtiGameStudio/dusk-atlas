@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-30T08:27:48+03:00",
+  "guncellendi": "2026-12-30T13:37:28+03:00",
   "ozet": "Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
@@ -538,11 +538,6 @@
   ],
   "gunluk": [
     {
-      "zaman": "2026-12-25T15:40:00+03:00",
-      "kim": "Claude",
-      "ne": "Asecko Studio: “Bu ne? Terlik” (27 Ara 19:00) ve “Davulsuz halay” (28 Ara 19:30) YouTube ve Instagram'a planlandı. One Screw Left için göz yanılsaması, sesinden bil ve seviyeli test biçimleri onaylandı."
-    },
-    {
       "zaman": "2026-12-25T15:45:00+03:00",
       "kim": "Claude",
       "ne": "One Screw Left: 10 Ocak'a kadar 22 video yüklendi ve planlandı, Tahta Adamlar Ligi'nin 3 bölümü dahil. Türkçe ses ve altyazı eklendi. Dusk Atlas'ın 8 saatlik siyah ekranı (28 Ara) ve 3 saatlik 432 Hz videosu (4 Oca) bulutta hazırlanıyor."
@@ -736,6 +731,11 @@
       "zaman": "2026-12-30T08:27:48+03:00",
       "kim": "Claude",
       "ne": "Sabah kontrolü: bütün kuyruklar yerinde, bulutta hata yok. Nur Gecesi Instagram'da iki yoruma cevap yazıldı. One Screw Left'te hata veren Eyfel satırı 25 Aralık'ın bozuk kopyası; asıl video sağlam, 10 Ocak 20:00'de çıkacak."
+    },
+    {
+      "zaman": "2026-12-30T13:37:28+03:00",
+      "kim": "Claude",
+      "ne": "Yeni çocuk çizgi filmi: 22 saniyelik üçüncü deneme onaylandı. İlk hikâyenin üretimine geçiliyor."
     }
   ],
   "nur": {
@@ -1918,7 +1918,13 @@
         },
         {
           "baslik": "Sesli ve hareketli deneme sahnesi",
-          "detay": "20–30 saniye",
+          "detay": "22 saniye, 8 çekim; üçüncü deneme onaylandı",
+          "zaman": "30 Ara",
+          "durum": "yayinda"
+        },
+        {
+          "baslik": "İlk hikâyenin tamamı",
+          "detay": "Önce iki karakterin sesi seçilecek, sonra yaklaşık 6,5 dakika sahne sahne çizilecek",
           "zaman": "",
           "durum": "hazirlaniyor"
         },
