@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-29T22:19:56+03:00",
+  "guncellendi": "2026-12-30T08:27:48+03:00",
   "ozet": "Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
@@ -731,6 +731,11 @@
       "zaman": "2026-12-29T22:19:56+03:00",
       "kim": "Claude",
       "ne": "Yeni çocuk çizgi filmine başlandı: örnek diziler incelendi, üç karakter modellendi, ilk hikâyenin senaryosu yazıldı."
+    },
+    {
+      "zaman": "2026-12-30T08:27:48+03:00",
+      "kim": "Claude",
+      "ne": "Sabah kontrolü: bütün kuyruklar yerinde, bulutta hata yok. Nur Gecesi Instagram'da iki yoruma cevap yazıldı. One Screw Left'te hata veren Eyfel satırı 25 Aralık'ın bozuk kopyası; asıl video sağlam, 10 Ocak 20:00'de çıkacak."
     }
   ],
   "nur": {
