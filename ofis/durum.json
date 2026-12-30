@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-30T15:45:00+03:00",
+  "guncellendi": "2026-12-30T17:05:00+03:00",
   "ozet": "Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
@@ -741,6 +741,11 @@
       "zaman": "2026-12-30T15:45:00+03:00",
       "kim": "Claude",
       "ne": "Yeni çocuk çizgi filmi: ilk hikâyenin 6 bölümünün sahneleri hazır, 1. bölüm çizildi ve kontrol edildi. Hikâye tek odada kalmasın diye üç bölüm dışarıya taşındı."
+    },
+    {
+      "zaman": "2026-12-30T17:05:00+03:00",
+      "kim": "Claude",
+      "ne": "Çocuk çizgi filmi: ücretsiz çizim hakkı bugün doldu, 1. bölüm hazır, 5 bölüm kaldı. Çizim artık parça parça kaydediliyor. 2. hikâyenin senaryosu yazıldı."
     }
   ],
   "nur": {
