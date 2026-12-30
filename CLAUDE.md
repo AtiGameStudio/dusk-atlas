@@ -7,7 +7,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Türkçe, samimi ("abi", "kanka"). Kısa, sade, teknik terimsiz cevap. Plan anlatırken ne, nasıl, neden açık yazılır; geçiştirme.
 - Kullanıcı onaylayıcı; karar, plan ve uygulama Claude'da. Onay bekleme, deneme gösterme, kaliteyi kendin kontrol et. Soru sorarsa önce cevapla.
 - Kullanıcıya yalnız Claude'un yapamadığı kalır (giriş, şifre, telefon/kimlik doğrulama). Yapılmış iş önerme. Terminal komutu verme.
-- "Ne durumdayız" / "devam": aşağıdaki "Şu an"dan sürdür, BÜTÜN kanalları kontrol edip anlat.
+- "Ne durumdayız" / "devam": ÖNCE `araclar/github.ps1 al` çalıştır (öteki PC daha yeni olabilir) ve bu dosyayı yeniden oku, sonra "Şu an"dan sürdür, BÜTÜN kanalları kontrol edip anlat.
 - **Chrome:** sekmeyle iş biter bitmez, başka işe geçmeden kapat. Önce API/curl.
 - İş PC'si zayıf, SolidWorks açık olabilir: ağır render bulutta, yerelde düşük öncelik ve TEK iş (29 Ara'da 4 paralel kayıt PC'yi dondurdu, kullanıcı kızdı). Uzun kaydı kullanıcı başındayken başlatma. Ev PC'si ~21:00'de açık.
 - Masaüstüne klasör açma, İndirilenler'e video koyma (kullanıcı istemedikçe).
