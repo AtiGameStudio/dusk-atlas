@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-30T21:45:00+03:00",
-  "ozet": "Çocuk çizgi filminin ilk hikâyesi şarkılı girişiyle birlikte çizildi, son izleme kaldı. İkinci hikâyenin senaryosu hazır. Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
+  "guncellendi": "2026-12-30T23:00:00+03:00",
+  "ozet": "Çocuk çizgi filminin yeni şarkılı girişi bitti. İlk hikâyenin rötuşu sürüyor, yarısı yeniden çizildi. İkinci hikâyenin senaryosu hazır. Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -751,6 +751,11 @@
       "zaman": "2026-12-30T21:45:00+03:00",
       "kim": "Claude",
       "ne": "Çocuk çizgi filmi: ilk hikâyenin bütün bölümleri ve şarkılı girişi çizildi. Çizime kiralık ekran kartları eklendi, yalnız ücretsiz hak kullanılıyor; karttan çekim sınırı sıfır."
+    },
+    {
+      "zaman": "2026-12-30T22:50:00+03:00",
+      "kim": "Claude",
+      "ne": "Çocuk çizgi filmi: 31 saniyelik yeni giriş bitti ve onaylandı. İlk hikâyede duran 75 çekime kamera hareketi verildi, yarısı yeniden çizildi."
     }
   ],
   "nur": {
