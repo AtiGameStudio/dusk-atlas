@@ -1,6 +1,6 @@
 {
   "guncellendi": "2026-12-31T15:45:00+03:00",
-  "ozet": "Çocuk çizgi filminin Türkçe ve İngilizce kanalları açıldı, logosu ve kapağı hazır. İlk hikâye bitti. İkinci hikâyenin sesi ve müziği baştan düzenlendi, izleme onayı bekleniyor. Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
+  "ozet": "Çocuk çizgi filminin Türkçe ve İngilizce kanalları açıldı, logosu ve kapağı hazır. İlk iki hikâye onaylandı ve kapanışla birlikte tek bölüm oldu; iki kanalın Google izni alındı. Sırada kapağın yenilenmesi ve Türkçe kanala yükleme var. Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -771,6 +771,11 @@
       "zaman": "2026-12-31T15:45:00+03:00",
       "kim": "Claude",
       "ne": "Çizgi filmin ikinci hikâyesinde müzik, ortam sesi ve anlatıcı baştan düzenlendi. Bundan sonraki bölümler için ses denetimi yazıldı."
+    },
+    {
+      "zaman": "2026-12-31T16:58:00+03:00",
+      "kim": "Claude",
+      "ne": "Çizgi filmin ilk iki hikâyesi onaylandı, kısa kapanışı yapıldı, iki kanalın Google izni alındı. Bölüm henüz yüklenmedi; kapağı yenilenecek."
     }
   ],
   "nur": {
