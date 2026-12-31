@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2026-12-31T13:00:00+03:00",
-  "ozet": "Çocuk çizgi filminin Türkçe ve İngilizce kanalları açıldı, logosu ve kapağı hazır. İlk hikâye bitti. İkinci hikâyenin yarısı çizildi, kalan sesler yarın. Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
+  "guncellendi": "2026-12-31T14:30:00+03:00",
+  "ozet": "Çocuk çizgi filminin Türkçe ve İngilizce kanalları açıldı, logosu ve kapağı hazır. İlk hikâye bitti. İkinci hikâyenin sesleri ve çizimi de bitti, birleştiriliyor. Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -761,6 +761,11 @@
       "zaman": "2026-12-31T13:00:00+03:00",
       "kim": "Claude",
       "ne": "Çocuk çizgi filmi: Türkçe ve İngilizce kanallar açıldı, logo ve kapak hazırlandı. İlk hikâye bitti, ikinci hikâyenin ilk yarısı çizildi."
+    },
+    {
+      "zaman": "2026-12-31T14:30:00+03:00",
+      "kim": "Claude",
+      "ne": "Çocuk çizgi filmi ofise taşındı. İlk hikâyenin son düzeltmeleri yapıldı, ikinci hikâyenin sesleri ve çizimi bitti."
     }
   ],
   "nur": {
@@ -1917,11 +1922,11 @@
     },
     {
       "id": "cocuk-dizi",
-      "ad": "Yeni çocuk çizgi filmi",
+      "ad": "Çizgi Film",
       "ikon": "🐌",
       "kisa": "Yavaş tempolu, gerçek 3D okul öncesi dizi",
       "durum": "hazirlaniyor",
-      "ozet": "Okul öncesi için az uyarıcılı, anlatıcılı çizgi film. Türkçe ve İngilizce iki ayrı kanal olacak. İlk 3 bölüm hazır olmadan kanal açılmaz; adı marka kontrolünden sonra buraya yazılacak.",
+      "ozet": "Okul öncesi için az uyarıcılı, anlatıcılı 3D dizi. Türkçe ve İngilizce iki ayrı kanal açıldı, ikisi de boş. İlk bölüm iki hikâyeden oluşuyor; kullanıcı izleyip onaylayınca önce Türkçesi yayınlanır. Kanal adı ilk yayınla birlikte buraya yazılacak.",
       "adimlar": [
         {
           "baslik": "Örnek dizileri inceleme",
@@ -1949,9 +1954,9 @@
         },
         {
           "baslik": "İlk hikâyenin tamamı",
-          "detay": "6 bölüm ve şarkılı giriş çizildi, birleştirildi; izleyip düzeltme kaldı",
-          "zaman": "30 Ara",
-          "durum": "hazirlaniyor"
+          "detay": "6,4 dakika; kullanıcı izledi, son düzeltmeler yapıldı",
+          "zaman": "31 Ara",
+          "durum": "hazir"
         },
         {
           "baslik": "İkinci hikâyenin senaryosu",
@@ -1960,10 +1965,46 @@
           "durum": "yayinda"
         },
         {
-          "baslik": "İlk 3 bölüm, sonra kanallar",
-          "detay": "Her bölümde iki hikâye, 12–13 dakika",
+          "baslik": "Kanallar, logo ve kapak",
+          "detay": "Türkçe ve İngilizce kanallar açıldı ve doğrulandı",
+          "zaman": "31 Ara",
+          "durum": "yayinda"
+        },
+        {
+          "baslik": "İkinci hikâyenin tamamı",
+          "detay": "6 dakika; sesleri ve çizimi bitti, birleştiriliyor",
+          "zaman": "31 Ara",
+          "durum": "hazirlaniyor"
+        },
+        {
+          "baslik": "İlk bölüm Türkçe kanalda",
+          "detay": "İki hikâye birlikte, 12 dakikadan uzun; kullanıcı onayından sonra",
           "zaman": "",
           "durum": "sirada"
+        },
+        {
+          "baslik": "İlk bölümün İngilizcesi",
+          "detay": "İngilizce sesler, şarkı ve ağız hareketleri",
+          "zaman": "",
+          "durum": "sirada"
+        },
+        {
+          "baslik": "Haftada en az 1 yeni bölüm + Shorts",
+          "detay": "Paylaşmak, farklı olanı oyuna almak, özür dilemek gibi konular",
+          "zaman": "",
+          "durum": "fikir"
+        },
+        {
+          "baslik": "İlk şarkı klibi",
+          "detay": "Yaklaşık 2 dakika, hızlı ve neşeli",
+          "zaman": "",
+          "durum": "fikir"
+        },
+        {
+          "baslik": "Derlemeler",
+          "detay": "4-5 hikâyede 30 dakika, 9-10 hikâyede 1 saat",
+          "zaman": "",
+          "durum": "fikir"
         }
       ]
     },
