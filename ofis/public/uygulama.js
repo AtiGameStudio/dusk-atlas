@@ -101,6 +101,7 @@ function benim() {
 const SAAT_HEDEF = () => Date.now() < Date.parse('2027-02-01T00:00:00+03:00') ? 4000 : 8000;
 const KANALLAR = [['cf', 'p-cocuk-dizi', '🐌'], ['cfe', 'p-cocuk-dizi-en', '🐌'], ['ng', 'youtube', '☾'], ['en', 'p-ng-en', '🌙'], ['da', 'p-dusk', '🌆'], ['dv', 'p-dort-vida', '🔩'], ['ase', 'p-asecko', '🎬'], ['bk', 'p-bakakaldin', '👀']];
 const PLT = { cf: 'Çizgi Film TR', cfe: 'Çizgi Film EN', ng: 'Nur Gecesi', en: 'Noor at Night', da: 'Dusk Atlas', dv: 'One Screw Left', ase: 'Asecko Studio', bk: 'Bakakaldın', ig: '@nur_gecesi', fb: 'Facebook', ati: '@atigamestudio' };
+const CZ = d => esc(V?.cizgiAd?.[d] || 'Çizgi Film');  // dizinin adı açık depoda yazmaz, KV 'cizgi:ad'dan gelir
 let takvimSuz = 'hepsi';
 function olaylar() {
   const ol = [];
@@ -127,7 +128,7 @@ function komuta() {
   const nurFb = kart('fb', 'p-facebook', '<i class="nokta fb"></i>', [[n(fb.takipci), 'takipçi'], [n(V.fb?.ins28?.page_media_view), 'görüntülenme (28 gün)'], [n((V.fb?.gonderi || []).length), 'gönderi']], '', 'Facebook');
   const atiIg = kart('ati', 'p-asecko-ig', IGI, [[n(ati?.followers_count), 'takipçi'], ma.some(x => x.izlenme != null) ? [top(ma, x => x.izlenme), 'izlenme'] : [top(ma, x => x.begeni), 'beğeni'], [n(ati?.media_count), 'gönderi']], '', '@atigamestudio');
   const marka = (ikon, ad, alt, ic) => `<div class="marka-grup"><h3>${ikon} ${ad} <small>${alt}</small></h3><div class="kanallar">${ic}</div></div>`;
-  $('#kanallar').innerHTML = marka('🐌', 'Çizgi Film', 'okul öncesi 3D dizi, Türkçe ve İngilizce', yk.cf + yk.cfe) + marka('☾', 'Nur Gecesi', 'YouTube, Instagram, Facebook', yk.ng + nurIg + nurFb) + marka('🎬', 'Asecko Studio', 'YouTube, Instagram', yk.ase + atiIg)
+  $('#kanallar').innerHTML = marka('🐌', CZ('tr'), 'okul öncesi 3D dizi, Türkçe ve İngilizce', yk.cf + yk.cfe) + marka('☾', 'Nur Gecesi', 'YouTube, Instagram, Facebook', yk.ng + nurIg + nurFb) + marka('🎬', 'Asecko Studio', 'YouTube, Instagram', yk.ase + atiIg)
     + `<div class="marka-sira">${marka('🌙', 'Noor at Night', 'İngilizce', yk.en)}${marka('🌆', 'Dusk Atlas', 'uyku ve odak', yk.da)}${marka('🔩', 'One Screw Left', 'İngilizce + Türkçe', yk.dv)}${marka('👀', 'Bakakaldın', 'Türkçe, deney alanı', yk.bk)}</div>`;
   const S = V.shopier, para = S && !S.hata ? S.ciro || 0 : 0;
   $('#para').innerHTML = `<div><b>${sayi(para)} TL</b><span>ürün satışı (toplam)</span></div><div><b>$0</b><span>YouTube geliri (henüz açılmadı)</span></div><div><b>$1.000 / ay</b><span>hedef</span></div>
@@ -303,7 +304,7 @@ function projeler() {
   const Y = '<i class="nokta yt"></i>YouTube', I = '<i class="nokta ig"></i>Instagram';
   const markali = new Set([...MARKA.map(m => m[0]), 'facebook', 'cocuk-dizi']), genel = P.filter(p => !markali.has(p.id));
   const cz = bul('cocuk-dizi');  // Nur Gecesi'nin üstünde
-  $('#cizgi-menu').innerHTML = cz ? `<div class="kg"><div class="kg-bas">🐌 Çizgi Film <small>TR + EN</small></div>${dg('p-cocuk-dizi', Y + ' Türkçe')}${dg('p-cocuk-dizi-en', Y + ' İngilizce')}${dg('p-cocuk-dizi-plan', '📋 Planlar')}</div>` : '';
+  $('#cizgi-menu').innerHTML = cz ? `<div class="kg"><div class="kg-bas">🐌 ${CZ('tr')} <small>TR + EN</small></div>${dg('p-cocuk-dizi', Y + ' Türkçe')}${dg('p-cocuk-dizi-en', Y + ' İngilizce')}${dg('p-cocuk-dizi-plan', '📋 Planlar')}</div>` : '';
   $('#proje-menu').innerHTML = MARKA.filter(([id]) => bul(id)).map(([id, dil, ig]) => { const p = bul(id); return `<div class="kg"><div class="kg-bas"><span>${esc(p.ikon || '•')} ${esc(p.ad.split(' / ')[0])}</span> <small>${dil}</small></div>${dg('p-' + id, Y)}${ig ? dg(`p-${id}-ig`, I) : ''}${dg(`p-${id}-plan`, '📋 Planlar')}</div>`; }).join('')
     + (genel.length ? `<div class="kg"><div class="kg-bas"><span>🗂 Genel</span></div>${genel.map(p => dg('p-' + p.id, `${esc(p.ikon || '•')} ${esc(p.ad.replace(/ \(.*/, ''))}`)).join('')}</div>` : '');
   const say = (id, bas, ic) => `<section id="s-p-${id}" class="sayfa ${location.hash === '#p-' + id ? 'aktif' : ''}"><div class="sayfa-bas"><h1>${bas}</h1></div>${ic}</section>`;
@@ -312,7 +313,7 @@ function projeler() {
   const ozet = p => p.ozet ? `<div class="proje-ozet">${esc(p.ozet)}</div>` : '';
   const kut = p => (p.istat || []).length ? `<div class="istat">${p.istat.map(x => `<div class="kutu"><b>${esc(x.deger)}</b><span>${esc(x.etiket)}</span></div>`).join('')}</div>` : '';
   $('#proje-sayfalar').innerHTML = P.map(p => { const m = MARKA.find(x => x[0] === p.id), ad = esc(p.ad), d = PLAN_DURUM[p.durum] || PLAN_DURUM.fikir;
-    if (p.id === 'cocuk-dizi') return say(p.id, 'YouTube · Çizgi Film Türkçe', link(p) + kanalBolum('cf')) + say(p.id + '-en', 'YouTube · Çizgi Film İngilizce', link(p) + kanalBolum('cfe')) + say(p.id + '-plan', 'Planlar · Çizgi Film', ozet(p) + kut(p) + adimlar(p));
+    if (p.id === 'cocuk-dizi') return say(p.id, `YouTube · ${CZ('tr')}`, link(p) + kanalBolum('cf')) + say(p.id + '-en', `YouTube · ${CZ('en')}`, link(p) + kanalBolum('cfe')) + say(p.id + '-plan', `Planlar · ${CZ('tr')}`, ozet(p) + kut(p) + adimlar(p));
     if (m) return say(p.id, `YouTube · ${ad}`, link(p) + kanalBolum(KANAL_SAYFA[p.id])) + (m[2] ? say(p.id + '-ig', 'Instagram <a class="hesap" href="https://www.instagram.com/atigamestudio/" target="_blank" rel="noopener">@atigamestudio ↗</a>', igHesap(V.istatAti, atiMi)) : '') + say(p.id + '-plan', `Planlar · ${ad}`, ozet(p) + kut(p) + adimlar(p));
     return say(p.id, `${esc(p.ikon || '')} ${ad} <span class="durum d-${d[1]}">${d[0]}</span>`, ozet(p) + link(p) + kut(p) + (OZEL_BOLUM[p.id] ? OZEL_BOLUM[p.id]() : '') + '<h3 class="ara">Adımlar</h3>' + adimlar(p)); }).join('');
 }
@@ -398,7 +399,7 @@ function instagram() {
 
 async function yukle() {
   const [p, y] = await Promise.all([fetch('/api/panel').then(r => r.json()), YT ? YT : fetch('/veri/yt.json?' + Date.now()).then(r => r.json())]);
-  V = p; YT = y; V.tamamlar ||= {}; V.yuklendi ||= {};
+  V = p; YT = y; PLT.cf = KANAL_AD.cf = CZ('tr'); PLT.cfe = KANAL_AD.cfe = CZ('en'); V.tamamlar ||= {}; V.yuklendi ||= {};
   const aktif = document.querySelector('.sayfa.aktif')?.id;
   const now = new Date();
   $('#tarih').textContent = gunAd(now);
