@@ -1,0 +1,133 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "tohum": 38,
+ "paragraf": [
+  {
+   "soz": "Markette kendini yere attı, herkes bize baktı. Ben nerede hata yaptım?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "Markette kendini yere attı",
+     "altyazi": "",
+     "bebek": "aglar",
+     "renk": "#f26b4e",
+     "altsiz": true
+    }
+   ]
+  },
+  {
+   "soz": "Hata değil, yaşı bu. {1} Öfke nöbetleri on sekizinci ay civarında başlar, dört yaşında çok azalır. Markette olması da çok yaygın.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "Hata değil",
+     "altyazi": "yaşı bu",
+     "bebek": "aglar",
+     "renk": "#6b4a8c"
+    },
+    {
+     "tip": "buyuk",
+     "yazi": "18 ay – 4 yaş",
+     "altyazi": "başlar, sonra azalır",
+     "bebek": "bakar",
+     "renk": "#2f6f9f"
+    }
+   ]
+  },
+  {
+   "soz": "Çünkü anlatmak istediği çok şey var ama anlatamıyor. Konuştukça nöbetler de azalır.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "52242",
+     "kbas": 1,
+     "a": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      1.05
+     ],
+     "yazi": "Konuştukça azalıyor",
+     "ustte": true
+    }
+   ]
+  },
+  {
+   "soz": "O an üç şey işe yarar. Aç mı, yorgun mu, ona bak. Dikkatini başka bir şeye çek. Hayır dediysen hayırda kal.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "liste",
+     "bas": "O an ne yapmalı?",
+     "madde": [
+      "Aç mı, yorgun mu?",
+      "Dikkatini dağıt",
+      "Hayır dediysen hayırda kal"
+     ],
+     "an": [
+      0.2,
+      0.48,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bağırmak nöbeti bitirmiyor. {1} Bunu dün markette kızaran anneye gönder.",
+   "ara": 0.15,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "Bağırma",
+     "altyazi": "nöbeti bitirmiyor",
+     "bebek": "aglar",
+     "renk": "#4a1f2e"
+    },
+    {
+     "tip": "tablo",
+     "klip": "52242",
+     "kbas": 7,
+     "a": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      1.05
+     ],
+     "yazi": "O anneye gönder",
+     "ustte": true
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "url": "https://www.nhs.uk/baby/babys-development/behaviour/temper-tantrums/",
+   "kanit": "start at around 18 months; By the age of 4, tantrums are far less common; Once a child can talk more, they're less likely to have tantrums; Tantrums often happen in shops; tired or hungry; find something to distract them; do not change your mind; shouting back will not end the tantrum"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu"
+ },
+ "uyarisiz": "davranış önerisi, hastalık belirtisi yok"
+}

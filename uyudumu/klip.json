@@ -26,7 +26,8 @@
   "tarif": "A mother and her little baby sit on the floor of their house, playing together with toys and stuffed animals, having fun on Mother&#39;s Day.",
   "lisans": "Free",
   "boy": 720,
-  "bakildi": "anne bebeği kaldırıp seviyor, ayakta"
+  "bakildi": "anne bebeği kaldırıp seviyor, ayakta",
+  "inen": 1080
  },
  "8579": {
   "yol": "/free-stock-video/cute-laughing-baby-rolls-over-on-bed-8579/",
@@ -62,7 +63,9 @@
  },
  "7678": {
   "yol": "/free-stock-video/young-baby-being-raised-in-the-air-7678/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "49963": {
   "yol": "/free-stock-video/a-baby-on-tummy-time-with-dummy-in-his-mouth-49963/",
@@ -236,7 +239,11 @@
  },
  "101143": {
   "yol": "/free-stock-video/sonogram-against-pregnant-belly-101143/",
-  "tarif": "A close-up shot of a pregnant belly with a sonogram photo gently pressed against it. This meaningful visual is ideal for motherhood and pregnancy content, emotional storytelling, or maternity branding visuals."
+  "tarif": "A close-up shot of a pregnant belly with a sonogram photo gently pressed against it. This meaningful visual is ideal for motherhood and pregnancy content, emotional storytelling, or maternity branding visuals.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "giyinik karında ultrason kâğıdı, eller"
  },
  "101130": {
   "yol": "/free-stock-video/expecting-mom-smiling-at-baby-bump-101130/",
@@ -248,7 +255,11 @@
  },
  "101133": {
   "yol": "/free-stock-video/pregnant-woman-sighing-with-joy-101133/",
-  "tarif": "A pregnant woman sighs with happiness, her face glowing with anticipation for her soon-to-be-born baby. This heartfelt moment is perfect for Mother&#39;s Day visuals, maternity and pregnancy campaigns, or emotional motherhood storytelling."
+  "tarif": "A pregnant woman sighs with happiness, her face glowing with anticipation for her soon-to-be-born baby. This heartfelt moment is perfect for Mother&#39;s Day visuals, maternity and pregnancy campaigns, or emotional motherhood storytelling.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "karından yüze çıkar; 9. sn sonrası gülümseyen hamile yüzü"
  },
  "101132": {
   "yol": "/free-stock-video/pregnant-woman-resting-on-couch-101132/",
@@ -292,7 +303,11 @@
  },
  "101145": {
   "yol": "/free-stock-video/pregnant-woman-admiring-sonogram-101145/",
-  "tarif": "A pregnant woman holds a sonogram against her baby bump, then looks at it with a loving expression full of anticipation. This heartfelt moment is ideal for projects related to pregnancy and motherhood."
+  "tarif": "A pregnant woman holds a sonogram against her baby bump, then looks at it with a loving expression full of anticipation. This heartfelt moment is ideal for projects related to pregnancy and motherhood.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "DİKKAT 8. sn sonrası yeşil perde kalıntısı"
  },
  "101151": {
   "yol": "/free-stock-video/woman-admiring-sonogram-and-baby-bump-101151/",
@@ -328,11 +343,15 @@
  },
  "12967": {
   "yol": "/free-stock-video/mother-massaging-baby-feet-12967/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "27761": {
   "yol": "/free-stock-video/mother-and-baby-walking-in-the-sun-27761/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "11069": {
   "yol": "/free-stock-video/monkey-mother-and-baby-11069/",
@@ -354,7 +373,9 @@
  },
  "25999": {
   "yol": "/free-stock-video/mother-and-baby-swaying-in-the-park-25999/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "24898": {
   "yol": "/free-stock-video/mother-and-baby-unpacking-shopping-24898/",
@@ -382,7 +403,9 @@
  },
  "16187": {
   "yol": "/free-stock-video/baby-clapping-their-hands-16187/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "48171": {
   "yol": "/free-stock-video/young-girl-running-away-from-the-camera-in-a-park-48171/",
@@ -406,11 +429,15 @@
  },
  "16180": {
   "yol": "/free-stock-video/toddler-playing-with-a-homemade-toy-16180/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "11671": {
   "yol": "/free-stock-video/baby-smiling-on-the-sofa-11671/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "16268": {
   "yol": "/free-stock-video/toddler-holding-flowers-16268/",
@@ -430,15 +457,21 @@
  },
  "21713": {
   "yol": "/free-stock-video/happy-toddler-chasing-the-camera-21713/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "25994": {
   "yol": "/free-stock-video/toddler-holding-a-small-ball-25994/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "11554": {
   "yol": "/free-stock-video/toddler-running-through-grass-11554/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "7833": {
   "yol": "/free-stock-video/young-child-sitting-down-7833/",
@@ -466,7 +499,9 @@
  },
  "21868": {
   "yol": "/free-stock-video/toddler-talking-on-the-phone-21868/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "21702": {
   "yol": "/free-stock-video/boy-smiling-in-an-orange-room-21702/",
@@ -504,11 +539,19 @@
  },
  "10388": {
   "yol": "/free-stock-video/mother-and-daughter-reading-a-book-before-bed-10388/",
-  "tarif": "Mother and her little daughter reading a book together, hugging each other before bed, lying on a bed with their pajamas on in the bedroom."
+  "tarif": "Mother and her little daughter reading a book together, hugging each other before bed, lying on a bed with their pajamas on in the bedroom.",
+  "lisans": "Free",
+  "boy": 720,
+  "inen": 1080,
+  "bakildi": "yatakta kitap okuyan anne kız"
  },
  "52242": {
   "yol": "/free-stock-video/a-young-mother-sitting-on-the-couch-hugs-her-little-52242/",
-  "tarif": "A young mother, sitting comfortably on the couch, wraps her arms lovingly around her little daughter. The child, nestled in her mother’s embrace, plays with colorful paper hearts, their bond evident in the tender moment they share."
+  "tarif": "A young mother, sitting comfortably on the couch, wraps her arms lovingly around her little daughter. The child, nestled in her mother’s embrace, plays with colorful paper hearts, their bond evident in the tender moment they share.",
+  "lisans": "Free",
+  "boy": 720,
+  "inen": 1080,
+  "bakildi": "anne kucağında kâğıt kesen ~5 yaş kız, çocuk makası"
  },
  "49946": {
   "yol": "/free-stock-video/baby-playing-while-being-cared-for-by-his-mother-49946/",
@@ -552,7 +595,10 @@
  },
  "40349": {
   "yol": "/free-stock-video/loving-mother-and-daughter-40349/",
-  "tarif": "Loving mother and daughter hug and touch noses on a picnic."
+  "tarif": "Loving mother and daughter hug and touch noses on a picnic.",
+  "lisans": "Free",
+  "boy": 720,
+  "inen": 1080
  },
  "101371": {
   "yol": "/free-stock-video/mom-helping-daughter-get-ready-101371/",
@@ -616,7 +662,9 @@
  },
  "28856": {
   "yol": "/free-stock-video/mom-comforting-his-crying-girl-28856/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "8727": {
   "yol": "/free-stock-video/mom-and-daughter-with-vacuum-cleaners-cleaning-a-room-8727/",
@@ -756,7 +804,9 @@
  },
  "22081": {
   "yol": "/free-stock-video/newborn-baby-crying-22081/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "40421": {
   "yol": "/free-stock-video/mother-hugs-her-crying-daughter-40421/",
@@ -804,7 +854,9 @@
  },
  "14572": {
   "yol": "/free-stock-video/newborn-baby-sleeping-on-his-back-14572/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "30905": {
   "yol": "/free-stock-video/newborn-baby-having-a-nap-30905/",

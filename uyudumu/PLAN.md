@@ -31,8 +31,11 @@ Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, sa�
 - `yatak` sonunda söz verildi: sıradaki uzun "bebeğin seni gerçekte nasıl görüyor".
 - Eski One Screw Left videolarının hepsi gizli (silinmedi; `arge/osl_gizle.py ac` geri açar). Türkçeleri Asecko'ya gidiyor: `asecko/PLAN.md`.
 
-## Kaldığı yer (1 Oca 2027, akşamüstü)
-- Instagram'ın ilk gönderisi kuyrukta: "Sağdığım süt kaç saat dayanır?" (7 sayfa, 1 Oca 20:30, `uyudumu/ig/sut.js`). Yayından sonra `ig.py log` ile doğrula. İkincisi "Bebeğim ne zaman yürür?" 2 Oca 20:30 (`ig/yuru.js`).
-- `yatak`, `s_aglama`, `s_gor`, `s_ses` görüntüsü gerçek kliplerle kuruldu ve gözle denetlendi (`node uyudumu/onizle.js <ad>...`, ses gerekmez). Eski tablolar çıkarıldı. SIRADA: 2 Oca 11:00 sonrası `UCRETLI=1 python uyudumu/ses.py <ad>` → `cek.js` → `kapi.py video` + `onay` → kapak → `uy.py yukle`.
-- Klip kuralı: `klip.py al` lisansı okur ve sitenin Full HD düğmesinden indirir, `kare` ile çizime hazırlar. Görüntüde klip başlangıcı `kbas` (`bas` listenin başlığı ve sayacın başıdır). `101140`ın ilk 9 saniyesinde yeşil perde kalıntısı var.
-- Başlık yüzün üstüne binmez: kutu altta, yüz alttaysa `ustte: true`.
+## Kaldığı yer (1 Oca 2027, 16:15)
+- **Tempo: günde 2 video** (kullanıcı; bir süre sonra 1'e iner), 12:30 ve 20:00. YÜKLENDİ ve planlandı: 2–7 Oca arası her gün 2 (uzun `yatak` 2 Oca 20:00, gerisi Short). Kimlikler `videolar.json`. SIRADA: 8 Oca'dan ay sonuna yeni parti; her gün 2, içinde en az haftada 2 uzun (gaz çıkarma, kahvaltı, ne zaman konuşur, doğum nasıl başlar).
+- **SES DENEMESİ (kullanıcı, 1 Oca):** kucak Reel'indeki Sulafat "AI gibi duruyor". Yüklenenlere DOKUNMA. Sonraki partide önce `Kore` (güçlü, sert), sonra `Leda`. Denenecek: okuma üslubu, duraklar, konuşma dili. Önce üslup talimatının sesli okunmadığını dinleyerek doğrula. `ses.py` içindeki tek anlatıcı kilidi deneme için açılacak, kazanan belli olunca yeniden kilitlenecek.
+- **Instagram:** 2–9 Oca planlı: Reel 13:00, kaydırmalı ya da ikinci Reel 20:30. Özel gönderiler `ig/sut.js`, `ig/yuru.js`, `ig/uclu.js` (beşik, bez, ek gıda). Reel dosyası 25 MB altı olmalı, büyükse `cikti/ig/<ad>_ig.mp4`.
+- **Ses hakkı:** ücretli anahtar çalışıyor (`UCRETLI=1`), günde model başına ~100 istek, 11:00'de yenilenir. Biten, ücretsiz 3 anahtarın hakkıydı.
+- Üretim: `bash uyudumu/cikti/toplu.sh <ad...>` seslendirip çizer → `kapi.py video` → kare tablosuna bak → kapak (Short'ta ilk kare) → `kapi.py onay` → `nurgecesi/uy.py yukle`. Küçük whisper sağlam sesin yerine TV jeneriği yazarsa `ses.py` orta modele dinletir.
+- Tutma gerekçesi: diş, yürüme, konuşma, ek gıda, süt ölçülmüş aramaya dayanıyor; kucak, tat, beyin, ses, öfke tahmin. 8 Oca'da karşılaştır.
+- Klip kuralı: `klip.py al` lisansı okur, `kare` ile çizime hazırlar. Klip başlangıcı `kbas` (`bas` liste başlığı ve sayaç başı). `101140`ın ilk 9 saniyesinde yeşil perde kalıntısı var. Başlık yüze binmez; yüz alttaysa `ustte: true`.

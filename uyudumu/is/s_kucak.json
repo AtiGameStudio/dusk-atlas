@@ -1,0 +1,197 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "tohum": 14,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "paragraf": [
+  {
+   "soz": "Herkes, kucağa alma, alışır diyor. Bebeğim kucakta şımarır mı?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49970",
+     "kbas": 0,
+     "a": [
+      0.57,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.57,
+      0.5,
+      1.05
+     ],
+     "yazi": "Kucağa alınca\nşımarır mı?",
+     "altsiz": true
+    }
+   ]
+  },
+  {
+   "soz": "Hayır. {1} Amerikan Pediatri Akademisi açık yazıyor: küçük bir bebeği ilgiyle şımartamazsın.",
+   "ara": 0.35,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49957",
+     "kbas": 0,
+     "a": [
+      0.36,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.36,
+      0.5,
+      1.05
+     ],
+     "yazi": "Hayır."
+    },
+    {
+     "tip": "tablo",
+     "klip": "49958",
+     "kbas": 2,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.05
+     ],
+     "yazi": "İlgiyle şımartamazsın"
+    }
+   ]
+  },
+  {
+   "soz": "Bunu denediler de. Doksan dokuz anne ve bebeği iki gruba ayırdılar. {1} Altı haftalıkken, gün içinde daha çok kucakta taşınan bebekler yüzde kırk üç daha az ağladı.",
+   "ara": 0.35,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49971",
+     "kbas": 3,
+     "a": [
+      0.6,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.6,
+      0.5,
+      1.05
+     ],
+     "yazi": "99 anne ve bebek"
+    },
+    {
+     "tip": "cubuk",
+     "bas": "Günde ne kadar ağladı?",
+     "veri": [
+      [
+       "her zamanki gibi",
+       130,
+       "2 sa 10 dk"
+      ],
+      [
+       "daha çok kucakta",
+       74,
+       "1 sa 14 dk",
+       "#8fd6b4"
+      ]
+     ],
+     "max": 190,
+     "not": "6. hafta · Hunziker ve Barr, Pediatrics, 1986"
+    }
+   ]
+  },
+  {
+   "soz": "Kolikli bebeklerde bu fark çıkmadı, orada suçu kendinde arama. {1} Ateşi varsa ya da emmiyorsa doktorunu ara. {2} Bunu sana alıştırma diyen kişiye gönder.",
+   "ara": 0.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49955",
+     "kbas": 9,
+     "a": [
+      0.64,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.64,
+      0.5,
+      1.05
+     ],
+     "yazi": "Kolikte fark çıkmadı",
+     "ustte": true
+    },
+    {
+     "tip": "liste",
+     "bas": "Doktorunu ara",
+     "madde": [
+      "Ateşi varsa",
+      "Emmiyorsa"
+     ],
+     "an": [
+      0.02,
+      0.35
+     ]
+    },
+    {
+     "tip": "tablo",
+     "klip": "49944",
+     "kbas": 6,
+     "a": [
+      0.56,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.56,
+      0.5,
+      1.05
+     ],
+     "yazi": "“Alıştırma” diyene\ngönder",
+     "ustte": true
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/crying-colic/Pages/Responding-to-Your-Babys-Cries.aspx",
+   "kanit": "You cannot spoil a young baby with attention"
+  },
+  {
+   "p": [
+    2
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/3517799/",
+   "kanit": "infants who received supplemental carrying cried and fussed 43% less (1.23 v 2.16 h/d) overall; 99 mother-infant pairs"
+  },
+  {
+   "p": [
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2020506/",
+   "kanit": "supplemental carrying does not reduce crying and fussing behavior further in infants who have colic"
+  },
+  {
+   "p": [
+    3
+   ],
+   "url": "https://www.nhs.uk/conditions/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+   "kanit": "Contact your GP or call NHS 111 if they have signs of being unwell, such as a high temperature or they’re not interested in feeding"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu"
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "tohum": 34,
+ "paragraf": [
+  {
+   "soz": "Anne olduğumdan beri başka biri gibiyim. Beynim mi değişti?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49970",
+     "kbas": 1,
+     "a": [
+      0.58,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.58,
+      0.5,
+      1.05
+     ],
+     "yazi": "Beynim mi değişti?",
+     "altsiz": true
+    }
+   ]
+  },
+  {
+   "soz": "Evet, gerçekten değişti. {1} Araştırmacılar ilk kez anne olan kadınların beynini hamilelikten önce ve sonra taradı. Bazı bölgelerde gri madde azalmıştı.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "Evet.",
+     "altyazi": "taramalarda görüldü",
+     "bebek": "bakar",
+     "renk": "#6b4a8c"
+    },
+    {
+     "tip": "tablo",
+     "klip": "101130",
+     "kbas": 3,
+     "a": [
+      0.7,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.7,
+      0.5,
+      1.05
+     ],
+     "yazi": "Hamilelikten önce ve sonra"
+    }
+   ]
+  },
+  {
+   "soz": "Kulağa kötü geliyor ama {1} değişen yerler başkalarını anlamaya yarayan bölgelerdi. Değişim en az iki yıl sürdü, babalarda görülmedi.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101134",
+     "kbas": 0,
+     "a": [
+      0.47,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.47,
+      0.5,
+      1.05
+     ],
+     "yazi": "Kötü mü? Hayır.",
+     "ustte": true,
+     "hiz": 0.5
+    },
+    {
+     "tip": "kiyas",
+     "bas": "Beyin değişti mi?",
+     "sol": "Anneler",
+     "sl": "evet, en az 2 yıl sürdü",
+     "sag": "Babalar",
+     "sr": "bu çalışmada görülmedi"
+    }
+   ]
+  },
+  {
+   "soz": "Araştırmacılar bunu anneliğe hazırlık olarak yorumluyor. {1} Değişimi büyük olanların bebeğine bağı da daha güçlü çıktı.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49971",
+     "kbas": 9,
+     "a": [
+      0.64,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.64,
+      0.5,
+      1.05
+     ],
+     "yazi": "Anneliğe hazırlık"
+    },
+    {
+     "tip": "tablo",
+     "klip": "49958",
+     "kbas": 3,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.05
+     ],
+     "yazi": "Bağı daha güçlü"
+    }
+   ],
+   "deneme": 1
+  },
+  {
+   "soz": "Anne olunca sende ne değişti? Yoruma yaz.",
+   "ara": 0.15,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49957",
+     "kbas": 2,
+     "a": [
+      0.7,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.7,
+      0.5,
+      1.05
+     ],
+     "yazi": "Sende ne değişti?"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27991897/",
+   "kanit": "reductions in gray matter (GM) volume in regions subserving social cognition; selective for the mothers; GM volume changes predicted measures of postpartum maternal attachment, suggestive of an adaptive process; endured for at least 2 years"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu",
+  "4": "kapanış, davet"
+ },
+ "uyarisiz": "beyin araştırması bilgisi, tavsiye ya da belirti yok"
+}

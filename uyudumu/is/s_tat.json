@@ -1,0 +1,166 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "tohum": 21,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "paragraf": [
+  {
+   "soz": "Hamileyim. Ben ne yersem, bebeğim de tadını alıyor mu?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101132",
+     "kbas": 0,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.05
+     ],
+     "yazi": "Yediğimin tadını\nalıyor mu?",
+     "altsiz": true
+    }
+   ],
+   "deneme": 1
+  },
+  {
+   "soz": "İngiltere’de araştırmacılar hamilelere birer kapsül verdi. Kiminde havuç vardı, kiminde kara lahana. {1} Sonra karındaki bebeklerin yüzünü kare kare izlediler.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101130",
+     "kbas": 2,
+     "a": [
+      0.7,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.7,
+      0.5,
+      1.05
+     ],
+     "yazi": "Havuç mu,\nkara lahana mı?"
+    },
+    {
+     "tip": "tablo",
+     "klip": "101136",
+     "kbas": 2,
+     "a": [
+      0.48,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.48,
+      0.5,
+      1.05
+     ],
+     "yazi": "Yüzlerini izlediler"
+    }
+   ]
+  },
+  {
+   "soz": "Havuç grubundaki bebekler daha sık gülümser gibi yaptı. {1} Kara lahana grubundakiler daha sık yüzünü buruşturdu.",
+   "ara": 0.35,
+   "goruntu": [
+    {
+     "tip": "tat",
+     "mod": "havuc",
+     "yazi": "Havuç"
+    },
+    {
+     "tip": "tat",
+     "mod": "lahana",
+     "yazi": "Kara lahana"
+    }
+   ]
+  },
+  {
+   "soz": "Yani doğumdan haftalar önce tatları ayırt edebiliyorlar. {1} Ama bu yalnız bir yüz hareketi. Sevdi mi, sevmedi mi, onu kimse bilmiyor.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101136",
+     "kbas": 7,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.05
+     ],
+     "yazi": "32–36. haftada bakıldı"
+    },
+    {
+     "tip": "tablo",
+     "klip": "101134",
+     "kbas": 0,
+     "a": [
+      0.47,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.47,
+      0.5,
+      1.05
+     ],
+     "yazi": "Sevdi mi? Bilinmiyor.",
+     "ustte": true,
+     "hiz": 0.6
+    }
+   ]
+  },
+  {
+   "soz": "Hamileysen yoruma yaz: bugün ona ne tattırdın?",
+   "ara": 0.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101130",
+     "kbas": 9,
+     "a": [
+      0.7,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.7,
+      0.5,
+      1.05
+     ],
+     "yazi": "Bugün ona ne tattırdın?"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36130610/",
+   "kanit": "Fetuses exposed to carrot flavor (n = 35) showed lip-corner puller and laughter-face gestalt more frequently, whereas fetuses exposed to kale flavor (n = 34) showed more cry-face gestalt; 32 to 36 weeks; frame-by-frame fetal facial movements; northeast of England"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu",
+  "4": "kapanış, davet"
+ },
+ "uyarisiz": "tat algısı bilgisi, tavsiye ya da belirti yok"
+}

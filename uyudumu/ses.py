@@ -23,7 +23,11 @@ def dok(x, y):
     if os.path.exists(f): return json.load(open(f))
     if M is None:
         from faster_whisper import WhisperModel; M = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=6)
-    w = [(k.word.strip(), k.start, k.end) for p in M.transcribe(sg.resample_poly(x, 1, 3).astype('f4'), language='tr', word_timestamps=True)[0] for k in p.words]; json.dump(w, open(f, 'w')); return w
+    dinle = lambda M, **k: [(q.word.strip(), q.start, q.end) for p in M.transcribe(sg.resample_poly(x, 1, 3).astype('f4'), language='tr', word_timestamps=True, **k)[0] for q in p.words]; w = dinle(M)
+    # küçük whisper bazen sağlam sesin yerine ezberlediği televizyon jeneriğini yazar: aynı sesi orta modele dinlet
+    if re.search(r'betimleme|altyaz|sebeder', ' '.join(k[0] for k in w), re.I):
+        from faster_whisper import WhisperModel; w = dinle(WhisperModel('medium', device='cpu', compute_type='int8', cpu_threads=6), beam_size=1); print('   jenerik duyuldu, orta model dinledi:', ' '.join(k[0] for k in w))
+    json.dump(w, open(f, 'w')); return w
 S = []; olay = []; kel = []; t = J.get('bas', .15); parca = []; kotu = 0; P = J['paragraf']
 for n, p in enumerate(P):
     ham = p['soz'].split(); W = []; cue = {}

@@ -1,0 +1,157 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "tohum": 32,
+ "paragraf": [
+  {
+   "soz": "Karnımdaki bebek bugün az oynadı. Sabahı beklesem mi?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101132",
+     "kbas": 0,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.05
+     ],
+     "yazi": "Bugün az oynadı.\nBeklesem mi?",
+     "altsiz": true
+    }
+   ]
+  },
+  {
+   "soz": "Bekleme. {1} Her zamankinden az oynuyorsa, hiç hissetmiyorsan ya da düzeni değiştiyse hastaneni hemen ara. Gecenin üçü olsa bile.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "Bekleme",
+     "altyazi": "gece de olsa ara",
+     "bebek": "bakar",
+     "renk": "#c8402f"
+    },
+    {
+     "tip": "liste",
+     "bas": "Hastaneni hemen ara",
+     "madde": [
+      "Her zamankinden azsa",
+      "Hiç hissetmiyorsan",
+      "Düzeni değiştiyse"
+     ],
+     "an": [
+      0.0,
+      0.3,
+      0.5
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Günde şu kadar tekme olmalı diye bir sayı yok. Her bebeğin düzeni kendine göre.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101136",
+     "kbas": 3,
+     "a": [
+      0.48,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.48,
+      0.5,
+      1.05
+     ],
+     "yazi": "Belli bir sayı yok"
+    }
+   ]
+  },
+  {
+   "soz": "İlk hareketler on altı ile yirmi dördüncü hafta arasında hissedilir. {1} Yirmi dördüncü haftada hâlâ hissetmediysen doktoruna söyle.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101143",
+     "kbas": 0,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.05
+     ],
+     "yazi": "16–24. hafta"
+    },
+    {
+     "tip": "tablo",
+     "klip": "101130",
+     "kbas": 1,
+     "a": [
+      0.7,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.7,
+      0.5,
+      1.05
+     ],
+     "yazi": "24 oldu, hâlâ yoksa söyle"
+    }
+   ]
+  },
+  {
+   "soz": "Bunu hamile bir arkadaşına gönder. Bir gece lazım olabilir.",
+   "ara": 0.15,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101133",
+     "kbas": 9,
+     "a": [
+      0.55,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.55,
+      0.5,
+      1.05
+     ],
+     "yazi": "Hamile arkadaşına gönder"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+   "kanit": "Call your midwife or maternity unit immediately if your baby is moving less than usual; Do not wait until the next day, even if it's the middle of the night; There's no set number of movements; between 16 to 24 weeks"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu",
+  "4": "kapanış, davet"
+ }
+}

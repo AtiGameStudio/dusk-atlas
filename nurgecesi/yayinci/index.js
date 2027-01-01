@@ -272,7 +272,7 @@ async function calis(env, zorla) {
   if (degisti) await env.KAYIT.put('ng:sira', JSON.stringify(s));
   const d = new Date();
   let ist = null;
-  if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
+  if (zorla || d.getUTCMinutes() < 10 || degisti && s.some(g => hsp(g) === 'ng' && Date.now() - (g.yayin || 0) < 6e5)) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
   if (zorla || d.getUTCMinutes() >= 10 && d.getUTCMinutes() < 20 || degisti && s.some(g => hsp(g) === 'ati' && Date.now() - (g.yayin || 0) < 6e5)) await istatistik(env, 'ati').catch(() => null);
   if (zorla || d.getUTCMinutes() >= 40 && d.getUTCMinutes() < 50 || degisti && s.some(g => hsp(g) === 'as' && Date.now() - (g.yayin || 0) < 6e5)) await istatistik(env, 'as').catch(() => null);
   let fbi = null;
@@ -307,7 +307,7 @@ export default {
     }
     if (u.pathname === '/fbistat' && env.PANEL_ANAHTAR && req.headers.get('x-anahtar') === env.PANEL_ANAHTAR) return Response.json(await fbIstat(env));
     if (u.pathname === '/calis' && env.PANEL_ANAHTAR && req.headers.get('x-anahtar') === env.PANEL_ANAHTAR) {
-      return Response.json(await calis(env, true));
+      return Response.json(await calis(env, u.searchParams.has('hepsi')));  // cron da buradan gelir: hepsi birden çekilirse 50 alt istek sınırı doluyor, ati/as/fb/shopier boş kalıyordu (1 Oca 2027)
     }
     return new Response('Nur Gecesi', { status: 200 });
   },

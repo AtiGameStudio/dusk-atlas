@@ -1,0 +1,134 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "tohum": 31,
+ "paragraf": [
+  {
+   "soz": "Bebeğimin ateşi çıktı. Diş çıkarıyor diye mi?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49955",
+     "kbas": 0,
+     "a": [
+      0.52,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.52,
+      0.5,
+      1.05
+     ],
+     "yazi": "Ateşi dişten mi çıktı?",
+     "altsiz": true
+    }
+   ]
+  },
+  {
+   "soz": "Diş çıkarırken ateşi biraz yükselebilir, {1} ama otuz sekiz dereceyi bulmaz. Bunu İngiltere’nin sağlık kurumu NHS yazıyor.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49974",
+     "kbas": 0,
+     "a": [
+      0.52,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.52,
+      0.5,
+      1.05
+     ],
+     "yazi": "Biraz yükselebilir"
+    },
+    {
+     "tip": "buyuk",
+     "yazi": "38°C",
+     "altyazi": "dişten olan ateş bunun altında kalır",
+     "bebek": "bakar",
+     "renk": "#e9a21f"
+    }
+   ]
+  },
+  {
+   "soz": "Otuz sekiz ve üstüyse dişe yorma, doktorunu ara.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "38°C +",
+     "altyazi": "dişe yorma, doktorunu ara",
+     "bebek": "aglar",
+     "renk": "#c8402f"
+    }
+   ]
+  },
+  {
+   "soz": "Dişten olabilecekler şunlar: kızarık diş eti, tek yanağın kızarması, bol salya, kulağını ovuşturma.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "liste",
+     "bas": "Dişten olabilir",
+     "madde": [
+      "Kızarık diş eti",
+      "Tek yanak kızarık",
+      "Bol salya",
+      "Kulağını ovuşturma"
+     ],
+     "an": [
+      0.28,
+      0.45,
+      0.66,
+      0.8
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Seninki ilk dişini kaçıncı ayda çıkardı? Yoruma yaz.",
+   "ara": 0.15,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49957",
+     "kbas": 3,
+     "a": [
+      0.36,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.36,
+      0.5,
+      1.05
+     ],
+     "yazi": "Kaçıncı ayda çıktı?"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://www.nhs.uk/baby/babys-development/teething/baby-teething-symptoms/",
+   "kanit": "their temperature is slightly raised but less than 38C; 1 flushed cheek; dribbling more than usual; rubbing their ear; contact a GP"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu",
+  "4": "kapanış, davet"
+ }
+}

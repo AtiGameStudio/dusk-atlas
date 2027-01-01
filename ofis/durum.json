@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2027-01-01T15:08:00+03:00",
+  "guncellendi": "2027-01-01T16:09",
   "ozet": "One Screw Left, anneler ve anne adayları için “Anneyim, Soruyorum” oldu. Dört videosu hazırlanıyor, ocak ayı araştırmayla doldurulacak. Çocuk çizgi filminin Türkçe ve İngilizce kanalları açıldı, logosu ve kapağı hazır. İlk bölüm (iki hikâye, 13 dakika) 31 Aralık akşamı Türkçe kanalda yayına girdi, kapak kalıbı belli oldu. İlk bölümden iki Short da yüklendi (biri yayında, biri 1 Ocak 17:00). İngilizcesi yeni giriş şarkısıyla 1 Ocak 14:03'te yayına girdi. İkinci bölümün iki hikâyesinin sesleri ve müziği bitti, şimdi üç koldan çiziliyor. İki etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın). Uzun videolar: 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
@@ -1391,43 +1391,43 @@
       "ad": "Anneyim, Soruyorum",
       "ikon": "❓",
       "kisa": "Annelerin en çok sorduğu sorular, kaynaklı cevap",
-      "durum": "hazirlaniyor",
+      "durum": "yayinda",
       "ozet": "One Screw Left baştan kuruldu. Çocuk düşünenlerden tüp bebek tedavisi görenlere, hamilelerden okul öncesi çocuğu olanlara kadar bütün anneler için. Her video bir annenin sorusuyla açılıyor, cevabı araştırmalardan ve sağlık kurumlarından geliyor. Uzun video da Short da var.",
       "adimlar": [
         {
-          "baslik": "Kanal adı, logo, kapak, açıklama",
-          "detay": "YouTube’da yayında",
+          "baslik": "İlk 2 Short yayında",
+          "detay": "Kucağa alınca şımarır mı, yediğimin tadını alıyor mu. YouTube + Instagram",
           "zaman": "1 Oca",
           "durum": "yayinda"
         },
         {
-          "baslik": "Instagram @anneyim.soruyorum",
-          "detay": "İlk kaydırmalı gönderi kuyrukta: Sağdığım süt kaç saat dayanır?",
-          "zaman": "1 Oca 20:30",
+          "baslik": "UZUN 1: Yatağa koyunca neden uyanıyor?",
+          "detay": "3 dk 37 sn, yüklendi",
+          "zaman": "2 Oca 20:00",
           "durum": "hazir"
         },
         {
-          "baslik": "Araştırma: soru, rakip, kapak, anlatım",
-          "detay": "53 soru, 140 video ölçüldü. Uzun/Short oranı için Short verisi eksik",
-          "zaman": "1 Oca",
-          "durum": "hazirlaniyor"
+          "baslik": "11 Short yüklendi",
+          "detay": "Günde 2 video, 12:30 ve 20:00. Ağlama, duyma, diş ateşi, görme, anne demesi, az hareket, yürüme, süt, beyin, ek gıda, öfke nöbeti",
+          "zaman": "2–7 Oca",
+          "durum": "hazir"
         },
         {
-          "baslik": "UZUN 1: Yatağa koyunca neden uyanıyor?",
-          "detay": "Görüntüsü gerçek kliplerle hazır, denetlendi. 2 Ocak’ta seslendirilip yüklenecek",
-          "zaman": "2 Oca",
-          "durum": "hazirlaniyor"
+          "baslik": "Instagram takvimi",
+          "detay": "Reel’ler ve özel kaydırmalı gönderiler: süt saklama, yürüme, güvenli beşik, bez sayısı, ek gıda",
+          "zaman": "1–9 Oca",
+          "durum": "hazir"
         },
         {
-          "baslik": "3 Short: ağlaması normal mi, beni görüyor mu, beni duyuyor mu",
-          "detay": "Görüntüleri gerçek kliplerle hazır, denetlendi. 2 Ocak’ta seslendirilecek",
-          "zaman": "2 Oca",
-          "durum": "hazirlaniyor"
+          "baslik": "Ses denemesi",
+          "detay": "Yeni videolarda daha güçlü bir kadın sesi (Kore), sonra Leda. Yüklenenler değişmeyecek",
+          "zaman": "sonraki parti",
+          "durum": "sirada"
         },
         {
-          "baslik": "Ocak takvimi",
-          "detay": "Gaz, kahvaltı, konuşma, doğum nasıl başlar, ay ay gelişim, hamile kalmaya çalışanlar, tüp bebek",
-          "zaman": "ocak sonuna kadar",
+          "baslik": "Ocak takviminin devamı",
+          "detay": "Gaz, kahvaltı, konuşma, doğum nasıl başlar, hamile kalmaya çalışanlar, tüp bebek",
+          "zaman": "8 Oca sonrası",
           "durum": "sirada"
         },
         {

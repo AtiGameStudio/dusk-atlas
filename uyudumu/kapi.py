@@ -62,7 +62,7 @@ def video(ad):
         for i, (t, m) in enumerate(P): T.paste(m.resize((ww - 4, hh - 16)), (i % n * ww, i // n * hh)); D.text((i % n * ww + 4, i // n * hh + hh - 14), f'{t:.1f} sn', fill='#fff')
         y = f'{C}/kapi_{ad}_{q // (n * sat)}.jpg'; T.save(y, quality=86); print('BAK:', y)
     from faster_whisper import WhisperModel; a = np.frombuffer(subprocess.run([F, '-v', 'error', '-i', v, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, 'f4'); nr = lambda t: re.sub(r'[^a-z0-9çğıöşü]', '', t.replace('I', 'ı').replace('İ', 'i').replace('â', 'a').lower())
-    D_ = [nr(k) for s_ in WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4).transcribe(a, language='tr')[0] for k in s_.text.split()]; B = [nr(k) for p in J(ad)['paragraf'] for k in temiz(p['soz']).split()]; M = difflib.SequenceMatcher(None, D_, B, autojunk=False); print('dinleme uyumu', round(M.ratio(), 3)); print('   farklar:', [(' '.join(B[x:y]), ' '.join(D_[i:j])) for t, i, j, x, y in M.get_opcodes() if t != 'equal'])
+    D_ = [nr(k) for s_ in WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4).transcribe(a, language='tr')[0] for k in s_.text.split()]; B = [nr(k) for p in J(ad)['paragraf'] if not p.get('efekt') for k in temiz(p['soz']).split()]; M = difflib.SequenceMatcher(None, D_, B, autojunk=False); print('dinleme uyumu', round(M.ratio(), 3)); print('   farklar:', [(' '.join(B[x:y]), ' '.join(D_[i:j])) for t, i, j, x, y in M.get_opcodes() if t != 'equal'])
     if M.ratio() < .8: h.append('dinleme uyumu düşük')
     return h
 def iz(ad):

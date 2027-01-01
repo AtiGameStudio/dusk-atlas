@@ -1,0 +1,173 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "tohum": 37,
+ "paragraf": [
+  {
+   "soz": "Yaşıtları yürüdü, benimki hâlâ yürümüyor. Geç mi kaldı?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49949",
+     "kbas": 0,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.05
+     ],
+     "yazi": "Yaşıtları yürüdü.\nGeç mi kaldı?",
+     "ustte": true,
+     "altsiz": true
+    }
+   ]
+  },
+  {
+   "soz": "Dünya Sağlık Örgütü sekiz yüz on altı çocuğu izledi.",
+   "ara": 0.25,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49944",
+     "kbas": 8,
+     "a": [
+      0.56,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.56,
+      0.5,
+      1.05
+     ],
+     "yazi": "816 çocuk izlendi",
+     "ustte": true
+    }
+   ],
+   "deneme": 1
+  },
+  {
+   "soz": "İlk adımlar sekizinci ay ile on yedinci ay arasına yayıldı.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "8–17 ay",
+     "altyazi": "ilk adımlar bu aralıkta",
+     "bebek": "guler",
+     "renk": "#3f8a68"
+    }
+   ],
+   "deneme": 1
+  },
+  {
+   "soz": "Yüz çocuktan yaklaşık dördü hiç emeklemedi.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "100’de 4",
+     "altyazi": "hiç emeklemeden geçti",
+     "bebek": "guler",
+     "renk": "#2f6f9f"
+    }
+   ]
+  },
+  {
+   "soz": "Yürüteç öğretmiyor. {1} Amerikan Pediatri Akademisi kullanmayın diyor, çünkü devriliyor ve merdivenden düşürüyor.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "Yürüteç",
+     "altyazi": "yürümeyi öğretmiyor",
+     "bebek": "bakar",
+     "renk": "#c8402f"
+    },
+    {
+     "tip": "tablo",
+     "klip": "49949",
+     "kbas": 6,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.05
+     ],
+     "yazi": "Devriliyor, düşürüyor",
+     "ustte": true
+    }
+   ]
+  },
+  {
+   "soz": "On sekiz ay olduysa ve yürümüyorsa doktoruna söyle. {1} Seninki kaçıncı ayda yürüdü?",
+   "ara": 0.15,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "18 ay",
+     "altyazi": "hâlâ yürümüyorsa doktoruna söyle",
+     "bebek": "bakar",
+     "renk": "#4a1f2e"
+    },
+    {
+     "tip": "tablo",
+     "klip": "49944",
+     "kbas": 11,
+     "a": [
+      0.56,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.56,
+      0.5,
+      1.05
+     ],
+     "yazi": "Kaçıncı ayda yürüdü?",
+     "ustte": true
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16817682/",
+   "kanit": "816 children; 4.3% did not exhibit hands-and-knees crawling; 8.2, 17.6 (walking alone)"
+  },
+  {
+   "p": [
+    4
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Movement-8-to-12-Months.aspx",
+   "kanit": "these devices do not help children learn to walk; strongly urges parents not to use baby walkers; tipping hazard; fall down stairs"
+  },
+  {
+   "p": [
+    5
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Developmental-Milestones-2-Year-Olds.aspx",
+   "kanit": "Cannot walk by eighteen months"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu"
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "tohum": 36,
+ "paragraf": [
+  {
+   "soz": "Altı aylık oluyor. Bebeğim ek gıdaya hazır mı?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49974",
+     "kbas": 4,
+     "a": [
+      0.52,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.52,
+      0.5,
+      1.05
+     ],
+     "yazi": "Ek gıdaya hazır mı?",
+     "altsiz": true
+    }
+   ]
+  },
+  {
+   "soz": "Üç işareti birlikte görmen lazım. {1} Bir, oturuyor ve başını dik tutuyor. İki, yiyeceğe bakıp alıyor, ağzına götürüyor. Üç, yutuyor, diliyle geri itmiyor.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "3 işaret",
+     "altyazi": "üçü birlikte",
+     "bebek": "bakar",
+     "renk": "#3f8a68"
+    },
+    {
+     "tip": "liste",
+     "bas": "Hazır mı?",
+     "madde": [
+      "Oturuyor, başı dik",
+      "Alıp ağzına götürüyor",
+      "Yutuyor, geri itmiyor"
+     ],
+     "an": [
+      0.02,
+      0.3,
+      0.7
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bu da genellikle altı ay civarında olur.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49957",
+     "kbas": 0,
+     "a": [
+      0.36,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.36,
+      0.5,
+      1.05
+     ],
+     "yazi": "6 ay civarı"
+    }
+   ]
+  },
+  {
+   "soz": "Başlarken iki şey yok. Tuz eklenmez. {1} Bir yaşını doldurmadan bal verilmez, ağır bir zehirlenme yapabilir.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "Tuz yok",
+     "altyazi": "yemeğine ekleme",
+     "bebek": "bakar",
+     "renk": "#4a1f2e"
+    },
+    {
+     "tip": "buyuk",
+     "yazi": "Bal yok",
+     "altyazi": "1 yaşını doldurana kadar",
+     "bebek": "bakar",
+     "renk": "#e9a21f"
+    }
+   ]
+  },
+  {
+   "soz": "Erken doğduysa zamanını doktoruna sor. {1} İlk ne tattırdın, yoruma yaz.",
+   "ara": 0.15,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49970",
+     "kbas": 0,
+     "a": [
+      0.58,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.58,
+      0.5,
+      1.05
+     ],
+     "yazi": "Erken doğduysa sor"
+    },
+    {
+     "tip": "tablo",
+     "klip": "49944",
+     "kbas": 8,
+     "a": [
+      0.56,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.56,
+      0.5,
+      1.05
+     ],
+     "yazi": "İlk ne tattırdın?",
+     "ustte": true
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    4
+   ],
+   "url": "https://www.nhs.uk/baby/weaning-and-feeding/babys-first-solid-foods/",
+   "kanit": "There are 3 clear signs which, when they appear together from around 6 months of age: stay in a sitting position and hold their head steady; pick it up and put it in their mouth; swallow food rather than spit it back out. If prematurely, ask your health visitor or GP"
+  },
+  {
+   "p": [
+    3
+   ],
+   "url": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/",
+   "kanit": "Do not add salt to your baby's food; Do not give your child honey until they're over 1 year old; infant botulism, which is a very serious illness"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu"
+ }
+}

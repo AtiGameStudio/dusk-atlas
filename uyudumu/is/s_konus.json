@@ -1,0 +1,174 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {},
+ "tohum": 33,
+ "paragraf": [
+  {
+   "soz": "Bugün bana anne dedi! Gerçekten beni mi çağırdı?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49957",
+     "kbas": 1,
+     "a": [
+      0.36,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.36,
+      0.5,
+      1.05
+     ],
+     "yazi": "Bana “anne” dedi!",
+     "altsiz": true
+    }
+   ]
+  },
+  {
+   "soz": "Belki henüz değil. {1} Bebekler bu heceyi önce sırf alıştırma olsun diye söyler. {2} Sonra senin sevindiğini görür, söylediğinin bir anlamı olduğunu fark eder.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "buyuk",
+     "yazi": "ma ma ma",
+     "altyazi": "önce alıştırma",
+     "bebek": "bakar",
+     "renk": "#2f6f9f"
+    },
+    {
+     "tip": "tablo",
+     "klip": "49974",
+     "kbas": 2,
+     "a": [
+      0.52,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.52,
+      0.5,
+      1.05
+     ],
+     "yazi": "Önce alıştırma yapıyor"
+    },
+    {
+     "tip": "tablo",
+     "klip": "49958",
+     "kbas": 1,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.05
+     ],
+     "yazi": "Sonra yüzüne bakıyor"
+    }
+   ]
+  },
+  {
+   "soz": "Çok geçmeden seni çağırmak için söylemeye başlar. {1} Bir yaşına geldiğinde çoğu bebek en az bir kelime söyler.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49944",
+     "kbas": 5,
+     "a": [
+      0.56,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.56,
+      0.5,
+      1.05
+     ],
+     "yazi": "Sonra gerçekten çağırıyor",
+     "ustte": true
+    },
+    {
+     "tip": "buyuk",
+     "yazi": "1 yaş",
+     "altyazi": "çoğu bebeğin en az bir kelimesi var",
+     "bebek": "guler",
+     "renk": "#3f8a68"
+    }
+   ]
+  },
+  {
+   "soz": "Konuşması içine dert olduysa bekleme, doktoruna sor.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49971",
+     "kbas": 5,
+     "a": [
+      0.62,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.62,
+      0.5,
+      1.05
+     ],
+     "yazi": "İçine dert olduysa sor"
+    }
+   ]
+  },
+  {
+   "soz": "İlk kelimesi neydi? Yoruma yaz.",
+   "ara": 0.15,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49949",
+     "kbas": 0,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.05
+     ],
+     "yazi": "İlk kelimesi neydi?"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Language-Development-8-to-12-Months.aspx",
+   "kanit": "they may also say \"mama\" just to practice saying the word; when you get excited they’ll realize they’ve said something meaningful; Before long they’ll use \"mama\" to summon you"
+  },
+  {
+   "p": [
+    2,
+    3
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Language-Delay.aspx",
+   "kanit": "By 1 year most babies will say at least 1 word; It's important to have your child evaluated if you are concerned"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu",
+  "4": "kapanış, davet"
+ }
+}

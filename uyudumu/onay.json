@@ -1,0 +1,58 @@
+{
+ "s_kucak": {
+  "iz": "341e9cbf8c0d6355ed244af93739caccad5362e1",
+  "not": "11 kare ve kapak görüldü: başlık yüzü kapatmıyor, altyazı okunuyor, 43 ve saatler kaynakla aynı, riskli uyku görüntüsü yok"
+ },
+ "s_tat": {
+  "iz": "fcb253ad2acebc2bbb81e4e9c4976fa560531563",
+  "not": "11 kare ve kapak görüldü: havuç ve kara lahana yüzleri doğru eşleşiyor, 32-36 hafta kaynakla aynı, yeşil perde kalıntısı yok"
+ },
+ "s_aglama": {
+  "iz": "b2daa8180e8fb7193afad45800003a219b83f052",
+  "not": "12 kare ve kapak görüldü: sayılar kaynakla aynı, doktor uyarısı ekranda, yüzler açık, riskli uyku yok"
+ },
+ "s_ses": {
+  "iz": "6e0c467ef2b2c798185c81c117ac0c93766c2364",
+  "not": "kareler ve kapak görüldü: boğuk bölüm bilerek, hamile anne ve ultrason uygun, yazılar yüzü kapatmıyor"
+ },
+ "s_dis": {
+  "iz": "e6954e3c9dfcd54c3bbc32b2c386935ae607d286",
+  "not": "9 kare ve kapak görüldü: 38 derece sınırı ve doktor uyarısı ekranda, dört belirti NHS ile aynı, riskli uyku yok"
+ },
+ "s_gor": {
+  "iz": "4704b6826267268cf6092eadd49c35c089265e61",
+  "not": "kareler ve kapak görüldü: 20-30 cm ve 3 ay kaynakla aynı, bulanık görüntü temsilî, riskli uyku yok"
+ },
+ "s_konus": {
+  "iz": "e5597b2276d3ef46c268afcc8fa76ac4f9de4434",
+  "not": "9 kare ve kapak görüldü: bebek uyanık ve anneyle, 1 yaş bilgisi AAP ile aynı, doktor uyarısı ekranda"
+ },
+ "s_hareket": {
+  "iz": "9161fdb546c3d5189da019a6dcda466ba05284e8",
+  "not": "10 kare ve kapak görüldü: hemen ara uyarısı büyük ekranda, 16-24 hafta NHS ile aynı, anne suçlu gösterilmiyor"
+ },
+ "yatak": {
+  "iz": "6bf9b7ea03cb32d8288721e74ba4a04442f21b58",
+  "not": "49 kare ve kapak görüldü: koltukta uyuma uyarısı ve güvenli yatak listesi var, sayılar kaynakla aynı, riskli uyku görüntüsü yok"
+ },
+ "s_sut": {
+  "iz": "0cb80fe13eafbbd88c51a263828e0d8b99da95a7",
+  "not": "11 kare ve kapak görüldü: 6 bez, 2 kaka, ilk 2 gün 2-3 bez NHS ile aynı, doktor uyarısı ekranda"
+ },
+ "s_beyin": {
+  "iz": "6fde637510d7284853e47b4fb4988a706576539b",
+  "not": "11 kare ve kapak görüldü: en az 2 yıl ve babalarda görülmedi makaleyle aynı, korkutma yok"
+ },
+ "s_ekgida": {
+  "iz": "f7f27bd7f828361a1dbb873c9bf9dcf512e78f1c",
+  "not": "10 kare ve kapak görüldü: 3 işaret, bal ve tuz NHS ile aynı, erken doğum için doktor uyarısı var"
+ },
+ "s_ofke": {
+  "iz": "8c5d9bef17201f30c0e0843a6b8beeb75040729e",
+  "not": "13 kare ve kapak görüldü: 18 ay - 4 yaş ve üç öneri NHS ile aynı, çocuk giyinik ve sakin, suçlama yok"
+ },
+ "s_yuru": {
+  "iz": "a0823b1b306426248ce0a05069c5bd89313ada12",
+  "not": "9 kare ve kapak görüldü: 816 çocuk, 8-17 ay, 100'de 4, yürüteç ve 18 ay uyarısı kaynakla aynı, bebek giyinik ve anne yanında"
+ }
+}
