@@ -15,13 +15,16 @@ def istek(yol, veri=None, yontem=None, tip='application/json; charset=UTF-8', ek
     try: r = urllib.request.urlopen(urllib.request.Request(yol if yol.startswith('http') else API + yol, veri, {'Authorization': 'Bearer ' + T, 'Content-Type': tip, **(ek or {})}, method=yontem), timeout=900)
     except urllib.error.HTTPError as e: sys.exit(f'HTTP {e.code}: {e.read().decode()[:500]}')
     return r if ham else json.loads(r.read() or b'{}')
+def cizgi():  # {CIZGI}: kendi çizgi filmimize yönlendiren satır; adı açık depoda durmaz, gizli ozel/ klasöründen okunur
+    import glob; y = glob.glob(os.path.join(K, "../ozel/*/anne_yonlendirme.txt")); return open(y[0], encoding="utf-8").read().strip() if y else ""
 def govde(v):
+    import re; acik = re.sub(r'\n{3,}', '\n\n', v['aciklama'].replace('{CIZGI}', cizgi()))
     assert len(v['baslik']) <= 100, 'başlık uzun'
     st = {'privacyStatus': 'public', 'selfDeclaredMadeForKids': False, 'embeddable': True}
     if v.get('yayin'):
         z = datetime.strptime(v['yayin'], '%Y-%m-%d %H:%M').replace(tzinfo=TR)
         if z > datetime.now(TR) + timedelta(minutes=15): st.update(privacyStatus='private', publishAt=z.isoformat())
-    return {'snippet': {'title': v['baslik'], 'description': v['aciklama'], 'tags': v['etiketler'], 'categoryId': v.get('kategori', '27'), 'defaultLanguage': 'tr', 'defaultAudioLanguage': 'tr'},
+    return {'snippet': {'title': v['baslik'], 'description': acik, 'tags': v['etiketler'], 'categoryId': v.get('kategori', '27'), 'defaultLanguage': 'tr', 'defaultAudioLanguage': 'tr'},
             'status': st}
 def yaz(): json.dump(V, open(D, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 def srt_koy(vid, yol):

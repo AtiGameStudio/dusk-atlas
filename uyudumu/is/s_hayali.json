@@ -1,0 +1,159 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 41,
+ "muzik": {
+  "vurus": 96,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 0.8
+ },
+ "paragraf": [
+  {
+   "soz": "Çocuğun görünmez biriyle mi konuşuyor?",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "42167",
+     "kbas": 3,
+     "a": [
+      0.6,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.6,
+      0.5,
+      1.06
+     ],
+     "dev": "Çocuğun *görünmez biriyle* mi konuşuyor?",
+     "kat": "hayal",
+     "hx": 620,
+     "hy": 880
+    }
+   ]
+  },
+  {
+   "soz": "7 yaşına kadar 100 çocuktan 65’inin hayalî arkadaşı oldu.",
+   "sn": 4.6,
+   "goruntu": [
+    {
+     "tip": "yuz",
+     "dolu": 65,
+     "dev": "100 çocuktan *kaçında var?*",
+     "sag": "7 yaşına kadar hayalî arkadaşı olan",
+     "ustY": 690,
+     "efekt": "tik"
+    }
+   ]
+  },
+  {
+   "soz": "Korkulacak bir şey değil, oyun.",
+   "sn": 2.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "42167",
+     "kbas": 6.5,
+     "a": [
+      0.6,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.6,
+      0.5,
+      1.06
+     ],
+     "dev": "Korkma. Bu bir *oyun*.",
+     "kat": "hayal",
+     "hx": 560,
+     "hy": 860
+    }
+   ]
+  },
+  {
+   "soz": "Bu çocuklar, başkasının ne düşündüğünü anlama testinde daha iyiydi.",
+   "sn": 3.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "52242",
+     "kbas": 7,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Başkasının *ne düşündüğünü* anlamada daha iyiydiler."
+    }
+   ]
+  },
+  {
+   "soz": "Seninkinin arkadaşının adı ne? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "yuz",
+     "dolu": 65,
+     "dev": "Seninkinin arkadaşının *adı ne?* Yoruma yaz.",
+     "sayi": 0,
+     "ustY": 610,
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/15535765/",
+   "kanit": "Overall, 65% of children up to the age of 7 had imaginary companions at some point during their lives. having an imaginary companion or impersonating an imaginary character was positively correlated with theory of mind performance"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "4": "davet"
+ },
+ "uyarisiz": "sağlık konusu değil; kaygı veren durumda uzmana danış notu açıklamada"
+}

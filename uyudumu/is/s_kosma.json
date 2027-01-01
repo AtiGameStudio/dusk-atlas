@@ -1,0 +1,527 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 71,
+ "muzik": {
+  "vurus": 108,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1
+ },
+ "paragraf": [
+  {
+   "soz": "Aynı çocuk. İki cümle.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "Aynı çocuk. *İki cümle.*",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         20,
+         -95
+        ]
+       },
+       "cocuk": {
+        "x": [
+         430,
+         900,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "kos",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "soz": [
+        {
+         "m": "Koşma!",
+         "z": 0,
+         "k": "a"
+        }
+       ]
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         20,
+         -80
+        ]
+       },
+       "cocuk": {
+        "x": [
+         430,
+         660,
+         1
+        ],
+        "yuz": "mutlu",
+        "poz": "yuru",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "soz": [
+        {
+         "m": "Yavaş yavaş yürü.",
+         "z": 0,
+         "k": "a"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Birinde ne yapmayacağını duydu.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "“Koşma”: ne *yapmayacağını* duydu.",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         20,
+         -30
+        ]
+       },
+       "cocuk": {
+        "x": [
+         880,
+         420,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "kos",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [],
+       "esya": [
+        [
+         "soru",
+         620,
+         {
+          "y": -270
+         }
+        ]
+       ]
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "cocuk": {
+        "x": 660,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "soz": [],
+       "sonuk": 0.62
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Öbüründe ne yapacağını.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "“Yürü”: ne *yapacağını* duydu.",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "cocuk": {
+        "x": 420,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "soz": [],
+       "sonuk": 0.62
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         20,
+         -60
+        ]
+       },
+       "cocuk": {
+        "x": [
+         660,
+         350,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "yuru",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [],
+       "on": [
+        [
+         "kalp",
+         290,
+         {
+          "y": -330
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Dağıtma yerine topları kutuya at.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Oyuncaklar yerde mi? *Şöyle* de:",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         60,
+         -60
+        ]
+       },
+       "cocuk": {
+        "x": 700,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "egil": 0.1
+       },
+       "soz": [
+        {
+         "m": "Dağıtma!",
+         "z": 0.1,
+         "k": "a"
+        }
+       ],
+       "esya": [
+        [
+         "toplar",
+         480
+        ]
+       ]
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         15,
+         -75
+        ]
+       },
+       "cocuk": {
+        "x": [
+         560,
+         690,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "yuru",
+        "kol": [
+         30,
+         -70
+        ]
+       },
+       "soz": [
+        {
+         "m": "Topları kutuya at.",
+         "z": 0.5,
+         "k": "a"
+        }
+       ],
+       "esya": [
+        [
+         "kutu",
+         800,
+         {
+          "n": 4
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bağırma yerine fısıldayarak söyle.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Evde bağırıyor mu? *Şöyle* de:",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         60,
+         -60
+        ]
+       },
+       "cocuk": {
+        "x": 700,
+        "yuz": "agla",
+        "poz": "dur",
+        "kol": [
+         120,
+         -120
+        ]
+       },
+       "soz": [
+        {
+         "m": "Bağırma!",
+         "z": 0.1,
+         "k": "a"
+        }
+       ]
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 330,
+        "yuz": "kapali",
+        "poz": "diz",
+        "kol": [
+         15,
+         -120
+        ]
+       },
+       "cocuk": {
+        "x": 600,
+        "yuz": "saskin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [
+        {
+         "m": "Bunu bana fısılda.",
+         "z": 0.5,
+         "k": "a"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "En çok hangisini söylüyorsun? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Senin evde en çok hangi *“…ma!”* var?",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         20,
+         -95
+        ]
+       },
+       "cocuk": {
+        "x": [
+         430,
+         900,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "kos",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "soz": [
+        {
+         "m": "Elleme! Atma!",
+         "z": 0,
+         "k": "a",
+         "b": 46
+        }
+       ]
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         20,
+         -80
+        ]
+       },
+       "cocuk": {
+        "x": 640,
+        "yuz": "guler",
+        "poz": "zip",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "soz": [
+        {
+         "m": "Yoruma yaz.",
+         "z": 0.4,
+         "k": "a"
+        }
+       ]
+      }
+     ],
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "url": "https://www.unicef.org/parenting/child-care/how-discipline-your-child-smart-and-healthy-way",
+   "kanit": "Telling your child exactly what you want them to do is much more effective than telling them what not to do. Clear instructions like “Please pick up all of your toys and put them in the box” set a clear expectation"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "giriş",
+  "5": "davet"
+ },
+ "uyarisiz": "günlük iletişim, sağlık konusu değil"
+}

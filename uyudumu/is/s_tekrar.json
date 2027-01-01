@@ -1,0 +1,165 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 67,
+ "muzik": {
+  "vurus": 104,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1
+ },
+ "paragraf": [
+  {
+   "soz": "Yine mi aynı çizgi film?",
+   "sn": 3.6,
+   "goruntu": [
+    {
+     "tip": "tv",
+     "say": [
+      1,
+      100
+     ],
+     "dev": "Yine mi *aynı* çizgi film?",
+     "efekt": "tik"
+    }
+   ]
+  },
+  {
+   "soz": "Sıkılmıyor. Her seferinde biraz daha çözüyor.",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "tv",
+     "kes": true,
+     "dev": "Sıkılmıyor. Her seferinde *biraz daha* çözüyor."
+    }
+   ]
+  },
+  {
+   "soz": "Kitapta ölçüldü: aynı hikâyeyi tekrar dinleyenler yeni kelimeleri daha iyi öğrendi.",
+   "sn": 4.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 2,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Kitapta ölçüldü: *aynı hikâye* tekrar edince kelimeler kaldı."
+    }
+   ]
+  },
+  {
+   "soz": "Durdur, sor: “Şimdi ne olacak?”",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4542",
+     "kbas": 1,
+     "a": [
+      0.38,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.38,
+      0.5,
+      1.06
+     ],
+     "dev": "Durdur, sor: *“Şimdi ne olacak?”*"
+    }
+   ]
+  },
+  {
+   "soz": "2–4 yaşta ekran günde en çok 1 saat.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "tv",
+     "dev": "2–4 yaşta ekran günde *en çok 1 saat*."
+    }
+   ]
+  },
+  {
+   "soz": "Seninki hangisini ezberledi? Yoruma yaz.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "tv",
+     "kes": true,
+     "dev": "Seninki *hangisini* ezberledi? Yoruma yaz.",
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24624111/",
+   "kanit": "Reading the same storybooks repeatedly helps preschool children learn words."
+  },
+  {
+   "p": [
+    1
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17299795/",
+   "kanit": "repeated exposure enhances encoding of the target actions from a 2D television source"
+  },
+  {
+   "p": [
+    4
+   ],
+   "url": "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+   "kanit": "For those aged 2 years, sedentary screen time should be no more than 1 hour; less is better. Children 3-4 years: Sedentary screen time should be no more than 1 hour; less is better."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "3": "öneri, bilgi yok",
+  "5": "davet"
+ },
+ "uyarisiz": "sağlık tedavisi konusu değil"
+}

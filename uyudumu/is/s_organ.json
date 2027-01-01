@@ -1,0 +1,194 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 11,
+ "muzik": {
+  "vurus": 92,
+  "akor": [
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1
+ },
+ "paragraf": [
+  {
+   "soz": "Ne yoruldun ki? Buyur, içerisi böyle.",
+   "sn": 2.6,
+   "goruntu": [
+    {
+     "tip": "organ",
+     "kes": true,
+     "h0": 8,
+     "h1": 36,
+     "bit": 0.8,
+     "dev": "“Ne yoruldun ki?” Buyur: *içerisi böyle*."
+    }
+   ]
+  },
+  {
+   "soz": "Başta rahim küçücük.",
+   "sn": 2.2,
+   "goruntu": [
+    {
+     "tip": "organ",
+     "kes": true,
+     "h0": 8,
+     "h1": 9,
+     "isik": "rahim",
+     "ad": "rahim",
+     "dev": "Başta rahim *küçücük*."
+    }
+   ]
+  },
+  {
+   "soz": "20. haftada göbek hizasında.",
+   "sn": 2.5,
+   "goruntu": [
+    {
+     "tip": "organ",
+     "kes": true,
+     "h0": 9,
+     "h1": 20,
+     "isik": "rahim bagirsak",
+     "dev": "20. haftada *göbek hizasında*."
+    }
+   ]
+  },
+  {
+   "soz": "36. haftada kaburganın altında.",
+   "sn": 2.6,
+   "goruntu": [
+    {
+     "tip": "organ",
+     "kes": true,
+     "h0": 20,
+     "h1": 36,
+     "isik": "rahim",
+     "dev": "36. haftada *kaburganın altında*."
+    }
+   ]
+  },
+  {
+   "soz": "Mide yukarı itilir. Yanma bundan.",
+   "sn": 2.7,
+   "goruntu": [
+    {
+     "tip": "organ",
+     "kes": true,
+     "h0": 12,
+     "h1": 36,
+     "bit": 0.5,
+     "isik": "mide",
+     "ad": "mide",
+     "dev": "Mide yukarı itilir. *Yanma* bundan."
+    }
+   ]
+  },
+  {
+   "soz": "Diyafram 5 cm çıkar. Nefes bundan daralır.",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "organ",
+     "kes": true,
+     "h0": 12,
+     "h1": 36,
+     "bit": 0.5,
+     "isik": "diyafram akciger",
+     "ad": "diyafram",
+     "dev": "Diyafram *5 cm* çıkar. Nefes *bundan* daralır."
+    }
+   ]
+  },
+  {
+   "soz": "Mesane ezilir. Sık tuvalet bundan.",
+   "sn": 2.7,
+   "goruntu": [
+    {
+     "tip": "organ",
+     "kes": true,
+     "h0": 12,
+     "h1": 36,
+     "bit": 0.5,
+     "isik": "mesane",
+     "ad": "mesane",
+     "dev": "Mesane ezilir. Sık *tuvalet* bundan."
+    }
+   ]
+  },
+  {
+   "soz": "Bunu o soruyu sorana gönder.",
+   "sn": 2.4,
+   "goruntu": [
+    {
+     "tip": "organ",
+     "kes": true,
+     "h0": 36,
+     "h1": 8,
+     "dev": "Bunu o soruyu *sorana gönder*.",
+     "hafta": 0
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "url": "https://www.merckmanuals.com/home/women-s-health-issues/normal-pregnancy/physical-changes-during-pregnancy",
+   "kanit": "The enlarging uterus extends to the level of the navel by 20 weeks and to the lower edge of the rib cage by 36 weeks. The uterus presses on the bladder, reducing its size"
+  },
+  {
+   "p": [
+    5
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4818213/",
+   "kanit": "the resting position of the diaphragm moves 5 cm upward with the increasing uterus size"
+  },
+  {
+   "p": [
+    4,
+    5
+   ],
+   "url": "https://openstax.org/books/anatomy-and-physiology/pages/28-4-maternal-changes-during-pregnancy-labor-and-birth",
+   "kanit": "gastric reflux, or heartburn, which results from the upward, constrictive pressure of the growing uterus on the stomach. The growing uterus exerts upward pressure on the diaphragm"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "7": "kapanış, davet"
+ },
+ "uyarisiz": "normal beden değişimi anlatılıyor; ani nefes darlığında doktora başvur notu açıklamada"
+}

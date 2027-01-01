@@ -54,5 +54,53 @@
  "s_yuru": {
   "iz": "a0823b1b306426248ce0a05069c5bd89313ada12",
   "not": "9 kare ve kapak görüldü: 816 çocuk, 8-17 ay, 100'de 4, yürüteç ve 18 ay uyarısı kaynakla aynı, bebek giyinik ve anne yanında"
+ },
+ "s_vurma": {
+  "iz": "5425fc53dc96c94c7adef8a52900a1562890df1e",
+  "not": "Çizim; anne vurmuyor, diz çöküp elini tutuyor, son karede sarılıyor; yazılar panelin dışında, yazı hatası yok"
+ },
+ "s_organ": {
+  "iz": "a237ac385daf3a86482324c94306d105a7d26537",
+  "not": "Kesit çizimi, mahrem ayrıntı yok; 20. hafta göbek, 36. hafta kaburga altı; etiketler doğru organı gösteriyor"
+ },
+ "s_tehdit": {
+  "iz": "ac1116faa05cc82f41c07d06499aa501bbc76f04",
+  "not": "Çizim; üst panel tehdit, alt panel iki kere daha kay; çocuk kaydırakta oturarak kayıyor, yazılar temiz"
+ },
+ "s_kosma": {
+  "iz": "96b2723e6bb04a38042aba84e0e8f22a2c1e444b",
+  "not": "Çizim; iki panel, balonlar yüzlere binmiyor, üç örnek de UNICEF önerisiyle uyumlu, yazı hatası yok"
+ },
+ "s_tekrar": {
+  "iz": "f44492c4c8822f540008c294553c9173f8fce7fa",
+  "not": "Televizyon çizimi, anne-çocuk ve baba-çocuk kitap çekimi 2-3 yaş, giyinik; ekran süresi cümlesi WHO ile aynı"
+ },
+ "s_yastik": {
+  "iz": "04b59e41a529a3f5bf2c8fea8370ab354922acc5",
+  "not": "Çizim; altı yastık oyunu, hiçbir karede uyuyan ya da yüzü kapanan çocuk yok, yazılar temiz"
+ },
+ "s_aglama2": {
+  "iz": "f5d38b9160b10819e6de58b21cfa69c848d90369",
+  "not": "Çizim; kule yıkılıyor, iki cümle, anne diz çöküyor; çocuk sonunda gülüyor, yazı hatası yok"
+ },
+ "s_hucre": {
+  "iz": "6660d918363ab3d5ab7dfc3c4c74f5f3803ee296",
+  "not": "Damar çizimi ve gerçek çekimler giyinik; söz olabilir diye yumuşak, 8 anneden 6 kaynakla aynı"
+ },
+ "s_neden": {
+  "iz": "b4b148b8ae95abce68e4735ffd077015c292ff3b",
+  "not": "Baba-oğul ve anne-kız kitap çekimleri 2-5 yaş, giyinik; soru balonları gövdede, yazı hatası yok"
+ },
+ "s_aferin": {
+  "iz": "7164ed330b735ce7eeb8dc8f6ad6bc9b86b289d5",
+  "not": "Çizim; 2 yaş ve 7-8 yaş etiketleri doğru, akıllısın demenin zararı görülmedi cümlesi kaynakla aynı"
+ },
+ "s_hatira": {
+  "iz": "120d8d1de0ca33aa5359149a9ef9ada16b7ae0cc",
+  "not": "On fotoğraflı duvar, önce 6 sonra 3 kalıyor, kaynakla uyumlu; çocuklar giyinik, bebek yüzü açık"
+ },
+ "s_hayali": {
+  "iz": "648caaf776594ca62b05d546126a375208a1897c",
+  "not": "Lego çekimi ve hayalet çizimi, 100 çocuktan 65 dolu; kız 5 yaş civarı, giyinik; yazılar temiz"
  }
 }

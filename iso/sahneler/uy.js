@@ -1,8 +1,9 @@
 // "Anneyim, Soruyorum" sahneleri. cfg.olay: uyudumu/ses.py yazar ({tip, t0, t1, ...}). Tablolar iso/uy/*.jpg (CC0/kamu malı, kaynak.json).
 import { kl, lin, sm, mix, yeni, satirla } from './dv_2d.js';
+import { ek } from './uy_ek.js';
 export async function kur(cfg) {
   const D = !!cfg.dikey, W = D ? 1080 : 1920, H = D ? 1920 : 1080, [cv, g] = yeni(W, H), T = { zemin: '#4a1f2e', koyu: '#2f111c', yazi: '#fff3dc', vurgu: '#ffd24a', iki: '#ff8a6b', ...cfg.tema }, B = 'Bahnschrift', R = 'Bahnschrift', O = cfg.olay, G = {};
-  await Promise.all([...new Set(O.flatMap(o => [o.g, o.g2]).filter(Boolean))].map(async a => { const i = new Image(); i.src = `uy/${a}.jpg`; await i.decode(); G[a] = i; }));
+  await Promise.all([...new Set(O.flatMap(o => [o.g, o.g2, ...(o.foto || [])]).filter(Boolean))].map(async a => { const i = new Image(); i.src = `uy/${a}.jpg`; await i.decode(); G[a] = i; }));
   // gerçek görüntü: o.klip = Mixkit no, o.kbas = klibin kaçıncı saniyesi, o.hiz; kareler iso/uy/klip/<no>/<i>.jpg (30/sn, uyudumu/klip.py kare). Kısa klip yavaşlatılır, başa sarmaz.
   const KN = {}; for (const a of new Set(O.map(o => o.klip).filter(Boolean))) KN[a] = await (await fetch(`uy/klip/${a}/n.json`)).json();
   const KB = new Map(), no = (o, t) => { const n = KN[o.klip], b = Math.round((o.kbas || 0) * 30), sr = o.t1 - o.t0 + .4, h = Math.min(o.hiz || 1, (n - 1 - b) / 30 / sr); return kl(b + Math.floor((t - o.t0) * 30 * h), 0, n - 1); }, hangi = t => { let i = O.length - 1; while (i && O[i].t0 > t) i--; return i && t - O[i].t0 < .3 ? [O[i - 1], O[i]] : [O[i]]; };
@@ -64,9 +65,10 @@ export async function kur(cfg) {
       metin(o.yazi, D ? 70 : 110, D ? 290 : 150, D ? 104 : 92, { renk: hv ? k : '#fff3dc', en: D ? 860 : 1600, ara: 1.08 }); if (o.not) metin(o.not, D ? 70 : 110, D ? 400 : 220, 40, { kalin: 600, renk: '#fff3dc' }); },
     logo(o, t, u) { g.fillStyle = '#f26b4e'; g.fillRect(0, 0, W, H); anne(D ? 500 : 480, D ? 720 : 540, 1, t, { bebek: o.bebek || 'uyur' }); metin('Anneyim, Soruyorum', D ? 500 : 900, D ? 1210 : 500, D ? 104 : 124, { f: R, renk: '#fff3dc', hiza: D ? 'center' : 'left', en: D ? 860 : 900, ara: 1.05 }); metin(o.alt || 'Sıradaki soru senin olsun: yoruma yaz', D ? 500 : 904, D ? 1440 : 760, 50, { f: R, kalin: 600, renk: '#4a1f2e', hiza: D ? 'center' : 'left', en: D ? 840 : 900 }); },
   };
+  const EK = ek({ g, W, H, G, kapla, yer, kay, metin, nokta, halkali }); Object.assign(CIZ, EK.ek);
   function ciz(t) {
     t = Math.min(t, cfg.sure - .001); let i = O.length - 1; while (i && O[i].t0 > t) i--; const o = O[i], GC = .28, yum = o.kes ? 0 : GC;
-    const bir = q => { g.globalAlpha = 1; CIZ[q.tip](q, t, kl((t - q.t0) / Math.max(.01, q.t1 - q.t0))); g.globalAlpha = 1; };
+    const bir = q => { g.globalAlpha = 1; const v = kl((t - q.t0) / Math.max(.01, q.t1 - q.t0)); CIZ[q.tip](q, t, v); if (q.tip === 'tablo' && (q.kat || q.dev)) EK.ustu(q, t, v); g.globalAlpha = 1; };
     if (i && yum && t - o.t0 < yum) { bir(O[i - 1]); const [a, b] = ciz.ara ??= yeni(W, H); b.drawImage(cv, 0, 0); bir(o); g.globalAlpha = 1 - sm(0, yum, t - o.t0); g.drawImage(a, 0, 0); g.globalAlpha = 1; } else bir(o);
     // altyazı hep görüntüde (kullanıcı, 1 Oca): dikeyde kelime öbeği, yatayda altta koyu şerit ve yalnız gerçek görüntüde: liste/grafikte zaten yazı var
     if (D ? !o.altsiz : o.klip || o.g === 'berceuse') { const L = (cfg.alt || []).find(a => t >= a[0] && t < a[1]); if (L) { const v = sm(L[0], L[0] + .1, t); g.save(); g.globalAlpha = v; g.textAlign = 'center'; g.lineJoin = 'round';

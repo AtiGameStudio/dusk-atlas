@@ -1,0 +1,522 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 89,
+ "muzik": {
+  "vurus": 78,
+  "akor": [
+   [
+    41,
+    48,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ],
+   [
+    45,
+    52,
+    60,
+    64,
+    67
+   ],
+   [
+    40,
+    47,
+    55,
+    59,
+    64
+   ]
+  ],
+  "tur": "piyano",
+  "davul": 0.6
+ },
+ "paragraf": [
+  {
+   "soz": "Kulesi yıkıldı. İki cümle.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "Kulesi yıkıldı. *Ne dersin?*",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -40
+        ]
+       },
+       "cocuk": {
+        "x": 540,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "sonra": [
+         {
+          "z": 0.3,
+          "yuz": "saskin"
+         },
+         {
+          "z": 0.8,
+          "yuz": "agla"
+         }
+        ]
+       },
+       "soz": [
+        {
+         "m": "Bunda ağlayacak ne var?",
+         "z": 0.9,
+         "k": "a",
+         "b": 46,
+         "x": 560
+        }
+       ],
+       "esya": [
+        [
+         "kule",
+         760,
+         {
+          "yikil": 0.25
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#5aa9a3"
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 300,
+        "yuz": "mutlu",
+        "poz": "diz",
+        "kol": [
+         14,
+         -70
+        ],
+        "sonra": [
+         {
+          "z": 0.5,
+          "yuz": "uzgun"
+         }
+        ]
+       },
+       "cocuk": {
+        "x": 520,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "sonra": [
+         {
+          "z": 0.3,
+          "yuz": "saskin"
+         },
+         {
+          "z": 0.8,
+          "yuz": "agla"
+         }
+        ]
+       },
+       "soz": [
+        {
+         "m": "Yıkıldı, çok kızdın.",
+         "z": 0.9,
+         "k": "a",
+         "b": 46
+        }
+       ],
+       "esya": [
+        [
+         "kule",
+         760,
+         {
+          "yikil": 0.25
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ],
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Sana küçük. Ona göre bugünün en büyük işi.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Sana küçük. Onun *bugünkü en büyük işi*.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "cocuk": {
+        "x": 300,
+        "yuz": "agla",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.5
+       },
+       "soz": [],
+       "esya": [
+        [
+         "kule",
+         680,
+         {
+          "yik": 1,
+          "s": 1.35
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Duygusunu söyleyince, vurmadan anlatmayı öğrenmesi kolaylaşır.",
+   "sn": 3.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Duygusunu duyan çocuk *kendini anlatmayı* öğrenir.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 350,
+        "yuz": "mutlu",
+        "poz": "diz",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.45
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "uzgun",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.45
+       },
+       "soz": [
+        {
+         "m": "Çok kızdın.",
+         "z": 0.2,
+         "k": "a",
+         "b": 58,
+         "x": 380,
+         "bit": 1.7
+        },
+        {
+         "m": "Kızdım anne…",
+         "z": 1.9,
+         "k": "c",
+         "b": 58,
+         "x": 640
+        }
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Kızgın olmak serbest. Fırlatmak değil.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "*Kızmak* serbest. Fırlatmak değil.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 350,
+        "yuz": "notr",
+        "poz": "diz",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.45
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.45
+       },
+       "soz": [
+        {
+         "m": "Kızabilirsin. Küpler atılmaz.",
+         "z": 0.3,
+         "k": "a",
+         "b": 56,
+         "x": 520
+        }
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Sonra sor: yeniden yapalım mı?",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Sakinleşince sor: *“Yeniden yapalım mı?”*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 260,
+        "yuz": "guler",
+        "poz": "diz",
+        "kol": [
+         14,
+         -95
+        ],
+        "s": 1.4
+       },
+       "cocuk": {
+        "x": 480,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -85
+        ],
+        "s": 1.4
+       },
+       "soz": [],
+       "esya": [
+        [
+         "kule",
+         750,
+         {
+          "s": 1.35,
+          "n": 3
+         }
+        ]
+       ],
+       "on": [
+        [
+         "kalp",
+         380,
+         {
+          "y": -420,
+          "s": 1.5
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Sana küçükken hangisi denirdi?",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Sana küçükken *hangisi* denirdi?",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -40
+        ]
+       },
+       "cocuk": {
+        "x": 540,
+        "yuz": "agla",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [
+        {
+         "m": "Bunda ağlayacak ne var?",
+         "z": 0,
+         "k": "a",
+         "b": 46,
+         "x": 560
+        }
+       ],
+       "esya": [
+        [
+         "kule",
+         760,
+         {
+          "yik": 1
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#5aa9a3"
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 300,
+        "yuz": "uzgun",
+        "poz": "diz",
+        "kol": [
+         14,
+         -70
+        ]
+       },
+       "cocuk": {
+        "x": 470,
+        "yuz": "kapali",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [
+        {
+         "m": "Yıkıldı, çok kızdın.",
+         "z": 0,
+         "k": "a",
+         "b": 46
+        }
+       ],
+       "esya": [
+        [
+         "kule",
+         760,
+         {
+          "yik": 1
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ],
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    2,
+    3
+   ],
+   "url": "https://www.nhs.uk/conditions/baby/babys-development/behaviour/temper-tantrums/",
+   "kanit": "Letting your child know that you recognise their feelings will make it easier for them to express themselves without hurting anyone else. it will help them be able to name their own feelings and think about them."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "giriş",
+  "1": "çocuğun gözünden anlatım",
+  "4": "öneri, bilgi yok",
+  "5": "davet"
+ },
+ "uyarisiz": "günlük iletişim, sağlık konusu değil"
+}

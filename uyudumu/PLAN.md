@@ -26,18 +26,36 @@ Short'ta hep gömülü. Uzunda gerçek görüntünün üstünde gömülü, liste
 6. ay kahvaltı 432B, gaz çıkarma 367B, ne zaman konuşur 359B, doğum nasıl başlar 202B, tuvalet eğitimi 196B, 1. ay gelişim 193B, geç konuşma 179B, emzirme süresi 176B, diş 152B, 3. ay 136B, yürüme 109B, uyku eğitimi 100B. Zayıf: saç dökülmesi, 2 yaş sendromu. Tutan kalıp: annenin ağzından yaşanan an, dev soru, uygulamalı gösterim, "sorunu yaz, sonraki video olsun". Uzun/Short oranı henüz kanıtlanmadı.
 Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, saç boyama, hıçkırık, tuvalet eğitimi (NHS).
 
+## OCAK PLANI (1 Oca 2027 akşamı; kullanıcı: "Ocak sonuna kadar iki yeri de günde neredeyse 3 paylaşımla, parti parti doldur")
+- **AĞIRLIK (kullanıcı, 1 Oca):** yalnız hamilelik anlatma. Kanalın asıl amaçlarından biri kendi çocuk çizgi filmimize yönlendirmek; bu yüzden her partinin yaklaşık üçte ikisi 2–3–4 yaş çocuğu olan ANNEYE. Video çocuğa değil anneye konuşur. Çizgi filmin adı bu depoya yazılmaz.
+- Partiler: **1. parti 8–14 Oca**, 2. parti 15–21, 3. parti 22–31. Her parti öncekinin rakamıyla düzeltilir. Yeni çıkan videoya gün dolmadan "düşük" denmez (kullanıcı uyardı).
+- Kullanıcı isteği: gerçek görüntü + altyazı + grafik + animasyon; "AI slop" yok; sınırları zorla, dene, konudan sapma.
+- **Ölçüm (`arge/short_olc.py`, `short_suz.py`; yalnız Shorts araması, 1 Oca):** hafta hafta gebelik animasyonu 74M ve 44M, organların yer değiştirmesi 24,6M, yemek yemeyen çocuk TR 34M/8,8M, boğulma ilk yardım TR 6,4M, "neden tekme atar" 7,8M, karında duyduğu sesler 3,1M, doğarken bildikleri 2M, ateşte doğru/yanlış TR 1,8M, yenidoğan refleksleri TR 1,76M, yalancı sancı 1,7M, mukus tıkacı TR 1,4M, bal TR 1M. En çok izlenme ölçüsüdür, ortanca değil: tutmayanı göstermez.
+- **ETİKET ARAŞTIRMASI (1 Oca, kullanıcı istedi; ham veri yalnız iş PC'sinde, `arge/etiket.json` 2079 video / 1180 kanal, `arge/kanal.json`):** abone getiren kalıplar:
+  - "Aynı çocuk, iki anne / iki cümle", bölünmüş ekran (Bimo Çizgi: 7 Ara'da açıldı, 2.450 abone, 1,7M ve 1,5M izlenme). Bizde dizi oldu: `uy_aile.js` sabit iki karakter.
+  - Beyaz zemin, büyük soru, tek çarpıcı görüntü, 9–11 sn (Dr. Lale Seren 5,2M / 3,3M / 2,9M).
+  - Masrafsız oyun dizisi "1 yastıkla 8 oyun" (Beni Duyabilirsin: 193 videoda 58.700 abone, 3,5M); babayla oyun 2,6M; tuvalet eğitimi 1. gün 1,4M.
+  - "Neden" sorusu (bebek parmağı neden bırakmaz 3,6M); ebeveynlik sahnesi (PDR Yol Haritam, 15M'a kadar); yürüteç 4,7M.
+  - Instagram'da en çok GÖNDERİLENLER çizimli: duvarı çizen çocuk "görülmek ister" 146 bin paylaşım, neden vurur 78,5 bin, park tehdidi 68,4 bin, "…ister misin diye sormayı bırak" 57,8 bin, aynı cümle 4 çocuk 31,8 bin.
+  - Gerçek çocuğun günlük hayatı da çok tutuyor ama bizde çocuk yok, yapılmaz.
+- Zayıf gördüklerim: hep aynı anne ve bebek (Mixkit 499xx serisi), boş bordo liste/grafik ekranları.
+- **Yeni görüntü kaynağı Coverr** (`coverr.py`): ticari serbest, kişi izni alınmış; yalnız isAiGenerated=false olanlar. İşaret bazen yanılıyor, yine gözle bak.
+- Hazır kaynaklar: ağlama aksanı PubMed 19896378 · bebeğin hücreleri annede 27 yıl 8570620 · hıçkırık ve beyin 31677560 · uykuda hareket ve beyin 30504857 · uykuda gülme 377/383 aktif uykuda 32748500 · anne sesi 7375928 · bebek dili 32015127 · sebze 8–10 deneme 35895850 · diyafram 5 cm PMC4818213 · rahim 20. hafta göbek, 36. hafta kaburga merckmanuals · NHS ateş, doğum belirtileri, yemek seçme, hareketler · AAP refleks tablosu · NHS best-start-in-life hafta hafta boylar.
+
 ## Şu an
 - **Kullanıcı (1 Oca):** "diğer videoları da hep böyle araştırma yaparak düşünerek paylaşalım." Her yeni konu için önce ölçüm (aynı sorudaki videoların izlenmesi) ve kaynak; partinin gerekçesi (ölçülmüş mü, tahmin mi) kullanıcıya kısaca söylenir.
 - `yatak` sonunda söz verildi: sıradaki uzun "bebeğin seni gerçekte nasıl görüyor".
 - Eski One Screw Left videolarının hepsi gizli (silinmedi; `arge/osl_gizle.py ac` geri açar). Türkçeleri Asecko'ya gidiyor: `asecko/PLAN.md`.
 
-## Kaldığı yer (1 Oca 2027, 16:15)
-- **Tempo: günde 2 video** (kullanıcı; bir süre sonra 1'e iner), 12:30 ve 20:00. YÜKLENDİ ve planlandı: 2–7 Oca arası her gün 2 (uzun `yatak` 2 Oca 20:00, gerisi Short). Kimlikler `videolar.json`. SIRADA: 8 Oca'dan ay sonuna yeni parti; her gün 2, içinde en az haftada 2 uzun (gaz çıkarma, kahvaltı, ne zaman konuşur, doğum nasıl başlar).
+## Kaldığı yer (1 Oca 2027, 17:10)
+- **Tempo: günde 3.** YouTube 12:30, 17:00, 20:00; Instagram 13:00, 17:30, 20:30. **1. parti (12 Short) YÜKLÜ:** YouTube 9 Oca'ya, Instagram 10 Oca'ya kadar dolu. Kimlikler `videolar.json`. SIRADA 2. parti: YouTube 10 Oca, Instagram 11 Oca'dan.
+- **Anlatıcısız Short hattı:** `partiN.py` (senaryo) → `is/<ad>.json` → `bash uyudumu/onizle.sh <saniye aralığı> <ad...>` (tabloya bak) → `bash uyudumu/cek_toplu.sh <ad...>` (bitmesini bekle) → `kapi.py video` → tabloya bak → ilk kare kapak `kanal/k_<ad>.jpg` → `metinN.py` → `kapi.py onay <ad> "not"` → `nurgecesi/uy.py yukle <ad>` → `ig.py ekle --hesap as`. Karakter ve eşya sözlüğü `iso/sahneler/uy_aile.js`. Büyük yazı iki satırı geçmez.
+- 2–4 yaş videolarında açıklamadaki `{CIZGI}` satırı gizli depodan dolar, adı buraya yazılmaz.
 - **SES DENEMESİ (kullanıcı, 1 Oca):** kucak Reel'indeki Sulafat "AI gibi duruyor". Yüklenenlere DOKUNMA. Sonraki partide önce `Kore` (güçlü, sert), sonra `Leda`. Denenecek: okuma üslubu, duraklar, konuşma dili. Önce üslup talimatının sesli okunmadığını dinleyerek doğrula. `ses.py` içindeki tek anlatıcı kilidi deneme için açılacak, kazanan belli olunca yeniden kilitlenecek.
 - **Instagram:** 2–9 Oca planlı: Reel 13:00, kaydırmalı ya da ikinci Reel 20:30. Özel gönderiler `ig/sut.js`, `ig/yuru.js`, `ig/uclu.js` (beşik, bez, ek gıda). Reel dosyası 25 MB altı olmalı, büyükse `cikti/ig/<ad>_ig.mp4`.
 - **Ses hakkı:** ücretli anahtar çalışıyor (`UCRETLI=1`), günde model başına ~100 istek, 11:00'de yenilenir. Biten, ücretsiz 3 anahtarın hakkıydı.
 - Üretim: `bash uyudumu/toplu.sh <ad...>` seslendirip çizer → `kapi.py video` → kare tablosuna bak → kapak (Short'ta ilk kare) → `kapi.py onay` → `nurgecesi/uy.py yukle`. Küçük whisper sağlam sesin yerine TV jeneriği yazarsa `ses.py` orta modele dinletir.
 - Tutma gerekçesi: diş, yürüme, konuşma, ek gıda, süt ölçülmüş aramaya dayanıyor; kucak, tat, beyin, ses, öfke tahmin. 8 Oca'da karşılaştır.
 - Klip kuralı: `klip.py al` lisansı okur, `kare` ile çizime hazırlar. Klip başlangıcı `kbas` (`bas` liste başlığı ve sayaç başı). `101140`ın ilk 9 saniyesinde yeşil perde kalıntısı var. Başlık yüze binmez; yüz alttaysa `ustte: true`.
-- **YENİ SOHBETTE İLK İŞ:** (1) 20:30 süt gönderisi çıktı mı (`ig.py liste`) ve ilk rakamlar; (2) 8 Oca sonrası partinin konularını ölç, kaynakları doğrula; (3) Kore ile tek Short okut, doğal duruyor mu dinlet, sonra Leda; (4) üret, denetle, planla. Kanaldaki 2018'den kalma boş canlı yayın kaydı kullanıcının isteğiyle silindi.
+- **YENİ SOHBETTE İLK İŞ:** ilk rakamlar (`uy.py liste`, `ig.py liste`), sonra sıradaki parti. Ses denemesi (Kore, sonra Leda) ÜCRETSİZ hakla, 11:00'den sonra.
 - Ofis: bulut toplayıcı artık her turda tek hesap çeker (`yayinci/index.js`, `/calis?hepsi` hepsini zorlar); `as` her saat :40'ta.

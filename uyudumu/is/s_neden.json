@@ -1,0 +1,212 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 53,
+ "muzik": {
+  "vurus": 100,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1
+ },
+ "paragraf": [
+  {
+   "soz": "“Neden?” deyip seni mi sınıyor?",
+   "sn": 3.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4542",
+     "kbas": 0,
+     "a": [
+      0.38,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.38,
+      0.5,
+      1.06
+     ],
+     "dev": "“Neden?” deyip *seni mi* sınıyor?",
+     "kat": "soru",
+     "efekt": "soru",
+     "sorular": [
+      "Neden gece oluyor?",
+      "Kediler neden konuşmaz?",
+      "Ay neden geliyor?",
+      "Neden yatıyorum?",
+      "Su neden ıslak?",
+      "Ama neden?"
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Hayır. Gerçekten sebebini arıyor.",
+   "sn": 2.6,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 1,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Hayır. *Gerçekten* sebebini arıyor."
+    }
+   ]
+  },
+  {
+   "soz": "“Öyle işte” dersen aynı soruyu tekrar sorar.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4542",
+     "kbas": 4.4,
+     "a": [
+      0.38,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.38,
+      0.5,
+      1.06
+     ],
+     "dev": "“Öyle işte” dersen *aynı soru* geri gelir.",
+     "kat": "soru",
+     "efekt": "soru",
+     "bas2": 1.0,
+     "ar": 0.5,
+     "sorular": [
+      "Ama neden?",
+      "Neden?",
+      "Nedeeen?"
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Sebebini söylersen yeni bir soruya geçer.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 4,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Sebebini söylersen *yeni soruya* geçer."
+    }
+   ]
+  },
+  {
+   "soz": "Bilmiyorsan “Sence neden?” de.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "52242",
+     "kbas": 3,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Bilmiyor musun? *“Sence neden?”* de."
+    }
+   ]
+  },
+  {
+   "soz": "Bugünkü en zor sorusu neydi? Yoruma yaz.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 7.2,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Bugünkü *en zor sorusu* neydi? Yoruma yaz.",
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19930340/",
+   "kanit": "Children more often agreed and asked follow-up questions following adult explanations and, conversely, more often reasked their original question and provided their own explanation following nonexplanations."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "4": "öneri, bilgi yok",
+  "5": "davet"
+ },
+ "uyarisiz": "sağlık konusu değil"
+}

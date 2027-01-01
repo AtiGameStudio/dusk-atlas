@@ -28,10 +28,10 @@ def metin(ad, tam=True):
     L = json.load(open(f'{K}/klip.json', encoding='utf-8')) if os.path.exists(f'{K}/klip.json') else {}; kay = json.dumps(json.load(open(f'{I}/uy/kaynak.json', encoding='utf-8')))
     for p in P:
         for g in p['goruntu']:
-            if g.get('klip'):
-                v = L.get(str(g['klip']).split('_')[0], {})
-                if 'Free' not in v.get('lisans', '') or 'Restricted' in v.get('lisans', ''): h.append(f'klip {g["klip"]} lisansı serbest değil')
-                if not v.get('bakildi'): h.append(f'klip {g["klip"]} gözle bakılıp onaylanmamış (klip.json "bakildi")')
+            for kl in ([g['klip']] if g.get('klip') else []) + [f.split('/')[1] for f in g.get('foto', []) if f.startswith('klip/')]:
+                v = L.get(str(kl).split('_')[0], {})
+                if 'Free' not in v.get('lisans', '') or 'Restricted' in v.get('lisans', ''): h.append(f'klip {kl} lisansı serbest değil')
+                if not v.get('bakildi'): h.append(f'klip {kl} gözle bakılıp onaylanmamış (klip.json "bakildi")')
             for a in (g.get('g'), g.get('g2')):
                 if a and f'"{a}' not in kay: h.append(f'görsel {a} kaynak.json içinde yok')
     if tam:
@@ -39,7 +39,7 @@ def metin(ad, tam=True):
         else:
             for q in {q['url'] for q in ks}:
                 if q not in Y['aciklama']: h.append(f'açıklamada kaynak bağlantısı yok: {q}')
-            if 'yapay zek' not in Y['aciklama'].lower(): h.append('açıklamada yapay ses notu yok')
+            if not j.get('sessiz') and 'yapay zek' not in Y['aciklama'].lower(): h.append('açıklamada yapay ses notu yok')
             if 'muayene' not in Y['aciklama'].lower(): h.append('açıklamada "muayene yerine geçmez" notu yok')
     return h
 def video(ad):
@@ -61,6 +61,7 @@ def video(ad):
         P = R[q:q + n * sat]; T = Image.new('RGB', (n * (w if w > b else w * 2 // 3), sat * ((b if w > b else b * 2 // 3) + 16))); D = ImageDraw.Draw(T); ww = T.width // n; hh = T.height // sat
         for i, (t, m) in enumerate(P): T.paste(m.resize((ww - 4, hh - 16)), (i % n * ww, i // n * hh)); D.text((i % n * ww + 4, i // n * hh + hh - 14), f'{t:.1f} sn', fill='#fff')
         y = f'{C}/kapi_{ad}_{q // (n * sat)}.jpg'; T.save(y, quality=86); print('BAK:', y)
+    if J(ad).get('sessiz'): return h  # konuşma yok, dinlenecek kelime yok
     from faster_whisper import WhisperModel; a = np.frombuffer(subprocess.run([F, '-v', 'error', '-i', v, '-ac', '1', '-ar', '16000', '-f', 'f32le', '-'], capture_output=True).stdout, 'f4'); nr = lambda t: re.sub(r'[^a-z0-9çğıöşü]', '', t.replace('I', 'ı').replace('İ', 'i').replace('â', 'a').lower())
     D_ = [nr(k) for s_ in WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4).transcribe(a, language='tr')[0] for k in s_.text.split()]; B = [nr(k) for p in J(ad)['paragraf'] if not p.get('efekt') for k in temiz(p['soz']).split()]; M = difflib.SequenceMatcher(None, D_, B, autojunk=False); print('dinleme uyumu', round(M.ratio(), 3)); print('   farklar:', [(' '.join(B[x:y]), ' '.join(D_[i:j])) for t, i, j, x, y in M.get_opcodes() if t != 'equal'])
     if M.ratio() < .8: h.append('dinleme uyumu düşük')

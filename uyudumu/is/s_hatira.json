@@ -1,0 +1,200 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 37,
+ "muzik": {
+  "vurus": 70,
+  "akor": [
+   [
+    41,
+    48,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ],
+   [
+    45,
+    52,
+    60,
+    64,
+    67
+   ],
+   [
+    40,
+    47,
+    55,
+    59,
+    64
+   ]
+  ],
+  "tur": "piyano",
+  "davul": 0.45
+ },
+ "paragraf": [
+  {
+   "soz": "Çocuğun bugünü hatırlayacak mı?",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "ani",
+     "foto": [
+      "klip/10388/60",
+      "klip/4542/120",
+      "klip/49958/60",
+      "klip/52242/90",
+      "klip/40421/200",
+      "klip/49944/90",
+      "klip/42167/250",
+      "klip/4042/90",
+      "klip/101173/300",
+      "klip/43352/380"
+     ],
+     "dev": "Çocuğun *bugünü* hatırlayacak mı?"
+    }
+   ]
+  },
+  {
+   "soz": "3 yaşında yaşadıkları 5, 6, 7 yaşında soruldu: çoğu duruyordu.",
+   "sn": 3.6,
+   "goruntu": [
+    {
+     "tip": "ani",
+     "kes": true,
+     "foto": [
+      "klip/10388/60",
+      "klip/4542/120",
+      "klip/49958/60",
+      "klip/52242/90",
+      "klip/40421/200",
+      "klip/49944/90",
+      "klip/42167/250",
+      "klip/4042/90",
+      "klip/101173/300",
+      "klip/43352/380"
+     ],
+     "kalan": 6,
+     "dev": "3 yaş anısının çoğu *7 yaşında* duruyor.",
+     "efekt": "silinme"
+    }
+   ]
+  },
+  {
+   "soz": "8, 9 yaşında: 10 anıdan 4’ü bile kalmadı.",
+   "sn": 3.6,
+   "goruntu": [
+    {
+     "tip": "ani",
+     "kes": true,
+     "foto": [
+      "klip/10388/60",
+      "klip/4542/120",
+      "klip/49958/60",
+      "klip/52242/90",
+      "klip/40421/200",
+      "klip/49944/90",
+      "klip/42167/250",
+      "klip/4042/90",
+      "klip/101173/300",
+      "klip/43352/380"
+     ],
+     "once": 6,
+     "kalan": 3,
+     "dev": "*8–9 yaşında*: 10 anıdan 4’ü bile yok.",
+     "efekt": "silinme"
+    }
+   ]
+  },
+  {
+   "soz": "Konuşurken sözü ona bırakan annelerin çocukları sonra daha çok anlattı.",
+   "sn": 4.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "52242",
+     "kbas": 1,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Annesi *sözü ona bıraktıysa*, sonra daha çok anlattı."
+    }
+   ]
+  },
+  {
+   "soz": "Bu akşam sor: bugün en güzel ne oldu?",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 4,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Bu akşam sor: *“Bugün en güzel ne oldu?”*"
+    }
+   ]
+  },
+  {
+   "soz": "O unutur. Sen unutmazsın.",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "49958",
+     "kbas": 1.5,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "O unutur. *Sen* unutmazsın.",
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24236647/",
+   "kanit": "Children aged 5, 6, and 7 remembered 60% or more of the early-life events. In contrast, children aged 8 and 9 years remembered fewer than 40% of the early-life events. Maternal deflections of the conversational turn to the child predicted the amount of information children later reported"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "4": "öneri, bilgi yok",
+  "5": "kapanış"
+ },
+ "uyarisiz": "sağlık konusu değil"
+}
