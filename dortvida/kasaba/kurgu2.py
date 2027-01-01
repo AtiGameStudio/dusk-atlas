@@ -102,7 +102,7 @@ sn = lambda t: f"{int(t) // 60}:{int(t) % 60:02d}"
 def main():
     if sys.argv[1] == "metin":
         json.dump({"ses": SES, **{f"osl_karar{i + 1}": [s[0] for s in B[b]] for i, b in enumerate(SIRA)}}, open(f"{K}/metin2.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1); print(sum(len(s[0].split()) for b in B.values() for s in b), "kelime", {b: len(B[b]) for b in SIRA}); return
-    C = sys.argv[2]; T = .3; PL = []; A = []; Z = {}
+    C = sys.argv[2]; tr = sys.argv[3:4] == ["tr"]; ek = "_tr" if tr else ""; cv = __import__("tr2").cevir if tr else (lambda q: q); T = .3; PL = []; A = []; Z = {}
     for i, b in enumerate(SIRA):
         D = json.load(open(f"{C}/osl_karar{i + 1}.json")); assert len(D) == len(B[b]), (b, len(D))
         if PL: T = round(int(T) + 1.02, 3); PL[-1]["t"][1] = T  # blok tam saniyede başlar ki atlanan dakika cümlenin başına denk gelsin
@@ -110,10 +110,11 @@ def main():
         for j, (s, d) in enumerate(zip(B[b], D)):
             q = s[4]; o = .35 if j == 0 and PL else 0; bas = T if PL else 0; son = round(T + o + d + q.get("sonra", .3), 3); p = {"t": [round(bas, 3), son], "kis": s[1], "g": s[2], "kam": s[3], **{a: q[a] for a in ("ad", "guven", "sade", "etiket", "yab", "kart", "sec") if a in q}}
             if b in ORT: p["etiket"] = ORT[b]
+            if "etiket" in p: p["etiket"] = cv(p["etiket"])
             PL.append(p); A.append([round(T + o, 3), f"osl_karar{i + 1}_{j}.wav"]); T = son
     T = round(T + .5, 3); PL[-1]["t"][1] = T
     for p in PL:
-        if "kart" in p: p["kart"] = {"s": p["kart"].replace("{D1}", sn(Z["D1"])), "t": .9}
-        if "sec" in p: p["sec"] = {"o": [{"s": s, "z": sn(Z[h]), "t": t} for s, h, t in p["sec"]]}
-    json.dump({"sahne": "osl_kasaba", "veri": "sahneler/osl_karar_veri.json", "sure": T, "fps": 30, "buyut": "yumusak", "anlat": A, "bolum": Z, "plan": PL}, open(f"{K}/../../iso/sahneler/osl_karar.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0); print("süre", sn(T), "çekim", len(PL)); print({b: sn(z) for b, z in Z.items()})
+        if "kart" in p: p["kart"] = {"s": cv(p["kart"]).replace("{D1}", sn(Z["D1"])), "t": .9}
+        if "sec" in p: p["sec"] = {"o": [{"s": cv(s), "z": sn(Z[h]), "t": t} for s, h, t in p["sec"]]}
+    json.dump({"sahne": "osl_kasaba", "veri": "sahneler/osl_karar_veri.json", "sure": T, "fps": 30, "buyut": "yumusak", **({"dil": "tr"} if tr else {}), "anlat": A, "bolum": Z, "plan": PL}, open(f"{K}/../../iso/sahneler/osl_karar{ek}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0); print("süre", sn(T), "çekim", len(PL)); print({b: sn(z) for b, z in Z.items()})
 main()

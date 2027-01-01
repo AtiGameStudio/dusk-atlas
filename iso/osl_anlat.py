@@ -48,7 +48,7 @@ if sys.argv[1] in ("bk_sarma", "bk_kara", "bk_kara_k", "bk_kara_a"): _q = json.l
 if sys.argv[1].startswith("osl_karar"): _q = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../dortvida/kasaba/metin2.json"), encoding="utf-8")); M[sys.argv[1]] = (_q["ses"], _q[sys.argv[1]])
 if sys.argv[1].startswith("osl_kasaba"): _q = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "../dortvida/kasaba/metin.json"), encoding="utf-8")); M[sys.argv[1]] = (_q["ses"], _q[sys.argv[1]])
 ad, cik = sys.argv[1:3]; ses, S = M[ad]; dil = sys.argv[3] if len(sys.argv) > 3 else "en"
-if dil == "tr": S = TR[ad] if ad in TR else json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f"../dortvida/{'kasaba' if 'kasaba' in ad else 'park1000'}/metin_tr.json"), encoding="utf-8"))[ad]; os.environ["DIL"] = "tr"
+if dil == "tr": S = TR[ad] if ad in TR else json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), f"../dortvida/{'park1000' if 'park' in ad else 'kasaba'}/metin{'2' if 'karar' in ad else ''}_tr.json"), encoding="utf-8"))[ad]; os.environ["DIL"] = "tr"
 os.makedirs(cik, exist_ok=True)
 yol = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dua", "ses", ad + f"_{dil}.ogg")
 tv.tts("\n\n".join(S), ses, "", yol); x = tv.coz(yol)
