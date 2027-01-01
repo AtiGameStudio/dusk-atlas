@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2027-01-01T17:10:00+03:00",
+  "guncellendi": "2027-01-01T17:12:00+03:00",
   "ozet": "Anneyim, Soruyorum: etiketlerdeki çok izlenen videolar incelendi, 12 yeni Short yüklendi. YouTube 9 Ocak’a, Instagram 10 Ocak’a kadar günde 3 paylaşımla dolu. Sırada ikinci parti.",
   "senden": [],
   "para": {
@@ -537,6 +537,11 @@
     }
   ],
   "gunluk": [
+    {
+      "zaman": "2027-01-01T17:12:00+03:00",
+      "kim": "Claude",
+      "ne": "Çizgi filmin ikinci bölümü bitti: 12 dakika, iki yeni hikâye. Yayını kullanıcı onayına kaldı. Nur Gecesi’nin 40 dakikalık “Ağustosta Kar” hikâyesi 13 Ocak 21:00’e planlandı."
+    },
     {
       "zaman": "2027-01-01T15:08:00+03:00",
       "kim": "Claude",
@@ -1830,8 +1835,8 @@
       "ad": "Çizgi Film",
       "ikon": "🐌",
       "kisa": "Yavaş tempolu, gerçek 3D okul öncesi dizi",
-      "durum": "hazirlaniyor",
-      "ozet": "Okul öncesi için az uyarıcılı, anlatıcılı 3D dizi. Türkçe ve İngilizce iki ayrı kanal açıldı, ikisi de boş. İlk bölüm iki hikâyeden oluşuyor; kullanıcı izleyip onaylayınca önce Türkçesi yayınlanır. Kanal adı ilk yayınla birlikte buraya yazılacak.",
+      "durum": "yayinda",
+      "ozet": "Okul öncesi için az uyarıcılı, anlatıcılı 3D dizi. İlk bölüm Türkçe ve İngilizce kanallarda herkese açık. İkinci bölüm (12 dakika, iki yeni hikâye) bitti, yayın için kullanıcının onayı bekleniyor.",
       "adimlar": [
         {
           "baslik": "Örnek dizileri inceleme",
@@ -1861,7 +1866,7 @@
           "baslik": "İlk hikâyenin tamamı",
           "detay": "6,4 dakika; kullanıcı izledi, son düzeltmeler yapıldı",
           "zaman": "31 Ara",
-          "durum": "hazir"
+          "durum": "yayinda"
         },
         {
           "baslik": "İkinci hikâyenin senaryosu",
@@ -1877,21 +1882,27 @@
         },
         {
           "baslik": "İkinci hikâyenin tamamı",
-          "detay": "6,5 dakika; bitti, kullanıcının izlemesi bekleniyor",
+          "detay": "6,5 dakika; onaylandı",
           "zaman": "31 Ara",
-          "durum": "hazirlaniyor"
+          "durum": "yayinda"
         },
         {
           "baslik": "İlk bölüm Türkçe kanalda",
-          "detay": "İki hikâye birlikte, 12 dakikadan uzun; kullanıcı onayından sonra",
+          "detay": "İki hikâye birlikte, herkese açık",
           "zaman": "",
-          "durum": "sirada"
+          "durum": "yayinda"
         },
         {
           "baslik": "İlk bölümün İngilizcesi",
-          "detay": "İngilizce sesler, şarkı ve ağız hareketleri",
-          "zaman": "",
-          "durum": "sirada"
+          "detay": "Kullanıcının seçtiği şarkıyla herkese açık",
+          "zaman": "1 Oca",
+          "durum": "yayinda"
+        },
+        {
+          "baslik": "İkinci bölüm",
+          "detay": "12 dakika, iki yeni hikâye; bitti, yayın onayı bekliyor",
+          "zaman": "1 Oca",
+          "durum": "hazir"
         },
         {
           "baslik": "Haftada en az 1 yeni bölüm + Shorts",
