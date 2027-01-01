@@ -409,5 +409,23 @@
   "baslik_en": "100 People, Food for 60, One Winter. Then I Made Everyone Honest.",
   "aciklama_en": "100 simulated people live in a wooden town with a barn, a frozen lake and enough food for about 60 of them. In the first winter they can steal. In the second, nobody can.\n\n56 people survive the winter with thieves. 2 survive the honest one, next to a barn that is still about half full.\n\nThis is the Turkish version.",
   "video": "tTDNZtJYn5o"
+ },
+ "as_karar": {
+  "baslik": "24 yabancı, 33 kişilik yiyecek. Kışı kim çıkaracak, sen karar ver.",
+  "yayin": "2027-01-18 19:00",
+  "kategori": "28",
+  "aciklama": "Bu tahta kasabada 56 simülasyon insanı yaşıyor, ambardaki yiyecek bahara kadar yaklaşık 33 kişiyi doyurur. 25. gün ormandan 24 yabancı çıkıyor. Üç karar vereceksin, her karar başka bir kışa çıkıyor.\n\nTahtalar gelince birini seç, aşağıdaki dakikaya dokun.\n\n0:00 Kasaba\n0:32 1. karar: yiyecek nasıl paylaşılsın\n0:47 Herkese eşit pay\n1:31 Balığa çıkan 1,5 pay yer\n2:07 Eşit pay, yabancılar içeride\n2:49 Eşit pay, yabancılar dışarıda\n3:32 Balıkçı çok yer, yabancılar içeride\n4:10 Balıkçı çok yer, yabancılar dışarıda\n4:51 Eşit pay, yabancılar içeride, bekçi iki katı\n5:10 Eşit pay, yabancılar içeride, kapı açık\n5:41 Eşit pay, yabancılar dışarıda, bekçi iki katı\n6:04 Eşit pay, yabancılar dışarıda, kapı açık\n6:32 Balıkçı çok yer, yabancılar içeride, bekçi iki katı\n6:56 Balıkçı çok yer, yabancılar içeride, kapı açık\n7:24 Balıkçı çok yer, yabancılar dışarıda, bekçi iki katı\n7:48 Balıkçı çok yer, yabancılar dışarıda, kapı açık\n8:12 150 ayrı kasaba\n\nHava sekiz kışta da aynı, gerisi senin seçimlerinden çıkıyor. Önce sekiz kışı çalıştırdım, anlatımı sonra yazdım. Bu, kurallarını benim seçtiğim küçük bir model; gerçek insanlar hakkında bir şey söylemez.\n\nAnlatım sesi yapay zeka.\n\nMasanın bir yerinde kırmızı bir vida var.\n\nSenin kasabanda kaç kişi kaldı, yabancıları aldın mı?",
+  "etiketler": [
+   "seçimli video",
+   "sen karar ver",
+   "etkileşimli video",
+   "yapay zeka simülasyon",
+   "simülasyon",
+   "hayatta kalma simülasyonu",
+   "köy simülasyonu",
+   "oyun teorisi"
+  ],
+  "baslik_en": "24 Strangers, Food for 33. You Decide Who Gets Through the Winter.",
+  "aciklama_en": "56 simulated people live in this wooden town, and the barn can feed about 33 of them until spring. On day 25, 24 strangers walk out of the forest. You make three decisions.\n\nThis is the Turkish version."
  }
 }
