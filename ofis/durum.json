@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2027-01-01T17:31:00+03:00",
+  "guncellendi": "2027-01-01T18:26:00+03:00",
   "ozet": "Anneyim, Soruyorum: YouTube 13, Instagram 14 Ocak’a kadar dolu. Çoğu çizim oldu, kullanıcı gerçek görüntü istiyor. Sırada 10–13 Ocak videolarını gerçek görüntüyle yenilemek var.",
   "senden": [],
   "para": {
@@ -537,6 +537,11 @@
     }
   ],
   "gunluk": [
+    {
+      "zaman": "2027-01-01T18:26:00+03:00",
+      "kim": "Claude",
+      "ne": "Çizgi filmin ikinci bölümü Türkçe kanalda yayınlandı."
+    },
     {
       "zaman": "2027-01-01T17:12:00+03:00",
       "kim": "Claude",
@@ -1848,7 +1853,7 @@
       "ikon": "🐌",
       "kisa": "Yavaş tempolu, gerçek 3D okul öncesi dizi",
       "durum": "yayinda",
-      "ozet": "Okul öncesi için az uyarıcılı, anlatıcılı 3D dizi. İlk bölüm Türkçe ve İngilizce kanallarda herkese açık. İkinci bölüm (12 dakika, iki yeni hikâye) bitti, yayın için kullanıcının onayı bekleniyor.",
+      "ozet": "Okul öncesi için az uyarıcılı, anlatıcılı 3D dizi. İlk iki bölüm Türkçe kanalda, ilk bölümün İngilizcesi İngilizce kanalda herkese açık.",
       "adimlar": [
         {
           "baslik": "Örnek dizileri inceleme",
@@ -1912,9 +1917,9 @@
         },
         {
           "baslik": "İkinci bölüm",
-          "detay": "12 dakika, iki yeni hikâye; bitti, yayın onayı bekliyor",
+          "detay": "12 dakika, iki yeni hikâye; Türkçe kanalda herkese açık",
           "zaman": "1 Oca",
-          "durum": "hazir"
+          "durum": "yayinda"
         },
         {
           "baslik": "Haftada en az 1 yeni bölüm + Shorts",
