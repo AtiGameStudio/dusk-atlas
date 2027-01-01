@@ -1,0 +1,595 @@
+{
+ "tohum": 11,
+ "son": 7,
+ "paragraf": [
+  {
+   "soz": "Kucağımda mışıl mışıl uyuyor. Yatağa koyuyorum, gözler açık. Bebeğim, gittiğimi nereden anlıyor?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "soru",
+     "yazi": "Yatağa koyunca neden uyanıyor?",
+     "altsiz": true,
+     "bebek": "uyur",
+     "bebek2": "bakar",
+     "gec": 0.45
+    }
+   ]
+  },
+  {
+   "soz": "Japonya'da bir araştırma ekibi tam bu anı ölçtü. Anneler ağlayan bebeklerini kucağına aldı, {1} yürüdü, oturdu, sonra yatağa bıraktı. Bu sırada bebeklerin kalp atışı kaydedildi. {2} Bebeği en çok uyandıran an, yatağa değdiği an çıkmadı. Hangi an olduğunu ve gecede işine yarayacak iki sayıyı birazdan göreceksin.",
+   "ara": 0.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "yatakta_kahvalti",
+     "a": [
+      0.45,
+      0.4,
+      1.0
+     ],
+     "b": [
+      0.6,
+      0.45,
+      1.25
+     ],
+     "yazi": "Laboratuvarda ölçülen an"
+    },
+    {
+     "tip": "kalp",
+     "evre": [
+      [
+       "ağlıyor",
+       0.85,
+       2
+      ],
+      [
+       "yürüyor",
+       0.3,
+       1
+      ],
+      [
+       "oturuyor",
+       0.34,
+       1
+      ],
+      [
+       "yatak",
+       0.7,
+       2
+      ]
+     ]
+    },
+    {
+     "tip": "kiyas",
+     "bas": "Gece için iki sayı",
+     "sol": "5 dk",
+     "sl": "biri bu",
+     "sag": "8 dk",
+     "sr": "biri de bu"
+    }
+   ]
+  },
+  {
+   "soz": "Bu dert yeni değil. {1} Vincent van Gogh bu kadını bin sekiz yüz seksen dokuzda resmetti. {2} Elindeki ip, tablonun dışında kalan bir beşiğe bağlı. Oturmuş, beşiği sallıyor. {3} Yüzündeki ifadeyi tanıdın mı?",
+   "ara": 0.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.5,
+      0.3,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.3,
+      1.1
+     ]
+    },
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.5,
+      0.25,
+      1.1
+     ],
+     "b": [
+      0.5,
+      0.28,
+      1.35
+     ],
+     "kunye": "Van Gogh, La Berceuse, 1889 · The Met"
+    },
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.78,
+      1.7
+     ],
+     "b": [
+      0.5,
+      0.84,
+      2.1
+     ],
+     "yazi": "O ip beşiğe bağlı"
+    },
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.22,
+      1.9
+     ],
+     "b": [
+      0.48,
+      0.23,
+      2.4
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Şimdi deneye dönelim. Birinci bulgu: ağlayan bebeği kucağa alıp sadece oturmak yetmedi. Ağlama sürdü, kalp atışı da yükselme eğilimindeydi. {1} Ama anne ayağa kalkıp yürümeye başlayınca iş değişti. Beş dakikalık yürüyüşün sonunda ağlayan bebeklerin hepsi susmuştu, yaklaşık yarısı da uyumuştu.",
+   "ara": 0.7,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "uykulu",
+     "a": [
+      0.6,
+      0.2,
+      1.05
+     ],
+     "b": [
+      0.6,
+      0.25,
+      1.3
+     ],
+     "yazi": "Oturarak tutmak yetmedi"
+    },
+    {
+     "tip": "sayac",
+     "g": "uykulu",
+     "a": [
+      0.6,
+      0.2,
+      1.2
+     ],
+     "bas": 0,
+     "son": 300,
+     "ad": "yürüyüş",
+     "tik": 0.55
+    }
+   ]
+  },
+  {
+   "soz": "Bunun bir adı var: taşınma tepkisi. Yavrusunu taşıyan başka memelilerde de görülüyor. Anne yürümeye başlayınca yavru sakinleşiyor. {1} Ama yürüyüşün düz olması önemli. Anne dönünce ya da birden durunca bebeklerin kalp atışı hızlandı. Yani salonda keskin köşeler yerine koridorda uzun uzun yürü. {2} Bir ayrıntı daha: bu etki yalnız ağlayan bebeklerde görüldü. Zaten sakin olan bebeği beş dakika yürütmek onu uyutmadı.",
+   "ara": 0.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "omnibus",
+     "a": [
+      0.5,
+      0.35,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.35,
+      1.25
+     ],
+     "yazi": "Taşınma tepkisi"
+    },
+    {
+     "tip": "liste",
+     "bas": "Nasıl yürümeli?",
+     "madde": [
+      "Sabit tempoda",
+      "Ani duruş yok",
+      "Keskin dönüş yok"
+     ],
+     "an": [
+      0.15,
+      0.45,
+      0.62
+     ]
+    },
+    {
+     "tip": "tablo",
+     "g": "bahcede",
+     "a": [
+      0.3,
+      0.55,
+      1.3
+     ],
+     "b": [
+      0.25,
+      0.5,
+      1.6
+     ],
+     "yazi": "Yalnız ağlarken işe yaradı"
+    }
+   ]
+  },
+  {
+   "soz": "Gelelim asıl soruya. Bebek uyudu, yatağa bırakacaksın. Onu ne uyandırıyor? Çarşafın soğuğu mu, sırtının değmesi mi? {1} Kayıtlarda en belirgin tepki daha önce geldi. Bebeğin gövdesi annesinin gövdesinden ayrılmaya başladığı anda. {2} Yani bebek yatağı fark etmeden önce, senin gittiğini fark ediyor.",
+   "ara": 1.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "kehdon",
+     "a": [
+      0.6,
+      0.45,
+      1.1
+     ],
+     "b": [
+      0.66,
+      0.55,
+      1.5
+     ],
+     "yazi": "Onu ne uyandırıyor?"
+    },
+    {
+     "tip": "temas",
+     "y1": "temas var",
+     "y2": "temas kesiliyor"
+    },
+    {
+     "tip": "tablo",
+     "g": "dadi",
+     "a": [
+      0.6,
+      0.4,
+      1.3
+     ],
+     "b": [
+      0.6,
+      0.4,
+      1.55
+     ],
+     "yazi": "Yatağı değil, gidişini fark ediyor"
+    }
+   ]
+  },
+  {
+   "soz": "İkinci sayı burada işe yarıyor. Araştırmacılar başarılı ve başarısız bırakışları karşılaştırdı. Farkı en iyi açıklayan şey, bebeğin o ana kadar ne kadar uyumuş olduğuydu. {1} Yaklaşık sekiz dakika uyumadan yatağa bırakılan bebekler sık sık uyandı. {2} O yüzden önerileri şu: ağlıyorsa beş dakika yürü. Uyuyunca hemen yatırma. Otur ve beş ile sekiz dakika daha kucağında tut. Sonra bırak.",
+   "ara": 0.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "yatakta_kahvalti",
+     "a": [
+      0.6,
+      0.4,
+      1.1
+     ],
+     "b": [
+      0.7,
+      0.35,
+      1.4
+     ],
+     "yazi": "Ne kadardır uyuyor?"
+    },
+    {
+     "tip": "sayac",
+     "g": "dadi",
+     "a": [
+      0.6,
+      0.35,
+      1.2
+     ],
+     "bas": 0,
+     "son": 480,
+     "ad": "uykuda geçen süre",
+     "renk": "#e2574c"
+    },
+    {
+     "tip": "liste",
+     "g": "dadi",
+     "a": [
+      0.6,
+      0.35,
+      1.1
+     ],
+     "bas": "Bu gece denenecek sıra",
+     "madde": [
+      "Ağlıyorsa 5 dakika düz yürü",
+      "Uyuyunca otur, 5–8 dakika bekle",
+      "Sonra yatağına bırak"
+     ],
+     "an": [
+      0.2,
+      0.5,
+      0.86
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Burada çok önemli bir uyarı var. O sekiz dakikada sen de uyuyabilirsin. {1} Amerikan Pediatri Akademisi'ne göre bebekle koltukta ya da kanepede uyumak, uykuda bebek ölümü riskini altmış yedi kata kadar artırıyor. {2} Gözün kapanıyorsa bekleme. Bebeği yatağına bırak, uyanırsa uyansın. Ya da nöbeti eşine devret.",
+   "ara": 0.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.22,
+      1.8
+     ],
+     "b": [
+      0.48,
+      0.22,
+      2.0
+     ],
+     "kar": 0.25,
+     "yazi": "Senin de gözün kapanıyorsa"
+    },
+    {
+     "tip": "kiyas",
+     "bas": "Bebekle koltukta uyumak",
+     "sol": "67 kat",
+     "sl": "uykuda ölüm riski, bu kadara çıkabiliyor",
+     "sag": "Bekleme",
+     "sr": "uykun bastıysa bebeği yatağına koy"
+    },
+    {
+     "tip": "tablo",
+     "g": "kehdon",
+     "a": [
+      0.45,
+      0.4,
+      1.3
+     ],
+     "b": [
+      0.5,
+      0.45,
+      1.5
+     ],
+     "yazi": "Uyanırsa uyansın"
+    }
+   ]
+  },
+  {
+   "soz": "Bıraktığın yer de belli. {1} Sırtüstü, sert ve düz bir yatakta, yastıksız ve yumuşak eşya olmadan. İlk altı ay seninle aynı odada, ama kendi yatağında.",
+   "ara": 0.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "hamile",
+     "a": [
+      0.3,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.25,
+      0.5,
+      1.25
+     ],
+     "yazi": "Güvenli yatak"
+    },
+    {
+     "tip": "liste",
+     "bas": "Güvenli yatak",
+     "madde": [
+      "Hep sırtüstü",
+      "Sert ve düz zemin",
+      "Yastık, oyuncak, yumuşak eşya yok",
+      "En az ilk 6 ay aynı oda, ayrı yatak"
+     ],
+     "an": [
+      0.0,
+      0.14,
+      0.34,
+      0.62
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bunların hepsini yaptın, yine uyandı. Bu senin beceriksizliğin değil. {1} İngiltere'nin sağlık kurumu NHS'e göre yenidoğan günde on sekiz saate yakın uyuyabilir, ama gece defalarca uyanır, çünkü beslenmesi gerekir. Üç ile altı ay arasında bazı bebekler geceleri beş ila sekiz saat uyur. {2} Bazıları. Hepsi değil. Komşunun bebeği öteki gruptaysa, sen yanlış bir şey yapmıyorsun.",
+   "ara": 0.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "uykulu",
+     "a": [
+      0.6,
+      0.2,
+      1.3
+     ],
+     "b": [
+      0.6,
+      0.2,
+      1.5
+     ],
+     "yazi": "Yine uyandı."
+    },
+    {
+     "tip": "cubuk",
+     "bas": "Bir günde toplam uyku",
+     "veri": [
+      [
+       "yenidoğan",
+       18,
+       "18 saat civarı"
+      ],
+      [
+       "6–12 ay",
+       15,
+       "15 saat civarı"
+      ],
+      [
+       "2 yaş",
+       14,
+       "12–14 saat"
+      ]
+     ],
+     "max": 22,
+     "not": "Kaynak: NHS. Bebekten bebeğe çok değişir."
+    },
+    {
+     "tip": "tablo",
+     "g": "bahcede",
+     "a": [
+      0.6,
+      0.4,
+      1.05
+     ],
+     "b": [
+      0.5,
+      0.45,
+      1.3
+     ],
+     "yazi": "Bazıları. Hepsi değil."
+    }
+   ]
+  },
+  {
+   "soz": "Çalışmanın sınırını da söyleyelim. Ekip bu yöntemin yeni araştırmalarla desteklenmesi gerektiğini kendisi yazıyor. {1} Her bebekte işlemez ve neden çok ağladığını açıklamaz. Bebeğin ateşi varsa, emmiyorsa, ağlaması her zamankinden farklıysa uyku numarası arama, doktorunu ara.",
+   "ara": 0.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "camasir",
+     "a": [
+      0.4,
+      0.45,
+      1.05
+     ],
+     "b": [
+      0.4,
+      0.4,
+      1.3
+     ],
+     "yazi": "Bu bir garanti değil"
+    },
+    {
+     "tip": "liste",
+     "bas": "Doktorunu ara",
+     "madde": [
+      "Ateşi varsa",
+      "Emmiyorsa",
+      "Ağlaması her zamankinden farklıysa"
+     ],
+     "an": [
+      0.36,
+      0.48,
+      0.56
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bu gece dene ve yoruma yaz: kaçıncı dakikada bıraktın, uyudu mu? {1} Sen de bir soru bırak: en çok sorulanı araştırıp buraya getireceğiz. Sıradaki videoda bebeğinin seni gerçekte nasıl gördüğüne bakıyoruz. Kaçırmamak için abone ol.",
+   "ara": 0.5,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.25,
+      1.3
+     ],
+     "b": [
+      0.48,
+      0.22,
+      1.7
+     ],
+     "yazi": "Kaçıncı dakikada bıraktın?"
+    },
+    {
+     "tip": "logo"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    5
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36103877/",
+   "kanit": "During laydown, sleeping infants were alerted most consistently by the initiation of maternal detachment"
+  },
+  {
+   "p": [
+    3
+   ],
+   "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2022/20220914_1/index.html",
+   "kanit": "all had stopped crying by the end of the five-minute walk and had reduced heart rates, and about half were asleep"
+  },
+  {
+   "p": [
+    4
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36103877/",
+   "kanit": "Five-minute carrying promoted sleep for crying infants even in the daytime when these infants were usually awake, but not for non-crying infants"
+  },
+  {
+   "p": [
+    4
+   ],
+   "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2022/20220914_1/index.html",
+   "kanit": "heartrates went up when mothers turned or when they stopped walking"
+  },
+  {
+   "p": [
+    6
+   ],
+   "url": "https://www.riken.jp/en/news_pubs/research_news/pr/2022/20220914_1/index.html",
+   "kanit": "Babies often woke up if they were put down before they got about 8 minutes of sleep"
+  },
+  {
+   "p": [
+    7,
+    8
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/sleep/Pages/a-parents-guide-to-safe-sleep.aspx",
+   "kanit": "The risk of sleep-related infant death is up to 67 times higher when infants sleep with someone on a couch, soft armchair or cushion"
+  },
+  {
+   "p": [
+    9
+   ],
+   "url": "https://www.nhs.uk/baby/caring-for-a-newborn/helping-your-baby-to-sleep/",
+   "kanit": "Their total daily sleep varies, but can be around 18 hours. Babies will wake during the night because they need to be fed. Some babies may sleep for 5 to 8 hours or longer at night, but not all"
+  },
+  {
+   "p": [
+    10
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/36103877/",
+   "kanit": "which should be further substantiated in future studies"
+  },
+  {
+   "p": [
+    10
+   ],
+   "url": "https://www.nhs.uk/conditions/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+   "kanit": "Contact your GP or call NHS 111 if they have signs of being unwell, such as a high temperature or they’re not interested in feeding"
+  },
+  {
+   "p": [
+    2
+   ],
+   "url": "https://www.metmuseum.org/art/collection/search/437984",
+   "kanit": "La Berceuse (Woman Rocking a Cradle; Augustine-Alix Pellicot Roulin), 1889"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu",
+  "11": "kapanış, davet"
+ }
+}

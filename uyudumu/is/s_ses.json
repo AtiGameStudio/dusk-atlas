@@ -1,0 +1,185 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "tohum": 5,
+ "son": 0.6,
+ "bas": 0.05,
+ "tema": {
+  "zemin": "#4a1626",
+  "vurgu": "#ffb46b",
+  "iki": "#ff8fa0"
+ },
+ "muzik": {
+  "vurus": 60,
+  "akor": [
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ]
+  ]
+ },
+ "paragraf": [
+  {
+   "soz": "Karnıma konuşuyorum. Bebeğim beni duyuyor mu?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "soru",
+     "yazi": "Karnımdaki bebek beni duyuyor mu?",
+     "altsiz": true,
+     "bebek": "uyur"
+    }
+   ]
+  },
+  {
+   "soz": "Merhaba bebeğim, ben annen. Az kaldı, seni bekliyoruz.",
+   "efekt": "karin",
+   "ara": 0.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "hamile",
+     "a": [
+      0.72,
+      0.5,
+      1.15
+     ],
+     "b": [
+      0.74,
+      0.5,
+      1.35
+     ],
+     "kar": 0.35,
+     "nabiz": 1,
+     "yazi": "Karnındayken aşağı yukarı böyle"
+    }
+   ]
+  },
+  {
+   "soz": "Şimdi bir de dışarıdan dinle. Merhaba bebeğim, ben annen.",
+   "ara": 0.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "hamile",
+     "a": [
+      0.72,
+      0.5,
+      1.35
+     ],
+     "b": [
+      0.7,
+      0.5,
+      1.1
+     ],
+     "kes": 1,
+     "yazi": "Dışarıdan böyle"
+    }
+   ]
+  },
+  {
+   "soz": "Karnın ve sıvı, sesin ince kısmını kesiyor. Kelimeler boğuluyor ama {1} melodin geçiyor. Yenidoğan bebekler annesinin sesini başka bir kadınınkine tercih ediyor. {2} Bin dokuz yüz seksende, emziği annesinin sesini açacak şekilde emmeyi öğrenen yenidoğanlarla gösterildi.",
+   "ara": 0.4,
+   "goruntu": [
+    {
+     "tip": "dalga",
+     "yazi2": "Melodin geçiyor",
+     "y1": "senin sesin",
+     "y2": "ona ulaşan"
+    },
+    {
+     "tip": "tablo",
+     "g": "dadi",
+     "a": [
+      0.62,
+      0.4,
+      1.2
+     ],
+     "b": [
+      0.66,
+      0.42,
+      1.6
+     ],
+     "yazi": "İlk günlerinde sesini tanıyor"
+    },
+    {
+     "tip": "tablo",
+     "g": "dadi",
+     "a": [
+      0.45,
+      0.2,
+      1.5
+     ],
+     "b": [
+      0.45,
+      0.2,
+      1.7
+     ],
+     "yazi": "DeCasper ve Fifer, Science, 1980"
+    }
+   ]
+  },
+  {
+   "soz": "Hamileysen bu akşam ona bir şey söyle. {1} İlk ne söyledin, yoruma yaz.",
+   "ara": 0.15,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "hamile",
+     "a": [
+      0.72,
+      0.5,
+      1.2
+     ],
+     "b": [
+      0.73,
+      0.5,
+      1.3
+     ],
+     "yazi": "Bu akşam ona ne diyeceksin?"
+    },
+    {
+     "tip": "tablo",
+     "g": "hamile",
+     "a": [
+      0.73,
+      0.5,
+      1.3
+     ],
+     "b": [
+      0.72,
+      0.5,
+      1.15
+     ],
+     "kar": 0.35
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/7375928/",
+   "kanit": "Infants learned how to produce the mother's voice and produced it more often than the other voice"
+  },
+  {
+   "p": [
+    1,
+    3
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4373280",
+   "kanit": "they prefer a version that has been low pass filtered to simulate the voice in utero (Fifer and Moon, 1995; Spence and Freeman, 1996)"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu",
+  "2": "örnek ses",
+  "4": "kapanış, davet"
+ },
+ "uyarisiz": "ses tanıma bilgisi, tavsiye ya da belirti yok"
+}

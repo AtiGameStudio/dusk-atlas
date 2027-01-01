@@ -1,0 +1,176 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "tohum": 3,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {
+  "zemin": "#1b2a4a"
+ },
+ "paragraf": [
+  {
+   "soz": "Yüzüne bakıyorum, bana bakıyor. Bebeğim beni görüyor mu?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "soru",
+     "yazi": "Bebeğim beni görüyor mu?",
+     "altsiz": true,
+     "bebek": "bakar"
+    }
+   ]
+  },
+  {
+   "soz": "Bebeğin seni ilk gün böyle görüyor. {1} Bu sen, bu onun gözündeki sen.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.245,
+      2.1
+     ],
+     "b": [
+      0.48,
+      0.24,
+      2.3
+     ],
+     "bulanik": 30,
+     "gri": 0.45,
+     "yazi": "Bebeğin seni ilk gün böyle görüyor"
+    },
+    {
+     "tip": "bol",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.245,
+      2.1
+     ],
+     "b": [
+      0.48,
+      0.24,
+      2.3
+     ],
+     "bulanik": 30,
+     "gri": 0.45,
+     "k0": 1,
+     "k1": 0.5
+    }
+   ]
+  },
+  {
+   "soz": "En iyi gördüğü mesafe yirmi ile otuz santim. {1} Yani tam olarak, kucağındayken yüzünün durduğu yer.",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "kiyas",
+     "bas": "En iyi gördüğü mesafe",
+     "sol": "20–30",
+     "sl": "santim",
+     "sag": "kucak",
+     "sr": "yüzün zaten tam orada"
+    },
+    {
+     "tip": "tablo",
+     "g": "dadi",
+     "a": [
+      0.55,
+      0.32,
+      1.1
+     ],
+     "b": [
+      0.6,
+      0.36,
+      1.45
+     ],
+     "yazi": "Tam burası"
+    }
+   ]
+  },
+  {
+   "soz": "Üç aya doğru yüzüne odaklanır, seni gözüyle takip eder. {1} Renkleri de aylar içinde açılır. O yüzden ilk günlerde uzaktan el sallama. {2} Yaklaş. Seni en iyi burada görüyor.",
+   "ara": 0.1,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.245,
+      2.1
+     ],
+     "b": [
+      0.48,
+      0.24,
+      2.3
+     ],
+     "bulanik": 30,
+     "bulanik2": 9,
+     "gri": 0.5,
+     "gri2": 0.8,
+     "yazi": "3. aya doğru"
+    },
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.245,
+      2.1
+     ],
+     "b": [
+      0.48,
+      0.24,
+      2.3
+     ],
+     "bulanik": 9,
+     "bulanik2": 0,
+     "gri": 0.8,
+     "gri2": 1,
+     "yazi": "Aylar sonra"
+    },
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.245,
+      2.1
+     ],
+     "b": [
+      0.48,
+      0.24,
+      2.3
+     ],
+     "bulanik": 30,
+     "gri": 0.45,
+     "yazi": "Yaklaş."
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-Vision-Development.aspx",
+   "kanit": "Your newborn can best see things that are about 8 to 12 inches (20 to 30 cm) away"
+  },
+  {
+   "p": [
+    3
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/baby/Pages/Babys-Vision-Development.aspx",
+   "kanit": "By 3 months: Babies should be able to focus on faces and close objects"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu"
+ },
+ "uyarisiz": "görme mesafesi bilgisi, tavsiye ya da belirti yok"
+}

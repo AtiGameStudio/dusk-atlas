@@ -1,0 +1,167 @@
+{
+ "dikey": true,
+ "fps": 30,
+ "tohum": 8,
+ "son": 0.5,
+ "bas": 0.05,
+ "tema": {
+  "zemin": "#2b2140",
+  "vurgu": "#ffc857",
+  "iki": "#ff7a6b"
+ },
+ "paragraf": [
+  {
+   "soz": "Bebeğim günde iki saat ağlıyor. Bu normal mi?",
+   "ara": 0.3,
+   "goruntu": [
+    {
+     "tip": "soru",
+     "yazi": "Günde 2 saat ağlıyor. Normal mi?",
+     "altsiz": true,
+     "bebek": "aglar"
+    }
+   ]
+  },
+  {
+   "soz": "İlk haftalardaysan, {1} ortalama bu. Yanlış bir şey yapmıyorsun.",
+   "ara": 0.35,
+   "goruntu": [
+    {
+     "tip": "sayac",
+     "g": "uykulu",
+     "a": [
+      0.62,
+      0.1,
+      1.6
+     ],
+     "bas": 35,
+     "son": 120,
+     "ad": "günde 2 saat ağlama"
+    },
+    {
+     "tip": "tablo",
+     "g": "uykulu",
+     "a": [
+      0.64,
+      0.12,
+      1.7
+     ],
+     "b": [
+      0.64,
+      0.12,
+      2.0
+     ],
+     "yazi": "Ortalama bu."
+    }
+   ]
+  },
+  {
+   "soz": "Yirmi sekiz çalışma, sekiz bin altı yüz doksan bebek. İlk altı haftada günde ortalama yüz on yedi ile yüz otuz üç dakika huzursuzluk ve ağlama. {1} On ile on ikinci haftada altmış sekiz dakikaya iniyor. Yani neredeyse yarısı.",
+   "ara": 0.35,
+   "goruntu": [
+    {
+     "tip": "cubuk",
+     "bas": "Günde kaç dakika?",
+     "veri": [
+      [
+       "ilk 6 hafta",
+       125,
+       "117–133"
+      ]
+     ],
+     "max": 170,
+     "not": "Wolke ve ark., J Pediatrics, 2017"
+    },
+    {
+     "tip": "cubuk",
+     "bas": "Günde kaç dakika?",
+     "veri": [
+      [
+       "ilk 6 hafta",
+       125,
+       "117–133"
+      ],
+      [
+       "10–12. hafta",
+       68,
+       "68",
+       "#8fd6b4"
+      ]
+     ],
+     "max": 170,
+     "not": "Wolke ve ark., J Pediatrics, 2017"
+    }
+   ]
+  },
+  {
+   "soz": "Ateşi varsa, emmiyorsa ya da ağlaması her zamankine benzemiyorsa doktorunu ara. {1} Çok bunaldıysan onu güvenle yatağına bırak, on dakika başka odada nefes al. {2} Bunu gece üçte ağlayan bebeğiyle oturan birine gönder.",
+   "ara": 0.2,
+   "goruntu": [
+    {
+     "tip": "liste",
+     "bas": "Doktorunu ara",
+     "madde": [
+      "Ateşi varsa",
+      "Emmiyorsa",
+      "Ağlaması farklıysa"
+     ],
+     "an": [
+      0.02,
+      0.25,
+      0.5
+     ]
+    },
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.22,
+      1.25
+     ],
+     "b": [
+      0.48,
+      0.22,
+      1.5
+     ],
+     "yazi": "10 dakika nefes al"
+    },
+    {
+     "tip": "tablo",
+     "g": "berceuse",
+     "a": [
+      0.48,
+      0.25,
+      1.1
+     ],
+     "b": [
+      0.48,
+      0.25,
+      1.2
+     ],
+     "yazi": "Saat 03.00. Yalnız değil."
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28385295/",
+   "kanit": "the mean fuss/cry duration across studies was stable at 117-133 minutes in the first 6 weeks and dropped to a mean of 68 minutes by 10-12 weeks of age; 8690 infants"
+  },
+  {
+   "p": [
+    3
+   ],
+   "url": "https://www.nhs.uk/conditions/baby/caring-for-a-newborn/soothing-a-crying-baby/",
+   "kanit": "Contact your GP or call NHS 111 if they have signs of being unwell, such as a high temperature or they’re not interested in feeding; Set a time limit, for example 10 minutes, then go back"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "annenin sorusu"
+ }
+}
