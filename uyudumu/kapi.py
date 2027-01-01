@@ -22,6 +22,10 @@ def metin(ad, tam=True):
     for q in ks:
         if not q['url'].startswith('https://') or len(q.get('kanit', '')) < 15: h.append(f'kaynak eksik: {q}')
     Y = yayin(ad) or {}; hepsi = ' '.join([temiz(p['soz']) for p in P] + [json.dumps(p['goruntu'], ensure_ascii=False) for p in P] + [Y.get('baslik', ''), Y.get('aciklama', '')])
+    if not Y.get('video'):  # kullanıcı, 1 Oca 2027: gövde gerçek görüntü, çizim yalnız destek grafiği
+        G = [(p.get('sn', 1) * g.get('pay', 1) / sum(q.get('pay', 1) for q in p['goruntu']), g) for p in P for g in p['goruntu']]; pay = sum(s for s, g in G if g.get('klip') or g.get('foto')) / (sum(s for s, _ in G) or 1)
+        if any(g['tip'] in ('iki', 'ezgi') for _, g in G): h.append('çizgi karakterli sahne var (kullanıcı istemiyor)')
+        if pay < .7: h.append(f'gerçek görüntü payı %{pay * 100:.0f}, en az %70 olmalı')
     for r, a in YASAK:
         for m in re.finditer(r, hepsi, re.I): h.append(f'yasaklı söz ({a}): …{hepsi[max(0, m.start() - 40):m.end() + 30]}…')
     if not j.get('uyarisiz') and not re.search(r'doktor|ebe(n|ye|ni)|112', ' '.join(temiz(p['soz']) for p in P), re.I): h.append('videoda "doktorunu ara" uyarısı yok')

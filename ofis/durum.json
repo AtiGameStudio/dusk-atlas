@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2027-01-01T17:27:00+03:00",
-  "ozet": "Anneyim, Soruyorum: çok izlenen örneklerden 24 yeni Short yüklendi. YouTube 13 Ocak’a, Instagram 14 Ocak’a kadar günde 3 paylaşımla dolu. Sırada üçüncü parti.",
+  "guncellendi": "2027-01-01T17:31:00+03:00",
+  "ozet": "Anneyim, Soruyorum: YouTube 13, Instagram 14 Ocak’a kadar dolu. Çoğu çizim oldu, kullanıcı gerçek görüntü istiyor. Sırada 10–13 Ocak videolarını gerçek görüntüyle yenilemek var.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -1436,8 +1436,14 @@
           "durum": "hazir"
         },
         {
+          "baslik": "2. partiyi gerçek görüntüyle yenile",
+          "detay": "11 çizimli Short gerçek çekimle yeniden yapılacak. Çizim yalnız grafikte kalacak. Ardından 2–9 Ocak’ın çizimlileri",
+          "zaman": "10 Oca’dan önce",
+          "durum": "sirada"
+        },
+        {
           "baslik": "3. parti",
-          "detay": "Gerçek görüntü payı artacak, Instagram’a kaydırmalı gönderi",
+          "detay": "Hepsi gerçek görüntüyle, Instagram’a kaydırmalı gönderi",
           "zaman": "14 Oca sonrası",
           "durum": "sirada"
         },

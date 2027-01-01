@@ -26,13 +26,19 @@ Short'ta hep gömülü. Uzunda gerçek görüntünün üstünde gömülü, liste
 6. ay kahvaltı 432B, gaz çıkarma 367B, ne zaman konuşur 359B, doğum nasıl başlar 202B, tuvalet eğitimi 196B, 1. ay gelişim 193B, geç konuşma 179B, emzirme süresi 176B, diş 152B, 3. ay 136B, yürüme 109B, uyku eğitimi 100B. Zayıf: saç dökülmesi, 2 yaş sendromu. Tutan kalıp: annenin ağzından yaşanan an, dev soru, uygulamalı gösterim, "sorunu yaz, sonraki video olsun". Uzun/Short oranı henüz kanıtlanmadı.
 Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, saç boyama, hıçkırık, tuvalet eğitimi (NHS).
 
+## KURAL: GERÇEK GÖRÜNTÜ (kullanıcı, 1 Oca 2027, kızdı)
+- Videonun gövdesi gerçek çekim. Çizim yalnız anlatırken kullanılan grafik, sayaç, şema. **Çizgi karakterli sahne YOK** (`uy_aile.js` `iki`/`ezgi` artık kullanılmaz). Yapay zekâ işi olduğu belli olmayacak.
+- Sıra: önce lisansı uygun görüntü, sonra konu. Görüntü yoksa konu değişir, çizime kaçılmaz. `kapi.py` en az %70 gerçek görüntü ister.
+- Aşağıdaki araştırmada çizimli örnek tutmuş olsa da biçim değil KONU alınır.
+- **DEĞİŞECEKLER:** planlı çizimliler şimdilik duruyor (kullanıcı), sonra gerçek görüntülüleriyle değişecek. Sıra: **(1) 2. parti, 10–13 Oca yayınından ÖNCE:** s_secenek, s_duvar, s_yemek, s_kres, s_tuvalet, s_rutin, s_telefon, s_corap, s_benim, s_hizli, s_aksan (s_baba %84 gerçek, kalabilir). (2) 1. partinin çizimlileri: s_vurma, s_organ, s_tehdit, s_kosma, s_yastik, s_aglama2, s_aferin. Yenisi hazır olunca eskisi `uy.py gizle` ile plandan çıkar (silinmez), Instagram kuyruğundaki eşi de değişir.
+
 ## OCAK PLANI (1 Oca 2027 akşamı; kullanıcı: "Ocak sonuna kadar iki yeri de günde neredeyse 3 paylaşımla, parti parti doldur")
 - **AĞIRLIK (kullanıcı, 1 Oca):** yalnız hamilelik anlatma. Kanalın asıl amaçlarından biri kendi çocuk çizgi filmimize yönlendirmek; bu yüzden her partinin yaklaşık üçte ikisi 2–3–4 yaş çocuğu olan ANNEYE. Video çocuğa değil anneye konuşur. Çizgi filmin adı bu depoya yazılmaz.
 - Partiler: **1. parti 8–14 Oca**, 2. parti 15–21, 3. parti 22–31. Her parti öncekinin rakamıyla düzeltilir. Yeni çıkan videoya gün dolmadan "düşük" denmez (kullanıcı uyardı).
 - Kullanıcı isteği: gerçek görüntü + altyazı + grafik + animasyon; "AI slop" yok; sınırları zorla, dene, konudan sapma.
 - **Ölçüm (`arge/short_olc.py`, `short_suz.py`; yalnız Shorts araması, 1 Oca):** hafta hafta gebelik animasyonu 74M ve 44M, organların yer değiştirmesi 24,6M, yemek yemeyen çocuk TR 34M/8,8M, boğulma ilk yardım TR 6,4M, "neden tekme atar" 7,8M, karında duyduğu sesler 3,1M, doğarken bildikleri 2M, ateşte doğru/yanlış TR 1,8M, yenidoğan refleksleri TR 1,76M, yalancı sancı 1,7M, mukus tıkacı TR 1,4M, bal TR 1M. En çok izlenme ölçüsüdür, ortanca değil: tutmayanı göstermez.
 - **ETİKET ARAŞTIRMASI (1 Oca, kullanıcı istedi; ham veri yalnız iş PC'sinde, `arge/etiket.json` 2079 video / 1180 kanal, `arge/kanal.json`):** abone getiren kalıplar:
-  - "Aynı çocuk, iki anne / iki cümle", bölünmüş ekran (Bimo Çizgi: 7 Ara'da açıldı, 2.450 abone, 1,7M ve 1,5M izlenme). Bizde dizi oldu: `uy_aile.js` sabit iki karakter.
+  - "Aynı çocuk, iki anne / iki cümle", bölünmüş ekran (Bimo Çizgi: 7 Ara'da açıldı, 2.450 abone, 1,7M ve 1,5M izlenme). (Çizimli dizi yaptık, kullanıcı istemedi; konusu gerçek görüntüyle alınır.)
   - Beyaz zemin, büyük soru, tek çarpıcı görüntü, 9–11 sn (Dr. Lale Seren 5,2M / 3,3M / 2,9M).
   - Masrafsız oyun dizisi "1 yastıkla 8 oyun" (Beni Duyabilirsin: 193 videoda 58.700 abone, 3,5M); babayla oyun 2,6M; tuvalet eğitimi 1. gün 1,4M.
   - "Neden" sorusu (bebek parmağı neden bırakmaz 3,6M); ebeveynlik sahnesi (PDR Yol Haritam, 15M'a kadar); yürüteç 4,7M.
@@ -48,9 +54,9 @@ Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, sa�
 - Eski One Screw Left videolarının hepsi gizli (silinmedi; `arge/osl_gizle.py ac` geri açar). Türkçeleri Asecko'ya gidiyor: `asecko/PLAN.md`.
 
 ## Kaldığı yer (1 Oca 2027, 17:10)
-- **Tempo: günde 3.** YouTube 12:30, 17:00, 20:00; Instagram 13:00, 17:30, 20:30. **1. ve 2. parti (24 Short) YÜKLÜ: YouTube 13 Oca'ya, Instagram 14 Oca'ya kadar dolu.** Kimlikler `videolar.json`. SIRADA 3. parti (`parti6.py`): YouTube 14 Oca, Instagram 15 Oca'dan.
+- **Tempo: günde 3.** YouTube 12:30, 17:00, 20:00; Instagram 13:00, 17:30, 20:30. **1. ve 2. parti (24 Short) YÜKLÜ: YouTube 13 Oca'ya, Instagram 14 Oca'ya kadar dolu.** Kimlikler `videolar.json`. SIRADA: önce 2. partinin gerçek görüntülü yenilenmesi (yukarıdaki KURAL), sonra 3. parti (`parti6.py`): YouTube 14 Oca, Instagram 15 Oca'dan.
 - 2. parti (`parti5.py`, `metin5.py`): iki seçenek, duvarı çizen çocuk, brokoli, kreş vedası, tuvalet 5 işaret, 405 anne uyku sırası, 2 dakika telefon, çorapla 5 oyun, paylaşmama, 9 dk hızlı çizgi film, ağlama ezgisi, babayla oyun.
-- **3. parti fikirleri:** kutuyla/çarşafla oyun, kardeş kıskançlığı, bağırma, diş fırçalatma, araba koltuğu inadı, gece korkusu, 2 yaşta kaç kelime, hafta hafta meyve, uykuda gülme (32748500), hıçkırık, yalancı/gerçek sancı, refleksler; IG kaydırmalı ("6 cümle"); uzun: bebeğin seni gerçekte nasıl görüyor. Çizimli iki karakter üst üste çok geldi, gerçek görüntülü payı artır.
+- **3. parti fikirleri:** kutuyla/çarşafla oyun, kardeş kıskançlığı, bağırma, diş fırçalatma, araba koltuğu inadı, gece korkusu, 2 yaşta kaç kelime, hafta hafta meyve, uykuda gülme (32748500), hıçkırık, yalancı/gerçek sancı, refleksler; IG kaydırmalı ("6 cümle"); uzun: bebeğin seni gerçekte nasıl görüyor. Hepsi gerçek görüntüyle.
 - Mixkit'teki yenidoğan kliplerinin hepsi "Restricted", kullanılamaz (1 Oca bakıldı). Kapak yüklemesi takılırsa `uy.py kapak <ad>`. **YAPILACAK (2 Oca 11:00 sonrası):** günlük YouTube hakkı doldu, beş kapak eksik: `s_tuvalet s_telefon s_benim s_hizli s_baba` → `uy.py kapak`. Günde en çok ~8 yükleme yap.
 - **Anlatıcısız Short hattı:** `partiN.py` (senaryo) → `is/<ad>.json` → `bash uyudumu/onizle.sh <saniye aralığı> <ad...>` (tabloya bak) → `bash uyudumu/cek_toplu.sh <ad...>` (bitmesini bekle) → `kapi.py video` → tabloya bak → ilk kare kapak `kanal/k_<ad>.jpg` → `metinN.py` → `kapi.py onay <ad> "not"` → `nurgecesi/uy.py yukle <ad>` → `ig.py ekle --hesap as`. Karakter ve eşya sözlüğü `iso/sahneler/uy_aile.js`. Büyük yazı iki satırı geçmez.
 - 2–4 yaş videolarında açıklamadaki `{CIZGI}` satırı gizli depodan dolar, adı buraya yazılmaz.
