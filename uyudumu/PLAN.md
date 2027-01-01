@@ -5,7 +5,7 @@ YouTube @anneyimsoruyorum (eski One Screw Left, id UCWDT4i6ZNNvKCmjtr52Bqdw, Goo
 
 ## Çalışma kuralları (kullanıcı)
 - **Yalnız bu kanal için:** kullanıcı ne isterse önce internetten bilimsel ve pazarlama araştırması yap, bulguyu ve önerini söyle, karar ona göre verilir. Hemen uygulama.
-- **Tek anlatıcı:** Gemini `Sulafat`, model `gemini-3.8-flash-tts`. Açılış sorusunu da o sorar. `ses.py` başkasını reddeder.
+- **Anlatıcı:** yüklenenler Gemini `Sulafat`, model `gemini-3.8-flash-tts`. Sonraki partide `Kore`, sonra `Leda` denenir (aşağıda); kazanan seçilince yine tek anlatıcı.
 - **Sıkı denetim:** bebek ve çocuk en hassas konu. `kapi.py` geçmeden `uy.py yukle` çalışmaz.
 - Ocak sonuna kadar Short ve uzunla doldur, uzun mutlaka olsun. Her videoda yeni bir biçim dene, tutanda karar kıl. Aşırı yapay zekâ gibi görünmesin: gerçek görüntü öne.
 - Yönlendirme (çizgi film vb.) hep açık "bizim / reklam" notuyla.
@@ -27,7 +27,7 @@ Short'ta hep gömülü. Uzunda gerçek görüntünün üstünde gömülü, liste
 Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, saç boyama, hıçkırık, tuvalet eğitimi (NHS).
 
 ## Şu an
-- 1. parti: `yatak` (uzun, bebek neden yatağa koyunca uyanır), `s_aglama`, `s_gor`, `s_ses`. Metin ve kaynak GEÇTİ; ses 2 Oca 11:00'den sonra hepsi aynı modelle okunacak, görüntüler Mixkit klipleriyle yenilenecek, kapaklar yeniden yapılacak.
+- **Kullanıcı (1 Oca):** "diğer videoları da hep böyle araştırma yaparak düşünerek paylaşalım." Her yeni konu için önce ölçüm (aynı sorudaki videoların izlenmesi) ve kaynak; partinin gerekçesi (ölçülmüş mü, tahmin mi) kullanıcıya kısaca söylenir.
 - `yatak` sonunda söz verildi: sıradaki uzun "bebeğin seni gerçekte nasıl görüyor".
 - Eski One Screw Left videolarının hepsi gizli (silinmedi; `arge/osl_gizle.py ac` geri açar). Türkçeleri Asecko'ya gidiyor: `asecko/PLAN.md`.
 
@@ -36,6 +36,8 @@ Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, sa�
 - **SES DENEMESİ (kullanıcı, 1 Oca):** kucak Reel'indeki Sulafat "AI gibi duruyor". Yüklenenlere DOKUNMA. Sonraki partide önce `Kore` (güçlü, sert), sonra `Leda`. Denenecek: okuma üslubu, duraklar, konuşma dili. Önce üslup talimatının sesli okunmadığını dinleyerek doğrula. `ses.py` içindeki tek anlatıcı kilidi deneme için açılacak, kazanan belli olunca yeniden kilitlenecek.
 - **Instagram:** 2–9 Oca planlı: Reel 13:00, kaydırmalı ya da ikinci Reel 20:30. Özel gönderiler `ig/sut.js`, `ig/yuru.js`, `ig/uclu.js` (beşik, bez, ek gıda). Reel dosyası 25 MB altı olmalı, büyükse `cikti/ig/<ad>_ig.mp4`.
 - **Ses hakkı:** ücretli anahtar çalışıyor (`UCRETLI=1`), günde model başına ~100 istek, 11:00'de yenilenir. Biten, ücretsiz 3 anahtarın hakkıydı.
-- Üretim: `bash uyudumu/cikti/toplu.sh <ad...>` seslendirip çizer → `kapi.py video` → kare tablosuna bak → kapak (Short'ta ilk kare) → `kapi.py onay` → `nurgecesi/uy.py yukle`. Küçük whisper sağlam sesin yerine TV jeneriği yazarsa `ses.py` orta modele dinletir.
+- Üretim: `bash uyudumu/toplu.sh <ad...>` seslendirip çizer → `kapi.py video` → kare tablosuna bak → kapak (Short'ta ilk kare) → `kapi.py onay` → `nurgecesi/uy.py yukle`. Küçük whisper sağlam sesin yerine TV jeneriği yazarsa `ses.py` orta modele dinletir.
 - Tutma gerekçesi: diş, yürüme, konuşma, ek gıda, süt ölçülmüş aramaya dayanıyor; kucak, tat, beyin, ses, öfke tahmin. 8 Oca'da karşılaştır.
 - Klip kuralı: `klip.py al` lisansı okur, `kare` ile çizime hazırlar. Klip başlangıcı `kbas` (`bas` liste başlığı ve sayaç başı). `101140`ın ilk 9 saniyesinde yeşil perde kalıntısı var. Başlık yüze binmez; yüz alttaysa `ustte: true`.
+- **YENİ SOHBETTE İLK İŞ:** (1) 20:30 süt gönderisi çıktı mı (`ig.py liste`) ve ilk rakamlar; (2) 8 Oca sonrası partinin konularını ölç, kaynakları doğrula; (3) Kore ile tek Short okut, doğal duruyor mu dinlet, sonra Leda; (4) üret, denetle, planla. Kanaldaki 2018'den kalma boş canlı yayın kaydı kullanıcının isteğiyle silindi.
+- Ofis: bulut toplayıcı artık her turda tek hesap çeker (`yayinci/index.js`, `/calis?hepsi` hepsini zorlar); `as` her saat :40'ta.
