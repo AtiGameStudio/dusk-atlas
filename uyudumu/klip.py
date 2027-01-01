@@ -34,14 +34,15 @@ elif k == 'al':  # lisansı klip sayfasından okur, serbest değilse indirmez
         if 'lisans' not in v:
             h = al('https://mixkit.co' + v['yol']); L = re.findall(r'"copyrightNotice":"([^"]+)"', h); M = re.findall(r'https://assets\.mixkit\.co/videos/' + a + r'/' + a + r'-(\d+)\.mp4', h); v['lisans'] = L[0] if L else '?'; v['boy'] = max(map(int, M)) if M else None; yaz(); time.sleep(3)
         if 'Free' not in v['lisans'] or 'Restricted' in v['lisans']: print(a, 'YASAK', v['lisans'], v['yol']); continue
-        if not os.path.exists(f): open(f, 'wb').write(al(f"https://assets.mixkit.co/videos/{a}/{a}-{v['boy']}.mp4", True))
-        print(a, v['boy'], os.path.getsize(f) // 1000, 'KB', v['yol'])
+        if not os.path.exists(f) or v.get('inen') != 1080:  # sitenin kendi Full HD indirme düğmesi (üyelik istemez)
+            m = re.search(r'modal-url-value="([^"]+)"', al(f'https://mixkit.co/free-stock-video/download/{a}/?context=sidebar&type=1080p')); b = al(m[1], True); open(f, 'wb').write(b); v['inen'] = 1080; yaz(); time.sleep(3)
+        print(a, v['inen'], os.path.getsize(f) // 1000, 'KB', v['yol'])
 elif k == 'kare':  # sahnenin okuyacağı kareler (30/sn, en çok 1080 yükseklik)
     import imageio_ffmpeg, subprocess
     for a in sys.argv[2:]:
         y = f'{K}/../iso/uy/klip/{a}'
         if os.path.exists(y + '/n.json'): continue
-        os.makedirs(y, exist_ok=True); subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-v', 'error', '-y', '-i', f'{C}/{a}.mp4', '-t', '20', '-vf', 'fps=30', '-start_number', '0', '-q:v', '2', y + '/%d.jpg'], check=True); n = len(os.listdir(y)); json.dump(n, open(y + '/n.json', 'w')); print(a, n, 'kare')
+        os.makedirs(y, exist_ok=True); subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), '-v', 'error', '-y', '-i', f'{C}/{a}.mp4', '-t', '20', '-vf', 'fps=30,scale=-2:min(1080\\,ih)', '-start_number', '0', '-q:v', '2', y + '/%d.jpg'], check=True); n = len(os.listdir(y)); json.dump(n, open(y + '/n.json', 'w')); print(a, n, 'kare')
 elif k == 'bak':  # 4'er kare: gözle denetim tablosu
     import imageio_ffmpeg, subprocess
     A = sys.argv[3:]; T = Image.new('RGB', (4 * 320, len(A) * 180)); d = ImageDraw.Draw(T)

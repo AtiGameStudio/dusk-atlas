@@ -21,43 +21,45 @@
    ]
   },
   {
-   "soz": "Bebeğin seni ilk gün böyle görüyor. {1} Bu sen, bu onun gözündeki sen.",
+   "soz": "Bebeğin seni ilk gün aşağı yukarı böyle görüyor. {1} Bu sen, bu onun gözündeki sen.",
    "ara": 0.3,
    "goruntu": [
     {
      "tip": "tablo",
-     "g": "berceuse",
-     "a": [
-      0.48,
-      0.245,
-      2.1
-     ],
-     "b": [
-      0.48,
-      0.24,
-      2.3
-     ],
      "bulanik": 30,
      "gri": 0.45,
-     "yazi": "Bebeğin seni ilk gün böyle görüyor"
+     "yazi": "İlk gün seni aşağı yukarı böyle görüyor",
+     "klip": "49957",
+     "a": [
+      0.76,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.76,
+      0.5,
+      1.05
+     ],
+     "kbas": 0
     },
     {
      "tip": "bol",
-     "g": "berceuse",
-     "a": [
-      0.48,
-      0.245,
-      2.1
-     ],
-     "b": [
-      0.48,
-      0.24,
-      2.3
-     ],
      "bulanik": 30,
      "gri": 0.45,
      "k0": 1,
-     "k1": 0.5
+     "k1": 0.5,
+     "klip": "49957",
+     "a": [
+      0.76,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.76,
+      0.5,
+      1.05
+     ],
+     "kbas": 2
     }
    ]
   },
@@ -75,18 +77,19 @@
     },
     {
      "tip": "tablo",
-     "g": "dadi",
+     "yazi": "Tam burası",
+     "klip": "50044",
      "a": [
-      0.55,
-      0.32,
-      1.1
+      0.58,
+      0.5,
+      1.0
      ],
      "b": [
-      0.6,
-      0.36,
-      1.45
+      0.58,
+      0.5,
+      1.05
      ],
-     "yazi": "Tam burası"
+     "kbas": 0
     }
    ]
   },
@@ -96,58 +99,63 @@
    "goruntu": [
     {
      "tip": "tablo",
-     "g": "berceuse",
-     "a": [
-      0.48,
-      0.245,
-      2.1
-     ],
-     "b": [
-      0.48,
-      0.24,
-      2.3
-     ],
      "bulanik": 30,
      "bulanik2": 9,
      "gri": 0.5,
      "gri2": 0.8,
-     "yazi": "3. aya doğru"
+     "yazi": "3. aya doğru",
+     "klip": "49957",
+     "a": [
+      0.76,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.76,
+      0.5,
+      1.05
+     ],
+     "kbas": 4
     },
     {
      "tip": "tablo",
-     "g": "berceuse",
-     "a": [
-      0.48,
-      0.245,
-      2.1
-     ],
-     "b": [
-      0.48,
-      0.24,
-      2.3
-     ],
      "bulanik": 9,
      "bulanik2": 0,
      "gri": 0.8,
      "gri2": 1,
-     "yazi": "Aylar sonra"
+     "yazi": "Aylar sonra",
+     "klip": "49957",
+     "a": [
+      0.76,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.76,
+      0.5,
+      1.05
+     ],
+     "kbas": 5
     },
     {
      "tip": "tablo",
-     "g": "berceuse",
+     "bulanik": 26,
+     "gri": 0.45,
+     "yazi": "Yaklaş.",
+     "klip": "49957",
      "a": [
-      0.48,
-      0.245,
-      2.1
+      0.76,
+      0.5,
+      1.0
      ],
      "b": [
-      0.48,
-      0.24,
-      2.3
+      0.74,
+      0.45,
+      1.4
      ],
-     "bulanik": 30,
-     "gri": 0.45,
-     "yazi": "Yaklaş."
+     "bulanik2": 13,
+     "gri2": 0.55,
+     "kbas": 0
     }
    ]
   }

@@ -30,3 +30,9 @@ Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, sa�
 - 1. parti: `yatak` (uzun, bebek neden yatağa koyunca uyanır), `s_aglama`, `s_gor`, `s_ses`. Metin ve kaynak GEÇTİ; ses 2 Oca 11:00'den sonra hepsi aynı modelle okunacak, görüntüler Mixkit klipleriyle yenilenecek, kapaklar yeniden yapılacak.
 - `yatak` sonunda söz verildi: sıradaki uzun "bebeğin seni gerçekte nasıl görüyor".
 - Eski One Screw Left videolarının hepsi gizli (silinmedi; `arge/osl_gizle.py ac` geri açar). Türkçeleri Asecko'ya gidiyor: `asecko/PLAN.md`.
+
+## Kaldığı yer (1 Oca 2027, akşamüstü)
+- Instagram'ın ilk gönderisi kuyrukta: "Sağdığım süt kaç saat dayanır?" (7 sayfa, 1 Oca 20:30, `uyudumu/ig/sut.js`). Yayından sonra `ig.py log` ile doğrula.
+- `yatak`, `s_aglama`, `s_gor`, `s_ses` görüntüsü gerçek kliplerle kuruldu ve gözle denetlendi (`node uyudumu/onizle.js <ad>...`, ses gerekmez). Eski tablolar çıkarıldı. SIRADA: 2 Oca 11:00 sonrası `UCRETLI=1 python uyudumu/ses.py <ad>` → `cek.js` → `kapi.py video` + `onay` → kapak → `uy.py yukle`.
+- Klip kuralı: `klip.py al` lisansı okur ve sitenin Full HD düğmesinden indirir, `kare` ile çizime hazırlar. Görüntüde klip başlangıcı `kbas` (`bas` listenin başlığı ve sayacın başıdır). `101140`ın ilk 9 saniyesinde yeşil perde kalıntısı var.
+- Başlık yüzün üstüne binmez: kutu altta, yüz alttaysa `ustte: true`.

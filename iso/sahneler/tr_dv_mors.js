@@ -23,7 +23,7 @@ export async function kur(cfg) {
       // telgraf kâğıdı
       kagit(400, 1130, t);
 
-      yazi(g, t, [[.2, 3.6, 'HALIFAX, 6 ARALIK 1917'], [3.9, 8.6, 'Yanan bir cephane gemisi iskeleye sürükleniyor'], [9, 14, 'Bu telgrafçı çıkmıştı. Geri döndü.'], [15, 21, 'Gelen trende 300 kişi var']], { font: F, boy: 46, renk: '#ece2cb', x: 505, y: 250, en: 800 });
+      yazi(g, t, [[.2, 3.6, 'HALIFAX, 6 ARALIK 1917'], [3.9, 7.6, 'Yanan bir cephane gemisi iskeleye sürükleniyor'], [7.9, 11.2, 'Bu telgrafçı çıkmıştı. Geri döndü.'], [11.5, 14.6, 'Gelen trende 300 kişi var'], [15, 19.4, '“Treni durdurun. Limanda cephane gemisi yanıyor.”'], [19.6, 26.4, '“Patlayacak. Sanırım bu son mesajım.”'], [26.6, 32.4, '“Hoşça kalın çocuklar.”']], { font: F, boy: 46, renk: '#ece2cb', x: 505, y: 250, en: 800 });
     } else if (pat < 2.4) { const k = 1 - sm(.12, 2.2, pat); g.fillStyle = `rgb(${255 * k | 0},${246 * k | 0},${226 * k | 0})`; g.fillRect(0, 0, W, H); }
     else { yazi(g, pat, [[3.0, 6.6, 'Saat 09.04\nHat sustu.'], [6.9, 11.2, '10 numaralı tren şehre varmadan durdu.'], [11.5, 17, 'Vince Coleman 45 yaşındaydı. Telgraf anahtarı Halifax\'ta bir müzede.']], { font: F, boy: 54, renk: '#ece2cb', x: 505, y: 420, en: 800, orta: true }); const pk = sm(3.2, 5, pat); g.globalAlpha = pk; kagit(505 - 10, 960, 1e9); g.globalAlpha = 1; if (pat > 11.5) vida(g, 505, 1260, 11); } }
   return { canvas: cv, ciz };

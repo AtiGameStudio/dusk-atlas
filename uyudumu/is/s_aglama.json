@@ -15,10 +15,22 @@
    "ara": 0.3,
    "goruntu": [
     {
-     "tip": "soru",
+     "tip": "tablo",
      "yazi": "Günde 2 saat ağlıyor. Normal mi?",
      "altsiz": true,
-     "bebek": "aglar"
+     "klip": "49955",
+     "a": [
+      0.64,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.64,
+      0.5,
+      1.05
+     ],
+     "ustte": true,
+     "kbas": 9
     }
    ]
   },
@@ -28,30 +40,37 @@
    "goruntu": [
     {
      "tip": "sayac",
-     "g": "uykulu",
-     "a": [
-      0.62,
-      0.1,
-      1.6
-     ],
-     "bas": 35,
      "son": 120,
-     "ad": "günde 2 saat ağlama"
+     "ad": "günde 2 saat ağlama",
+     "klip": "49955",
+     "a": [
+      0.6,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.6,
+      0.5,
+      1.05
+     ],
+     "kbas": 4,
+     "bas": 35
     },
     {
      "tip": "tablo",
-     "g": "uykulu",
+     "yazi": "Ortalama bu.",
+     "klip": "49971",
      "a": [
-      0.64,
-      0.12,
-      1.7
+      0.62,
+      0.5,
+      1.0
      ],
      "b": [
-      0.64,
-      0.12,
-      2.0
+      0.62,
+      0.5,
+      1.05
      ],
-     "yazi": "Ortalama bu."
+     "kbas": 5
     }
    ]
   },
@@ -61,7 +80,7 @@
    "goruntu": [
     {
      "tip": "cubuk",
-     "bas": "Günde kaç dakika?",
+     "bas": "Günde kaç dakika ağlıyor?",
      "veri": [
       [
        "ilk 6 hafta",
@@ -74,7 +93,7 @@
     },
     {
      "tip": "cubuk",
-     "bas": "Günde kaç dakika?",
+     "bas": "Günde kaç dakika ağlıyor?",
      "veri": [
       [
        "ilk 6 hafta",
@@ -113,33 +132,38 @@
     },
     {
      "tip": "tablo",
-     "g": "berceuse",
+     "yazi": "10 dakika nefes al",
+     "klip": "101134",
      "a": [
-      0.48,
-      0.22,
-      1.25
+      0.47,
+      0.5,
+      1.0
      ],
      "b": [
-      0.48,
-      0.22,
-      1.5
+      0.47,
+      0.5,
+      1.05
      ],
-     "yazi": "10 dakika nefes al"
+     "hiz": 0.6,
+     "ustte": true,
+     "kbas": 0
     },
     {
      "tip": "tablo",
-     "g": "berceuse",
+     "yazi": "Saat 03.00. Yalnız değil.",
+     "klip": "49970",
      "a": [
-      0.48,
-      0.25,
-      1.1
+      0.6,
+      0.5,
+      1.0
      ],
      "b": [
-      0.48,
-      0.25,
-      1.2
+      0.6,
+      0.5,
+      1.05
      ],
-     "yazi": "Saat 03.00. Yalnız değil."
+     "kar": 0.3,
+     "kbas": 2
     }
    ]
   }

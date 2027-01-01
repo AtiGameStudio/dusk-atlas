@@ -36,7 +36,8 @@
   "tarif": "Portrait of a cheerful little baby smiling tenderly, dressed in pajamas, sitting on a bed at home, with a soft toy and pillows around.",
   "lisans": "Free",
   "boy": 720,
-  "bakildi": "bebek oturuyor, gülüyor, ~5-6 ay"
+  "bakildi": "bebek oturuyor, gülüyor, ~5-6 ay",
+  "inen": 1080
  },
  "22279": {
   "yol": "/free-stock-video/baby-moving-in-a-chair-22279/",
@@ -47,7 +48,8 @@
   "tarif": "Young mother lying with her little baby on her bed while the baby stretches and has a pacifier. A mother taking care of her little baby.",
   "lisans": "Free",
   "boy": 720,
-  "bakildi": "anne bebeği öpüyor, yakın yüz, ~5-6 ay"
+  "bakildi": "anne bebeği öpüyor, yakın yüz, ~5-6 ay",
+  "inen": 1080
  },
  "49967": {
   "yol": "/free-stock-video/baby-playing-with-a-teddy-bear-49967/",
@@ -70,7 +72,8 @@
   "tarif": "Close up view of the face of a little baby with big black eyes that is lying on his mat near his mother.",
   "lisans": "Free",
   "boy": 720,
-  "bakildi": "bebek gülüyor, annesine dönük, ~5-6 ay"
+  "bakildi": "bebek gülüyor, annesine dönük, ~5-6 ay",
+  "inen": 1080
  },
  "49947": {
   "yol": "/free-stock-video/young-mom-taking-care-of-her-baby-while-playing-49947/",
@@ -81,7 +84,8 @@
   "tarif": "Loving young mother giving milk with a bottle and affectionately kissing her little baby that she carries in her arms at home.",
   "lisans": "Free",
   "boy": 720,
-  "bakildi": "anne oturmuş biberon veriyor, ~5-6 ay"
+  "bakildi": "anne oturmuş biberon veriyor, ~5-6 ay",
+  "inen": 1080
  },
  "14391": {
   "yol": "/free-stock-video/little-newborn-baby-sleeping-upside-down-14391/",
@@ -89,7 +93,11 @@
  },
  "101136": {
   "yol": "/free-stock-video/close-up-of-baby-bump-101136/",
-  "tarif": "A close-up of a pregnant belly bathed in soft natural light by a nearby window. The expecting mom gently rubs her bump, radiating love and anticipation. Ideal for Mother’s Day campaigns, motherhood content, and maternity or pregnancy branding."
+  "tarif": "A close-up of a pregnant belly bathed in soft natural light by a nearby window. The expecting mom gently rubs her bump, radiating love and anticipation. Ideal for Mother’s Day campaigns, motherhood content, and maternity or pregnancy branding.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "giyinik hamile karnı, eller; yüz yok"
  },
  "4042": {
   "yol": "/free-stock-video/baby-on-the-belly-of-his-mother-plays-and-smiles-4042/",
@@ -104,7 +112,8 @@
   "tarif": "Portrait of an affectionate mother lovingly holding, hugging and rocking her little baby with gentle movements while standing at home.",
   "lisans": "Free",
   "boy": 720,
-  "bakildi": "anne ayakta, bebek omzunda, arkadan; yaş belli değil"
+  "bakildi": "anne ayakta, bebek omzunda, arkadan; yaş belli değil",
+  "inen": 1080
  },
  "4753": {
   "yol": "/free-stock-video/female-doctor-listening-to-a-baby-with-a-stethoscope-4753/",
@@ -116,7 +125,11 @@
  },
  "101137": {
   "yol": "/free-stock-video/pregnant-woman-rubbing-belly-101137/",
-  "tarif": "A close-up of a pregnant woman gently rubbing her belly near a sunlit window, radiating peace and anticipation. This serene moment is perfect for maternity content, pregnancy campaigns, or emotional motherhood visuals."
+  "tarif": "A close-up of a pregnant woman gently rubbing her belly near a sunlit window, radiating peace and anticipation. This serene moment is perfect for maternity content, pregnancy campaigns, or emotional motherhood visuals.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "101136 ile aynı görüntü"
  },
  "8575": {
   "yol": "/free-stock-video/a-mothers-hand-holding-her-babys-8575/",
@@ -137,14 +150,16 @@
   "tarif": "A close up view of a loving young mother as she holds and appreciates her little baby, as he smiles happily.",
   "lisans": "Free",
   "boy": 720,
-  "bakildi": "bebek annesinin omzunda, mızmızlanıyor, ~5-6 ay"
+  "bakildi": "bebek annesinin omzunda, mızmızlanıyor, ~5-6 ay",
+  "inen": 1080
  },
  "49971": {
   "yol": "/free-stock-video/mother-lulling-her-baby-in-her-arms-49971/",
   "tarif": "Portrait of a young mother cooing her little baby with soft movements, carrying him in her arms while standing at home.",
   "lisans": "Free",
   "boy": 720,
-  "bakildi": "anne ayakta kucağında sallıyor, bebeğin yüzü görünmüyor"
+  "bakildi": "anne ayakta kucağında sallıyor, bebeğin yüzü görünmüyor",
+  "inen": 1080
  },
  "49956": {
   "yol": "/free-stock-video/close-view-of-a-mother-holding-and-kissing-her-baby-49956/",
@@ -201,7 +216,9 @@
  },
  "101131": {
   "yol": "/free-stock-video/pregnant-woman-relaxing-on-couch-101131/",
-  "tarif": "A pregnant woman sits comfortably on a couch in a cozy, homey setting, enjoying a peaceful moment. Ideal for maternity content, pregnancy campaigns, or lifestyle visuals focused on expecting mothers."
+  "tarif": "A pregnant woman sits comfortably on a couch in a cozy, homey setting, enjoying a peaceful moment. Ideal for maternity content, pregnancy campaigns, or lifestyle visuals focused on expecting mothers.",
+  "lisans": "Free",
+  "boy": null
  },
  "101146": {
   "yol": "/free-stock-video/expecting-mom-contemplates-baby-sonogram-101146/",
@@ -209,7 +226,11 @@
  },
  "101134": {
   "yol": "/free-stock-video/pregnant-woman-bathed-in-natural-light-101134/",
-  "tarif": "A beautiful sunlit scene of a pregnant woman gently holding and gazing at her baby bump with a joyful smile. This warm, naturally lit moment is ideal for maternity and pregnancy brand campaigns, as well as emotional motherhood content."
+  "tarif": "A beautiful sunlit scene of a pregnant woman gently holding and gazing at her baby bump with a joyful smile. This warm, naturally lit moment is ideal for maternity and pregnancy brand campaigns, as well as emotional motherhood content.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "yüz yakın, sonra karına iner; ilk 3 sn yalnız yüz"
  },
  "101143": {
   "yol": "/free-stock-video/sonogram-against-pregnant-belly-101143/",
@@ -217,7 +238,11 @@
  },
  "101130": {
   "yol": "/free-stock-video/expecting-mom-smiling-at-baby-bump-101130/",
-  "tarif": "A young pregnant woman sits on a couch, rubbing her baby bump with a smile full of happiness and anticipation. This sweet and emotional moment is ideal for maternity and pregnancy brand campaigns, and storytelling projects inspired by motherhood."
+  "tarif": "A young pregnant woman sits on a couch, rubbing her baby bump with a smile full of happiness and anticipation. This sweet and emotional moment is ideal for maternity and pregnancy brand campaigns, and storytelling projects inspired by motherhood.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "kanepede oturan hamile"
  },
  "101133": {
   "yol": "/free-stock-video/pregnant-woman-sighing-with-joy-101133/",
@@ -225,7 +250,11 @@
  },
  "101132": {
   "yol": "/free-stock-video/pregnant-woman-resting-on-couch-101132/",
-  "tarif": "A pregnant woman sits comfortably on a couch, gently rubbing her belly in a quiet moment of rest. This peaceful, intimate scene is perfect for pregnancy and motherhood content, maternity campaigns, or brand projects focused on expecting moms."
+  "tarif": "A pregnant woman sits comfortably on a couch, gently rubbing her belly in a quiet moment of rest. This peaceful, intimate scene is perfect for pregnancy and motherhood content, maternity campaigns, or brand projects focused on expecting moms.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "kanepede, elleri karnında"
  },
  "101152": {
   "yol": "/free-stock-video/pregnant-woman-hugging-baby-essentials-101152/",
@@ -253,7 +282,11 @@
  },
  "101140": {
   "yol": "/free-stock-video/pregnant-woman-playing-music-to-baby-bump-101140/",
-  "tarif": "A beautiful shot transitions from a pregnant woman&#39;s smiling face to her belly as she gently holds headphones against it. Radiating warmth and fulfillment, this moment is perfect for advertising campaigns focused on expecting mothers."
+  "tarif": "A beautiful shot transitions from a pregnant woman&#39;s smiling face to her belly as she gently holds headphones against it. Radiating warmth and fulfillment, this moment is perfect for advertising campaigns focused on expecting mothers.",
+  "lisans": "Free",
+  "boy": null,
+  "inen": 1080,
+  "bakildi": "DİKKAT ilk 9 sn kenarda yeşil perde kalıntısı, yalnız 10. sn sonrası (kulaklık karında)"
  },
  "101145": {
   "yol": "/free-stock-video/pregnant-woman-admiring-sonogram-101145/",
@@ -265,7 +298,9 @@
  },
  "11033": {
   "yol": "/free-stock-video/mother-and-baby-monkey-in-the-forest-11033/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "11343": {
   "yol": "/free-stock-video/mother-and-baby-giraffe-walking-on-the-savanna-11343/",
@@ -299,7 +334,9 @@
  },
  "11069": {
   "yol": "/free-stock-video/monkey-mother-and-baby-11069/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "27634": {
   "yol": "/free-stock-video/mother-and-baby-walking-by-a-pool-27634/",
