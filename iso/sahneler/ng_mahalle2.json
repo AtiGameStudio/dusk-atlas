@@ -1,0 +1,867 @@
+{
+"sahne": "ng_mahalle",
+"yaz": true,
+"sure": 2400.0,
+"fps": 24,
+"buyut": "yumusak",
+"kis": [
+1422.8,
+2340.0,
+0.62
+],
+"sondur": [
+[
+1351.49,
+"imam"
+],
+[
+1367.93,
+"yusuf"
+],
+[
+1391.29,
+"ummu"
+],
+[
+1482.78,
+"hepsi"
+]
+],
+"yazi": [
+{
+"t": [
+2,
+9
+],
+"s": [
+"Ağustosta Satılan Kar",
+"İstanbul, 30 Ağustos 1621"
+]
+},
+{
+"t": [
+63.764687499999994,
+75.7646875
+],
+"b": 34,
+"y": 960,
+"s": [
+"Kar ticareti kayıtlardan, mahalleli hayalî"
+]
+}
+],
+"plan": [
+{
+"t": [
+0.0,
+23.84
+],
+"kam": [
+"ust",
+"ust2"
+],
+"isik": "ygece",
+"rec": [
+-54,
+-42
+]
+},
+{
+"t": [
+23.84,
+41.2
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "ygece"
+},
+{
+"t": [
+41.2,
+54.16
+],
+"kam": [
+"suda",
+"suda2"
+],
+"isik": "ygece"
+},
+{
+"t": [
+54.16,
+79.07
+],
+"kam": [
+"catilar2",
+"catilar"
+],
+"isik": "gece",
+"kis": true
+},
+{
+"t": [
+79.07,
+103.34
+],
+"kam": [
+"cinar",
+"cinar2"
+],
+"isik": "ygece",
+"rec": [
+-55,
+-55
+],
+"recYon": 0.3
+},
+{
+"t": [
+103.34,
+122.39
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "ygece"
+},
+{
+"t": [
+122.39,
+162.32
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "ygece",
+"rec": [
+-38,
+-22
+]
+},
+{
+"t": [
+162.32,
+173.29
+],
+"kam": [
+"serefeUst",
+"serefeUst2"
+],
+"isik": "ygece"
+},
+{
+"t": [
+173.29,
+211.4
+],
+"kam": [
+"imam",
+"imam2"
+],
+"isik": "ygece"
+},
+{
+"t": [
+211.4,
+231.48
+],
+"kam": [
+"imam2",
+"imam"
+],
+"isik": "ygece"
+},
+{
+"t": [
+231.48,
+285.15
+],
+"kam": [
+"catilar2",
+"catilar"
+],
+"isik": "ygece"
+},
+{
+"t": [
+285.15,
+317.07
+],
+"kam": [
+"sokakB",
+"sokakA"
+],
+"isik": "ygece",
+"rec": [
+-30,
+-18
+]
+},
+{
+"t": [
+317.07,
+326.33
+],
+"kam": [
+"halic2",
+"halic"
+],
+"isik": "ygece"
+},
+{
+"t": [
+326.33,
+348.34
+],
+"kam": [
+"karlikUz",
+"karlikUz2"
+],
+"isik": "yaksam",
+"yer": "karlik"
+},
+{
+"t": [
+348.34,
+375.81
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "yaksam"
+},
+{
+"t": [
+375.81,
+415.32
+],
+"kam": [
+"karlikUz",
+"karlikUz2"
+],
+"isik": "sabah",
+"yer": "karlik",
+"kis": true,
+"insan": "karcilar"
+},
+{
+"t": [
+415.32,
+431.03
+],
+"kam": [
+"karlik",
+"karlik2"
+],
+"isik": "sabah",
+"yer": "karlik",
+"kis": true,
+"insan": "karcilar"
+},
+{
+"t": [
+431.03,
+473.91
+],
+"kam": [
+"karlik2",
+"karlik"
+],
+"isik": "yogle",
+"yer": "karlik"
+},
+{
+"t": [
+473.91,
+490.17
+],
+"kam": [
+"karlikUz2",
+"karlikUz"
+],
+"isik": "yogle",
+"yer": "karlik"
+},
+{
+"t": [
+490.17,
+516.39
+],
+"kam": [
+"karlik",
+"karlik2"
+],
+"isik": "ygece",
+"yer": "karlik"
+},
+{
+"t": [
+516.39,
+538.01
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "yogle"
+},
+{
+"t": [
+538.01,
+560.43
+],
+"kam": [
+"dagUz",
+"dagUz2"
+],
+"isik": "ydag",
+"yer": "dag",
+"insan": "katirci",
+"takip": 0.62,
+"x0": -60
+},
+{
+"t": [
+560.43,
+586.22
+],
+"kam": [
+"dag",
+"dag2"
+],
+"isik": "ydag",
+"yer": "dag",
+"insan": "katirci",
+"takip": 0.62,
+"x0": -30
+},
+{
+"t": [
+586.22,
+599.06
+],
+"kam": [
+"dagUz2",
+"dagUz"
+],
+"isik": "ydag",
+"yer": "dag",
+"insan": "katirci",
+"takip": 0.62,
+"x0": 25
+},
+{
+"t": [
+599.06,
+614.71
+],
+"kam": [
+"suda2",
+"suda"
+],
+"isik": "ygece"
+},
+{
+"t": [
+614.71,
+642.12
+],
+"kam": [
+"halic2",
+"halic"
+],
+"isik": "yaksam"
+},
+{
+"t": [
+642.12,
+665.32
+],
+"kam": [
+"serefeUst",
+"serefeUst2"
+],
+"isik": "yogle"
+},
+{
+"t": [
+665.32,
+681.62
+],
+"kam": [
+"kuyu2",
+"kuyu"
+],
+"isik": "yogle"
+},
+{
+"t": [
+681.62,
+698.2
+],
+"kam": [
+"catilar2",
+"catilar"
+],
+"isik": "yogle"
+},
+{
+"t": [
+698.2,
+723.1
+],
+"kam": [
+"boza",
+"boza2"
+],
+"isik": "yogle",
+"insan": "boza"
+},
+{
+"t": [
+723.1,
+758.16
+],
+"kam": [
+"boza2",
+"boza"
+],
+"isik": "yogle",
+"insan": "boza"
+},
+{
+"t": [
+758.16,
+788.71
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "yogle",
+"insan": "kuyu"
+},
+{
+"t": [
+788.71,
+815.01
+],
+"kam": [
+"boza",
+"boza2"
+],
+"isik": "yaksam",
+"insan": "boza"
+},
+{
+"t": [
+815.01,
+833.32
+],
+"kam": [
+"ust",
+"ust2"
+],
+"isik": "yaksam"
+},
+{
+"t": [
+833.32,
+869.23
+],
+"kam": [
+"ummu",
+"ummu2"
+],
+"isik": "yaksam"
+},
+{
+"t": [
+869.23,
+883.78
+],
+"kam": [
+"kuyu",
+"kuyu2"
+],
+"isik": "yaksam",
+"insan": "kuyu"
+},
+{
+"t": [
+883.78,
+925.61
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "yaksam"
+},
+{
+"t": [
+925.61,
+968.09
+],
+"kam": [
+"sokakB",
+"sokakA"
+],
+"isik": "yaksam"
+},
+{
+"t": [
+968.09,
+995.1
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "yaksam",
+"insan": "kuyu"
+},
+{
+"t": [
+995.1,
+1026.15
+],
+"kam": [
+"kuyuK",
+"kuyuK2"
+],
+"isik": "yaksam",
+"insan": "karbasi"
+},
+{
+"t": [
+1026.15,
+1052.01
+],
+"kam": [
+"kuyuK2",
+"kuyuK"
+],
+"isik": "yaksam",
+"insan": "karbasi"
+},
+{
+"t": [
+1052.01,
+1073.15
+],
+"kam": [
+"kuyuK",
+"kuyuK2"
+],
+"isik": "ygece",
+"insan": "karbasi",
+"rec": [
+5.35,
+5.35
+],
+"recX": -3.35,
+"recYon": 3.0
+},
+{
+"t": [
+1073.15,
+1110.7
+],
+"kam": [
+"ummu",
+"ummu2"
+],
+"isik": "ygece"
+},
+{
+"t": [
+1110.7,
+1143.94
+],
+"kam": [
+"kuyuK2",
+"kuyuK"
+],
+"isik": "ygece",
+"insan": "karbasi",
+"rec": [
+5.35,
+5.35
+],
+"recX": -3.35,
+"recYon": 3.0
+},
+{
+"t": [
+1143.94,
+1160.24
+],
+"kam": [
+"ust2",
+"ust"
+],
+"isik": "ygece"
+},
+{
+"t": [
+1160.24,
+1183.23
+],
+"kam": [
+"cinar2",
+"cinar"
+],
+"isik": "ygece",
+"rec": [
+-55,
+-55
+],
+"recYon": 0.3
+},
+{
+"t": [
+1183.23,
+1193.98
+],
+"kam": [
+"sokakB",
+"sokakA"
+],
+"isik": "ygece",
+"rec": [
+-30,
+-14
+]
+},
+{
+"t": [
+1193.98,
+1217.02
+],
+"kam": [
+"suda",
+"suda2"
+],
+"isik": "ygece"
+},
+{
+"t": [
+1217.02,
+1229.29
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "ygece"
+},
+{
+"t": [
+1229.29,
+1255.28
+],
+"kam": [
+"suda2",
+"suda"
+],
+"isik": "ygece"
+},
+{
+"t": [
+1255.28,
+1285.23
+],
+"kam": [
+"serefeUst2",
+"serefeUst"
+],
+"isik": "ygece"
+},
+{
+"t": [
+1285.23,
+1297.01
+],
+"kam": [
+"sokakA",
+"sokakB"
+],
+"isik": "ygece",
+"rec": [
+-22,
+-32
+]
+},
+{
+"t": [
+1297.01,
+1321.1
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "yson"
+},
+{
+"t": [
+1321.1,
+1330.72
+],
+"kam": [
+"suda",
+"suda2"
+],
+"isik": "yson"
+},
+{
+"t": [
+1330.72,
+1353.02
+],
+"kam": [
+"imam",
+"imam2"
+],
+"isik": "yson"
+},
+{
+"t": [
+1353.02,
+1369.47
+],
+"kam": [
+"catilar2",
+"catilar"
+],
+"isik": "yson"
+},
+{
+"t": [
+1369.47,
+1392.83
+],
+"kam": [
+"ummu",
+"ummu2"
+],
+"isik": "yson"
+},
+{
+"t": [
+1392.83,
+1406.2
+],
+"kam": [
+"sokakB",
+"sokakA"
+],
+"isik": "yson"
+},
+{
+"t": [
+1406.2,
+1425.54
+],
+"kam": [
+"karlik",
+"karlik2"
+],
+"isik": "yson",
+"yer": "karlik"
+},
+{
+"t": [
+1425.54,
+1459.6
+],
+"kam": [
+"cinar",
+"cinar2"
+],
+"isik": "yson",
+"rec": [
+-55,
+-55
+],
+"recYon": 0.3
+},
+{
+"t": [
+1459.6,
+1486.78
+],
+"kam": [
+"ust",
+"ust2"
+],
+"isik": "yson",
+"rec": [
+-46,
+-46
+]
+},
+{
+"t": [
+1486.78,
+1669.42
+],
+"kam": [
+"suda",
+"suda2"
+],
+"isik": "yson"
+},
+{
+"t": [
+1669.42,
+1852.07
+],
+"kam": [
+"catilar",
+"catilar2"
+],
+"isik": "yson"
+},
+{
+"t": [
+1852.07,
+2034.71
+],
+"kam": [
+"halic",
+"halic2"
+],
+"isik": "yson"
+},
+{
+"t": [
+2034.71,
+2217.36
+],
+"kam": [
+"karlikUz",
+"karlikUz2"
+],
+"isik": "yson",
+"yer": "karlik"
+},
+{
+"t": [
+2217.36,
+2400.0
+],
+"kam": [
+"suda2",
+"suda"
+],
+"isik": "yson"
+}
+]
+}
