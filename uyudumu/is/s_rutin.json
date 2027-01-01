@@ -1,0 +1,379 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 127,
+ "muzik": {
+  "vurus": 70,
+  "akor": [
+   [
+    41,
+    48,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ],
+   [
+    45,
+    52,
+    60,
+    64,
+    67
+   ],
+   [
+    40,
+    47,
+    55,
+    59,
+    64
+   ]
+  ],
+  "tur": "piyano",
+  "davul": 0.35
+ },
+ "paragraf": [
+  {
+   "soz": "Yatma vakti geçti. Hâlâ zıplıyor.",
+   "sn": 2.7,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "Yatma vakti geçti. *Hâlâ zıplıyor.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 210,
+        "yuz": "uzgun",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "guler",
+        "poz": "zip",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25,
+        "y": -130
+       },
+       "soz": [],
+       "esya": [
+        [
+         "yatak",
+         620,
+         {}
+        ]
+       ],
+       "gece": 1,
+       "koltuk": "yok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "405 anne ve çocuğu izlendi. Bir grup her gece aynı sırayı yaptı.",
+   "sn": 3.7,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "405 anne izlendi. Bir grup her gece *aynı sırayı* yaptı.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         14,
+         -60
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 600,
+        "yuz": "guler",
+        "poz": "yuru",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.3
+       },
+       "soz": [],
+       "esya": [
+        [
+         "kuvet",
+         800,
+         {
+          "s": 1.1
+         }
+        ]
+       ],
+       "gece": 1,
+       "koltuk": "yok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Aynı saat, aynı sıra, aynı kitap.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4542",
+     "kbas": 1,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Aynı saat, *aynı sıra.*"
+    }
+   ]
+  },
+  {
+   "soz": "İki haftada daha çabuk daldılar, gece daha az uyandılar.",
+   "sn": 3.6,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "2 haftada daha çabuk daldılar, *az uyandılar.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 210,
+        "yuz": "kapali",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 520,
+        "yuz": "kapali",
+        "poz": "uyu",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.15,
+        "y": -62,
+        "yon": -1
+       },
+       "soz": [],
+       "esya": [
+        [
+         "yatak",
+         620,
+         {}
+        ]
+       ],
+       "on": [
+        [
+         "yorgan",
+         600,
+         {}
+        ]
+       ],
+       "gece": 1,
+       "koltuk": "yok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Annelerin keyfi de düzeldi.",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Annelerin *keyfi de* düzeldi.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 480,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -14
+        ],
+        "s": 1.5
+       },
+       "soz": [],
+       "gece": 1,
+       "koltuk": "yok",
+       "on": [
+        [
+         "kalp",
+         640,
+         {
+          "y": -470,
+          "s": 1.6
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bu gece başla: banyo, kitap, ışık.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Bu gece dene: *banyo, kitap, ışık.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 480,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25
+       },
+       "soz": [],
+       "esya": [
+        [
+         "kuvet",
+         250,
+         {
+          "s": 0.95
+         }
+        ],
+        [
+         "kitap",
+         750,
+         {
+          "s": 1.3
+         }
+        ]
+       ],
+       "gece": 1,
+       "koltuk": "yok"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Sizin sıranız ne? Yoruma yaz.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Sizin gece *sıranız* ne? Yoruma yaz.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 210,
+        "yuz": "kapali",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 520,
+        "yuz": "kapali",
+        "poz": "uyu",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.15,
+        "y": -62,
+        "yon": -1
+       },
+       "soz": [],
+       "esya": [
+        [
+         "yatak",
+         620,
+         {}
+        ]
+       ],
+       "on": [
+        [
+         "yorgan",
+         600,
+         {}
+        ]
+       ],
+       "gece": 1,
+       "koltuk": "yok"
+      }
+     ],
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19480226/",
+   "kanit": "405 mothers and their infant or toddler (ages 7-18 months, n=206; ages 18-36 months, n=199). In the second and third weeks, mothers in the routine group were instructed to conduct a specific bedtime routine. Significant improvements were seen in latency to sleep onset and in number/duration of night wakings. Maternal mood state also significantly improved"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "giriş",
+  "5": "öneri",
+  "6": "davet"
+ },
+ "uyarisiz": "uyku düzeni; yaş aralığı ve sorun sürerse doktora danış notu açıklamada"
+}

@@ -51,6 +51,7 @@ elif k in ('metin', 'tasi'):
     istek('youtube/v3/videos?part=snippet,status', {'id': v['video'], **govde(v)}, 'PUT'); yaz(); print('güncellendi')
 elif k == 'gizle':  # planı kaldırır, videoyu gizli bırakır (silmez), kayıttan ayırır: gizle <ad>
     v = V[sys.argv[2]]; eski = v.pop('video'); r = istek('youtube/v3/videos?part=status', {'id': eski, 'status': {'privacyStatus': 'private', 'selfDeclaredMadeForKids': False}}, 'PUT'); v.setdefault('bozuk', []).append(eski); yaz(); print('gizlendi', eski, r['status'])
+elif k == 'kapak': v = V[sys.argv[2]]; istek('upload/youtube/v3/thumbnails/set?videoId=' + v['video'], open(os.path.join(K, '../uyudumu/kanal/k_' + sys.argv[2] + '.jpg'), 'rb').read(), 'POST', 'image/jpeg'); print('kapak tamam', sys.argv[2])
 elif k == 'altyazi': srt_koy(V[sys.argv[2]]['video'], sys.argv[3])
 elif k == 'liste':
     ids = [v['video'] for v in V.values() if v.get('video')]

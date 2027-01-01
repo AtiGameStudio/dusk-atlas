@@ -1,0 +1,477 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 139,
+ "muzik": {
+  "vurus": 90,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 0.8
+ },
+ "paragraf": [
+  {
+   "soz": "Oyuncağını vermiyor. Bencil mi?",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "Oyuncağını vermiyor. *Bencil mi?*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "park",
+       "cocuk": {
+        "x": 360,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         14,
+         -70
+        ],
+        "s": 1.45
+       },
+       "soz": [
+        {
+         "m": "Benim!",
+         "z": 0,
+         "k": "c",
+         "b": 78,
+         "x": 380
+        }
+       ],
+       "cocuk2": {
+        "x": 720,
+        "yuz": "agla",
+        "poz": "dur",
+        "kol": [
+         14,
+         -75
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "esya": [
+        [
+         "araba",
+         540,
+         {
+          "s": 1.5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Hayır. Ben ve benim demeyi yeni öğreniyor.",
+   "sn": 3.3,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Hayır. *“Ben”* demeyi yeni öğreniyor.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "park",
+       "cocuk": {
+        "x": 495,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -14
+        ],
+        "s": 1.9
+       },
+       "soz": [
+        {
+         "m": "Benim ayağım! Benim topum!",
+         "z": 0.3,
+         "k": "c",
+         "b": 56,
+         "x": 495
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "2 ile 3 yaş arasında paylaşma azalır. Beklenen bir dönem.",
+   "sn": 3.5,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "2–3 yaşta paylaşma *azalır*. Beklenen bir şey.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "park",
+       "anne": {
+        "x": 210,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.2
+       },
+       "cocuk": {
+        "x": 480,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -70
+        ],
+        "s": 1.3
+       },
+       "soz": [],
+       "cocuk2": {
+        "x": 790,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.3
+       },
+       "esya": [
+        [
+         "araba",
+         620,
+         {
+          "s": 1.3
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Elinden çekip alma. Sırayı göster.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Elinden çekip alma. *Sırayı* göster:",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "park",
+       "anne": {
+        "x": 240,
+        "yuz": "mutlu",
+        "poz": "diz",
+        "kol": [
+         14,
+         -80
+        ],
+        "s": 1.3
+       },
+       "cocuk": {
+        "x": 520,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.3
+       },
+       "soz": [
+        {
+         "m": "Bir tur sen, bir tur o.",
+         "z": 0.3,
+         "k": "a",
+         "b": 58,
+         "x": 480
+        }
+       ],
+       "cocuk2": {
+        "x": 800,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.3
+       },
+       "esya": [
+        [
+         "araba",
+         650,
+         {
+          "s": 1.3
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Misafir gelmeden sor: hangisini saklayalım?",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Misafir gelmeden sor:",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 270,
+        "yuz": "mutlu",
+        "poz": "diz",
+        "kol": [
+         14,
+         -80
+        ],
+        "s": 1.4
+       },
+       "cocuk": {
+        "x": 560,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "soz": [
+        {
+         "m": "Hangisini saklayalım?",
+         "z": 0.2,
+         "k": "a",
+         "b": 62,
+         "x": 480
+        }
+       ],
+       "esya": [
+        [
+         "kutu",
+         800,
+         {
+          "s": 1.4,
+          "n": 3
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Paylaşmaya 3 yaş civarında başlıyor.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Paylaşmaya *3 yaş* civarında başlıyor.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "park",
+       "cocuk": {
+        "x": 360,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.4
+       },
+       "soz": [],
+       "cocuk2": {
+        "x": 720,
+        "yuz": "guler",
+        "poz": "zip",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "esya": [
+        [
+         "araba",
+         [
+          450,
+          620,
+          1
+         ],
+         {
+          "s": 1.5
+         }
+        ]
+       ],
+       "on": [
+        [
+         "kalp",
+         540,
+         {
+          "y": -400,
+          "s": 1.5
+         }
+        ]
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Parkta utanan anneye gönder.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Parkta *yerin dibine giren* anneye gönder.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "park",
+       "anne": {
+        "x": 230,
+        "yuz": "saskin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.2
+       },
+       "cocuk": {
+        "x": 480,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         14,
+         -70
+        ],
+        "s": 1.3
+       },
+       "soz": [
+        {
+         "m": "Benim!",
+         "z": 0,
+         "k": "c",
+         "b": 70,
+         "x": 560
+        }
+       ],
+       "cocuk2": {
+        "x": 790,
+        "yuz": "agla",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.3
+       },
+       "esya": [
+        [
+         "araba",
+         620,
+         {
+          "s": 1.3
+         }
+        ]
+       ]
+      }
+     ],
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30020595/",
+   "kanit": "as the autonomous self develops between ages 2 and 3, sharing declines. shown by the emergence of possessive pronouns like \"I,\" \"me,\" \"my,\" and \"mine\". this is an important period as a toddler develops an autonomous sense of self"
+  },
+  {
+   "p": [
+    2
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/Pages/Social-Development-2-Year-Olds.aspx",
+   "kanit": "They may refuse to share things that interests them"
+  },
+  {
+   "p": [
+    5
+   ],
+   "url": "https://medlineplus.gov/ency/article/002014.htm",
+   "kanit": "Developmental milestones record - 3 years: Starts to share"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "3": "öneri",
+  "4": "öneri",
+  "6": "davet"
+ },
+ "uyarisiz": "olağan gelişim, sağlık konusu değil"
+}

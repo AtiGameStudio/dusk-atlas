@@ -1,0 +1,221 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 157,
+ "muzik": {
+  "vurus": 110,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1
+ },
+ "paragraf": [
+  {
+   "soz": "Babayla oyun hep böyle itiş kakış mı?",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4527",
+     "kbas": 0.2,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Babayla oyun hep böyle *itiş kakış* mı?",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "16 çalışma, 1521 baba ve çocuk.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4553",
+     "kbas": 1,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "16 çalışmada *kaç baba–çocuk* var?",
+     "kat": "sayac",
+     "bant": 1,
+     "sayY": 1400,
+     "say": [
+      0,
+      1521
+     ],
+     "efekt": "tik"
+    }
+   ]
+  },
+  {
+   "soz": "Böyle oynayanlarda duygusunu yönetmek ve geçinmek biraz daha iyiydi.",
+   "sn": 3.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4527",
+     "kbas": 2.6,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Oynayanlar duygusunu *biraz daha iyi* yönetti.",
+     "bant": 1,
+     "devB": 74
+    }
+   ]
+  },
+  {
+   "soz": "Fark küçük ile orta arası.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4553",
+     "kbas": 6,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Fark *küçükle orta* arası. Ama var.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Çocuk dur dediğinde durulur.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Tek kural: “dur” deyince *durulur.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "cocuk": {
+        "x": 495,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -125
+        ],
+        "s": 1.7
+       },
+       "soz": [
+        {
+         "m": "Dur! Gıdıklanıyorum!",
+         "z": 0.1,
+         "k": "c",
+         "b": 62,
+         "x": 495
+        }
+       ],
+       "koltuk": "#5a78c9"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bunu babasına gönder. Akşama oynasınlar.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4527",
+     "kbas": 0.8,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Babasına gönder. *Akşama* oynasınlar.",
+     "bant": 1,
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29088498/",
+   "kanit": "Sixteen studies are reviewed, N = 1,521 father-child dyads. The meta-analysis found weak to moderate population effects for links between father-child physical play and child aggression, social competence, emotional skills, and self-regulation"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "giriş",
+  "4": "öneri",
+  "5": "davet"
+ },
+ "uyarisiz": "oyun; bebeği sallamama uyarısı açıklamada"
+}

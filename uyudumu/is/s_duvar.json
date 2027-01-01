@@ -1,0 +1,477 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 103,
+ "muzik": {
+  "vurus": 82,
+  "akor": [
+   [
+    41,
+    48,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ],
+   [
+    45,
+    52,
+    60,
+    64,
+    67
+   ],
+   [
+    40,
+    47,
+    55,
+    59,
+    64
+   ]
+  ],
+  "tur": "piyano",
+  "davul": 0.7
+ },
+ "paragraf": [
+  {
+   "soz": "Duvarı çizdi. İlk sözün ne olur?",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "Duvarı çizdi. *İlk sözün ne olur?*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "cocuk": {
+        "x": [
+         700,
+         790,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -125
+        ],
+        "yon": -1,
+        "s": 1.35,
+        "elde": "kalem"
+       },
+       "soz": [],
+       "esya": [
+        [
+         "karalama",
+         420,
+         {
+          "s": 1.15,
+          "ciz": [
+           0.55,
+           1
+          ]
+         }
+        ]
+       ],
+       "koltuk": "yok",
+       "duvar": [
+        "#fff1d6",
+        "#fff6e4",
+        "#d9a877"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Biri bağırdı. Biri kâğıt verdi.",
+   "sn": 3.6,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Biri *bağırdı*. Biri *kâğıt* verdi.",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 190,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         60,
+         -95
+        ]
+       },
+       "cocuk": {
+        "x": 560,
+        "yuz": "agla",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [
+        {
+         "m": "Ne yaptın sen!",
+         "z": 0,
+         "k": "a",
+         "b": 52,
+         "x": 330
+        }
+       ],
+       "esya": [
+        [
+         "karalama",
+         790,
+         {
+          "s": 0.72,
+          "y": -20
+         }
+        ]
+       ],
+       "duvar": [
+        "#fff1d6",
+        "#fff6e4",
+        "#d9a877"
+       ],
+       "koltuk": "#7f6bd1"
+      },
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "notr",
+        "poz": "diz",
+        "kol": [
+         14,
+         -80
+        ]
+       },
+       "cocuk": {
+        "x": 560,
+        "yuz": "saskin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "elde": "kalem"
+       },
+       "soz": [
+        {
+         "m": "Duvar çizilmez. Kâğıt burada.",
+         "z": 0.5,
+         "k": "a",
+         "b": 46,
+         "x": 500
+        }
+       ],
+       "esya": [
+        [
+         "karalama",
+         790,
+         {
+          "s": 0.72,
+          "y": -20
+         }
+        ],
+        [
+         "kagit",
+         410,
+         {
+          "s": 0.8
+         }
+        ]
+       ],
+       "duvar": [
+        "#fff1d6",
+        "#fff6e4",
+        "#d9a877"
+       ],
+       "koltuk": "#7f6bd1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bazen ilgini ancak böyle çekebildiğini sanır.",
+   "sn": 3.3,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Bazen ilgini *ancak böyle* çekebildiğini sanır.",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.3,
+        "elde": "telefon",
+        "egil": 0.14
+       },
+       "cocuk": {
+        "x": 660,
+        "yuz": "uzgun",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.35,
+        "elde": "kalem"
+       },
+       "soz": [],
+       "esya": [
+        [
+         "soru",
+         850,
+         {
+          "y": -380
+         }
+        ]
+       ],
+       "duvar": [
+        "#fff1d6",
+        "#fff6e4",
+        "#d9a877"
+       ],
+       "koltuk": "#7f6bd1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "O yüzden kâğıda çizince de gör.",
+   "sn": 3.3,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "O yüzden *kâğıda çizince de* gör:",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 280,
+        "yuz": "guler",
+        "poz": "diz",
+        "kol": [
+         14,
+         -90
+        ],
+        "s": 1.45
+       },
+       "cocuk": {
+        "x": 740,
+        "yuz": "guler",
+        "poz": "zip",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.35
+       },
+       "soz": [
+        {
+         "m": "Güneşi sen mi yaptın?",
+         "z": 0.4,
+         "k": "a",
+         "b": 58,
+         "x": 500
+        }
+       ],
+       "esya": [
+        [
+         "kagit",
+         545,
+         {
+          "s": 1.5
+         }
+        ]
+       ],
+       "duvar": [
+        "#fff1d6",
+        "#fff6e4",
+        "#d9a877"
+       ],
+       "koltuk": "#7f6bd1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Günde 5 dakika bile sayılır. Telefonsuz, ikiniz.",
+   "sn": 3.3,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Günde *5 dakika* bile sayılır. Yalnız ikiniz.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "guler",
+        "poz": "diz",
+        "kol": [
+         14,
+         -70
+        ],
+        "s": 1.45
+       },
+       "cocuk": {
+        "x": 640,
+        "yuz": "guler",
+        "poz": "otur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.45
+       },
+       "soz": [],
+       "esya": [
+        [
+         "kule",
+         800,
+         {
+          "s": 1.1,
+          "n": 4
+         }
+        ]
+       ],
+       "on": [
+        [
+         "kalp",
+         470,
+         {
+          "y": -430,
+          "s": 1.5
+         }
+        ]
+       ],
+       "duvar": [
+        "#fff1d6",
+        "#fff6e4",
+        "#d9a877"
+       ],
+       "koltuk": "#7f6bd1"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Silmeden önce fotoğrafını çek.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Silmeden önce *fotoğrafını çek*. Özleyeceksin.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 262,
+        "yuz": "kapali",
+        "poz": "dur",
+        "kol": [
+         14,
+         -78
+        ],
+        "s": 1.25,
+        "elde": "telefon"
+       },
+       "cocuk": {
+        "x": 850,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         120,
+         -120
+        ],
+        "yon": -1,
+        "s": 1.2
+       },
+       "soz": [],
+       "esya": [
+        [
+         "karalama",
+         610,
+         {
+          "s": 1.05,
+          "y": -60
+         }
+        ]
+       ],
+       "koltuk": "yok",
+       "duvar": [
+        "#fff1d6",
+        "#fff6e4",
+        "#d9a877"
+       ]
+      }
+     ],
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    2,
+    3,
+    4
+   ],
+   "url": "https://www.unicef.org/parenting/child-care/how-discipline-your-child-smart-and-healthy-way",
+   "kanit": "As parents we often focus on our children's bad behaviour and call it out. Children may read this as a way to get your attention. Watch out for when they're doing something good and praise them. It can be 20 minutes a day. Or even 5 minutes"
+  },
+  {
+   "p": [
+    1
+   ],
+   "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx",
+   "kanit": "Redirect to a different activity when needed."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "giriş",
+  "5": "kapanış"
+ },
+ "uyarisiz": "günlük iletişim, sağlık konusu değil"
+}

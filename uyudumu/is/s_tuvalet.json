@@ -1,0 +1,516 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 113,
+ "muzik": {
+  "vurus": 98,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 0.9
+ },
+ "paragraf": [
+  {
+   "soz": "Hâlâ bezli mi diyene: takvime değil, buna bak.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "“Hâlâ bezli mi?” diyene: *bunlara bak.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         60,
+         -60
+        ],
+        "s": 1.3
+       },
+       "cocuk": {
+        "x": 600,
+        "yuz": "guler",
+        "poz": "zip",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.35
+       },
+       "soz": [
+        {
+         "m": "Hâlâ bezli mi?",
+         "z": 0,
+         "k": "x",
+         "b": 64,
+         "x": 640,
+         "al": 990
+        }
+       ],
+       "esya": [
+        [
+         "lazimlik",
+         810,
+         {
+          "s": 1.3
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Gündüz en az 2 saat kuru kalıyor.",
+   "sn": 2.7,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Gündüz *2 saat kuru* kalıyor.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "cocuk": {
+        "x": 360,
+        "yuz": "guler",
+        "poz": "otur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.5
+       },
+       "soz": [],
+       "esya": [
+        [
+         "kule",
+         660,
+         {
+          "s": 1.35,
+          "n": 5
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ],
+     "no": "1",
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Geleceğini belli ediyor: duruyor, ıkınıyor.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Belli ediyor: *donup kalıyor*, ıkınıyor.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "saskin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 650,
+        "yuz": "saskin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.5
+       },
+       "soz": [],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ],
+     "no": "2",
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Islak bezden rahatsız oluyor.",
+   "sn": 2.7,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Islak bezi *istemiyor.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 260,
+        "yuz": "mutlu",
+        "poz": "diz",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.35
+       },
+       "cocuk": {
+        "x": 660,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.45
+       },
+       "soz": [
+        {
+         "m": "Değiştir anne!",
+         "z": 0.2,
+         "k": "c",
+         "b": 62,
+         "x": 600
+        }
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ],
+     "no": "3",
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Banyoya kendi yürüyor, soyunmaya yardım ediyor.",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Banyoya *kendi yürüyor.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 230,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": [
+         440,
+         660,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "yuru",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.4
+       },
+       "soz": [],
+       "esya": [
+        [
+         "lazimlik",
+         820,
+         {
+          "s": 1.35
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ],
+     "no": "4",
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Kendisi istiyor.",
+   "sn": 2.5,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "*Kendisi* istiyor.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 260,
+        "yuz": "guler",
+        "poz": "diz",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.35
+       },
+       "cocuk": {
+        "x": 560,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -120
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "soz": [
+        {
+         "m": "Ben de tuvalete!",
+         "z": 0.2,
+         "k": "c",
+         "b": 62,
+         "x": 560
+        }
+       ],
+       "esya": [
+        [
+         "lazimlik",
+         820,
+         {
+          "s": 1.35
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ],
+     "no": "5",
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Çoğu 4 yaşına kadar öğreniyor. Ödül de ceza da gerekmiyor.",
+   "sn": 3.5,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Çoğu *4 yaşına kadar* öğrenir. Ceza yok.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "guler",
+        "poz": "diz",
+        "kol": [
+         14,
+         -95
+        ],
+        "s": 1.45
+       },
+       "cocuk": {
+        "x": 570,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.45
+       },
+       "soz": [
+        {
+         "m": "Kendin yaptın!",
+         "z": 0.3,
+         "k": "a",
+         "b": 62,
+         "x": 480
+        }
+       ],
+       "esya": [
+        [
+         "lazimlik",
+         820,
+         {
+          "s": 1.3
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Seninkinde kaçı tamam? Yoruma yaz.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Seninkinde *kaçı tamam?* Yoruma yaz.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.3
+       },
+       "cocuk": {
+        "x": 600,
+        "yuz": "guler",
+        "poz": "zip",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.35
+       },
+       "soz": [],
+       "esya": [
+        [
+         "lazimlik",
+         810,
+         {
+          "s": 1.3
+         }
+        ]
+       ],
+       "duvar": [
+        "#d9cdf0",
+        "#e9e1f8",
+        "#b89a86"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ],
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+   "kanit": "Is dry at least 2 hours at a time during the day. Shows signs they are about to pee or poop, like grunting, freezing, or squatting. Can walk to and from the bathroom and help undress themselves. Does not like to be in wet diapers and wants to be changed. Asks to use the toilet or potty-chair"
+  },
+  {
+   "p": [
+    6
+   ],
+   "url": "https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx",
+   "kanit": "Most children in the United States are bowel and bladder trained by 4 years of age. Avoid treats and punishments."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "giriş",
+  "7": "davet"
+ },
+ "uyarisiz": "olağan gelişim; kaygıda çocuk doktoruna sor notu açıklamada"
+}

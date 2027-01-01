@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2027-01-01T17:12:00+03:00",
-  "ozet": "Anneyim, Soruyorum: etiketlerdeki çok izlenen videolar incelendi, 12 yeni Short yüklendi. YouTube 9 Ocak’a, Instagram 10 Ocak’a kadar günde 3 paylaşımla dolu. Sırada ikinci parti.",
+  "guncellendi": "2027-01-01T17:27:00+03:00",
+  "ozet": "Anneyim, Soruyorum: çok izlenen örneklerden 24 yeni Short yüklendi. YouTube 13 Ocak’a, Instagram 14 Ocak’a kadar günde 3 paylaşımla dolu. Sırada üçüncü parti.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -1430,9 +1430,15 @@
           "durum": "hazir"
         },
         {
-          "baslik": "2. parti",
-          "detay": "Günde 3 paylaşım, ağırlık 2–4 yaş anneleri",
-          "zaman": "10 Oca sonrası",
+          "baslik": "2. parti: 12 Short yüklendi",
+          "detay": "İki seçenek, duvarı çizen çocuk, brokoli, kreş vedası, tuvalet işaretleri, uyku sırası, telefon, çorap oyunları, paylaşma, hızlı çizgi film, ağlama, babayla oyun",
+          "zaman": "10–14 Oca",
+          "durum": "hazir"
+        },
+        {
+          "baslik": "3. parti",
+          "detay": "Gerçek görüntü payı artacak, Instagram’a kaydırmalı gönderi",
+          "zaman": "14 Oca sonrası",
           "durum": "sirada"
         },
         {

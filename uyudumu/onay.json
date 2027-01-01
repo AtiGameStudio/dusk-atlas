@@ -102,5 +102,53 @@
  "s_hayali": {
   "iz": "648caaf776594ca62b05d546126a375208a1897c",
   "not": "Lego çekimi ve hayalet çizimi, 100 çocuktan 65 dolu; kız 5 yaş civarı, giyinik; yazılar temiz"
+ },
+ "s_secenek": {
+  "iz": "d50ec48564d459246c9715e47aab739628cafc0c",
+  "not": "kareler ve kapak bakıldı, yazılar panele binmiyor, iki soru net"
+ },
+ "s_duvar": {
+  "iz": "ea820b8f62226f93986ad379f0300714bad255dc",
+  "not": "kareler ve kapak bakıldı, çizim duvarda ve kâğıtta doğru yerde"
+ },
+ "s_yemek": {
+  "iz": "2084ccf8fa5af49eb3c19972c4db5549e3bb3eb4",
+  "not": "kareler ve kapak bakıldı, deneme sayıları sırayla, zorlama yok"
+ },
+ "s_kres": {
+  "iz": "cce3075916208a52c65ddbbd8cc2742ad7b08296",
+  "not": "kareler ve kapak bakıldı, iki veda ayrımı anlaşılıyor, yazılar sığıyor"
+ },
+ "s_tuvalet": {
+  "iz": "32783e7411f9057a5bc65b9627f225ec091272f7",
+  "not": "kareler ve kapak bakıldı, çocuk hep giyinik, beş işaret okunuyor"
+ },
+ "s_rutin": {
+  "iz": "5f9cf242581142e0f6270f22428a85025a040d51",
+  "not": "kareler ve kapak bakıldı, 3 yaş çocuk sırtüstü, yüzü açık, gece penceresi doğru"
+ },
+ "s_telefon": {
+  "iz": "377f2fd243b39ce05b881c9a2923b68030e1c3b9",
+  "not": "kareler ve kapak bakıldı, anneyi suçlayan söz yok, balonlar yerinde"
+ },
+ "s_corap": {
+  "iz": "6e80ceaceded7afb80170675bb16da099951a1e5",
+  "not": "kareler ve kapak bakıldı, oyun numaraları ve çoraplar kadrajda"
+ },
+ "s_benim": {
+  "iz": "7981f784f4e1b56b77d89bb9c6560f802a442b9a",
+  "not": "kareler ve kapak bakıldı, iki çocuk ayırt ediliyor, yazılar sığıyor"
+ },
+ "s_hizli": {
+  "iz": "f79ead8eacea5dab8cefc1ba94b9ee32d8dfbd8a",
+  "not": "kareler ve kapak bakıldı, üç grup paneli dolu, kalıcı değil notu var"
+ },
+ "s_baba": {
+  "iz": "bf7bd798b5b08494ff8335d19be993bfd88f3216",
+  "not": "kareler ve kapak bakıldı, yüzler yazıyla örtülmüyor, klip lisansı serbest"
+ },
+ "s_aksan": {
+  "iz": "63472225535252d5e32e1452b58ede1de24ef7df",
+  "not": "kareler ve kapak bakıldı, çizgi ilk karede görünüyor, yazılar sığıyor"
  }
 }

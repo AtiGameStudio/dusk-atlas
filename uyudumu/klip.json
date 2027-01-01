@@ -15,7 +15,9 @@
  },
  "47899": {
   "yol": "/free-stock-video/new-born-baby-screaming-in-its-mothers-arms-47899/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "7763": {
   "yol": "/free-stock-video/young-boy-walking-through-a-field-7763/",
@@ -103,7 +105,9 @@
  },
  "14391": {
   "yol": "/free-stock-video/little-newborn-baby-sleeping-upside-down-14391/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "101136": {
   "yol": "/free-stock-video/close-up-of-baby-bump-101136/",
@@ -157,7 +161,9 @@
  },
  "27033": {
   "yol": "/free-stock-video/newborn-baby-dreaming-face-close-up-27033/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "27325": {
   "yol": "/free-stock-video/newborn-baby-laying-on-a-table-27325/",
@@ -870,7 +876,9 @@
  },
  "25427": {
   "yol": "/free-stock-video/baby-girl-crying-in-her-sleep-25427/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "22081": {
   "yol": "/free-stock-video/newborn-baby-crying-22081/",
@@ -993,7 +1001,9 @@
  },
  "27552": {
   "yol": "/free-stock-video/holding-the-hand-of-a-baby-27552/",
-  "tarif": ""
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  },
  "43343": {
   "yol": "/free-stock-video/portrait-of-a-funny-little-girl-gesturing-43343/",
@@ -4779,5 +4789,51 @@
   "mp4": "https://cdn.coverr.co/videos/coverr-cracking-an-egg-1374/1080p.mp4",
   "kucuk": "https://cdn.coverr.co/videos/coverr-cracking-an-egg-1374/thumbnail?width=640",
   "ara": "broccoli"
+ },
+ "22576": {
+  "yol": "/free-stock-video/father-holding-a-newborns-hand-22576/",
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
+ },
+ "4527": {
+  "yol": "/free-stock-video/father-and-son-playing-piggyback-4527/",
+  "tarif": "",
+  "lisans": "Free",
+  "boy": 720,
+  "inen": 1080,
+  "bakildi": "baba yerde, 4-5 yaş oğlu sırtında, giyinik, tehlikesiz"
+ },
+ "22238": {
+  "yol": "/free-stock-video/tiny-newborn-feet-22238/",
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
+ },
+ "4553": {
+  "yol": "/free-stock-video/father-and-son-with-a-didactic-toy-4553/",
+  "tarif": "",
+  "lisans": "Free",
+  "boy": 720,
+  "inen": 1080,
+  "bakildi": "baba ve 4-5 yaş oğlu abaküsle oynuyor, giyinik"
+ },
+ "7761": {
+  "yol": "/free-stock-video/father-and-son-playing-at-sunset-7761/",
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
+ },
+ "6042": {
+  "yol": "/free-stock-video/father-and-son-flying-through-a-field-6042/",
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
+ },
+ "36161": {
+  "yol": "/free-stock-video/father-and-son-on-a-sofa-playing-with-legos-36161/",
+  "tarif": "",
+  "lisans": "Mixkit Restricted License",
+  "boy": 720
  }
 }

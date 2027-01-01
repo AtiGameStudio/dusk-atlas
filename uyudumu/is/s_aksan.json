@@ -1,0 +1,217 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 151,
+ "muzik": {
+  "vurus": 74,
+  "akor": [
+   [
+    41,
+    48,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ],
+   [
+    45,
+    52,
+    60,
+    64,
+    67
+   ],
+   [
+    40,
+    47,
+    55,
+    59,
+    64
+   ]
+  ],
+  "tur": "piyano",
+  "davul": 0.3
+ },
+ "paragraf": [
+  {
+   "soz": "Bebeğin senin dilinde mi ağlıyor?",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "ezgi",
+     "kes": false,
+     "dev": "Bebeğin *senin dilinde* mi ağlıyor?",
+     "B": [
+      {
+       "yon": 1,
+       "z0": -0.22
+      }
+     ],
+     "efekt": "ezgi"
+    }
+   ]
+  },
+  {
+   "soz": "30 Fransız, 30 Alman yenidoğanın ağlaması kaydedildi.",
+   "sn": 4.2,
+   "goruntu": [
+    {
+     "tip": "ezgi",
+     "kes": true,
+     "dev": "60 yenidoğanın ağlaması *kaydedildi.*",
+     "B": [
+      {
+       "ad": "30 Fransız",
+       "yon": 1,
+       "z0": 0.04
+      },
+      {
+       "ad": "30 Alman",
+       "yon": -1,
+       "z0": 0.52
+      }
+     ],
+     "efekt": "ezgi"
+    }
+   ]
+  },
+  {
+   "soz": "Fransız bebeklerinki çoğunlukla yükseliyordu.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "ezgi",
+     "kes": true,
+     "dev": "Fransız bebeklerde çoğunlukla *yükseldi.*",
+     "B": [
+      {
+       "ad": "Fransız",
+       "yon": 1,
+       "z0": 0.1
+      },
+      {
+       "ad": "Alman",
+       "yon": -1,
+       "sonuk": 1,
+       "yuz": "kapali"
+      }
+     ],
+     "efekt": "ezgi"
+    }
+   ]
+  },
+  {
+   "soz": "Alman bebeklerinki çoğunlukla alçalıyordu.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "ezgi",
+     "kes": true,
+     "dev": "Alman bebeklerde çoğunlukla *alçaldı.*",
+     "B": [
+      {
+       "ad": "Fransız",
+       "yon": 1,
+       "sonuk": 1,
+       "yuz": "kapali"
+      },
+      {
+       "ad": "Alman",
+       "yon": -1,
+       "z0": 0.1
+      }
+     ],
+     "efekt": "ezgi"
+    }
+   ]
+  },
+  {
+   "soz": "Karnındayken seni dinliyordu.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101136",
+     "kbas": 1,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Karnındayken *seni* dinliyordu."
+    }
+   ]
+  },
+  {
+   "soz": "Bu çalışmada Türk bebek yoktu.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "ezgi",
+     "kes": true,
+     "dev": "Türk bebekler bu çalışmada *yoktu.*",
+     "B": [
+      {
+       "ad": "Türk bebek",
+       "yon": 1,
+       "soru": 1,
+       "yuz": "saskin"
+      }
+     ],
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Seninki yükseliyor mu, alçalıyor mu? Dinle, yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "ezgi",
+     "kes": true,
+     "dev": "Seninki *yükseliyor mu*, alçalıyor mu?",
+     "B": [
+      {
+       "yon": 1,
+       "z0": 0.1
+      },
+      {
+       "yon": -1,
+       "z0": 0.5
+      }
+     ],
+     "efekt": "ezgi"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/19896378/",
+   "kanit": "Human fetuses are able to memorize auditory stimuli from the external world by the last trimester of pregnancy. crying patterns of 30 French and 30 German newborns. The French group preferentially produced cries with a rising melody contour, whereas the German group preferentially produced falling contours"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "6": "davet"
+ },
+ "uyarisiz": "sağlık tavsiyesi yok; uzun süren ağlamada doktor notu açıklamada"
+}

@@ -1,0 +1,543 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 107,
+ "muzik": {
+  "vurus": 100,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 0.9
+ },
+ "paragraf": [
+  {
+   "soz": "Brokoli. Birinci deneme.",
+   "sn": 2.5,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "Brokoli. *1. deneme.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         14,
+         -60
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 800,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.35
+       },
+       "soz": [
+        {
+         "m": "Iyy!",
+         "z": 0,
+         "k": "c",
+         "b": 70,
+         "x": 760
+        }
+       ],
+       "esya": [
+        [
+         "masa",
+         540,
+         {
+          "s": 1.15
+         }
+        ],
+        [
+         "brokoli",
+         540,
+         {
+          "y": -112,
+          "s": 1.35
+         }
+        ]
+       ],
+       "duvar": [
+        "#ffd9a8",
+        "#ffe6c4",
+        "#c98f55"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ],
+     "no": "1"
+    }
+   ]
+  },
+  {
+   "soz": "Üçüncüde parmağıyla dokundu.",
+   "sn": 2.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "3. denemede *parmağıyla dokundu.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 725,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -88
+        ],
+        "yon": -1,
+        "s": 1.35
+       },
+       "soz": [],
+       "esya": [
+        [
+         "masa",
+         540,
+         {
+          "s": 1.15
+         }
+        ],
+        [
+         "brokoli",
+         540,
+         {
+          "y": -112,
+          "s": 1.35
+         }
+        ]
+       ],
+       "duvar": [
+        "#ffd9a8",
+        "#ffe6c4",
+        "#c98f55"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ],
+     "no": "3",
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Beşincide yaladı, geri koydu.",
+   "sn": 2.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "5. denemede *yaladı*, geri koydu.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "kapali",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 745,
+        "yuz": "saskin",
+        "poz": "dur",
+        "kol": [
+         14,
+         -140
+        ],
+        "yon": -1,
+        "s": 1.35
+       },
+       "soz": [],
+       "esya": [
+        [
+         "masa",
+         540,
+         {
+          "s": 1.15
+         }
+        ],
+        [
+         "brokoli",
+         540,
+         {
+          "y": -112,
+          "s": 1.35,
+          "n": 0.9
+         }
+        ]
+       ],
+       "duvar": [
+        "#ffd9a8",
+        "#ffe6c4",
+        "#c98f55"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ],
+     "no": "5",
+     "efekt": "pop"
+    }
+   ]
+  },
+  {
+   "soz": "Dokuzuncuda ısırdı.",
+   "sn": 2.6,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "9. denemede *ısırdı.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         130,
+         -130
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 745,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -120
+        ],
+        "yon": -1,
+        "s": 1.35
+       },
+       "soz": [],
+       "esya": [
+        [
+         "masa",
+         540,
+         {
+          "s": 1.15
+         }
+        ],
+        [
+         "brokoli",
+         540,
+         {
+          "y": -112,
+          "s": 1.35,
+          "n": 0.5
+         }
+        ]
+       ],
+       "on": [
+        [
+         "kalp",
+         640,
+         {
+          "y": -430,
+          "s": 1.5
+         }
+        ]
+       ],
+       "duvar": [
+        "#ffd9a8",
+        "#ffe6c4",
+        "#c98f55"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ],
+     "no": "9",
+     "efekt": "parla"
+    }
+   ]
+  },
+  {
+   "soz": "30 çalışma, 4017 çocuk. Öneri: en az 8–10 kez tattır.",
+   "sn": 3.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "4017 çocuğa bakıldı. Öneri: *en az 8–10 kez* tattır.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         14,
+         -90
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 800,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.35
+       },
+       "soz": [
+        {
+         "m": "Bir lokma tadına bakalım mı?",
+         "z": 0.4,
+         "k": "a",
+         "b": 52,
+         "x": 520
+        }
+       ],
+       "esya": [
+        [
+         "masa",
+         540,
+         {
+          "s": 1.15
+         }
+        ],
+        [
+         "brokoli",
+         540,
+         {
+          "y": -112,
+          "s": 1.35
+         }
+        ]
+       ],
+       "duvar": [
+        "#ffd9a8",
+        "#ffe6c4",
+        "#c98f55"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Zorlama yok. Yemezse sessizce kaldır.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Zorlama yok. Yemezse *sessizce kaldır.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": [
+         300,
+         130,
+         1
+        ],
+        "yuz": "mutlu",
+        "poz": "yuru",
+        "kol": [
+         40,
+         -40
+        ],
+        "yon": -1,
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 780,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.35
+       },
+       "soz": [],
+       "esya": [
+        [
+         "masa",
+         540,
+         {
+          "s": 1.15
+         }
+        ]
+       ],
+       "duvar": [
+        "#ffd9a8",
+        "#ffe6c4",
+        "#c98f55"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Pes etmek üzere olana gönder.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Kaçıncı denemedesin? *Pes edene* gönder.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 250,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         14,
+         -60
+        ],
+        "s": 1.25
+       },
+       "cocuk": {
+        "x": 800,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.35
+       },
+       "soz": [
+        {
+         "m": "Iyy!",
+         "z": 0,
+         "k": "c",
+         "b": 70,
+         "x": 760
+        }
+       ],
+       "esya": [
+        [
+         "masa",
+         540,
+         {
+          "s": 1.15
+         }
+        ],
+        [
+         "brokoli",
+         540,
+         {
+          "y": -112,
+          "s": 1.35
+         }
+        ]
+       ],
+       "duvar": [
+        "#ffd9a8",
+        "#ffe6c4",
+        "#c98f55"
+       ],
+       "koltuk": "#5aa9a3"
+      }
+     ],
+     "no": "1",
+     "efekt": "pop"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    4
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/29702128/",
+   "kanit": "30 articles and 44 intervention arms were identified for inclusion (n = 4017). Intake increased with number of taste exposures. emphasis on a minimum 8-10 exposures"
+  },
+  {
+   "p": [
+    5
+   ],
+   "url": "https://www.nhs.uk/conditions/baby/weaning-and-feeding/fussy-eaters/",
+   "kanit": "If your child rejects the food, do not force them to eat it. Just take the food away without saying anything. Try the food again another time."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "örnek hikâye",
+  "1": "örnek hikâye",
+  "2": "örnek hikâye",
+  "3": "örnek hikâye",
+  "6": "davet"
+ },
+ "uyarisiz": "kilo kaybı ve kaygıda doktora danış notu açıklamada"
+}

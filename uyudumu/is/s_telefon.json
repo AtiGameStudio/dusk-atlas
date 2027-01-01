@@ -1,0 +1,463 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 131,
+ "muzik": {
+  "vurus": 86,
+  "akor": [
+   [
+    41,
+    48,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ],
+   [
+    45,
+    52,
+    60,
+    64,
+    67
+   ],
+   [
+    40,
+    47,
+    55,
+    59,
+    64
+   ]
+  ],
+  "tur": "piyano",
+  "davul": 0.7
+ },
+ "paragraf": [
+  {
+   "soz": "Telefona baktın. Yalnız 2 dakika.",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "Telefona baktın. *Yalnız 2 dakika.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.35,
+        "elde": "telefon",
+        "egil": 0.14
+       },
+       "cocuk": {
+        "x": 640,
+        "yuz": "mutlu",
+        "poz": "otur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.4,
+        "sonra": [
+         {
+          "z": 1.1,
+          "yuz": "saskin"
+         }
+        ]
+       },
+       "soz": [],
+       "esya": [
+        [
+         "kule",
+         810,
+         {
+          "s": 1.1,
+          "n": 3
+         }
+        ]
+       ],
+       "duvar": [
+        "#f6c9c0",
+        "#fbded6",
+        "#d99a86"
+       ],
+       "koltuk": "#8f6bb0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bir deneyde annelerden oyunun ortasında 2 dakika yazmaları istendi.",
+   "sn": 3.5,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Deneyde anneler oyunu bırakıp *2 dakika yazdı.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.35,
+        "elde": "telefon",
+        "egil": 0.14
+       },
+       "cocuk": {
+        "x": 640,
+        "yuz": "saskin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "soz": [],
+       "esya": [
+        [
+         "kule",
+         810,
+         {
+          "s": 1.1,
+          "n": 3
+         }
+        ]
+       ],
+       "duvar": [
+        "#f6c9c0",
+        "#fbded6",
+        "#d99a86"
+       ],
+       "koltuk": "#8f6bb0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Çocuklar anneyi oyuna geri çağırmaya başladı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Çocuklar *anneyi geri çağırmaya* başladı.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.35,
+        "elde": "telefon",
+        "egil": 0.14
+       },
+       "cocuk": {
+        "x": 590,
+        "yuz": "guler",
+        "poz": "zip",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "soz": [
+        {
+         "m": "Anne! Anne bak!",
+         "z": 0.2,
+         "k": "c",
+         "b": 64,
+         "x": 560
+        }
+       ],
+       "esya": [
+        [
+         "kule",
+         810,
+         {
+          "s": 1.1,
+          "n": 5
+         }
+        ]
+       ],
+       "duvar": [
+        "#f6c9c0",
+        "#fbded6",
+        "#d99a86"
+       ],
+       "koltuk": "#8f6bb0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Kâğıda yazan annede de aynısı oldu.",
+   "sn": 3.3,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Kâğıda yazınca da *aynısı* oldu.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.35,
+        "elde": "defter",
+        "egil": 0.14
+       },
+       "cocuk": {
+        "x": 590,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -125
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "soz": [
+        {
+         "m": "Anne bak!",
+         "z": 0.2,
+         "k": "c",
+         "b": 64,
+         "x": 560
+        }
+       ],
+       "esya": [
+        [
+         "kule",
+         810,
+         {
+          "s": 1.1,
+          "n": 5
+         }
+        ]
+       ],
+       "duvar": [
+        "#f6c9c0",
+        "#fbded6",
+        "#d99a86"
+       ],
+       "koltuk": "#8f6bb0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Aradığı senin ilgin.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Aradığı *senin ilgin.*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 330,
+        "yuz": "guler",
+        "poz": "diz",
+        "kol": [
+         14,
+         -75
+        ],
+        "s": 1.5
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.5
+       },
+       "soz": [],
+       "on": [
+        [
+         "kalp",
+         470,
+         {
+          "y": -430,
+          "s": 1.6
+         }
+        ]
+       ],
+       "duvar": [
+        "#f6c9c0",
+        "#fbded6",
+        "#d99a86"
+       ],
+       "koltuk": "#8f6bb0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Bakman gerekiyorsa önce söyle.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Bakman gerekiyorsa *önce söyle:*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         14,
+         -40
+        ],
+        "s": 1.35,
+        "elde": "telefon"
+       },
+       "cocuk": {
+        "x": 640,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "soz": [
+        {
+         "m": "Bir mesaj yazıp sana döneceğim.",
+         "z": 0.3,
+         "k": "a",
+         "b": 56,
+         "x": 500
+        }
+       ],
+       "duvar": [
+        "#f6c9c0",
+        "#fbded6",
+        "#d99a86"
+       ],
+       "koltuk": "#8f6bb0"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Peki sen bunu izlerken o ne yapıyor?",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Sen bunu izlerken *o ne yapıyor?*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "cocuk": {
+        "x": 495,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.9
+       },
+       "soz": [
+        {
+         "m": "Anne?",
+         "z": 0.9,
+         "k": "c",
+         "b": 70,
+         "x": 495
+        }
+       ],
+       "duvar": [
+        "#f6c9c0",
+        "#fbded6",
+        "#d99a86"
+       ],
+       "koltuk": "#8f6bb0"
+      }
+     ],
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/33854461/",
+   "kanit": "20- to 22-month-old children. interrupted for 2 min by asking the mothers to fill out a questionnaire either by typing on the smartphone or on paper with a pen. Children also increased their positive bids for attention during the paper-and-pencil and the smartphone conditions relative to the no-interruption control"
+  }
+ ],
+ "kaynaksiz": {
+  "5": "öneri, bilgi yok",
+  "6": "davet"
+ },
+ "uyarisiz": "sağlık konusu değil"
+}

@@ -1,0 +1,627 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 101,
+ "muzik": {
+  "vurus": 104,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1
+ },
+ "paragraf": [
+  {
+   "soz": "Kapıdan çıkamıyorsunuz. İki soru.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": false,
+     "dev": "Kapıdan çıkamıyorsunuz. *İki soru.*",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "kapi",
+       "anne": {
+        "x": 300,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -60
+        ]
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [
+        {
+         "m": "Ayakkabını giyer misin?",
+         "z": 0,
+         "k": "a",
+         "b": 46,
+         "x": 420
+        },
+        {
+         "m": "Hayır!",
+         "z": 0.8,
+         "k": "c",
+         "b": 60,
+         "x": 760,
+         "y": 130
+        }
+       ],
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      },
+      {
+       "ton": "sicak",
+       "mekan": "kapi",
+       "anne": {
+        "x": 300,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         70,
+         -70
+        ]
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1,
+        "sonra": [
+         {
+          "z": 0.9,
+          "yuz": "guler",
+          "kol": [
+           14,
+           -120
+          ]
+         }
+        ]
+       },
+       "soz": [
+        {
+         "m": "Kırmızı mı, mavi mi?",
+         "z": 0,
+         "k": "a",
+         "b": 46,
+         "x": 420
+        },
+        {
+         "m": "Mavi!",
+         "z": 1.2,
+         "k": "c",
+         "b": 60,
+         "x": 760,
+         "y": 130
+        }
+       ],
+       "esya": [
+        [
+         "ayakkabiK",
+         440,
+         {
+          "s": 1.05
+         }
+        ],
+        [
+         "ayakkabiM",
+         800,
+         {
+          "s": 1.05
+         }
+        ]
+       ],
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Giyer misin deyince hayır da bir cevap.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "“Giyer misin?” deyince *“hayır”* da bir cevap.",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "kapi",
+       "anne": {
+        "x": 300,
+        "yuz": "uzgun",
+        "poz": "dur",
+        "kol": [
+         60,
+         -60
+        ]
+       },
+       "cocuk": {
+        "x": [
+         620,
+         880,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "kos",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "soz": [
+        {
+         "m": "Hayır, hayır, hayır!",
+         "z": 0.2,
+         "k": "c",
+         "x": 640
+        }
+       ],
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      },
+      {
+       "ton": "sicak",
+       "mekan": "kapi",
+       "anne": {
+        "x": 300,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [],
+       "esya": [
+        [
+         "ayakkabiK",
+         430,
+         {
+          "s": 1.1
+         }
+        ],
+        [
+         "ayakkabiM",
+         760,
+         {
+          "s": 1.1
+         }
+        ]
+       ],
+       "sonuk": 0.62,
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "İki seçenekte kararı o veriyor. Siz yine çıkıyorsunuz.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "İki seçenekte kararı *o* veriyor. Yine çıkıyorsunuz.",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "kapi",
+       "anne": {
+        "x": 300,
+        "yuz": "uzgun",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ]
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [],
+       "sonuk": 0.62,
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      },
+      {
+       "ton": "sicak",
+       "mekan": "kapi",
+       "anne": {
+        "x": [
+         520,
+         300,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "yuru",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "cocuk": {
+        "x": [
+         700,
+         470,
+         1
+        ],
+        "yuz": "guler",
+        "poz": "yuru",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [],
+       "on": [
+        [
+         "kalp",
+         400,
+         {
+          "y": -330
+         }
+        ]
+       ],
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Banyoda: köpüklü mü, ördekli mi?",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Banyo vakti: *“Köpüklü mü, ördekli mi?”*",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 280,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         14,
+         -90
+        ],
+        "s": 1.3
+       },
+       "cocuk": {
+        "x": 520,
+        "yuz": "guler",
+        "poz": "zip",
+        "kol": [
+         12,
+         -12
+        ],
+        "s": 1.3
+       },
+       "soz": [
+        {
+         "m": "Ördekli!",
+         "z": 0.9,
+         "k": "c",
+         "b": 62,
+         "x": 560
+        }
+       ],
+       "esya": [
+        [
+         "kuvet",
+         755,
+         {
+          "s": 1.25
+         }
+        ]
+       ],
+       "koltuk": "yok",
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "İkisi de senin için tamam olsun.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Püf: ikisi de *senin için tamam* olsun.",
+     "P": [
+      {
+       "ton": "sicak",
+       "mekan": "ev",
+       "anne": {
+        "x": 290,
+        "yuz": "guler",
+        "poz": "diz",
+        "kol": [
+         14,
+         -90
+        ],
+        "s": 1.45
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "guler",
+        "poz": "dur",
+        "kol": [
+         14,
+         -120
+        ],
+        "yon": -1,
+        "s": 1.4
+       },
+       "soz": [
+        {
+         "m": "Bu iki kitaptan hangisi?",
+         "z": 0.2,
+         "k": "a",
+         "b": 56,
+         "x": 520
+        }
+       ],
+       "esya": [
+        [
+         "kitap",
+         440,
+         {
+          "s": 1.1
+         }
+        ],
+        [
+         "kitap",
+         790,
+         {
+          "s": 1.1
+         }
+        ]
+       ],
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "soz": "Sen bugün neyi iki seçenekle soracaksın?",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "iki",
+     "kes": true,
+     "dev": "Sen bugün neyi *iki seçenekle* soracaksın?",
+     "P": [
+      {
+       "ton": "soguk",
+       "mekan": "kapi",
+       "anne": {
+        "x": 300,
+        "yuz": "notr",
+        "poz": "dur",
+        "kol": [
+         14,
+         -60
+        ]
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "kizgin",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [
+        {
+         "m": "Ayakkabını giyer misin?",
+         "z": 0,
+         "k": "a",
+         "b": 46,
+         "x": 420
+        },
+        {
+         "m": "Hayır!",
+         "z": 0,
+         "k": "c",
+         "b": 60,
+         "x": 760,
+         "y": 130
+        }
+       ],
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      },
+      {
+       "ton": "sicak",
+       "mekan": "kapi",
+       "anne": {
+        "x": 300,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         70,
+         -70
+        ]
+       },
+       "cocuk": {
+        "x": 620,
+        "yuz": "mutlu",
+        "poz": "dur",
+        "kol": [
+         12,
+         -12
+        ],
+        "yon": -1
+       },
+       "soz": [
+        {
+         "m": "Kırmızı mı, mavi mi?",
+         "z": 0,
+         "k": "a",
+         "b": 46,
+         "x": 420
+        }
+       ],
+       "esya": [
+        [
+         "ayakkabiK",
+         440,
+         {
+          "s": 1.05
+         }
+        ],
+        [
+         "ayakkabiM",
+         800,
+         {
+          "s": 1.05
+         }
+        ]
+       ],
+       "duvar": [
+        "#cfe3c8",
+        "#e2f0db",
+        "#c9a06c"
+       ],
+       "koltuk": "#e0894f"
+      }
+     ],
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    2,
+    4
+   ],
+   "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Disciplining-Your-Child.aspx",
+   "kanit": "Allow your child to make choices among acceptable alternatives, redirecting and setting sensible limits."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "giriş",
+  "1": "sorunun biçimi, bilgi yok",
+  "3": "örnek",
+  "5": "davet"
+ },
+ "uyarisiz": "günlük iletişim, sağlık konusu değil"
+}

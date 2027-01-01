@@ -32,6 +32,10 @@ def yap(ad):
         if e == 'soru': [pop(c['t0'] + c.get('bas2', .2) + i * c.get('ar', .45), 520 * 2 ** (i / 12), .12) for i in range(len(c['sorular']))]
         if e == 'kalp': [koy(s + d, np.sin(2 * np.pi * 56 * np.arange(7000) / SR) * np.exp(-np.arange(7000) / 1700), g) for s in np.arange(c['t0'], c['t1'] - .3, .72) for d, g in ((0, .34), (.17, .2))]
         if e == 'silinme': [koy(c['t0'] + (c['t1'] - c['t0']) * (.2 + i * .06), sg.sosfilt(sg.butter(2, [700, 5200], 'band', fs=SR, output='sos'), rg.normal(size=16000)) * np.hanning(16000), .035) for i in range(10 - c.get('kalan', 10)) if i >= 10 - c.get('once', 10)]
+        if e == 'ezgi':  # ağlama ezgisi: yumuşak mırıltı, yükselen ya da alçalan
+            for b_ in c['B']:
+                if b_.get('soru') or b_.get('sonuk'): continue
+                L = c['t1'] - c['t0']; n_ = int(L * .42 * SR); q_ = np.linspace(0, 1, n_) ** 1.3; f_ = (330 + 190 * q_) if b_['yon'] > 0 else (520 - 190 * q_); h_ = 2 * np.pi * np.cumsum(f_ * (1 + .012 * np.sin(np.arange(n_) / SR * 36))) / SR; koy(c['t0'] + L * b_.get('z0', .12), (np.sin(h_) + .35 * np.sin(2 * h_) + .12 * np.sin(3 * h_)) * np.minimum(1, np.minimum(np.arange(n_), np.arange(n_)[::-1]) / 2400), .15)
         if e == 'parla': [koy(c['t0'] + .1 + i * .07, nota(k, 'kalimba', 2.4), .07) for i, k in enumerate((76, 79, 83, 88))]
         if e == 'tik': [koy(c['t0'] + (c['t1'] - c['t0']) * (.05 + .8 * (i / 24) ** .45), sg.sosfilt(sg.butter(2, [1200, 3600], 'band', fs=SR, output='sos'), rg.normal(size=1200)) * np.exp(-np.arange(1200) / 160), .10) for i in range(25)]
     x = x[:N]; x[-int(.35 * SR):] *= np.linspace(1, 0, int(.35 * SR)); x = np.tanh(x * 1.3); x *= 10 ** (-17 / 20) / np.sqrt(np.mean(x ** 2)); x = np.tanh(x * .9); x *= min(1, .93 / np.abs(x).max()); wavfile.write(f'{C}/{ad}.wav', SR, (np.stack([x, x], 1) * 32000).astype('int16'))
