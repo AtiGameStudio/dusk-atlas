@@ -420,3 +420,8 @@ Bu dosya Claude'un bu projedeki kalıcı hafızasıdır. Her yeni sohbette (iş 
 - Asıl iş `araclar/github.ps1` içinde. Video/ses dosyaları gönderilmez (güvenlik kontrolü var).
 - Yeni PC: GitHub → Code → Download ZIP → aç → `GitHub-Al.bat`. Klasörü GitHub'a kendisi bağlar.
 - Claude da aynı işlemleri kendisi yapar; bat dosyaları kullanıcı için.
+
+## 1 Oca 2027: "Şu an"dan taşınan biten işler
+- `mk_sapka` yüklü (31 Ara 17:00), Türkçe sesi "Yayınlandı" (30 Ara kontrol edildi).
+- Arge bitti (28 Ara), sonuç VIRAL_ARGE.md. İLK UZUN SİMÜLASYON YÜKLENDİ: `osl_park` (oQDPzB0Br60, 30 Ara 19:00, 5:01, İngilizce). Üretim yolu ve sonuçlar `dortvida/PLAN.md` "1000 araba". SIRADA: aynı videonun Türkçesi (Asecko), sonra Asecko Short (iki açılış), sonra Nur Gecesi 7–12 sn tek dua.
+- `mk_gozluk` yüklendi (6s_8KQt0ni0, 29 Ara 17:30, TR altyazılı).
