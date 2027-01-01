@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2027-01-01T14:55:00+03:00",
+  "guncellendi": "2027-01-01T15:08:00+03:00",
   "ozet": "One Screw Left, anneler ve anne adayları için “Anneyim, Soruyorum” oldu. Dört videosu hazırlanıyor, ocak ayı araştırmayla doldurulacak. Çocuk çizgi filminin Türkçe ve İngilizce kanalları açıldı, logosu ve kapağı hazır. İlk bölüm (iki hikâye, 13 dakika) 31 Aralık akşamı Türkçe kanalda yayına girdi, kapak kalıbı belli oldu. İlk bölümden iki Short da yüklendi (biri yayında, biri 1 Ocak 17:00). İngilizcesi yeni giriş şarkısıyla 1 Ocak 14:03'te yayına girdi. İkinci bölümün iki hikâyesinin sesleri ve müziği bitti, şimdi üç koldan çiziliyor. İki etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın). Uzun videolar: 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
@@ -537,6 +537,11 @@
     }
   ],
   "gunluk": [
+    {
+      "zaman": "2027-01-01T15:08:00+03:00",
+      "kim": "Claude",
+      "ne": "Anneyim, Soruyorum: ilk Instagram gönderisi bu akşam 20:30’a planlandı, dört videonun görüntüsü gerçek anne ve bebek klipleriyle kuruldu. Eski One Screw Left videolarından 21’inin Türkçe çizimi buluta gönderildi."
+    },
     {
       "zaman": "2027-01-01T14:55:00+03:00",
       "kim": "Claude",
@@ -1397,8 +1402,8 @@
         },
         {
           "baslik": "Instagram @anneyim.soruyorum",
-          "detay": "Profil hazır, otomatik paylaşıma bağlandı. İlk gönderiler videolarla birlikte",
-          "zaman": "1 Oca",
+          "detay": "İlk kaydırmalı gönderi kuyrukta: Sağdığım süt kaç saat dayanır?",
+          "zaman": "1 Oca 20:30",
           "durum": "hazir"
         },
         {
@@ -1409,13 +1414,13 @@
         },
         {
           "baslik": "UZUN 1: Yatağa koyunca neden uyanıyor?",
-          "detay": "4 dakika. Yeni açılışı seslendirilecek, sonra yüklenecek",
+          "detay": "Görüntüsü gerçek kliplerle hazır, denetlendi. 2 Ocak’ta seslendirilip yüklenecek",
           "zaman": "2 Oca",
           "durum": "hazirlaniyor"
         },
         {
           "baslik": "3 Short: ağlaması normal mi, beni görüyor mu, beni duyuyor mu",
-          "detay": "Yeni açılışları seslendirilecek",
+          "detay": "Görüntüleri gerçek kliplerle hazır, denetlendi. 2 Ocak’ta seslendirilecek",
           "zaman": "2 Oca",
           "durum": "hazirlaniyor"
         },
@@ -1427,9 +1432,9 @@
         },
         {
           "baslik": "Eski One Screw Left videoları Asecko’ya",
-          "detay": "Planlı 15 video durduruldu, silinmedi",
+          "detay": "21 videonun Türkçe çizimi bulutta sırada. Türkçe sesle birleşip Asecko’ya planlanacak",
           "zaman": "15 Oca sonrası",
-          "durum": "sirada"
+          "durum": "hazirlaniyor"
         }
       ],
       "linkler": [
