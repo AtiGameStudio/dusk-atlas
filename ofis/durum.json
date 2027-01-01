@@ -1,6 +1,6 @@
 {
-  "guncellendi": "2027-01-01T13:15:00+03:00",
-  "ozet": "Çocuk çizgi filminin Türkçe ve İngilizce kanalları açıldı, logosu ve kapağı hazır. İlk bölüm (iki hikâye, 13 dakika) 31 Aralık akşamı Türkçe kanalda yayına girdi, kapak kalıbı belli oldu. İlk bölümden iki Short da yüklendi (biri yayında, biri 1 Ocak 17:00). İngilizcesi yeni giriş şarkısıyla 1 Ocak 14:03'te yayına girdi. İkinci bölümün iki hikâyesinin sesleri ve müziği bitti, şimdi üç koldan çiziliyor. Üç etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın), izleyenin karar verdiği tahta kasaba (9 Ocak 19:00, One Screw Left). Beş uzun video da yüklendi: 1000 araba (30 Aralık 19:00), tahta kasaba (2 Ocak 19:00), 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
+  "guncellendi": "2027-01-01T14:55:00+03:00",
+  "ozet": "One Screw Left, anneler ve anne adayları için “Anneyim, Soruyorum” oldu. Dört videosu hazırlanıyor, ocak ayı araştırmayla doldurulacak. Çocuk çizgi filminin Türkçe ve İngilizce kanalları açıldı, logosu ve kapağı hazır. İlk bölüm (iki hikâye, 13 dakika) 31 Aralık akşamı Türkçe kanalda yayına girdi, kapak kalıbı belli oldu. İlk bölümden iki Short da yüklendi (biri yayında, biri 1 Ocak 17:00). İngilizcesi yeni giriş şarkısıyla 1 Ocak 14:03'te yayına girdi. İkinci bölümün iki hikâyesinin sesleri ve müziği bitti, şimdi üç koldan çiziliyor. İki etkileşimli video yüklendi: 24 sarmayı kim yedi (4 Ocak 19:00, Bakakaldın), gözünü kapat Karakoncolos (8 Ocak 21:00, Bakakaldın). Uzun videolar: 1000 arabanın Türkçesi (3 Ocak 14:00, Asecko), Nur Gecesi'nin karda kapanan mahallesi (6 Ocak 21:00, 45 dakika), kasabanın Türkçesi (11 Ocak 19:00, Asecko). Short'lar ocak ortasına kadar dolu.",
   "senden": [],
   "para": {
     "hedef_usd": 1000,
@@ -537,6 +537,11 @@
     }
   ],
   "gunluk": [
+    {
+      "zaman": "2027-01-01T14:55:00+03:00",
+      "kim": "Claude",
+      "ne": "One Screw Left “Anneyim, Soruyorum” oldu: adı, logosu, kapağı ve açıklaması yayında. Instagram hesabı @anneyim.soruyorum ayarlandı ve otomatik paylaşıma bağlandı. Planlı 15 eski video durduruldu, Asecko’ya taşınacak."
+    },
     {
       "zaman": "2026-12-25T15:45:00+03:00",
       "kim": "Claude",
@@ -1322,26 +1327,26 @@
       "id": "buyume",
       "ad": "Büyüme Planı (24 Ara – 1 Mart)",
       "ikon": "🧭",
-      "kisa": "Önce uzun video: tahta kasaba + Osmanlı mahallesi",
+      "kisa": "Önce üç kanal: çizgi film, Nur Gecesi, Anneyim Soruyorum",
       "durum": "hazirlaniyor",
-      "ozet": "Karar (29 Ara araştırması): insan bir kanala, adı olan kişileri yeniden görmek için abone oluyor. One Screw Left’te aynı tahta kasabanın insanları, Nur Gecesi’nde aynı Osmanlı mahallesi var. Para uzun videodan gelecek.",
+      "ozet": "Emek üç kanala gidiyor: çocuk çizgi filmi, Nur Gecesi ve anneler için yeni kurulan Anneyim Soruyorum. Para uzun videodan gelecek.",
       "adimlar": [
         {
-          "baslik": "Emek dağılımı (29 Ara)",
-          "detay": "One Screw Left %40, Nur Gecesi %30, Dusk Atlas %15, Asecko %10, Noor + Bakakaldın %5",
+          "baslik": "En önemli üç kanal (1 Oca)",
+          "detay": "Çizgi film, Nur Gecesi, Anneyim Soruyorum. Ötekiler hazır kuyruklarıyla sürer",
           "zaman": "29 Ara",
           "durum": "yayinda"
         },
         {
           "baslik": "YouTube para şartı",
-          "detay": "1000 abone + 4000 saat; 1 Şubat 2027’den sonra 8000 saat. One Screw Left 1460 abone, 501 saat. Dusk Atlas 255 abone, 940 saat",
+          "detay": "1000 abone + 4000 saat; 1 Şubat 2027’den sonra 8000 saat. Anneyim Soruyorum (eski One Screw Left) 1460 abone, 501 saat. Dusk Atlas 255 abone, 940 saat",
           "zaman": "",
           "durum": "hazirlaniyor"
         },
         {
-          "baslik": "One Screw Left: tahta kasaba",
-          "detay": "100 kişi, 60 kişilik yiyecek, bir kış. Yüklendi, 7 dakika 49 saniye, İngilizce",
-          "zaman": "2 Oca 19:00",
+          "baslik": "Tahta kasaba videoları Asecko’ya",
+          "detay": "One Screw Left anne kanalı oldu, kasabanın Türkçesi Asecko’da",
+          "zaman": "11 Oca 19:00",
           "durum": "hazir"
         },
         {
@@ -1358,7 +1363,7 @@
         },
         {
           "baslik": "Karar kuralı",
-          "detay": "One Screw Left’te 6 uzundan hiçbiri 5.000’i, Nur Gecesi’nde 4 uzundan hiçbiri 3.000’i geçmezse biçim değişir",
+          "detay": "Nur Gecesi’nde 4 uzundan hiçbiri 3.000’i geçmezse biçim değişir. Anne kanalında tutan biçimde karar kılınır",
           "zaman": "Şubat başı",
           "durum": "sirada"
         },
@@ -1378,193 +1383,66 @@
     },
     {
       "id": "dort-vida",
-      "ad": "One Screw Left / Dört Vida",
-      "ikon": "🔩",
-      "kisa": "Aynı tahta kasaba, her videoda başka felaket",
+      "ad": "Anneyim, Soruyorum",
+      "ikon": "❓",
+      "kisa": "Annelerin en çok sorduğu sorular, kaynaklı cevap",
       "durum": "hazirlaniyor",
-      "ozet": "1000 abone şartı tamam (1460), eksik izlenme saati (501). Bu yüzden uzun yapay zeka simülasyonları önce buraya geliyor. 10 Ocak’a kadar olan kısa videolar aynen yayınlanıyor.",
+      "ozet": "One Screw Left baştan kuruldu. Çocuk düşünenlerden tüp bebek tedavisi görenlere, hamilelerden okul öncesi çocuğu olanlara kadar bütün anneler için. Her video bir annenin sorusuyla açılıyor, cevabı araştırmalardan ve sağlık kurumlarından geliyor. Uzun video da Short da var.",
       "adimlar": [
         {
-          "baslik": "UZUN 3: Kararı izleyen verir",
-          "detay": "24 yabancı, 33 kişilik yiyecek. 3 karar, 8 ayrı son, 9 dakika · yüklendi",
-          "zaman": "9 Oca 19:00",
+          "baslik": "Kanal adı, logo, kapak, açıklama",
+          "detay": "YouTube’da yayında",
+          "zaman": "1 Oca",
+          "durum": "yayinda"
+        },
+        {
+          "baslik": "Instagram @anneyim.soruyorum",
+          "detay": "Profil hazır, otomatik paylaşıma bağlandı. İlk gönderiler videolarla birlikte",
+          "zaman": "1 Oca",
           "durum": "hazir"
         },
         {
-          "baslik": "UZUN 2: Tahta kasaba, ilk kış",
-          "detay": "Hırsızlı kıştan 56 kişi sağ çıkıyor, dürüst kıştan 2 · yüklendi",
-          "zaman": "2 Oca 19:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "UZUN 1: 1000 araba park etmeyi öğreniyor",
-          "detay": "Yüklendi, 5 dakika, İngilizce. Türkçesi de yüklü, 3 Ocak'ta Asecko'da",
-          "zaman": "30 Ara 19:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "10 Ocak: kısa videolara bakış",
-          "detay": "Uzun simülasyona geçiş kararı verildi. O gün yalnız hangi kısa biçimin süreceğine bakılacak",
-          "zaman": "10 Oca",
-          "durum": "sirada"
-        },
-        {
-          "baslik": "Gözlük tamircileri (yeni biçim)",
-          "detay": "Minik ekip kopan gözlük sapını vinçle takıyor, sonunda bir vida artıyor. 38 sn, tek çekim, konuşmasız",
-          "zaman": "29 Ara 17:30",
+          "baslik": "Araştırma: soru, rakip, kapak, anlatım",
+          "detay": "53 soru, 140 video ölçüldü. Uzun/Short oranı için Short verisi eksik",
+          "zaman": "1 Oca",
           "durum": "hazirlaniyor"
         },
         {
-          "baslik": "Kendi kendine selam veren şapka (yeni biçim)",
-          "detay": "1896 tarihli gerçek patent, çizimlerinden parça parça kuruldu. 34 sn, İngilizce ve Türkçe anlatım · yüklendi, Türkçe sesli",
-          "zaman": "31 Ara 17:00",
-          "durum": "hazir"
+          "baslik": "UZUN 1: Yatağa koyunca neden uyanıyor?",
+          "detay": "4 dakika. Yeni açılışı seslendirilecek, sonra yüklenecek",
+          "zaman": "2 Oca",
+          "durum": "hazirlaniyor"
         },
         {
-          "baslik": "Ses yanılsaması: 13. saniyeye kadar anlaşılmayan cümle",
-          "detay": "Örgü deseni, dinleme oyunu · Türkçe sesli",
-          "zaman": "25 Ara",
-          "durum": "yayinda"
+          "baslik": "3 Short: ağlaması normal mi, beni görüyor mu, beni duyuyor mu",
+          "detay": "Yeni açılışları seslendirilecek",
+          "zaman": "2 Oca",
+          "durum": "hazirlaniyor"
         },
         {
-          "baslik": "Göz testi",
-          "detay": "Üç yanılsama · Türkçe sesli",
-          "zaman": "25 Ara",
-          "durum": "yayinda"
-        },
-        {
-          "baslik": "Dibi delinen göl",
-          "detay": "Maket · Türkçe sesli",
-          "zaman": "25 Ara 18:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Burj Khalifa'dan gerçek zamanlı düşüş",
-          "detay": "Tahmin oyunu · Türkçe sesli",
-          "zaman": "25 Ara 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Satranç makinesinde saklanan adam",
-          "detay": "Maket, bul bakalım · Türkçe sesli",
-          "zaman": "25 Ara 21:30",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Kaleci sensin",
-          "detay": "Piksel oyun, izleyici köşe seçer · Türkçe altyazılı",
-          "zaman": "26 Ara 17:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "11 deniz feneri",
-          "detay": "Konuşmasız sonsuz döngü · Türkçe altyazılı",
-          "zaman": "26 Ara 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Tek fren 21 arabayı durduruyor",
-          "detay": "Gerçek hesapla trafik simülasyonu · Türkçe sesli",
-          "zaman": "27 Ara 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "100 mahkûm bilmecesi",
-          "detay": "Kibrit kutusu baskısı · Türkçe sesli",
-          "zaman": "28 Ara 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Tahta Adamlar Ligi 1: deprem",
-          "detay": "Gerçek fizik, 8 takım · Türkçe sesli",
-          "zaman": "29 Ara 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Yeni yıl dünyayı 26 saatte dolaşır",
-          "detay": "Nokta küre · Türkçe sesli",
-          "zaman": "30 Ara 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Titanic'in son mesajları",
-          "detay": "Telsiz konuşmaları grup sohbeti olarak · Türkçe altyazılı",
-          "zaman": "31 Ara 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Beyinsiz mantar Tokyo'nun rayını çiziyor",
-          "detay": "Simülasyon · Türkçe sesli",
-          "zaman": "1 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Tahta Adamlar Ligi 2: yıkım topu",
-          "detay": "Gerçek fizik · Türkçe sesli",
-          "zaman": "2 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Bira seli, geriye doğru",
-          "detay": "Maket, ters zaman · Türkçe sesli",
-          "zaman": "3 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Bombayı süren güvercin sensin",
-          "detay": "Kuşun gözünden · Türkçe sesli",
-          "zaman": "4 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Halifax 1917: son telgraf",
-          "detay": "Mors sesi · Türkçe altyazılı",
-          "zaman": "5 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "5 milyon dolarlık virgül",
-          "detay": "Yargıç sensin · Türkçe sesli",
-          "zaman": "6 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Bodrumun altındaki şehir: Derinkuyu",
-          "detay": "Aşağı inen kesit · Türkçe sesli",
-          "zaman": "7 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Tahta Adamlar Ligi 3: çöken köprü",
-          "detay": "Gerçek fizik, final · Türkçe sesli",
-          "zaman": "8 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Havalimanında 18 yıl",
-          "detay": "Yaprak tabela · Türkçe altyazılı",
-          "zaman": "9 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "Eyfel Kulesi'ni satan adam",
-          "detay": "Sadece evrak · Türkçe sesli",
-          "zaman": "10 Oca 20:00",
-          "durum": "hazir"
-        },
-        {
-          "baslik": "10 Ocak sonrası: göz yanılsaması, sesinden bil, seviyeli test",
-          "detay": "Onayladın. Akan duvar, sen bakarken değişen 7 şey, düşen eşyayı sesinden bilmek. Düz hikâye yok",
-          "zaman": "10 Oca sonrası",
+          "baslik": "Ocak takvimi",
+          "detay": "Gaz, kahvaltı, konuşma, doğum nasıl başlar, ay ay gelişim, hamile kalmaya çalışanlar, tüp bebek",
+          "zaman": "ocak sonuna kadar",
           "durum": "sirada"
         },
         {
-          "baslik": "Eski videolar",
-          "detay": "49 video ve 2 Short gizlendi, silinmedi",
-          "zaman": "25 Ara",
-          "durum": "hazir"
+          "baslik": "Eski One Screw Left videoları Asecko’ya",
+          "detay": "Planlı 15 video durduruldu, silinmedi",
+          "zaman": "15 Oca sonrası",
+          "durum": "sirada"
         }
-      ]
+      ],
+      "linkler": [
+        {
+          "ad": "YouTube",
+          "url": "https://www.youtube.com/@anneyimsoruyorum"
+        },
+        {
+          "ad": "Instagram",
+          "url": "https://www.instagram.com/anneyim.soruyorum/"
+        }
+      ],
+      "istat": []
     },
     {
       "id": "asecko",

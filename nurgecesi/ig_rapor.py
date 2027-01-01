@@ -1,4 +1,4 @@
-"""Instagram gönderi raporu. python nurgecesi/ig_rapor.py ati|ng [adet]  (izlenme, erişim, ort. izleme, kaydetme, yorumlar)"""
+"""Instagram gönderi raporu. python nurgecesi/ig_rapor.py as|ati|ng [adet]  (izlenme, erişim, ort. izleme, kaydetme, yorumlar)"""
 import json, sys, os, re, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 sys.stdout.reconfigure(encoding='utf-8'); K = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, K); import ig
@@ -9,7 +9,7 @@ except ValueError: pass
 def g(yol, **p):
     try: return json.load(urllib.request.urlopen('https://graph.facebook.com/v27.0/' + yol + '?' + urllib.parse.urlencode({**p, 'access_token': T}), timeout=60))
     except urllib.error.HTTPError as e: return {'hata': e.read().decode()[:200]}
-H = {'ati': '17841477706975152', 'ng': '17841459733142856'}[sys.argv[1]]; print(g(H, fields='username,followers_count,media_count'))
+H = {'as': '17841480865013963', 'ati': '17841477706975152', 'ng': '17841459733142856'}[sys.argv[1]]; print(g(H, fields='username,followers_count,media_count'))
 def bir(m):
     s = g(m['id'] + '/insights', metric='views,reach,saved,shares,total_interactions,ig_reels_avg_watch_time' if m.get('media_product_type') == 'REELS' else 'views,reach,saved,shares'); d = {x['name']: x['values'][0]['value'] for x in s.get('data', [])}
     y = g(m['id'] + '/comments', fields='id,text,username,timestamp,replies{username,text}', limit=30).get('data', []) if m.get('comments_count') else []

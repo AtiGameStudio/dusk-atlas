@@ -105,7 +105,7 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(); alt = p.add_subparsers(dest='k', required=True)
     e = alt.add_parser('ekle'); e.add_argument('--tur', required=True, choices=['reels', 'gorsel', 'kaydirmali', 'hikaye'])
     e.add_argument('--dosya', nargs='+', required=True); e.add_argument('--kapak'); e.add_argument('--zaman', required=True)
-    e.add_argument('--baslik', required=True); e.add_argument('--kanal', choices=['fb'], help='fb = sadece Facebook sayfası'); e.add_argument('--hesap', choices=['ng', 'ati'], default='ng', help='ati = @atigamestudio (Asecko Studio)'); e.add_argument('--fb', action='store_true', help='Facebook sayfasına da kopyala (30 Ara 2026: varsayılan KAPALI)'); e.add_argument('--metin'); e.add_argument('--metin-dosya')
+    e.add_argument('--baslik', required=True); e.add_argument('--kanal', choices=['fb'], help='fb = sadece Facebook sayfası'); e.add_argument('--hesap', choices=['ng', 'ati', 'as'], default='ng', help='ati = @atigamestudio (Asecko Studio), as = @anneyim.soruyorum'); e.add_argument('--fb', action='store_true', help='Facebook sayfasına da kopyala (30 Ara 2026: varsayılan KAPALI)'); e.add_argument('--metin'); e.add_argument('--metin-dosya')
     t = alt.add_parser('tasi'); t.add_argument('id'); t.add_argument('zaman')
     alt.add_parser('liste'); s = alt.add_parser('sil'); s.add_argument('id'); alt.add_parser('istat'); alt.add_parser('log')
     a = p.parse_args()

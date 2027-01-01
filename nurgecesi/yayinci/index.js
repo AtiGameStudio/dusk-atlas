@@ -9,7 +9,7 @@ import { bekci } from './bekci.js';
 const G = 'https://graph.facebook.com/v27.0';
 const IG = '17841459733142856';
 // ikinci hesap: @atigamestudio (Asecko Studio videoları). Kuyruk kaydında hesap:'ati'; anahtar aynı ng:token; Facebook'a kopyalanmaz.
-const HESAP = { ng: { id: IG, istat: 'ng:istat' }, ati: { id: '17841477706975152', istat: 'ati:istat' } };
+const HESAP = { ng: { id: IG, istat: 'ng:istat' }, ati: { id: '17841477706975152', istat: 'ati:istat' }, as: { id: '17841480865013963', istat: 'as:istat' } };  // as = @anneyim.soruyorum
 const hsp = g => HESAP[g?.hesap] ? g.hesap : 'ng';
 const KOK = 'https://nur-gecesi.asckoala.workers.dev';
 
@@ -96,7 +96,7 @@ async function ilerlet(env, g) {
         Object.assign(g, { durum: 'yayinda', medya: y.id, link: p.permalink || null, yayin: Date.now() });
         await log(env, `${g.baslik}: yayında`);
         // hikâye botu (insta-secim) 'devam', 'merak' gibi yorumlara dizi bağlantısı yollar: bu video dizinin değil, 'rk' kaydı botu susturur
-        if (hs === 'ati') await env.SECIM.put('rk:' + y.id, 'asecko').catch(() => {});
+        if (hs !== 'ng') await env.SECIM.put('rk:' + y.id, hs === 'as' ? 'anneyim' : 'asecko').catch(() => {});
         // Facebook sayfasına da paylaş (hata IG akışını bozmaz). Medya Facebook çekebilsin diye 3 saat sonra silinir.
         if (hs === 'ng' && g.tur !== 'hikaye' && !g.fb) { g.fb = await fbPaylas(env, g).catch(e => ({ hata: String(e.message || e) })); await log(env, `${g.baslik}: Facebook ${g.fb.id ? 'yayında' : 'hata: ' + g.fb.hata}`); }
         g.silZaman = Date.now() + 3 * 3600e3;
@@ -274,6 +274,7 @@ async function calis(env, zorla) {
   let ist = null;
   if (zorla || d.getUTCMinutes() < 10 || degisti) ist = await istatistik(env).catch(e => ({ hata: String(e) }));
   if (zorla || d.getUTCMinutes() >= 10 && d.getUTCMinutes() < 20 || degisti && s.some(g => hsp(g) === 'ati' && Date.now() - (g.yayin || 0) < 6e5)) await istatistik(env, 'ati').catch(() => null);
+  if (zorla || d.getUTCMinutes() >= 40 && d.getUTCMinutes() < 50 || degisti && s.some(g => hsp(g) === 'as' && Date.now() - (g.yayin || 0) < 6e5)) await istatistik(env, 'as').catch(() => null);
   let fbi = null;
   if (zorla || (d.getUTCMinutes() >= 30 && d.getUTCMinutes() < 40)) fbi = await fbIstat(env).catch(e => ({ hata: String(e) }));
   let shp = null;
