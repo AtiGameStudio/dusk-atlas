@@ -60,4 +60,4 @@ def main():
     for q in np.arange(son + 8, son + 240, 38): cumle(q, 13, .04 * (1 - (q - son) / 300))
     y = an[:, None] + amb * .8 + mz; del amb, mz; f = int(14 * SR); y[-f:] *= np.linspace(1, 0, f)[:, None] ** 1.5; y[:SR] *= np.linspace(0, 1, SR)[:, None]; tp = float(np.abs(y).max()); y *= min(1.5, .85 / tp); wavfile.write(cik, SR, (y * 32767).astype(np.int16))
     print("anlatım sonu", round(son, 1), "çekim", len(PL), "tepe", round(tp, 2), "bölümler", [f"{int(q // 60)}:{int(q % 60):02d}" for q in bolT])
-main()
+if __name__ == "__main__": main()

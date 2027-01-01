@@ -9,6 +9,8 @@ def bolumler(no):
     return B
 if __name__ == "__main__":
     import tilavet as tv, scipy.signal as sg; from scipy.io import wavfile; from faster_whisper import WhisperModel
+    if os.environ.get("UCRETLI") == "1":  # ücretsiz hak bitince: ön ödemeli anahtar + Pro model (Flash'ın günlük hakkından ayrı)
+        Y = next(y for y in (os.path.join(K, "../..", *q, "GoJump", "imza", "google", "gemini_key.txt") for q in (("..", "..", "OYUN"), ("..",))) if os.path.exists(y)); bos = tv.anahtar_listesi(); A_ = [q for q in open(Y).read().split() if q not in bos][:1]; assert A_, "ücretli anahtar yok"; tv.anahtar_listesi = lambda: A_; tv.TTS_MODEL = "gemini-2.5-pro-preview-tts"
     no, C = sys.argv[2:4]; os.makedirs(C, exist_ok=True); sec = [int(sys.argv[4])] if len(sys.argv) > 4 else None; W = WhisperModel("small", device="cpu", cpu_threads=3, compute_type="int8")
     for i, (ad, P) in enumerate(bolumler(no), 1):
         if (sec and i not in sec) or os.path.exists(f"{C}/b{i}.json"): continue
