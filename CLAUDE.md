@@ -53,6 +53,7 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Minyatür: `maket/is/<ad>.json` push → "maket" release; bitirme `maket/teslim.sh`.
 - Short değiştirirken eskisinin YouTube'daki planını da kaldır (yt:sira'dan silmek yetmez).
 - Araçlar: `araclar/kare_tablosu.py`, `araclar/konu_ara.py`. FFMPEG = imageio_ffmpeg yolu. Arka plan eğitiminde `halay_egit.tamhiz()`.
+- Kullanıcı başında değilken iş çok yavaşsa `araclar/hiz.ps1` (Windows arka plan işini yavaş çekirdeğe atıyor).
 - Bulut hatası maili gelirse GitHub Actions'a bak; girişsiz API saatte 60 sorgu.
 
 ## Altyapı
@@ -63,8 +64,8 @@ Repo HERKESE AÇIK: anahtar, şifre, kişisel bilgi, aile işi buraya yazılmaz 
 - Senkron: `GitHub-Al.bat`, `GitHub-Gonder.bat` (kullanıcı için). Gizli depo `ozel/` de aynı dosyalarla eşitlenir (kendi git geçmişi var: `git -C ozel ...`).
 
 ## Şu an (2 Oca 2027) — YENİ SOHBET BURADAN
-- **Çizgi film:** 1. bölüm TR+EN, 2. bölüm TR yayında. 3. bölümün ilk hikâyesi kuruldu (75 çekim, ses ve müzik tamam, çizilmedi), ikincinin sesleri hazır. SIRADA ikincinin modelleri ve sahneleri, sonra çizim; sonra 2. bölümün İngilizcesi. Çizim hep laptop + Colab + Modal birlikte; **Modal'da karttan ASLA para çekilmez.** Müzik ve karakter sesleri kilitli.
-- **Anneyim, Soruyorum:** günde 3 paylaşım. 1. ve 2. parti yüklü: YouTube 13, Instagram 14 Oca'ya dolu, DOKUNMA. 3. parti gerçek görüntüyle başladı, ilk dördü YÜKLÜ: YouTube 15 Oca 12:30'a, Instagram 16 Oca 13:00'e dolu. SIRADA aynı partiye yeni konular.
+- **Çizgi film:** 1. bölüm TR+EN, 2. ve 3. bölüm TR yayında (3. bölüm 2 Oca 15:05). SIRADA 2. bölümün İngilizcesi: sözler ve kod hazır, ses okuma hakkı her gün 11:00'de yenilenir, kaldığı yerden sürer. Sonra 3. bölümden ikinci Short, 4. bölümün konusu (3. bölümün rakamına göre). **Modal'da karttan ASLA para çekilmez** (Ocak'ta ~20 $ kredi kullanıldı, sınır 29 $: ay sonuna kadar büyük çizim laptop + Colab). Müzik ve karakter sesleri kilitli.
+- **Anneyim, Soruyorum:** günde 3 paylaşım. YouTube 16 Oca 20:00'ye, Instagram 17 Oca 20:30'a dolu, planlılara DOKUNMA. 3. parti (gerçek görüntü) 9 video oldu. Instagram'da ortalama izlenme 3 sn: `s_dans` bilerek 12 sn, 18 Oca'da uzunlarla karşılaştır. SIRADA aynı partiye yeni konular.
 - **Asecko:** 15 Türkçe Short çizildi ve kontrol edildi (`output/tasi/`, yalnız bu PC'de). Dördü YouTube + IG'ye planlı (15–18 Oca). Kalan 11'i günde en çok 4: `ase.py yukle as_<ad>`, IG `ati`; tarihleri `asecko/videolar.json`da (19–29 Oca). `dv_derin` IG için küçültülecek (32 MB). Uzunlar (`osl_gol, osl_turk, osl_bira, osl_lig1–3`) sonra.
 - **Kuyruklar dolu:** NG ve Noor 16, Dusk 15, Bakakaldın 14, Asecko 18 Oca. Mevcut takvimi bozma. Öbür kanalların yeni partisi 16 Oca sonrası için, rakama bakarak.
 - **Bakılacaklar:** 3 Oca toplu değerlendirme (IG 1 ve 7 Oca kıssa Reel'leri, 017 hipnoz müziği, `as_park`). 8 Oca anne kanalı konuları. 12 Oca etkileşimli denemeler `bk_sarma` (4 Oca) ve `bk_kara` (8 Oca); 21 Oca `as_karar` (18 Oca). 13 Oca sonrası NG mahalle dizisi (iPcxrDgxnZc 6 Oca, y9RKlyKSTDs 13 Oca).

@@ -166,5 +166,25 @@
  "s_mutfak": {
   "iz": "8235484ed0cfa7e3a66cfd9f853f4809d5428540",
   "not": "2 Oca: bütün kareler bakıldı; gerçek görüntü, giyinik çocuklar, yüzler açık, yazı taşmıyor, tehlikeli örnek yok"
+ },
+ "s_pelus": {
+  "iz": "9766e5ea66338651db838bc70a05f735f0c64e07",
+  "not": "2 Oca: sekiz kare ve kapak gözle görüldü; yazı iki satır, yüze binmiyor, çocuklar giyinik, görüntü temsilî"
+ },
+ "s_resim": {
+  "iz": "741f4655573e349511dca0806f66bafd7ab97277",
+  "not": "2 Oca: sekiz kare ve kapak gözle görüldü; yazı iki satır, yüze binmiyor, çocuklar giyinik, görüntü temsilî"
+ },
+ "s_kopek": {
+  "iz": "b2e150b9b4db98d79657dd6f14314a9c89296ebf",
+  "not": "2 Oca: sekiz kare ve kapak gözle görüldü; yazı iki satır, yüze binmiyor, çocuklar giyinik, görüntü temsilî"
+ },
+ "s_odul": {
+  "iz": "93eece456c5a7bf856041def6334aa132466cc20",
+  "not": "2 Oca: kareler ve kapak gözle görüldü; yazı iki satır, çocuklar giyinik, görüntü temsilî"
+ },
+ "s_dans": {
+  "iz": "fea57a4b4f3b4a7c903805c85765a664baa478d4",
+  "not": "2 Oca: kareler ve kapak gözle görüldü; yazı iki satır, çocuklar giyinik, görüntü temsilî"
  }
 }

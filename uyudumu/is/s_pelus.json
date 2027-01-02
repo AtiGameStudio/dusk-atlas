@@ -1,0 +1,229 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 151,
+ "muzik": {
+  "vurus": 90,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 0.8
+ },
+ "paragraf": [
+  {
+   "soz": "Oyuncaklar bir gece kitapçıda kaldı.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10470",
+     "kbas": 0,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Oyuncaklar bir gece *kitapçıda kaldı.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "42 çocuk sabah fotoğrafları gördü.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10470",
+     "kbas": 4,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "42 çocuk sabah *fotoğrafları gördü.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Oyuncağına kitap okuyan çocuk arttı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 1,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Oyuncağına *kitap okuyan* çocuk arttı.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Hevesleri 3 günde azaldı.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4569",
+     "kbas": 9,
+     "a": [
+      0.52,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.52,
+      0.5,
+      1.06
+     ],
+     "dev": "Hevesleri *3 günde* azaldı.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Bir ay sonra hatırlatıldı, yine arttı.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4569",
+     "kbas": 1,
+     "a": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      1.06
+     ],
+     "dev": "Bir ay sonra hatırlatıldı, *yine arttı.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Akşam sor: “Bugün ona ne okuyorsun?”",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10470",
+     "kbas": 6,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Akşam sor: *“Bugün ona ne okuyorsun?”*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Seninkinin pelüşünün adı ne? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 5,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Seninkinin pelüşünün *adı ne?* Yoruma yaz.",
+     "efekt": "parla",
+     "bant": 1
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/28280787/",
+   "kanit": "Forty-two children who attended preschool participated in the study. The results indicated that the number of children who read picture books to stuffed animals increased following the program, but the program's effect decreased within three days. One month later, the children were reminded of the stuffed animal sleepover program. The number of children who read picture books to stuffed animals increased again after the reminder."
+  },
+  {
+   "p": [
+    0
+   ],
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5333530/",
+   "kanit": "in the current study, the program was conducted in a bookstore; The children then put their stuffed animals to sleep"
+  }
+ ],
+ "kaynaksiz": {
+  "5": "öneri",
+  "6": "davet"
+ },
+ "uyarisiz": "sağlık konusu değil"
+}

@@ -1,0 +1,199 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 191,
+ "muzik": {
+  "vurus": 96,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 0.8
+ },
+ "paragraf": [
+  {
+   "soz": "Yardım edince ödül verme.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "8727",
+     "kbas": 0,
+     "a": [
+      0.26,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.26,
+      0.5,
+      1.06
+     ],
+     "dev": "Yardım edince *ödül verme.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "20 aylık çocuklara küçük işler verildi.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "8727",
+     "kbas": 5,
+     "a": [
+      0.3,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.3,
+      0.5,
+      1.06
+     ],
+     "dev": "20 aylık çocuklara *küçük işler* verildi.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Kimi ödül aldı, kimi övgü.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101172",
+     "kbas": 1,
+     "a": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      1.06
+     ],
+     "dev": "Kimi ödül aldı, *kimi övgü.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Ödül alanlar sonra daha az yardım etti.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "8727",
+     "kbas": 11,
+     "a": [
+      0.3,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.3,
+      0.5,
+      1.06
+     ],
+     "dev": "Ödül alanlar sonra *daha az* yardım etti.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Şunu söyle: “Bana yardım ettin.”",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4565",
+     "kbas": 12,
+     "a": [
+      0.55,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.55,
+      0.5,
+      1.06
+     ],
+     "dev": "Şunu söyle: *“Bana yardım ettin.”*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Seninki neye yardım ediyor? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "8727",
+     "kbas": 16,
+     "a": [
+      0.28,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.28,
+      0.5,
+      1.06
+     ],
+     "dev": "Seninki *neye* yardım ediyor? Yoruma yaz.",
+     "efekt": "parla",
+     "bant": 1
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/18999339/",
+   "kanit": "After 20-month-old infants received a material reward during a treatment phase, they subsequently were less likely to engage in further helping during a test phase as compared with infants who had previously received social praise or no reward at all."
+  }
+ ],
+ "kaynaksiz": {
+  "4": "öneri",
+  "5": "davet"
+ },
+ "uyarisiz": "sağlık konusu değil"
+}

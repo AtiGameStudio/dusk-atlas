@@ -38,6 +38,42 @@ V = {
   S(3.2, 43325, 1, .55, 'Yaşları *4 ve 6*. Yanda oyun vardı.', bant=1),
   S(3.4, 42169, 3, .45, 'Sor: *“Astronot olsa nasıl toplar?”*', bant=1),
   S(3.0, 43358, 7, .5, 'Seninki bugün *kim?* Yoruma yaz.', efekt='parla', bant=1)], [k([1, 2, 3], PM + '27982409/', 'Four- and 6-year-old children (N = 180) were asked to complete a repetitive task for 10 min while having the option to take breaks by playing an extremely attractive video game. children who impersonated an exemplar other-in this case a character, such as Batman-spent the most time working')], {0: 'soru', 4: 'öneri', 5: 'davet'}, 'sağlık konusu değil'),
+'s_pelus': kur(151, Mz(90, 'kalimba', .8, MAJ), [
+  S(3.0, 10470, 0, .42, 'Oyuncaklar bir gece *kitapçıda kaldı.*', bant=1),
+  S(3.4, 10470, 4, .42, '42 çocuk sabah *fotoğrafları gördü.*', bant=1),
+  S(3.4, 10388, 1, .42, 'Oyuncağına *kitap okuyan* çocuk arttı.', bant=1),
+  S(3.2, 4569, 9, .52, 'Hevesleri *3 günde* azaldı.', bant=1),
+  S(3.2, 4569, 1, .45, 'Bir ay sonra hatırlatıldı, *yine arttı.*', bant=1),
+  S(3.4, 10470, 6, .42, 'Akşam sor: *“Bugün ona ne okuyorsun?”*', bant=1),
+  S(3.0, 10388, 5, .42, 'Seninkinin pelüşünün *adı ne?* Yoruma yaz.', efekt='parla', bant=1)], [k([1, 2, 3, 4], PM + '28280787/', "Forty-two children who attended preschool participated in the study. The results indicated that the number of children who read picture books to stuffed animals increased following the program, but the program's effect decreased within three days. One month later, the children were reminded of the stuffed animal sleepover program. The number of children who read picture books to stuffed animals increased again after the reminder."), k([0], 'https://pmc.ncbi.nlm.nih.gov/articles/PMC5333530/', 'in the current study, the program was conducted in a bookstore; The children then put their stuffed animals to sleep')], {5: 'öneri', 6: 'davet'}, 'sağlık konusu değil'),
+'s_resim': kur(163, Mz(82, 'piyano', .5, SICAK), [
+  S(3.0, 4543, 0, .52, 'Üzgünken ona *ne çizdirmeli?*', bant=1),
+  S(3.4, 4543, 2, .52, 'Çocuklara onları *üzen bir an* hatırlatıldı.', bant=1),
+  S(3.4, 43352, 2, .4, 'Kimi o anı çizdi, *kimi başka şey.*', bant=1),
+  S(3.4, 43352, 8, .5, '*Başka şey* çizenler daha çok rahatladı.', bant=1),
+  S(3.4, 52237, 0, .45, 'Kopya çizmek *o kadar* rahatlatmadı.', bant=1),
+  S(3.4, 43352, 5, .5, 'Boş kâğıt ver: *“Canın ne isterse çiz.”*', bant=1),
+  S(3.0, 43352, 12, .6, 'Seninki en çok *ne çiziyor?* Yoruma yaz.', efekt='parla', bant=1)], [k([1, 2, 3, 4], PM + '22963448/', "To induce a negative mood, we asked children to think of a disappointing event. In both studies, mood improved significantly more in the distract than in the vent or copy condition.")], {0: 'soru', 5: 'öneri', 6: 'davet'}, 'günlük üzüntü; uzun süren üzüntüde doktor notu açıklamada'),
+'s_kopek': kur(179, Mz(104, 'kalimba', 1.0, MAJ), [
+  S(3.0, 101233, 0, .5, 'Köpekle büyüyen çocuk *farklı mı?*', bant=1),
+  S(3.2, 101239, 0, .68, 'Küçük çocuklu *1646 aileye* soruldu.', bant=1),
+  S(3.4, 101221, 1, .61, 'Köpekli evde arkadaş sorunu *daha azdı.*', bant=1),
+  S(3.4, 101230, 3, .55, 'Köpekle sık oynayan *daha yardımseverdi.*', bant=1),
+  S(3.0, 101239, 9, .69, 'Sebep köpek mi, *belli değil.*', bant=1),
+  S(3.2, 101233, 5, .5, 'Küçük çocuğu köpekle *yalnız bırakma.*', bant=1),
+  S(3.0, 101221, 4, .58, 'Seninki *hangi hayvanı* istiyor? Yoruma yaz.', efekt='parla', bant=1)], [k([1, 2, 3, 4], PM + '32624570/', 'We surveyed 1646 parents. Children from dog-owning households had reduced likelihood of peer problems (OR = 0.60). active play with the family dog three or more times/week (OR = 1.74) increased the likelihood of prosocial behaviors.')], {0: 'soru', 5: 'güvenlik önerisi', 6: 'davet'}, 'güvenlik uyarısı videonun içinde: küçük çocuk köpekle yalnız bırakılmaz'),
+'s_odul': kur(191, Mz(96, 'kalimba', .8, MAJ), [
+  S(3.0, 8727, 0, .26, 'Yardım edince *ödül verme.*', bant=1),
+  S(3.2, 8727, 5, .30, '20 aylık çocuklara *küçük işler* verildi.', bant=1),
+  S(3.2, 101172, 1, .45, 'Kimi ödül aldı, *kimi övgü.*', bant=1),
+  S(3.4, 8727, 11, .30, 'Ödül alanlar sonra *daha az* yardım etti.', bant=1),
+  S(3.2, 4565, 12, .55, 'Şunu söyle: *“Bana yardım ettin.”*', bant=1),
+  S(3.0, 8727, 16, .28, 'Seninki *neye* yardım ediyor? Yoruma yaz.', efekt='parla', bant=1)], [k([0, 1, 2, 3], PM + '18999339/', 'After 20-month-old infants received a material reward during a treatment phase, they subsequently were less likely to engage in further helping during a test phase as compared with infants who had previously received social praise or no reward at all.')], {4: 'öneri', 5: 'davet'}, 'sağlık konusu değil'),
+'s_dans': kur(211, Mz(122, 'kalimba', 1.2, MAJ), [
+  S(2.8, 4565, 0, .40, 'Temizliğe *dans molası* ver.', bant=1),
+  S(3.0, 4565, 5, .74, '48 bebek müzikle *zıplatıldı.*', bant=1),
+  S(3.4, 4565, 13, .55, 'Ritmi tutturana *daha çok* yardım ettiler.', bant=1),
+  S(2.8, 4565, 19, .50, 'Sizin *dans şarkınız* ne? Yoruma yaz.', efekt='parla', bant=1)], [k([1, 2], PM + '25513669/', 'each of 48 14-month-old infants was held by an assistant and gently bounced to music while facing the experimenter, who bounced either in-synchrony or out-of-synchrony. 14-month-old infants were more likely to help the experimenter after having been bounced to music in synchrony with her')], {0: 'öneri', 3: 'davet'}, 'sağlık konusu değil'),
 }
 if __name__ == '__main__':
     for a, v in V.items(): json.dump({'sessiz': True, 'dikey': True, 'fps': 30, **v}, open(f'{K}/is/{a}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

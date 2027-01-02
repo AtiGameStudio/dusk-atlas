@@ -1,0 +1,151 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 211,
+ "muzik": {
+  "vurus": 122,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1.2
+ },
+ "paragraf": [
+  {
+   "soz": "Temizliğe dans molası ver.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4565",
+     "kbas": 0,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Temizliğe *dans molası* ver.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "48 bebek müzikle zıplatıldı.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4565",
+     "kbas": 5,
+     "a": [
+      0.74,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.74,
+      0.5,
+      1.06
+     ],
+     "dev": "48 bebek müzikle *zıplatıldı.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Ritmi tutturana daha çok yardım ettiler.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4565",
+     "kbas": 13,
+     "a": [
+      0.55,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.55,
+      0.5,
+      1.06
+     ],
+     "dev": "Ritmi tutturana *daha çok* yardım ettiler.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Sizin dans şarkınız ne? Yoruma yaz.",
+   "sn": 2.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4565",
+     "kbas": 19,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Sizin *dans şarkınız* ne? Yoruma yaz.",
+     "efekt": "parla",
+     "bant": 1
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/25513669/",
+   "kanit": "each of 48 14-month-old infants was held by an assistant and gently bounced to music while facing the experimenter, who bounced either in-synchrony or out-of-synchrony. 14-month-old infants were more likely to help the experimenter after having been bounced to music in synchrony with her"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "öneri",
+  "3": "davet"
+ },
+ "uyarisiz": "sağlık konusu değil"
+}

@@ -1,0 +1,223 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 179,
+ "muzik": {
+  "vurus": 104,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1.0
+ },
+ "paragraf": [
+  {
+   "soz": "Köpekle büyüyen çocuk farklı mı?",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101233",
+     "kbas": 0,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Köpekle büyüyen çocuk *farklı mı?*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Küçük çocuklu 1646 aileye soruldu.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101239",
+     "kbas": 0,
+     "a": [
+      0.68,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.68,
+      0.5,
+      1.06
+     ],
+     "dev": "Küçük çocuklu *1646 aileye* soruldu.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Köpekli evde arkadaş sorunu daha azdı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101221",
+     "kbas": 1,
+     "a": [
+      0.61,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.61,
+      0.5,
+      1.06
+     ],
+     "dev": "Köpekli evde arkadaş sorunu *daha azdı.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Köpekle sık oynayan daha yardımseverdi.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101230",
+     "kbas": 3,
+     "a": [
+      0.55,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.55,
+      0.5,
+      1.06
+     ],
+     "dev": "Köpekle sık oynayan *daha yardımseverdi.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Sebep köpek mi, belli değil.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101239",
+     "kbas": 9,
+     "a": [
+      0.69,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.69,
+      0.5,
+      1.06
+     ],
+     "dev": "Sebep köpek mi, *belli değil.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Küçük çocuğu köpekle yalnız bırakma.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101233",
+     "kbas": 5,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Küçük çocuğu köpekle *yalnız bırakma.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Seninki hangi hayvanı istiyor? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101221",
+     "kbas": 4,
+     "a": [
+      0.58,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.58,
+      0.5,
+      1.06
+     ],
+     "dev": "Seninki *hangi hayvanı* istiyor? Yoruma yaz.",
+     "efekt": "parla",
+     "bant": 1
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/32624570/",
+   "kanit": "We surveyed 1646 parents. Children from dog-owning households had reduced likelihood of peer problems (OR = 0.60). active play with the family dog three or more times/week (OR = 1.74) increased the likelihood of prosocial behaviors."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "5": "güvenlik önerisi",
+  "6": "davet"
+ },
+ "uyarisiz": "güvenlik uyarısı videonun içinde: küçük çocuk köpekle yalnız bırakılmaz"
+}

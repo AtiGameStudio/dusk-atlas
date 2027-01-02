@@ -1,0 +1,223 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 163,
+ "muzik": {
+  "vurus": 82,
+  "akor": [
+   [
+    41,
+    48,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ],
+   [
+    45,
+    52,
+    60,
+    64,
+    67
+   ],
+   [
+    40,
+    47,
+    55,
+    59,
+    64
+   ]
+  ],
+  "tur": "piyano",
+  "davul": 0.5
+ },
+ "paragraf": [
+  {
+   "soz": "Üzgünken ona ne çizdirmeli?",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4543",
+     "kbas": 0,
+     "a": [
+      0.52,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.52,
+      0.5,
+      1.06
+     ],
+     "dev": "Üzgünken ona *ne çizdirmeli?*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Çocuklara onları üzen bir an hatırlatıldı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4543",
+     "kbas": 2,
+     "a": [
+      0.52,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.52,
+      0.5,
+      1.06
+     ],
+     "dev": "Çocuklara onları *üzen bir an* hatırlatıldı.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Kimi o anı çizdi, kimi başka şey.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43352",
+     "kbas": 2,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Kimi o anı çizdi, *kimi başka şey.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Başka şey çizenler daha çok rahatladı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43352",
+     "kbas": 8,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "*Başka şey* çizenler daha çok rahatladı.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Kopya çizmek o kadar rahatlatmadı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "52237",
+     "kbas": 0,
+     "a": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      1.06
+     ],
+     "dev": "Kopya çizmek *o kadar* rahatlatmadı.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Boş kâğıt ver: “Canın ne isterse çiz.”",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43352",
+     "kbas": 5,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Boş kâğıt ver: *“Canın ne isterse çiz.”*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Seninki en çok ne çiziyor? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43352",
+     "kbas": 12,
+     "a": [
+      0.6,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.6,
+      0.5,
+      1.06
+     ],
+     "dev": "Seninki en çok *ne çiziyor?* Yoruma yaz.",
+     "efekt": "parla",
+     "bant": 1
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22963448/",
+   "kanit": "To induce a negative mood, we asked children to think of a disappointing event. In both studies, mood improved significantly more in the distract than in the vent or copy condition."
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "5": "öneri",
+  "6": "davet"
+ },
+ "uyarisiz": "günlük üzüntü; uzun süren üzüntüde doktor notu açıklamada"
+}
