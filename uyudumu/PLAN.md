@@ -5,7 +5,7 @@ YouTube @anneyimsoruyorum (eski One Screw Left, id UCWDT4i6ZNNvKCmjtr52Bqdw, Goo
 
 ## Çalışma kuralları (kullanıcı)
 - **Yalnız bu kanal için:** kullanıcı ne isterse önce internetten bilimsel ve pazarlama araştırması yap, bulguyu ve önerini söyle, karar ona göre verilir. Hemen uygulama.
-- **Anlatıcı:** yüklenenler Gemini `Sulafat`, model `gemini-3.8-flash-tts`. Sonraki partide `Kore`, sonra `Leda` denenir (aşağıda); kazanan seçilince yine tek anlatıcı.
+- **Anlatıcı:** yüklenenler `Sulafat` (model `gemini-3.8-flash-tts`), dokunulmaz; kullanıcı "AI gibi" buldu. Yeni anlatımlı videoda önce `Kore`, sonra `Leda`; kazanan yine tek anlatıcı olur. `ses.py` kilidi deneme için açılır. Üslup talimatının sesli okunmadığını dinleyerek doğrula.
 - **Sıkı denetim:** bebek ve çocuk en hassas konu. `kapi.py` geçmeden `uy.py yukle` çalışmaz.
 - Ocak sonuna kadar Short ve uzunla doldur, uzun mutlaka olsun. Her videoda yeni bir biçim dene, tutanda karar kıl. Aşırı yapay zekâ gibi görünmesin: gerçek görüntü öne.
 - Yönlendirme (çizgi film vb.) hep açık "bizim / reklam" notuyla.
@@ -30,11 +30,11 @@ Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, sa�
 - Videonun gövdesi gerçek çekim. Çizim yalnız anlatırken kullanılan grafik, sayaç, şema. **Çizgi karakterli sahne YOK** (`uy_aile.js` `iki`/`ezgi` artık kullanılmaz). Yapay zekâ işi olduğu belli olmayacak.
 - Sıra: önce lisansı uygun görüntü, sonra konu. Görüntü yoksa konu değişir, çizime kaçılmaz. `kapi.py` en az %70 gerçek görüntü ister.
 - Aşağıdaki araştırmada çizimli örnek tutmuş olsa da biçim değil KONU alınır.
-- **DEĞİŞECEKLER:** planlı çizimliler şimdilik duruyor (kullanıcı), sonra gerçek görüntülüleriyle değişecek. Sıra: **(1) 2. parti, 10–13 Oca yayınından ÖNCE:** s_secenek, s_duvar, s_yemek, s_kres, s_tuvalet, s_rutin, s_telefon, s_corap, s_benim, s_hizli, s_aksan ; s_baba %84 gerçek, yalnız içindeki çizgi karakterli "dur" sahnesi değişecek. (2) 1. partinin çizimlileri: s_vurma, s_organ, s_tehdit, s_kosma, s_yastik, s_aglama2, s_aferin. Yenisi hazır olunca eskisi `uy.py gizle` ile plandan çıkar (silinmez), Instagram kuyruğundaki eşi de değişir.
+- **PLANLANMIŞLARA DOKUNMA (kullanıcı, 2 Oca):** 1. ve 2. partinin çizimlileri olduğu gibi yayınlanır. Gerçek görüntü kuralı yeni videolar için, 3. partiden başlar.
 
 ## OCAK PLANI (1 Oca 2027 akşamı; kullanıcı: "Ocak sonuna kadar iki yeri de günde neredeyse 3 paylaşımla, parti parti doldur")
 - **AĞIRLIK (kullanıcı, 1 Oca):** yalnız hamilelik anlatma. Kanalın asıl amaçlarından biri kendi çocuk çizgi filmimize yönlendirmek; bu yüzden her partinin yaklaşık üçte ikisi 2–3–4 yaş çocuğu olan ANNEYE. Video çocuğa değil anneye konuşur. Çizgi filmin adı bu depoya yazılmaz.
-- Partiler: **1. parti 8–14 Oca**, 2. parti 15–21, 3. parti 22–31. Her parti öncekinin rakamıyla düzeltilir. Yeni çıkan videoya gün dolmadan "düşük" denmez (kullanıcı uyardı).
+- Yeni çıkan videoya gün dolmadan "düşük" denmez. Her parti öncekinin rakamıyla düzeltilir.
 - Kullanıcı isteği: gerçek görüntü + altyazı + grafik + animasyon; "AI slop" yok; sınırları zorla, dene, konudan sapma.
 - **Ölçüm (`arge/short_olc.py`, `short_suz.py`; yalnız Shorts araması, 1 Oca):** hafta hafta gebelik animasyonu 74M ve 44M, organların yer değiştirmesi 24,6M, yemek yemeyen çocuk TR 34M/8,8M, boğulma ilk yardım TR 6,4M, "neden tekme atar" 7,8M, karında duyduğu sesler 3,1M, doğarken bildikleri 2M, ateşte doğru/yanlış TR 1,8M, yenidoğan refleksleri TR 1,76M, yalancı sancı 1,7M, mukus tıkacı TR 1,4M, bal TR 1M. En çok izlenme ölçüsüdür, ortanca değil: tutmayanı göstermez.
 - **ETİKET ARAŞTIRMASI (1 Oca, kullanıcı istedi; ham veri yalnız iş PC'sinde, `arge/etiket.json` 2079 video / 1180 kanal, `arge/kanal.json`):** abone getiren kalıplar:
@@ -54,17 +54,16 @@ Kaynağı doğrulanmadan YAPILMAZ: tüp bebek, gebe kalma, mide bulantısı, sa�
 - Eski One Screw Left videolarının hepsi gizli (silinmedi; `arge/osl_gizle.py ac` geri açar). Türkçeleri Asecko'ya gidiyor: `asecko/PLAN.md`.
 
 ## Kaldığı yer (1 Oca 2027, 17:10)
-- **Tempo: günde 3.** YouTube 12:30, 17:00, 20:00; Instagram 13:00, 17:30, 20:30. **1. ve 2. parti (24 Short) YÜKLÜ: YouTube 13 Oca'ya, Instagram 14 Oca'ya kadar dolu.** Kimlikler `videolar.json`. SIRADA: önce 2. partinin gerçek görüntülü yenilenmesi (yukarıdaki KURAL), sonra 3. parti (`parti6.py`): YouTube 14 Oca, Instagram 15 Oca'dan.
+- **Tempo: günde 3.** YouTube 12:30, 17:00, 20:00; Instagram 13:00, 17:30, 20:30. **1. ve 2. parti (24 Short) YÜKLÜ: YouTube 13 Oca'ya, Instagram 14 Oca'ya kadar dolu.** Kimlikler `videolar.json`. 3. parti `parti7.py` ile sürüyor.
 - 2. parti (`parti5.py`, `metin5.py`): iki seçenek, duvarı çizen çocuk, brokoli, kreş vedası, tuvalet 5 işaret, 405 anne uyku sırası, 2 dakika telefon, çorapla 5 oyun, paylaşmama, 9 dk hızlı çizgi film, ağlama ezgisi, babayla oyun.
 - **3. parti fikirleri:** kutuyla/çarşafla oyun, kardeş kıskançlığı, bağırma, diş fırçalatma, araba koltuğu inadı, gece korkusu, 2 yaşta kaç kelime, hafta hafta meyve, uykuda gülme (32748500), hıçkırık, yalancı/gerçek sancı, refleksler; IG kaydırmalı ("6 cümle"); uzun: bebeğin seni gerçekte nasıl görüyor. Hepsi gerçek görüntüyle.
-- Mixkit'teki yenidoğan kliplerinin hepsi "Restricted", kullanılamaz (1 Oca bakıldı). Kapak yüklemesi takılırsa `uy.py kapak <ad>`. **YAPILACAK (2 Oca 11:00 sonrası):** günlük YouTube hakkı doldu, beş kapak eksik: `s_tuvalet s_telefon s_benim s_hizli s_baba` → `uy.py kapak`. Günde en çok ~8 yükleme yap.
-- **Anlatıcısız Short hattı:** `partiN.py` (senaryo) → `is/<ad>.json` → `bash uyudumu/onizle.sh <saniye aralığı> <ad...>` (tabloya bak) → `bash uyudumu/cek_toplu.sh <ad...>` (bitmesini bekle) → `kapi.py video` → tabloya bak → ilk kare kapak `kanal/k_<ad>.jpg` → `metinN.py` → `kapi.py onay <ad> "not"` → `nurgecesi/uy.py yukle <ad>` → `ig.py ekle --hesap as`. Karakter ve eşya sözlüğü `iso/sahneler/uy_aile.js`. Büyük yazı iki satırı geçmez.
+- Mixkit'teki yenidoğan kliplerinin hepsi "Restricted", kullanılamaz (1 Oca bakıldı). Kapak yüklemesi takılırsa `uy.py kapak <ad>`. Eksik beş kapak 2 Oca'da yüklendi. Günde en çok ~8 yükleme yap.
+- **Anlatıcısız Short hattı:** `partiN.py` (senaryo) → `is/<ad>.json` → `bash uyudumu/onizle.sh <saniye aralığı> <ad...>` (tabloya bak) → `bash uyudumu/cek_toplu.sh <ad...>` (bitmesini bekle) → `kapi.py video` → tabloya bak → ilk kare kapak `kanal/k_<ad>.jpg` → `metinN.py` → `kapi.py onay <ad> "not"` → `nurgecesi/uy.py yukle <ad>` → `ig.py ekle --hesap as`. Yüz yukarıdaysa sahneye `bant: 1` (görüntü iner, yazı düz zemine gelir). Büyük yazı iki satırı geçmez.
 - 2–4 yaş videolarında açıklamadaki `{CIZGI}` satırı gizli depodan dolar, adı buraya yazılmaz.
-- **SES DENEMESİ (kullanıcı, 1 Oca):** kucak Reel'indeki Sulafat "AI gibi duruyor". Yüklenenlere DOKUNMA. Sonraki partide önce `Kore` (güçlü, sert), sonra `Leda`. Denenecek: okuma üslubu, duraklar, konuşma dili. Önce üslup talimatının sesli okunmadığını dinleyerek doğrula. `ses.py` içindeki tek anlatıcı kilidi deneme için açılacak, kazanan belli olunca yeniden kilitlenecek.
 - **Instagram:** 2–9 Oca planlı: Reel 13:00, kaydırmalı ya da ikinci Reel 20:30. Özel gönderiler `ig/sut.js`, `ig/yuru.js`, `ig/uclu.js` (beşik, bez, ek gıda). Reel dosyası 25 MB altı olmalı, büyükse `cikti/ig/<ad>_ig.mp4`.
 - **Ses hakkı:** ücretli anahtar çalışıyor (`UCRETLI=1`), günde model başına ~100 istek, 11:00'de yenilenir. Biten, ücretsiz 3 anahtarın hakkıydı.
 - Üretim: `bash uyudumu/toplu.sh <ad...>` seslendirip çizer → `kapi.py video` → kare tablosuna bak → kapak (Short'ta ilk kare) → `kapi.py onay` → `nurgecesi/uy.py yukle`. Küçük whisper sağlam sesin yerine TV jeneriği yazarsa `ses.py` orta modele dinletir.
 - Tutma gerekçesi: diş, yürüme, konuşma, ek gıda, süt ölçülmüş aramaya dayanıyor; kucak, tat, beyin, ses, öfke tahmin. 8 Oca'da karşılaştır.
 - Klip kuralı: `klip.py al` lisansı okur, `kare` ile çizime hazırlar. Klip başlangıcı `kbas` (`bas` liste başlığı ve sayaç başı). `101140`ın ilk 9 saniyesinde yeşil perde kalıntısı var. Başlık yüze binmez; yüz alttaysa `ustte: true`.
-- **YENİ SOHBETTE İLK İŞ:** ilk rakamlar (`uy.py liste`, `ig.py liste`), sonra sıradaki parti. Ses denemesi (Kore, sonra Leda) ÜCRETSİZ hakla, 11:00'den sonra.
+- **İlk iş:** rakamlar (`uy.py liste`, `ig.py liste`), sonra 3. partiye devam. YÜKLÜ: `s_kitap`, `s_yapboz`, `s_kostum` (14 Oca), `s_mutfak` (15 Oca 12:30). Metin `metin7.py`. Boş sıra YouTube 15 Oca 17:00, Instagram 16 Oca 17:30.
 - Ofis: bulut toplayıcı artık her turda tek hesap çeker (`yayinci/index.js`, `/calis?hepsi` hepsini zorlar); `as` her saat :40'ta.

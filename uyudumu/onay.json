@@ -150,5 +150,21 @@
  "s_aksan": {
   "iz": "63472225535252d5e32e1452b58ede1de24ef7df",
   "not": "kareler ve kapak bakıldı, çizgi ilk karede görünüyor, yazılar sığıyor"
+ },
+ "s_kitap": {
+  "iz": "af275e653a7e656b0acb3c852a679bc7569ebcc7",
+  "not": "2 Oca: bütün kareler bakıldı; gerçek görüntü, giyinik çocuklar, yüzler açık, yazı taşmıyor, tehlikeli örnek yok"
+ },
+ "s_yapboz": {
+  "iz": "c2dd82a0b053fc514e6adde57a9dfe99def576e1",
+  "not": "2 Oca: bütün kareler bakıldı; gerçek görüntü, giyinik çocuklar, yüzler açık, yazı taşmıyor, tehlikeli örnek yok"
+ },
+ "s_kostum": {
+  "iz": "68af9c18dd124cc86bae3f8487a59616790ee5b1",
+  "not": "2 Oca: bütün kareler bakıldı; gerçek görüntü, giyinik çocuklar, yüzler açık, yazı taşmıyor, tehlikeli örnek yok"
+ },
+ "s_mutfak": {
+  "iz": "8235484ed0cfa7e3a66cfd9f853f4809d5428540",
+  "not": "2 Oca: bütün kareler bakıldı; gerçek görüntü, giyinik çocuklar, yüzler açık, yazı taşmıyor, tehlikeli örnek yok"
  }
 }

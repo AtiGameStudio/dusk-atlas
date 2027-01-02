@@ -1,5 +1,7 @@
 # Viral arge (28 Ara 2026)
 
+> 2 Oca 2027: One Screw Left kapandı (yerine Anneyim, Soruyorum). Aşağıda ona ait satırlar Asecko için fikir olarak okunur, takvimi geçersiz.
+
 Yeni Short/Reel üretmeden önce oku. Kaynak: Aralık Short'larımızın izlenme eğrileri + 24 çok izlenen Short'un 0/1/2/3/5/8/12. saniye kareleri. Örnek küçük, kesin kanun değil; rakam geldikçe düzelt.
 
 ## Bizde ne bozuk

@@ -1,0 +1,194 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 113,
+ "muzik": {
+  "vurus": 98,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 0.9
+ },
+ "paragraf": [
+  {
+   "soz": "Yapbozla oynayanlar neyde iyi çıktı?",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "40417",
+     "kbas": 0,
+     "a": [
+      0.36,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.36,
+      0.5,
+      1.06
+     ],
+     "dev": "Yapbozla oynayanlar *neyde iyi çıktı?*"
+    }
+   ]
+  },
+  {
+   "soz": "53 çocuk 2 ile 4 yaş arasında evde izlendi.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4553",
+     "kbas": 5,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "53 çocuk *2 ile 4 yaş* arasında evde izlendi."
+    }
+   ]
+  },
+  {
+   "soz": "Yapbozla oynayanlar şekilleri zihninde çevirmede daha iyiydi.",
+   "sn": 3.8,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "42182",
+     "kbas": 1,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Yapbozla oynayanlar şekilleri *zihninde çevirmede* daha iyiydi.",
+     "devB": 78
+    }
+   ]
+  },
+  {
+   "soz": "Sebebi yalnız yapboz mu, belli değil.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "42165",
+     "kbas": 3,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Sebebi yalnız yapboz mu, *belli değil.*"
+    }
+   ]
+  },
+  {
+   "soz": "Yaparken söyle: “çevir, köşesi, yanına.”",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "40417",
+     "kbas": 2.6,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Yaparken söyle: *“çevir, köşesi, yanına.”*"
+    }
+   ]
+  },
+  {
+   "soz": "Seninki kaç parçalık yapıyor? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "42167",
+     "kbas": 2,
+     "a": [
+      0.6,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.6,
+      0.5,
+      1.06
+     ],
+     "dev": "Seninki *kaç parçalık* yapıyor? Yoruma yaz.",
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22040312/",
+   "kanit": "Children and parents (n = 53) were observed at home between 2 and 4 years of age (26 to 46 months). Children who were observed playing with puzzles performed better on this task than those who did not, controlling for parent education, income"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "4": "öneri",
+  "5": "davet"
+ },
+ "uyarisiz": "oyun; küçük parça uyarısı açıklamada"
+}

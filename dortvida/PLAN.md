@@ -1,8 +1,6 @@
-# One Screw Left / Dört Vida — kanal planı (25 Ara 2026)
+# One Screw Left / Dört Vida: KAPANDI (1 Oca 2027)
 
-> **28 Ara 2026 kararı:** ana iş artık haftada 2 uzun (8–12 dk) İngilizce yapay zekâ simülasyonu. Gerçek öğrenme, tek kural değişince kırılma, kırmızı vida yine saklı. Aşağıdaki Short kuralları geçerli. Ayrıntı: `../VIRAL_ARGE.md` "Gelir yolu".
-
-Dil: İngilizce ana; başlık/açıklama + ses Türkçe ek. Durum: kullanıcı anlatım istedi, ilk 3 deneme onay bekliyor.
+> Kanal artık "Anneyim, Soruyorum" (`../uyudumu/PLAN.md`), eski videolar gizli, Türkçeleri Asecko'ya gidiyor. Bu dosya yalnız ÜRETİM TEKNİĞİ ve araştırma için duruyor; buradaki takvim ve kurallar geçerli değil.
 
 ## Değişmeyen (bizi tanıtan) şeyler
 - Olay elle tutulur bir maketin üstünde geçer: tahta, metal, toprak, su. Yapay zeka resmi, stok görüntü, yapay yüz yok.

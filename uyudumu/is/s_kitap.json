@@ -1,0 +1,199 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 97,
+ "muzik": {
+  "vurus": 84,
+  "akor": [
+   [
+    41,
+    48,
+    57,
+    60,
+    64
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ],
+   [
+    45,
+    52,
+    60,
+    64,
+    67
+   ],
+   [
+    40,
+    47,
+    55,
+    59,
+    64
+   ]
+  ],
+  "tur": "piyano",
+  "davul": 0.5
+ },
+ "paragraf": [
+  {
+   "soz": "Kitabı okuyup geçiyor musun?",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4542",
+     "kbas": 0.2,
+     "a": [
+      0.38,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.38,
+      0.5,
+      1.06
+     ],
+     "dev": "Kitabı okuyup *geçiyor musun?*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "19 deneyde 2594 çocuğa bakıldı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 0.5,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "19 deneyde *2594 çocuğa* bakıldı.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Birlikte bakmak dilini biraz geliştirdi.",
+   "sn": 3.6,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4542",
+     "kbas": 4,
+     "a": [
+      0.38,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.38,
+      0.5,
+      1.06
+     ],
+     "dev": "Birlikte bakmak dilini *biraz* geliştirdi.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Sayfada dur: “Bu ne yapıyor?”",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "10388",
+     "kbas": 4,
+     "a": [
+      0.42,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.42,
+      0.5,
+      1.06
+     ],
+     "dev": "Sayfada dur: *“Bu ne yapıyor?”*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Cevabını bekle. Sonra bir kelime ekle.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4874",
+     "kbas": 2,
+     "a": [
+      0.33,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.33,
+      0.5,
+      1.06
+     ],
+     "dev": "Cevabını bekle. Sonra *bir kelime ekle.*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Ezberlediği kitap hangisi? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "4874",
+     "kbas": 9,
+     "a": [
+      0.33,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.33,
+      0.5,
+      1.06
+     ],
+     "dev": "Ezberlediği kitap *hangisi?* Yoruma yaz.",
+     "efekt": "parla",
+     "bant": 1
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/30737957/",
+   "kanit": "19 RCTs (Ntotal = 2,594; Mchildage = 1-6 years). Overall, book-sharing interventions had a small sized effect on both expressive language (d = 0.41) and receptive language (d = 0.26)"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "3": "öneri",
+  "4": "öneri",
+  "5": "davet"
+ },
+ "uyarisiz": "dil gelişimi kaygısında çocuk doktoruna danış notu açıklamada"
+}

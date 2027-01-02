@@ -1,0 +1,199 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 137,
+ "muzik": {
+  "vurus": 112,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 1.1
+ },
+ "paragraf": [
+  {
+   "soz": "Kostümünü çıkarmıyor mu?",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43358",
+     "kbas": 0,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Kostümünü *çıkarmıyor mu?*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "180 çocuğa sıkıcı bir iş verildi.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43359",
+     "kbas": 0,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "180 çocuğa *sıkıcı bir iş* verildi.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Kahraman olanlar en uzun çalıştı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43361",
+     "kbas": 1,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Kahraman olanlar *en uzun* çalıştı.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Yaşları 4 ve 6. Yanda oyun vardı.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43325",
+     "kbas": 1,
+     "a": [
+      0.55,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.55,
+      0.5,
+      1.06
+     ],
+     "dev": "Yaşları *4 ve 6*. Yanda oyun vardı.",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Sor: “Astronot olsa nasıl toplar?”",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "42169",
+     "kbas": 3,
+     "a": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      1.06
+     ],
+     "dev": "Sor: *“Astronot olsa nasıl toplar?”*",
+     "bant": 1
+    }
+   ]
+  },
+  {
+   "soz": "Seninki bugün kim? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "43358",
+     "kbas": 7,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Seninki bugün *kim?* Yoruma yaz.",
+     "efekt": "parla",
+     "bant": 1
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/27982409/",
+   "kanit": "Four- and 6-year-old children (N = 180) were asked to complete a repetitive task for 10 min while having the option to take breaks by playing an extremely attractive video game. children who impersonated an exemplar other-in this case a character, such as Batman-spent the most time working"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "4": "öneri",
+  "5": "davet"
+ },
+ "uyarisiz": "sağlık konusu değil"
+}

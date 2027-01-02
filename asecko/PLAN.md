@@ -1,19 +1,19 @@
 # Asecko Studio — kanal planı (25 Ara 2026)
 
-> **28 Ara 2026 kararı:** One Screw Left uzun simülasyonlarının Türkçesi buraya da gelir (haftada 2). Short'larda aynı deney iki açılışla denenir. Ayrıntı: `../VIRAL_ARGE.md`.
+> **1 Oca 2027:** One Screw Left kapandı, videolarının Türkçesi buraya taşınıyor: `asecko/tasi.py` (çeviri) → `iso/kaydet.js` → `output/tasi/<ad>.mp4` → kare ve ses kontrolü → `asecko/videolar.json` → `ase.py yukle`. Bulut çizimi yanlış yazı tipi ve sessiz çıkıyor, YERELDE çiz. Günde 1 taşınan video yayınlanır. 2 Oca: 15 Short hazır, 4'ü yüklü (`as_kibrit`, `as_penalti`, `as_sarkac`, `as_trafik`).
 
 @aseckostudio · Türkçe · yönetim Claude'da. Kullanıcı: "AI slop olmasın, deneysel, YouTube'da olmayan, her video farklı format + tarz + içerik; tutandan devam."
 
 ## Sınırlar
 - Kullanıcının KİŞİSEL hesabı: habersiz abone olma/çıkma YOK; başkasına beğeni ve yorum da yok. Kanaldaki yorumlara cevap serbest.
 - Logo değişmez. Eski 33 video silinmez.
-- Yapay zeka resmi/videosu, stok görüntü, yapay anlatıcı sesi yok.
+- Yapay zeka resmi/videosu ve stok görüntü yok. Anlatıcı sesi simülasyon videolarında var (`as_anlat.py`).
 
 ## INSTAGRAM: @atigamestudio (kullanıcı 25 Ara: Asecko'nun videoları burada da paylaşılsın)
 - Hesap kimliği 17841477706975152; "insta secim" dizisi 15 Aralık'taki finalle bitti. Her Short aynı saatte Reel olur: `python nurgecesi/ig.py ekle --hesap ati --tur reels --dosya x.mp4 --zaman ".." --baslik .. --metin-dosya ..` (≤25 MB; Facebook'a kopyalanmaz).
 - 25 Ara: hesap Meta portföyüne eklendi; yayın, yorum, mesaj ve İZLENME izinleri tam. Tek giriş iki Instagram'ı da kapsar: SECIM kasasında `ng:token`; dizinin botu aynı anahtarın kopyasını SECIM `token` kaydından okur. Giriş yenilenirse İKİ hesabı da seç ve `token` kopyasını güncelle (`ati:token` eski ve geçersiz).
 - Dizinin yorum botu "devam", "merak" gibi yorumlara dizi bağlantısı yolluyordu; yayıncı her Asecko videosu için `rk:<medya>` = asecko yazar, bot o videoda susar.
-- **SADECE YENİ SERİ (kullanıcı 25 Ara):** kanalın 25 Aralık öncesi eski videoları burada paylaşılmaz; müdür videoları dahil yeni seri paylaşılır. Sırada: müdürden kaçmak 25 Ara 20:00, gel gel gel 26 Ara 18:30, müdür ve kahve 27 Ara 13:00, klasör 29 Ara 18:30, katman 1 Oca 19:00. Sonraki her yeni Short YouTube ile aynı saatte buraya da konur.
+- **SADECE YENİ SERİ (kullanıcı 25 Ara):** kanalın 25 Aralık öncesi eski videoları burada paylaşılmaz; müdür videoları dahil yeni seri paylaşılır. Sonraki her yeni Short YouTube ile aynı saatte buraya da konur.
 - **YORUMDAN KONU (kullanıcı 25 Ara):** her videoda "sırada ne öğretelim?" diye sor; her oturumda YouTube ve Instagram yorumlarını oku, uygun olanı yenilik kapısından geçirip takvime al, sahibine cevap yaz. Yeni özel mesaj ancak bize yazana.
 
 ## YENİLİK KAPISI (25 Ara, Bluetooth videosu bu yüzden çöpe gitti)
@@ -72,31 +72,7 @@ Sistemi merak eden uzun videodan izlesin. 8–12 dk, yatay, anlatımlı. Akış:
 **Üretim hattı:** simülasyon → `iso/sahneler/<ad>.json` `anlatim` → `as_anlat.py <ad> <klasör>` → `asecko/<konu>/pisir.py` (uzun: `gel/uzun_kur.py`, `uzun_pisir.mjs`) → `cd iso && python as_ses.py <ad> <wav> <klasör>` → `araclar/onizle.sh` → `araclar/parca_kaydet.sh ... 4` → `araclar/teslim.sh` → `videolar.json` → `ase.py yukle` (uzunda `ase.py kapak <ad> <jpg>`) → `ig.py ekle --hesap ati`.
 **Dersler:** `nice` KULLANMA (Windows 8 kat yavaşlatıyor), eğitimde tamhiz. Puan hep tam 0 ise önce simülasyonu elle sına. Kayıtla aynı anda ağır eğitim çalıştırma (Chrome düşüyor). Metindeki her nesil/sayı ekrandaki sayaçla aynı mı bak. Yazı tipinde Ğ Ş İ var mı fontTools ile kontrol et (Corben, Bree Serif, Press Start 2P tam; Cooper Black, Caprasimo EKSİK). Halı pazarlığı denendi, altı eğitim altı ayrı sonuç verdi, bırakıldı.
 
-### ESKİ TAKVİM (25 Ara)
-| tarih | tür | video | roller ve piramit | puan / ceza | bilmediğimiz |
-|---|---|---|---|---|---|
-| 26 Ara Cmt 18:30 | Short | **Gel gel gel** (as_gel) | değnekçi görür, şoför sürer | girip duran + / çarpan − | hangi kelime ne demek olacak |
-| 27 Ara Paz 19:00 ✔ yüklendi | Bu ne? | Terlik | kesitler akar, acemi yapay zeka tahmin eder | | kaçıncı karede bilinir |
-| 27 Ara Paz 21:00 ✔ | Short | **Otopark, 16 kamera** | değnekçi + şoför | park + / çarpma − | kaçıncı nesilde park eder |
-| 28 Ara Pzt 19:30 | Short | **Halay 2** | damat, sonra beş kişi el ele | figür + / düşme − / tekme + | halayı öğrenecek mi, kaçıncı nesilde |
-| 30 Ara Çar 19:00 | **UZUN 1** | Halay deney defteri | aynı | + üç deney | ödülsüz halay, hızlı davul, omuz |
-| 27 Şub'a ertelendi | Short | **Dolmuşta para uzatmak** | arka yolcu, aradakiler, şoför; para ve para üstü ters yönde | yerine ulaşan + / düşen, kaybolan − | aradakiler parayı cebine atmayı öğrenir mi |
-| 31 Ara Per 19:00 | Bu ne? | Kediye benziyor | son 40 katmanda müdür kafası çıkar | | |
-| **2 Oca Cmt 18:30** | Short | **Askılı tepsiyle çay** (`asecko/rl/cay_egit.py`) | yürüyen beyin + zincirli tepsi, 6 bardak | yol alan + / dökülen çay − / düşen − | kaçıncı nesilde çayı dökmeden getirir |
-| sonra | Short | Klima kumandası | üşüyen, terleyen, müdür; tek kumanda | rahat sıcaklık + / yakalanan − | ortak derece mi, gizli savaş mı |
-| **10 Oca Paz 14:00** | **UZUN 2** | Gel gel gel: kendi dilini uyduran ikili | aynı roller | aynı | yeni: değnekçileri takas et; 12 eğitimin sözlükleri; 2 kelimeyle park; şoför de konuşursa |
-| 4 Oca Pzt 19:00 | Bu ne? | Döner | kesit döndükçe incelir | | |
-| 5 Oca Sal 19:30 | Short | Son baklava | ev sahibi, misafir, çocuk | yiyen + / ilk isteyen ayıplanır − | ısrar kaç tur sürer, çocuk ne yapar |
-| 7 Oca Per 18:30 | Short | Aidat piramidi | yönetici, kapıcı, ödeyen, ödemeyen; asansör ortak | çalışan asansör + / ödenen aidat − | asansörü kim ayakta tutar, kaç kaçak apartmanı batırır |
-| 8 Oca Cum 19:00 | Bu ne? | 180. katmanda kaza | kedi yazıcıya çarpar | | |
-| 9 Oca Cmt 18:30 | Short | BOŞ: yeni fikir gerek | | | sandalye elendi |
-| sonra | uzun | Ofis: piramit nasıl çöker | çay → çalışan → müdür; yeni: çaycı, insan kaynakları | yaşayan çoğalır | yeni: zam, uzaktan çalışma, tek müdür |
-| 11 Oca Pzt 19:30 | Short | Kuyruğa kaynamak | sıradaki, kaynayan, "sıra burada" diyen | erken varan + / yakalanan − | itiraz etmek öğrenilir mi |
-| 12 Oca Sal 19:00 | Bu ne? | İzleyicinin nesnesi | yorumdan | | |
-| 13 Oca Çar 18:30 | Short | Yorumdan seçilen görev | | | |
-| 15 Oca Cum | | Değerlendirme | izlenme, izlenen yüzde, abone; en iyi 2 konu devam | | |
-| **17 Oca Paz 14:00** | **UZUN 3** | O güne kadar en çok izlenen Short'un uzunu (veri yoksa Halay) | | | |
-
+### Sevilenler ve elenenler (eski takvim arşivde)
 Kullanıcının en sevdikleri: gel gel gel, halay, dolmuş, ofis. Görüntü her videoda değişir: gel = halı ve oyuncak araba; ofis = mürekkep; halay, dolmuş, klima için yeni stil seç. Simülasyonun sonucu takvimdeki beklentiye uymazsa sonuç neyse o anlatılır.
 **Elenenler (27 Ara, konu_ara):** sandalye icat etmek ("I Asked AI to Invent a Chair Without Showing It One", 6 saat önce), düz yürüme yarışı (Türkçede bu hafta 3 tane). Yürüme beyinleri çaycı eğitiminin başlangıcı oldu.
 **Elenenler (25 Ara, konu_ara):** batıl inanç ("We Rewarded 200 AIs for Nothing", 11 gün önce; güvercin deneyi de çok), kanepeyi merdivenden çıkarmak ("I Made Two AIs Move a Couch Upstairs", 4 gün önce), kulaktan kulağa (yapılmış). Bayramda el öpme kuyruğu → Ramazan Bayramı haftasına.

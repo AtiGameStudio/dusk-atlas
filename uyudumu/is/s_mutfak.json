@@ -1,0 +1,194 @@
+{
+ "sessiz": true,
+ "dikey": true,
+ "fps": 30,
+ "tohum": 107,
+ "muzik": {
+  "vurus": 100,
+  "akor": [
+   [
+    48,
+    55,
+    60,
+    64,
+    67
+   ],
+   [
+    45,
+    52,
+    57,
+    60,
+    64
+   ],
+   [
+    41,
+    48,
+    57,
+    60,
+    65
+   ],
+   [
+    43,
+    50,
+    59,
+    62,
+    67
+   ]
+  ],
+  "tur": "kalimba",
+  "davul": 0.9
+ },
+ "paragraf": [
+  {
+   "soz": "Mutfakta yardım edince ne değişiyor?",
+   "sn": 2.9,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101164",
+     "kbas": 0,
+     "a": [
+      0.36,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.36,
+      0.5,
+      1.06
+     ],
+     "dev": "Mutfakta yardım edince *ne değişiyor?*"
+    }
+   ]
+  },
+  {
+   "soz": "47 çocuk. Yarısı yemeği anne babasıyla yaptı.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101155",
+     "kbas": 1,
+     "a": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      1.06
+     ],
+     "dev": "47 çocuk. Yarısı yemeği *anne babasıyla* yaptı.",
+     "devB": 84
+    }
+   ]
+  },
+  {
+   "soz": "Yapanlar %76 daha çok salata yedi.",
+   "sn": 3.4,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101155",
+     "kbas": 13,
+     "a": [
+      0.5,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.5,
+      0.5,
+      1.06
+     ],
+     "dev": "Yapanlar *%76 daha çok salata* yedi."
+    }
+   ]
+  },
+  {
+   "soz": "Kendilerini de daha iyi hissettiler.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101169",
+     "kbas": 2,
+     "a": [
+      0.45,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.45,
+      0.5,
+      1.06
+     ],
+     "dev": "Kendilerini de *daha iyi* hissettiler."
+    }
+   ]
+  },
+  {
+   "soz": "Küçüğe iş ver: yıka, karıştır, diz.",
+   "sn": 3.2,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101173",
+     "kbas": 1,
+     "a": [
+      0.4,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.4,
+      0.5,
+      1.06
+     ],
+     "dev": "Küçüğe iş ver: *yıka, karıştır, diz.*"
+    }
+   ]
+  },
+  {
+   "soz": "Seninki mutfakta ne yapıyor? Yoruma yaz.",
+   "sn": 3.0,
+   "goruntu": [
+    {
+     "tip": "tablo",
+     "klip": "101172",
+     "kbas": 7,
+     "a": [
+      0.3,
+      0.5,
+      1.0
+     ],
+     "b": [
+      0.3,
+      0.5,
+      1.06
+     ],
+     "dev": "Seninki mutfakta *ne yapıyor?* Yoruma yaz.",
+     "efekt": "parla"
+    }
+   ]
+  }
+ ],
+ "kaynak": [
+  {
+   "p": [
+    1,
+    2,
+    3
+   ],
+   "url": "https://pubmed.ncbi.nlm.nih.gov/24709485/",
+   "kanit": "47 children aged 6 to 10 years. Children in the child cooks condition ate significantly more salad 41.7 g (76.1%). reported significantly increased feelings of valence (feeling positive)"
+  }
+ ],
+ "kaynaksiz": {
+  "0": "soru",
+  "4": "öneri",
+  "5": "davet"
+ },
+ "uyarisiz": "mutfak güvenliği ve iştah kaygısında doktor notu açıklamada"
+}

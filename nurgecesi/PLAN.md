@@ -4,6 +4,8 @@ Kural: **iki video aynı formatta, aynı yerde, aynı görsel stilde, aynı sest
 Yağmur + okuyan amca + altyazı formülü YASAK (n001 bir kere oldu, yeter).
 Ortak olan tek şey görünmeyen altyapı (kayıt, kodlama, yükleme). İzleyicinin gördüğü ve duyduğu her şey videoya özel.
 
+> **ÖNCE BUNU OKU (2 Oca 2027):** aşağıdaki tablo fikir havuzudur, hepsi yapılacak diye bir plan değil. Rakamların gösterdiği: YouTube'da hayvan/mucize kıssası Short'u, Instagram'da uygulanabilir dua ve tesbihli kıssa tutuyor; ilk uzunlar 0–38 izlendi. Şimdiki uzun iş: haftada 1 Osmanlı mahallesi uyku hikâyesi (`mahalle/PLAN.md`). Kuyruk 16 Oca'ya dolu. Tilavet anlatım videosuna konmaz (telif). Alev/ateş görüntüsü yok.
+
 ## A. Formatlar (her biri kendi görsel dili ve sesiyle)
 
 | # | Format | Görsel stil | Ses | Süre |
@@ -43,29 +45,6 @@ Ortak olan tek şey görünmeyen altyapı (kayıt, kodlama, yükleme). İzleyici
 **Dualar (F6)**: Yatmadan önce · Uyanınca · Sabah-akşam (me'surat) · Sınav · İş/rızık · Hastalar için · Yolculuk · Yağmur · Kabir ziyareti · Anne baba · Eş · Çocuk · Evlat isteyenler · Borçtan kurtulma · Sıkıntı anı · Korku · İstihare · Hatim duası · Bayram · Cuma · Kandil gecesi · Yemek duası · Yeni eve taşınma · Nazar · Teheccüd · Seyyidü'l-istiğfar · Cevşen bölümleri · Delâilü'l-Hayrât bölümleri — 40+.
 
 **Tilavet (F7)**: Mülk · Yasin · Vakıa · Rahmân · Kehf · Meryem · Yusuf · Taha · Furkan · Secde · Fetih · Hadîd · Haşr · Cuma · Müzzemmil · Nebe · Âl-i İmrân son · Bakara son · Ayetel Kürsî tekrar · İhlâs-Felak-Nâs tekrar · cüz cüz … (114 sure). Hafız havuzu (everyayah): Abdulbasit, Minşavi, Husary, Hani Rifai, Şuraym, Sudeys, Mişari Afasi, Maher Muaykli, Saad Ğamidi, Yasir Dosari, Nasser Kataami, Ahmed Acemi, Ebu Bekir Şatıri, Ali Cabir, Muhammed Cibril, Fares Abbad, Abdullah Matrood, Hüzeyfi, Muhsin Kasım, Abdullah Basfar, Salah Budayr, İbrahim Ahdar, Ayman Suwayd, Mustafa İsmail, Muhammad Tablawi, Hatem Fareed, Akram Alaqimy… (her videoda yeni).
-
-## C. İlk 12 video (ÜRETİLDİ 2026-12-22; kullanıcıya D:\NurGecesi\YAYIN_PLANI.pdf verildi)
-
-Yayın 21:00, iki günde bir. Hangisi tutarsa (izlenme süresi + tıklama) o formatı çoğaltırız.
-Kural: siyer = az bilinen hikâyeler, kancalı başlık.
-
-| Tarih | Dosya | Sahne (iso/sahneler) | Ses |
-|-------|-------|-------|-----|
-| 24 Ara Per | y02 Az Bilinen Hikâyeler 1 (Zâhir, Nugayr, Hannâne) | minyatur | Charon TTS + Ali Jaber |
-| 26 Ara Cmt | y03 Peygamberimizin yatmadan önce okudukları | hat | Husary + TTS |
-| 28 Ara Pzt | y08 Mesnevî: papağan, bakkal, karınca | suluboya | Enceladus TTS |
-| 30 Ara Çar | y11 Çocuklar için dualar | gecelambasi | Sulafat TTS + Basfar |
-| 1 Oca Cum | y04 100 yıl uyuyan adam (Bakara 259-260) | kagit | Sadaltager TTS + Matroud |
-| 3 Oca Paz | y06 **Miraç** İsrâ suresi (kandil 4 Oca, 1 gün önce yayın) | mirac | Minşavi |
-| 5 Oca Sal | y09 7 peygamber duası | yildiz | TTS + Şuraym |
-| 7 Oca Per | y07 Esmâ-ül Hüsnâ | tezhip | Schedar TTS |
-| 9 Oca Cmt | y12 Az Bilinen Hikâyeler 2 (Cüleybib, Ümmü Mihcen, deve) | minyatur | Rasalgethi TTS + Hudhaify |
-| 11 Oca Pzt | y05 Anne baba duaları | yagliboya | d002 sesi |
-| 13 Oca Çar | y10 Yasin meali (sadece Türkçe) | ebru | Iapetus TTS |
-| 15 Oca Cum | y01 Mülk + Kâf, İnsân, Nebe… (35 dk) | kapadokya | Yasser Dossary |
-
-Sonraki parti: Shorts (kesit + Diyanet hüküm), Az Bilinen 3–4, Mesnevî 2, kâğıt kesik kıssalar, tesbihat (F10), Ramazan (~8 Şub).
-Content ID: tilavetli videolara hak talebi gelebilir (n001 Abdulbasit aldı); itiraz yok. Para kazandıran asıl kol kendi anlatımımız olan videolar.
 
 ## F. Kullanıcı fikir havuzu (2026-12-23) — sırayla, karışık yapılacak
 - **Soru-cevap** (hüküm, Diyanet kaynaklı; F5 ile birleşir).
